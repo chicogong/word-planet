@@ -49,7 +49,7 @@ export default async function Home({
           </div>
           <nav className="hidden md:flex gap-6 text-sm font-medium text-slate-600">
             <a href="https://aimake.cc" className="hover:text-teal-600 transition-colors flex items-center gap-1">
-              Aimake Universe <Stars size={14} className="text-yellow-400" />
+              爱创星球 · Aimake Universe <Stars size={14} className="text-yellow-400" />
             </a>
           </nav>
         </div>
@@ -160,6 +160,16 @@ export default async function Home({
           </div>
         )}
       </main>
+
+      <footer className="border-t border-slate-200 py-8 bg-white text-center text-sm text-slate-500">
+        <p>
+          Word Planet · 单词星球 —{" "}
+          <a href="https://aimake.cc" className="text-teal-600 hover:underline font-medium">
+            爱创星球 · Aimake Universe
+          </a>
+        </p>
+        <p className="mt-1 text-slate-400 text-xs">Aimake Labs · No Ads · Local First</p>
+      </footer>
     </div>
   );
 }
