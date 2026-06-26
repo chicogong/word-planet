@@ -1,7 +1,9 @@
 import React from "react";
 import { Search, Compass, Stars, ArrowRight, BookOpen } from "lucide-react";
-import { getRootData } from "@/lib/roots";
+import { getRootData, getAllRootIds } from "@/lib/roots";
 import { redirect } from "next/navigation";
+import { LightUpButton } from "@/components/LightUpButton";
+import { MyUniverse } from "@/components/MyUniverse";
 
 // Server Component for handling search params
 export default async function Home({
@@ -10,6 +12,7 @@ export default async function Home({
   searchParams: Promise<{ q?: string }>;
 }) {
   const query = (await searchParams).q?.toLowerCase() || "";
+  const totalRootsCount = getAllRootIds().length;
   
   // Default to 'struct' if no query or if query not found
   let rootData = getRootData(query);
@@ -94,6 +97,9 @@ export default async function Home({
           )}
         </div>
 
+        {/* Dashboard */}
+        {!query && <MyUniverse totalRootsCount={totalRootsCount} />}
+
         {/* Dynamic Root Card */}
         {rootData && (
           <div className="w-full max-w-3xl bg-white rounded-3xl p-8 shadow-sm border border-slate-100 relative overflow-hidden animate-in fade-in slide-in-from-bottom-4 duration-500">
@@ -112,9 +118,7 @@ export default async function Home({
                   </span>
                 </div>
               </div>
-              <div className="w-12 h-12 rounded-full bg-teal-100 flex items-center justify-center text-teal-600">
-                <Compass size={24} />
-              </div>
+              <LightUpButton rootId={rootData.id} rootName={rootData.root} />
             </div>
 
             <p className="text-slate-600 leading-relaxed mb-8 relative z-10 text-lg">
