@@ -1,0 +1,43 @@
+{
+  "id": "struct",
+  "root": "struct",
+  "origin": "Latin",
+  "meaning": ["build", "assemble", "构造", "建立"],
+  "story": "来源于拉丁语 struere，核心画面是“层层堆叠”。想象古罗马的工人们正把一块块石头垒起来，建造雄伟的建筑。只要看到 struct，就和“建构、结构”有关。",
+  "derivatives": [
+    {
+      "word": "construct",
+      "breakdown": [
+        { "text": "con-", "type": "prefix", "meaning": "together / 一起" },
+        { "text": "struct", "type": "root", "meaning": "build / 建立" }
+      ],
+      "meaning": "v. 建设，建造，构成"
+    },
+    {
+      "word": "destruction",
+      "breakdown": [
+        { "text": "de-", "type": "prefix", "meaning": "down, away / 向下，破坏" },
+        { "text": "struct", "type": "root", "meaning": "build / 建立" },
+        { "text": "-ion", "type": "suffix", "meaning": "名词后缀" }
+      ],
+      "meaning": "n. 破坏，毁灭"
+    },
+    {
+      "word": "instructor",
+      "breakdown": [
+        { "text": "in-", "type": "prefix", "meaning": "into, upon / 在...里面" },
+        { "text": "struct", "type": "root", "meaning": "build / 建立" },
+        { "text": "-or", "type": "suffix", "meaning": "人，名词后缀" }
+      ],
+      "meaning": "n. 指导者，教员（在人心里建构知识的人）"
+    },
+    {
+      "word": "infrastructure",
+      "breakdown": [
+        { "text": "infra-", "type": "prefix", "meaning": "below, under / 在...下面" },
+        { "text": "structure", "type": "root", "meaning": "结构" }
+      ],
+      "meaning": "n. 基础设施，基础建设"
+    }
+  ]
+}

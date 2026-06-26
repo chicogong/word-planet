@@ -1,0 +1,35 @@
+{
+  "root": "act",
+  "origin": "Latin",
+  "meaning": "do, act, drive (做，行动)",
+  "contributor": "ai-core",
+  "family": [
+    {
+      "word": "action",
+      "partOfSpeech": "noun",
+      "definition": "The fact or process of doing something, typically to achieve an aim.",
+      "level": "beginner",
+      "suffix": "-ion (state, process)",
+      "context": "The manager demanded immediate ___ to fix the problem.",
+      "expectedWord": "action"
+    },
+    {
+      "word": "active",
+      "partOfSpeech": "adjective",
+      "definition": "Engaging or ready to engage in physically energetic pursuits.",
+      "level": "beginner",
+      "suffix": "-ive (tending to)",
+      "context": "Despite his age, he remained very physically ___.",
+      "expectedWord": "active"
+    },
+    {
+      "word": "react",
+      "partOfSpeech": "verb",
+      "definition": "Respond or behave in a particular way in response to something.",
+      "level": "intermediate",
+      "prefix": "re- (back, again)",
+      "context": "How did the dog ___ when it saw the cat?",
+      "expectedWord": "react"
+    }
+  ]
+}

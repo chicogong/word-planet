@@ -1,0 +1,51 @@
+{
+  "id": "vis",
+  "root": "vis / vid",
+  "origin": "Latin",
+  "meaning": ["see", "看"],
+  "story": "来源于拉丁语 videre，核心画面是“眼睛看到”。只要看到 vis 或 vid，就和“看、视觉、显现”有关。从物理上的“看见”，延伸到心理上的“洞察、预见”。",
+  "derivatives": [
+    {
+      "word": "visible",
+      "breakdown": [
+        { "text": "vis", "type": "root", "meaning": "see / 看" },
+        { "text": "-ible", "type": "suffix", "meaning": "able to / 能够..." }
+      ],
+      "meaning": "adj. 看得见的，明显的"
+    },
+    {
+      "word": "invisible",
+      "breakdown": [
+        { "text": "in-", "type": "prefix", "meaning": "not / 不" },
+        { "text": "vis", "type": "root", "meaning": "see / 看" },
+        { "text": "-ible", "type": "suffix", "meaning": "able to / 能够..." }
+      ],
+      "meaning": "adj. 看不见的，无形的"
+    },
+    {
+      "word": "supervise",
+      "breakdown": [
+        { "text": "super-", "type": "prefix", "meaning": "over, above / 在...之上" },
+        { "text": "vis", "type": "root", "meaning": "see / 看" },
+        { "text": "-e", "type": "suffix", "meaning": "动词后缀" }
+      ],
+      "meaning": "v. 监督，管理（在上面看）"
+    },
+    {
+      "word": "vision",
+      "breakdown": [
+        { "text": "vis", "type": "root", "meaning": "see / 看" },
+        { "text": "-ion", "type": "suffix", "meaning": "名词后缀，状态或结果" }
+      ],
+      "meaning": "n. 视力，视觉，远见"
+    },
+    {
+      "word": "video",
+      "breakdown": [
+        { "text": "vid", "type": "root", "meaning": "see / 看" },
+        { "text": "-eo", "type": "suffix", "meaning": "I do / 第一人称后缀（我看见）" }
+      ],
+      "meaning": "n. 视频，录像"
+    }
+  ]
+}

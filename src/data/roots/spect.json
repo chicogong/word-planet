@@ -1,0 +1,39 @@
+{
+  "root": "spect",
+  "meaning": "look, see (看)",
+  "origin": "Latin",
+  "derivatives": [
+    {
+      "word": "inspect",
+      "level": "B2",
+      "translation": "检查，视察",
+      "context_sentence": "The safety officer will ___ the building tomorrow.",
+      "expected_audio_target": "inspect",
+      "breakdown": "in (into) + spect (look) = look into"
+    },
+    {
+      "word": "prospect",
+      "level": "C1",
+      "translation": "前景，展望",
+      "context_sentence": "There is no ___ of an early end to the conflict.",
+      "expected_audio_target": "prospect",
+      "breakdown": "pro (forward) + spect (look) = look forward"
+    },
+    {
+      "word": "respect",
+      "level": "B1",
+      "translation": "尊重",
+      "context_sentence": "You must learn to ___ other people's opinions.",
+      "expected_audio_target": "respect",
+      "breakdown": "re (back) + spect (look) = look back (with regard)"
+    },
+    {
+      "word": "spectacle",
+      "level": "C1",
+      "translation": "壮观的景象，奇观",
+      "context_sentence": "The sunrise over the mountains was a magnificent ___.",
+      "expected_audio_target": "spectacle",
+      "breakdown": "spect (look) + acle (means of) = something to look at"
+    }
+  ]
+}
