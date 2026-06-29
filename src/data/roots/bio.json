@@ -1,0 +1,139 @@
+{
+  "id": "bio",
+  "root": "bio",
+  "meaning": [
+    "生命"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'bio' 来自希腊语 'bios'，意思是'生命'。想象一下，'生物学家'（biologist）就像生命的侦探，用显微镜探索微小世界的奥秘。记住 'bio' 就像 'bi'（拼音：比）+ 'o'（哦），比一比谁更懂生命奥秘！",
+  "derivatives": [
+    {
+      "word": "biology",
+      "meaning": "生物学",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biography",
+      "meaning": "传记",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "graphy",
+          "meaning": "记录",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biodegradable",
+      "meaning": "可生物降解的",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "degradable",
+          "meaning": "可降解的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biosphere",
+      "meaning": "生物圈",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "sphere",
+          "meaning": "圈层",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antibiotic",
+      "meaning": "抗生素",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "对抗",
+          "type": "prefix"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "药物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symbiosis",
+      "meaning": "共生",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "autobiography",
+      "meaning": "自传",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己",
+          "type": "prefix"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "graphy",
+          "meaning": "记录",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "cred",
+  "root": "cred",
+  "meaning": [
+    "相信",
+    "信任"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cred' 来自拉丁语 'credere'，意思是'相信'。想象一下，当你把信用卡（credit card）交给别人时，就是在表示你信任对方。这个词根就像一把钥匙，能帮你打开许多与信任相关的单词大门！",
+  "derivatives": [
+    {
+      "word": "credit",
+      "meaning": "信用；学分",
+      "breakdown": [
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "credible",
+      "meaning": "可信的",
+      "breakdown": [
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incredible",
+      "meaning": "难以置信的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "creditor",
+      "meaning": "债权人",
+      "breakdown": [
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "itor",
+          "meaning": "表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "credence",
+      "meaning": "信任",
+      "breakdown": [
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "discredit",
+      "meaning": "使不可信",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "accredit",
+      "meaning": "授权；认可",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "加强",
+          "type": "prefix"
+        },
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "credulous",
+      "meaning": "轻信的",
+      "breakdown": [
+        {
+          "text": "cred",
+          "meaning": "相信",
+          "type": "root"
+        },
+        {
+          "text": "ulous",
+          "meaning": "倾向于...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

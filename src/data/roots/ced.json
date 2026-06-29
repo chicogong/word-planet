@@ -1,0 +1,157 @@
+{
+  "id": "ced",
+  "root": "ced",
+  "meaning": [
+    "走",
+    "让步",
+    "移动"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ced' 源自拉丁语 'cedere'，意为'走'或'让步'。想象一下，当你让步（cede）时，就像是在'走开'，给别人让路。比如，'recede'（后退）就是'往回走'。记住这个词根就像记住一个走路的小人，可以帮助你轻松理解许多相关单词。",
+  "derivatives": [
+    {
+      "word": "cede",
+      "meaning": "让步，放弃",
+      "breakdown": [
+        {
+          "text": "ced",
+          "meaning": "走，让步",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "recede",
+      "meaning": "后退，退去",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回，向后",
+          "type": "prefix"
+        },
+        {
+          "text": "ced",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "precede",
+      "meaning": "在...之前发生，领先",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "前",
+          "type": "prefix"
+        },
+        {
+          "text": "ced",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "proceed",
+      "meaning": "继续进行",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "ceed",
+          "meaning": "走（ced的变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exceed",
+      "meaning": "超过，超出",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "ceed",
+          "meaning": "走（ced的变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "concede",
+      "meaning": "承认，让步",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "ced",
+          "meaning": "让步",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "access",
+      "meaning": "进入，接近",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "cess",
+          "meaning": "走（ced的变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "success",
+      "meaning": "成功",
+      "breakdown": [
+        {
+          "text": "suc",
+          "meaning": "下，接近",
+          "type": "prefix"
+        },
+        {
+          "text": "cess",
+          "meaning": "走（ced的变体）",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

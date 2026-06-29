@@ -1,0 +1,155 @@
+{
+  "id": "dic",
+  "root": "dic",
+  "meaning": [
+    "说"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dic' 源自拉丁语 'dicere'，意思是 '说'。想象一下，古罗马的演说家站在广场上，大声 'dictate'（口述）法律，或者法官 'predict'（预言）案件的结局。下次看到 'dic'，就想到有人在说话！",
+  "derivatives": [
+    {
+      "word": "dictate",
+      "meaning": "口述，命令",
+      "breakdown": [
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "predict",
+      "meaning": "预言",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "提前",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "contradict",
+      "meaning": "反驳",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "反对",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dictionary",
+      "meaning": "字典",
+      "breakdown": [
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ary",
+          "meaning": "与...相关",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "indicate",
+      "meaning": "指示",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向里",
+          "type": "prefix"
+        },
+        {
+          "text": "dic",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "verdict",
+      "meaning": "裁决",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "addict",
+      "meaning": "上瘾",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "benediction",
+      "meaning": "祝福",
+      "breakdown": [
+        {
+          "text": "bene",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

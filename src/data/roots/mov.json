@@ -1,0 +1,160 @@
+{
+  "id": "mov",
+  "root": "mov",
+  "meaning": [
+    "移动"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mov' 来自拉丁语 'movere'，意思是 '移动'。想象一下，当你看到 'movie'（电影）这个词时，电影就是通过快速移动的画面来讲述故事的。所以，'mov' 就像一个小马达，让单词动起来！",
+  "derivatives": [
+    {
+      "word": "move",
+      "meaning": "移动",
+      "breakdown": [
+        {
+          "text": "mov",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "movement",
+      "meaning": "运动",
+      "breakdown": [
+        {
+          "text": "mov",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "movie",
+      "meaning": "电影",
+      "breakdown": [
+        {
+          "text": "mov",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "ie",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "remove",
+      "meaning": "移除",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "mov",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "motion",
+      "meaning": "运动",
+      "breakdown": [
+        {
+          "text": "mot",
+          "meaning": "移动（mov的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "motor",
+      "meaning": "马达",
+      "breakdown": [
+        {
+          "text": "mot",
+          "meaning": "移动（mov的变体）",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示工具",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "promote",
+      "meaning": "促进",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "mot",
+          "meaning": "移动（mov的变体）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "remote",
+      "meaning": "遥远的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "向后",
+          "type": "prefix"
+        },
+        {
+          "text": "mot",
+          "meaning": "移动（mov的变体）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

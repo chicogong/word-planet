@@ -13,6 +13,8 @@ export interface RootData {
   origin: string;
   meaning: string[];
   story: string;
+  level?: string;
+  ageRange?: string;
   derivatives: RootDerivative[];
 }
 

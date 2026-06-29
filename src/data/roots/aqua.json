@@ -1,0 +1,129 @@
+{
+  "id": "aqua",
+  "root": "aqua",
+  "meaning": [
+    "水"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'aqua' 来自拉丁语，意思是'水'。想象一下，古罗马人在他们的喷泉（aqueduct）边喝水，或者在海洋（aquamarine）中游泳。'Aqua' 就像水的波纹，简单又美丽。记住这个词根，下次看到带 'aqua' 的单词，就能联想到水啦！",
+  "derivatives": [
+    {
+      "word": "aquarium",
+      "meaning": "水族馆",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "rium",
+          "meaning": "表示场所的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aquatic",
+      "meaning": "水生的",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀，表示'与...相关的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aqueduct",
+      "meaning": "引水渠",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "duct",
+          "meaning": "引导",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "subaqueous",
+      "meaning": "水下的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "eous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aquamarine",
+      "meaning": "海蓝色",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "marine",
+          "meaning": "海洋",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aquaculture",
+      "meaning": "水产养殖",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "culture",
+          "meaning": "养殖",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aquifer",
+      "meaning": "蓄水层",
+      "breakdown": [
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

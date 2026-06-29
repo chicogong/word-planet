@@ -1,0 +1,145 @@
+{
+  "id": "cap",
+  "root": "cap",
+  "meaning": [
+    "拿，抓，取"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cap' 来自拉丁语 'capere'，意思是 '拿' 或 '抓'。想象一下，你戴着一顶帽子（cap），突然一阵风把它吹走了，你赶紧伸手去抓（capture）它！这个词根就像一只小手，总想把东西抓住不放。",
+  "derivatives": [
+    {
+      "word": "capture",
+      "meaning": "捕获，捕捉",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "ture",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "captain",
+      "meaning": "队长，船长",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "tain",
+          "meaning": "人（来自拉丁语 'tenere'，持有）",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量，能力",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "拿",
+          "type": "root"
+        },
+        {
+          "text": "acity",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "escape",
+      "meaning": "逃跑，逃脱",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "无意义，构词成分",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "captive",
+      "meaning": "俘虏，被捕获的",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "tive",
+          "meaning": "形容词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "capsule",
+      "meaning": "胶囊，太空舱",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "sule",
+          "meaning": "小（来自拉丁语 'sula'）",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "capable",
+      "meaning": "有能力的",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "拿",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "能够的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "caption",
+      "meaning": "标题，说明文字",
+      "breakdown": [
+        {
+          "text": "cap",
+          "meaning": "抓",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

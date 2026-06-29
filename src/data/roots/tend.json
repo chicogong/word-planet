@@ -1,0 +1,137 @@
+{
+  "id": "tend",
+  "root": "tend",
+  "meaning": [
+    "伸展",
+    "延伸",
+    "趋向"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'tend' 源自拉丁语 'tendere'，意为 '伸展' 或 '拉紧'。想象一下，你正在拉一根橡皮筋（tend），它不断延伸（extend），或者你倾向于（tend to）做某件事，就像被拉向某个方向。这个词根就像一条有弹性的线，连接着许多与 '伸展' 或 '趋向' 相关的单词。",
+  "derivatives": [
+    {
+      "word": "tend",
+      "meaning": "倾向于，照料",
+      "breakdown": [
+        {
+          "text": "tend",
+          "meaning": "趋向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extend",
+      "meaning": "延伸，扩展",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "tend",
+          "meaning": "伸展",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "attend",
+      "meaning": "参加，注意",
+      "breakdown": [
+        {
+          "text": "at",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "tend",
+          "meaning": "趋向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "intend",
+      "meaning": "打算，意图",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "tend",
+          "meaning": "趋向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pretend",
+      "meaning": "假装",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "提前",
+          "type": "prefix"
+        },
+        {
+          "text": "tend",
+          "meaning": "伸展",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "tendency",
+      "meaning": "趋势，倾向",
+      "breakdown": [
+        {
+          "text": "tend",
+          "meaning": "趋向",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "contend",
+      "meaning": "竞争，主张",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "tend",
+          "meaning": "伸展",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "tension",
+      "meaning": "紧张，拉力",
+      "breakdown": [
+        {
+          "text": "tens",
+          "meaning": "伸展（tend的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

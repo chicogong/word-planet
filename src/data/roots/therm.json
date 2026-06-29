@@ -1,0 +1,134 @@
+{
+  "id": "therm",
+  "root": "therm",
+  "meaning": [
+    "热"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'therm' 来自希腊语 'thermos'，意思是'热的'。想象一下，'thermos' 就是我们常用的保温杯（热水瓶），它能保持饮料的温度。下次看到 'therm'，就想到热气腾腾的热水，这样就能轻松记住这个词根啦！",
+  "derivatives": [
+    {
+      "word": "thermometer",
+      "meaning": "温度计",
+      "breakdown": [
+        {
+          "text": "thermo",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量仪器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "thermal",
+      "meaning": "热的，保暖的",
+      "breakdown": [
+        {
+          "text": "therm",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "thermos",
+      "meaning": "保温瓶",
+      "breakdown": [
+        {
+          "text": "thermos",
+          "meaning": "热",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "thermostat",
+      "meaning": "恒温器",
+      "breakdown": [
+        {
+          "text": "thermo",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "stat",
+          "meaning": "稳定",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypothermia",
+      "meaning": "体温过低",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "低于",
+          "type": "prefix"
+        },
+        {
+          "text": "therm",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "geothermal",
+      "meaning": "地热的",
+      "breakdown": [
+        {
+          "text": "geo",
+          "meaning": "地球",
+          "type": "prefix"
+        },
+        {
+          "text": "therm",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "endothermic",
+      "meaning": "吸热的",
+      "breakdown": [
+        {
+          "text": "endo",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "therm",
+          "meaning": "热",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "port",
+  "root": "port",
+  "meaning": [
+    "携带",
+    "运输"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'port'源自拉丁语'portare'，意为'携带'。想象一个港口(port)里忙碌的搬运工(porter)，他们每天搬运(transport)货物进出港口。记住'port'就像一个小推车，所有带这个字母组合的单词都和'搬运'有关！",
+  "derivatives": [
+    {
+      "word": "portable",
+      "meaning": "便携的",
+      "breakdown": [
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "transport",
+      "meaning": "运输",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "跨越",
+          "type": "prefix"
+        },
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "import",
+      "meaning": "进口",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "export",
+      "meaning": "出口",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "porter",
+      "meaning": "搬运工",
+      "breakdown": [
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "从事...的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "support",
+      "meaning": "支持",
+      "breakdown": [
+        {
+          "text": "sup",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "report",
+      "meaning": "报告",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回",
+          "type": "prefix"
+        },
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "portage",
+      "meaning": "搬运",
+      "breakdown": [
+        {
+          "text": "port",
+          "meaning": "携带",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "行为",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

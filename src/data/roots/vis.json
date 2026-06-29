@@ -1,51 +1,160 @@
 {
   "id": "vis",
-  "root": "vis / vid",
-  "origin": "Latin",
-  "meaning": ["see", "看"],
-  "story": "来源于拉丁语 videre，核心画面是“眼睛看到”。只要看到 vis 或 vid，就和“看、视觉、显现”有关。从物理上的“看见”，延伸到心理上的“洞察、预见”。",
+  "root": "vis",
+  "meaning": [
+    "看"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'vis' 来自拉丁语 'videre'，意思是'看'。想象一下，'vis' 就像你的眼睛（vision），帮助你看世界。比如电视（television）就是'远处看'的意思，因为 'tele' 表示'远'。记住这个词根，你就能轻松理解很多与'看'相关的单词啦！",
   "derivatives": [
     {
-      "word": "visible",
+      "word": "vision",
+      "meaning": "视力，视觉",
       "breakdown": [
-        { "text": "vis", "type": "root", "meaning": "see / 看" },
-        { "text": "-ible", "type": "suffix", "meaning": "able to / 能够..." }
-      ],
-      "meaning": "adj. 看得见的，明显的"
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
-      "word": "invisible",
+      "word": "visible",
+      "meaning": "可见的",
       "breakdown": [
-        { "text": "in-", "type": "prefix", "meaning": "not / 不" },
-        { "text": "vis", "type": "root", "meaning": "see / 看" },
-        { "text": "-ible", "type": "suffix", "meaning": "able to / 能够..." }
-      ],
-      "meaning": "adj. 看不见的，无形的"
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "可...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "visit",
+      "meaning": "参观，访问",
+      "breakdown": [
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "走",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "visual",
+      "meaning": "视觉的",
+      "breakdown": [
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "television",
+      "meaning": "电视",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远",
+          "type": "prefix"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "supervise",
+      "meaning": "监督",
       "breakdown": [
-        { "text": "super-", "type": "prefix", "meaning": "over, above / 在...之上" },
-        { "text": "vis", "type": "root", "meaning": "see / 看" },
-        { "text": "-e", "type": "suffix", "meaning": "动词后缀" }
-      ],
-      "meaning": "v. 监督，管理（在上面看）"
+        {
+          "text": "super",
+          "meaning": "在上面",
+          "type": "prefix"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
-      "word": "vision",
+      "word": "revise",
+      "meaning": "修订，复习",
       "breakdown": [
-        { "text": "vis", "type": "root", "meaning": "see / 看" },
-        { "text": "-ion", "type": "suffix", "meaning": "名词后缀，状态或结果" }
-      ],
-      "meaning": "n. 视力，视觉，远见"
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
-      "word": "video",
+      "word": "invisible",
+      "meaning": "看不见的",
       "breakdown": [
-        { "text": "vid", "type": "root", "meaning": "see / 看" },
-        { "text": "-eo", "type": "suffix", "meaning": "I do / 第一人称后缀（我看见）" }
-      ],
-      "meaning": "n. 视频，录像"
+        {
+          "text": "in",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "可...的",
+          "type": "suffix"
+        }
+      ]
     }
   ]
 }

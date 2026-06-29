@@ -1,0 +1,151 @@
+{
+  "id": "fac",
+  "root": "fac",
+  "meaning": [
+    "做",
+    "制造"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fac' 来自拉丁语 'facere'，意思是 '做' 或 '制造'。想象一下，'工厂'（factory）就是一个制造东西的地方，而 '方便'（facile）就是做事容易。记住 'fac' 就像一个小工匠，每天都在制造新东西！",
+  "derivatives": [
+    {
+      "word": "factory",
+      "meaning": "工厂",
+      "breakdown": [
+        {
+          "text": "fact",
+          "meaning": "做，制造",
+          "type": "root"
+        },
+        {
+          "text": "ory",
+          "meaning": "表示地方的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "facile",
+      "meaning": "容易的",
+      "breakdown": [
+        {
+          "text": "fac",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，表示易于...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manufacture",
+      "meaning": "制造",
+      "breakdown": [
+        {
+          "text": "manu",
+          "meaning": "手",
+          "type": "prefix"
+        },
+        {
+          "text": "fact",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "benefactor",
+      "meaning": "恩人",
+      "breakdown": [
+        {
+          "text": "bene",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "fact",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "表示人的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "facility",
+      "meaning": "设施",
+      "breakdown": [
+        {
+          "text": "fac",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ility",
+          "meaning": "名词后缀，表示能力或场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "affect",
+      "meaning": "影响",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "向，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "fect",
+          "meaning": "做",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "perfect",
+      "meaning": "完美的",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "fect",
+          "meaning": "做",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "defect",
+      "meaning": "缺陷",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "离开",
+          "type": "prefix"
+        },
+        {
+          "text": "fect",
+          "meaning": "做",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

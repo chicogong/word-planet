@@ -1,0 +1,159 @@
+{
+  "id": "phon",
+  "root": "phon",
+  "meaning": [
+    "声音"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'phon' 来自希腊语 'phōnē'，意思是'声音'。想象一下，电话（telephone）就是通过电波传递声音的设备。下次听到'phon'，就想到'声音'，比如麦克风（microphone）放大声音，交响乐（symphony）是各种乐器声音的和谐组合。",
+  "derivatives": [
+    {
+      "word": "telephone",
+      "meaning": "电话",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microphone",
+      "meaning": "麦克风",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symphony",
+      "meaning": "交响乐",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "phonetics",
+      "meaning": "语音学",
+      "breakdown": [
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "et",
+          "meaning": "相关",
+          "type": "suffix"
+        },
+        {
+          "text": "ics",
+          "meaning": "学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "megaphone",
+      "meaning": "扩音器",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "大",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "euphony",
+      "meaning": "悦耳的声音",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cacophony",
+      "meaning": "刺耳的声音",
+      "breakdown": [
+        {
+          "text": "caco",
+          "meaning": "坏",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

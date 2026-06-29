@@ -1,0 +1,141 @@
+{
+  "id": "mit",
+  "root": "mit",
+  "meaning": [
+    "发送",
+    "放出"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mit' 来自拉丁语 'mittere'，意思是'发送'。想象一下，你是一个古代信使（messenger），手里拿着一封重要的信（message），必须快速'发送'（mit）到目的地。每次看到'mit'，就想到'发送'的动作，这样就能轻松记住啦！",
+  "derivatives": [
+    {
+      "word": "admit",
+      "meaning": "承认；允许进入",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "commit",
+      "meaning": "承诺；犯（错误）",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "emit",
+      "meaning": "发出（光、热等）",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "omit",
+      "meaning": "省略；遗漏",
+      "breakdown": [
+        {
+          "text": "o",
+          "meaning": "离开",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "permit",
+      "meaning": "允许",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "通过",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "submit",
+      "meaning": "提交；屈服",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在...之下",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "transmit",
+      "meaning": "传输；传播",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "跨越",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "remit",
+      "meaning": "汇款；宽恕",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回",
+          "type": "prefix"
+        },
+        {
+          "text": "mit",
+          "meaning": "发送",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

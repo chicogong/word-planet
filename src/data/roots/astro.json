@@ -1,0 +1,142 @@
+{
+  "id": "astro",
+  "root": "astro",
+  "meaning": [
+    "星星",
+    "天体",
+    "宇宙"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'astro' 源自希腊语 'astron'，意为'星星'。想象一下，古希腊人仰望星空，用这个词描述闪烁的星辰。你可以把 'astro' 想象成夜空中的星星图案，或者宇航员在太空中的冒险，这样更容易记住它与宇宙和天体相关。",
+  "derivatives": [
+    {
+      "word": "astronaut",
+      "meaning": "宇航员",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "星星/宇宙",
+          "type": "root"
+        },
+        {
+          "text": "naut",
+          "meaning": "航行/航海者",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "astronomy",
+      "meaning": "天文学",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "星星/天体",
+          "type": "root"
+        },
+        {
+          "text": "nomy",
+          "meaning": "学科/法则",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "astrology",
+      "meaning": "占星术",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "星星/天体",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科/研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "asteroid",
+      "meaning": "小行星",
+      "breakdown": [
+        {
+          "text": "aster",
+          "meaning": "星星",
+          "type": "root"
+        },
+        {
+          "text": "oid",
+          "meaning": "类似...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "astrophysics",
+      "meaning": "天体物理学",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "天体",
+          "type": "root"
+        },
+        {
+          "text": "physics",
+          "meaning": "物理学",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "astrodome",
+      "meaning": "天文观测舱",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "天体",
+          "type": "root"
+        },
+        {
+          "text": "dome",
+          "meaning": "圆顶",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "astral",
+      "meaning": "星形的；星界的",
+      "breakdown": [
+        {
+          "text": "astr",
+          "meaning": "星星",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "disaster",
+      "meaning": "灾难",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "不好的",
+          "type": "prefix"
+        },
+        {
+          "text": "aster",
+          "meaning": "星星",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "ped",
+  "root": "ped",
+  "meaning": [
+    "脚",
+    "足"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'ped' 源自拉丁语 'pes'，意思是'脚'。想象一下，'pedal'（踏板）就是需要用脚踩的东西，'pedestrian'（行人）是用脚走路的人。记住这个词根就像记住你的脚一样简单！",
+  "derivatives": [
+    {
+      "word": "pedal",
+      "meaning": "踏板",
+      "breakdown": [
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "名词后缀，表示'与...相关'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pedestrian",
+      "meaning": "行人",
+      "breakdown": [
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "estrian",
+          "meaning": "名词后缀，表示'与...相关的人'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biped",
+      "meaning": "两足动物",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "两",
+          "type": "prefix"
+        },
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "quadruped",
+      "meaning": "四足动物",
+      "breakdown": [
+        {
+          "text": "quadru",
+          "meaning": "四",
+          "type": "prefix"
+        },
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pedicure",
+      "meaning": "足部护理",
+      "breakdown": [
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "cure",
+          "meaning": "护理",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pedometer",
+      "meaning": "计步器",
+      "breakdown": [
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "expedition",
+      "meaning": "远征",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀，表示'行为或过程'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "impede",
+      "meaning": "阻碍",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "ped",
+          "meaning": "脚",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

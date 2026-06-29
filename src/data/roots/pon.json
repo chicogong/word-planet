@@ -1,0 +1,154 @@
+{
+  "id": "pon",
+  "root": "pon",
+  "meaning": [
+    "放置"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'pon' 源自拉丁语 'ponere'，意思是 '放置'。想象一下，你在玩积木游戏，每次 '放置'（pon）一块积木都是在建造新东西。比如 'postpone' 就是把事情往后 '放'。记住这个动作，就能轻松掌握相关单词！",
+  "derivatives": [
+    {
+      "word": "postpone",
+      "meaning": "推迟",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "后",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "component",
+      "meaning": "组成部分",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "opponent",
+      "meaning": "对手",
+      "breakdown": [
+        {
+          "text": "op",
+          "meaning": "反对",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "proponent",
+      "meaning": "支持者",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exponent",
+      "meaning": "阐述者；指数",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "compound",
+      "meaning": "复合物",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "poun",
+          "meaning": "放置（pon的变体）",
+          "type": "root"
+        },
+        {
+          "text": "d",
+          "meaning": "过去分词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "position",
+      "meaning": "位置",
+      "breakdown": [
+        {
+          "text": "pos",
+          "meaning": "放置（pon的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

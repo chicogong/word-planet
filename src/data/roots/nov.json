@@ -1,0 +1,150 @@
+{
+  "id": "nov",
+  "root": "nov",
+  "meaning": [
+    "新"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'nov' 源自拉丁语 'novus'，意思是 '新'。想象一下，每年11月（November）原本是古罗马历法的第9个月，因为他们的新年从3月开始。后来历法改革增加了两个月，但名字保留了下来。记住 'nov' 就像 '新' 年的开始！",
+  "derivatives": [
+    {
+      "word": "novel",
+      "meaning": "小说；新颖的",
+      "breakdown": [
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "el",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "novice",
+      "meaning": "新手",
+      "breakdown": [
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ice",
+          "meaning": "表示人的后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "innovate",
+      "meaning": "创新",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "renovate",
+      "meaning": "翻新",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新",
+          "type": "prefix"
+        },
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nova",
+      "meaning": "新星",
+      "breakdown": [
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "November",
+      "meaning": "十一月",
+      "breakdown": [
+        {
+          "text": "novem",
+          "meaning": "九（古罗马历法）",
+          "type": "root"
+        },
+        {
+          "text": "ber",
+          "meaning": "月份后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "novation",
+      "meaning": "更新",
+      "breakdown": [
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "novella",
+      "meaning": "中篇小说",
+      "breakdown": [
+        {
+          "text": "nov",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ella",
+          "meaning": "小型的后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

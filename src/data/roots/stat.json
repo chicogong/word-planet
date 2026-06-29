@@ -1,0 +1,155 @@
+{
+  "id": "stat",
+  "root": "stat",
+  "meaning": [
+    "站立，固定"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'stat' 源自拉丁语 'stare'，意为 '站立' 或 '固定'。想象一下，一个士兵（soldier）在站岗（station），一动不动（static），就像雕像（statue）一样稳固。这个词根帮助我们理解许多与 '固定状态' 或 '站立' 相关的单词。",
+  "derivatives": [
+    {
+      "word": "station",
+      "meaning": "车站；站",
+      "breakdown": [
+        {
+          "text": "stat",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示地点或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "static",
+      "meaning": "静态的；静止的",
+      "breakdown": [
+        {
+          "text": "stat",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示 '...的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "statue",
+      "meaning": "雕像",
+      "breakdown": [
+        {
+          "text": "stat",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "ue",
+          "meaning": "名词后缀，表示物体",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "status",
+      "meaning": "地位；状态",
+      "breakdown": [
+        {
+          "text": "stat",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "statistics",
+      "meaning": "统计学",
+      "breakdown": [
+        {
+          "text": "stat",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示 '...的人'",
+          "type": "suffix"
+        },
+        {
+          "text": "ics",
+          "meaning": "名词后缀，表示 '...学'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "establish",
+      "meaning": "建立；设立",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "stabl",
+          "meaning": "站立（变体）",
+          "type": "root"
+        },
+        {
+          "text": "ish",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "constant",
+      "meaning": "恒定的；不变的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，表示 '一起'",
+          "type": "prefix"
+        },
+        {
+          "text": "stant",
+          "meaning": "站立（变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "distance",
+      "meaning": "距离",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "前缀，表示 '分开'",
+          "type": "prefix"
+        },
+        {
+          "text": "stant",
+          "meaning": "站立（变体）",
+          "type": "root"
+        },
+        {
+          "text": "ce",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

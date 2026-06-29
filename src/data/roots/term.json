@@ -1,0 +1,151 @@
+{
+  "id": "term",
+  "root": "term",
+  "meaning": [
+    "边界",
+    "期限",
+    "术语"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'term' 来自拉丁语 'terminus'，意思是边界或终点。古罗马人用 'terminus' 表示领土的分界石。想象一下，期末考试（terminal exam）就是学年的 '边界'，跨过它就能进入假期！",
+  "derivatives": [
+    {
+      "word": "terminal",
+      "meaning": "终点站；末端的",
+      "breakdown": [
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "inal",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "terminate",
+      "meaning": "终止",
+      "breakdown": [
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "inate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "determine",
+      "meaning": "决定",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exterminate",
+      "meaning": "消灭",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "inate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "interminable",
+      "meaning": "无止境的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "terminology",
+      "meaning": "术语",
+      "breakdown": [
+        {
+          "text": "term",
+          "meaning": "术语",
+          "type": "root"
+        },
+        {
+          "text": "inology",
+          "meaning": "学科后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "predetermine",
+      "meaning": "预先决定",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先",
+          "type": "prefix"
+        },
+        {
+          "text": "de",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "term",
+          "meaning": "边界",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

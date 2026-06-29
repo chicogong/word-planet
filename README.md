@@ -2,7 +2,7 @@
 
 > AI 词根拆词学习器，看懂每个英语单词的 DNA。
 
-Word Planet（单词星球）是 **[Aimake Universe（爱创星球）](https://aimake.cc)** 旗下的开源英语学习工具，由 **Aimake Labs** 维护，专为 12 岁以上学生、程序员和英语学习者设计。
+Word Planet（单词星球）是 **[Aimake Universe（爱创星球）](https://aimake.cc)** 旗下的开源英语学习工具，由 **Aimake Labs** 维护，专为 12 岁以上学生和英语学习者设计。
 
 ## 🌟 核心理念 (Core Philosophy)
 

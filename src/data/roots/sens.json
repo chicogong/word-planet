@@ -1,0 +1,161 @@
+{
+  "id": "sens",
+  "root": "sens",
+  "meaning": [
+    "感觉",
+    "感知"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根'sens'源自拉丁语'sentire'，意为'感觉'。想象一下，你的感官(senses)像天线一样接收周围的信息。比如，当你闻到花香时，鼻子里的'sens'天线就启动了！这个词根就像身体的'传感器'，帮助我们感知世界。",
+  "derivatives": [
+    {
+      "word": "sense",
+      "meaning": "感觉，感官",
+      "breakdown": [
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sensitive",
+      "meaning": "敏感的",
+      "breakdown": [
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "itive",
+          "meaning": "形容词后缀，表示'有...性质的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sensation",
+      "meaning": "轰动，感觉",
+      "breakdown": [
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nonsense",
+      "meaning": "胡说，无意义的话",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "无，不",
+          "type": "prefix"
+        },
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "consensus",
+      "meaning": "共识",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sensor",
+      "meaning": "传感器",
+      "breakdown": [
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示'做...的人或物'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "desensitize",
+      "meaning": "使不敏感",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去除",
+          "type": "prefix"
+        },
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "itize",
+          "meaning": "动词后缀，表示'使...化'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extrasensory",
+      "meaning": "超感官的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "超出",
+          "type": "prefix"
+        },
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "ory",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

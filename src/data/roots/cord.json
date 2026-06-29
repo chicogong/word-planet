@@ -1,0 +1,135 @@
+{
+  "id": "cord",
+  "root": "cord",
+  "meaning": [
+    "心"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cord' 源自拉丁语 'cor'（意为心脏）。想象一下，心脏是情感的中心，所有与 'cord' 相关的单词都像心脏的延伸。比如 'accord'（一致）就是心与心相连，'record'（记录）是把事情记在心里。记住这个词根，就像记住心脏跳动的节奏一样简单！",
+  "derivatives": [
+    {
+      "word": "accord",
+      "meaning": "一致，符合",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "向，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "concord",
+      "meaning": "和谐，一致",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "discord",
+      "meaning": "不和，冲突",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "不，分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "record",
+      "meaning": "记录，录音",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "cordial",
+      "meaning": "热忱的，友好的",
+      "breakdown": [
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cordate",
+      "meaning": "心形的",
+      "breakdown": [
+        {
+          "text": "cord",
+          "meaning": "心",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "core",
+      "meaning": "核心，中心",
+      "breakdown": [
+        {
+          "text": "core",
+          "meaning": "源自 'cor'（心）的变体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "courage",
+      "meaning": "勇气",
+      "breakdown": [
+        {
+          "text": "cour",
+          "meaning": "源自 'cor'（心）的变体",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

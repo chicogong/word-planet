@@ -1,0 +1,149 @@
+{
+  "id": "chron",
+  "root": "chron",
+  "meaning": [
+    "时间"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根'chron'源自希腊语'khronos'，意为'时间'。想象一下，古希腊神话中的时间之神克洛诺斯（Chronos）手持镰刀收割时间，就像农民收割庄稼一样。每次看到'chron'，就联想到这位掌控时间的神明，这样就能轻松记住它与时间相关啦！",
+  "derivatives": [
+    {
+      "word": "chronic",
+      "meaning": "慢性的，长期的",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表'...的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chronology",
+      "meaning": "年代学，年表",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "link"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synchronize",
+      "meaning": "同步，使时间一致",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表'使...化'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "anachronism",
+      "meaning": "时代错误",
+      "breakdown": [
+        {
+          "text": "ana",
+          "meaning": "错误",
+          "type": "prefix"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表'状态'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chronometer",
+      "meaning": "精密计时器",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "link"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量仪器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chronicle",
+      "meaning": "编年史",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "icle",
+          "meaning": "名词后缀，表'小事物'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chronograph",
+      "meaning": "计时器，秒表",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "link"
+        },
+        {
+          "text": "graph",
+          "meaning": "记录仪器",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,35 +1,147 @@
 {
+  "id": "act",
   "root": "act",
-  "origin": "Latin",
-  "meaning": "do, act, drive (做，行动)",
-  "contributor": "ai-core",
-  "family": [
+  "meaning": [
+    "做",
+    "行动",
+    "驱动"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'act' 源自拉丁语 'agere'，意为 '做' 或 '驱动'。想象一个演员（actor）在舞台上表演（act），通过行动（action）把故事活灵活现地展现出来。记住：'act' 就像一个小马达，驱动着各种动作的发生！",
+  "derivatives": [
     {
       "word": "action",
-      "partOfSpeech": "noun",
-      "definition": "The fact or process of doing something, typically to achieve an aim.",
-      "level": "beginner",
-      "suffix": "-ion (state, process)",
-      "context": "The manager demanded immediate ___ to fix the problem.",
-      "expectedWord": "action"
+      "meaning": "行动，行为",
+      "breakdown": [
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示行为或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "actor",
+      "meaning": "演员",
+      "breakdown": [
+        {
+          "text": "act",
+          "meaning": "做，表演",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "active",
-      "partOfSpeech": "adjective",
-      "definition": "Engaging or ready to engage in physically energetic pursuits.",
-      "level": "beginner",
-      "suffix": "-ive (tending to)",
-      "context": "Despite his age, he remained very physically ___.",
-      "expectedWord": "active"
+      "meaning": "活跃的，积极的",
+      "breakdown": [
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "activity",
+      "meaning": "活动",
+      "breakdown": [
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        },
+        {
+          "text": "ivity",
+          "meaning": "名词后缀，表示状态或性质",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "react",
-      "partOfSpeech": "verb",
-      "definition": "Respond or behave in a particular way in response to something.",
-      "level": "intermediate",
-      "prefix": "re- (back, again)",
-      "context": "How did the dog ___ when it saw the cat?",
-      "expectedWord": "react"
+      "meaning": "反应",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '再次' 或 '回应'",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "interact",
+      "meaning": "互动",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "前缀，表示 '相互'",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "transaction",
+      "meaning": "交易",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "前缀，表示 '跨越' 或 '转移'",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示行为或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exact",
+      "meaning": "精确的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，表示 '出' 或 '完全'",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        }
+      ]
     }
   ]
 }

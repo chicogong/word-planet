@@ -1,0 +1,176 @@
+{
+  "id": "ven",
+  "root": "ven",
+  "meaning": [
+    "来",
+    "到来"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根'ven'源自拉丁语'venire'，意思是'来'。想象一下，'venture'（冒险）就是'来'到未知的地方，'convention'（会议）是人们'来'到一起讨论。记住这个词根就像记住一个邀请函——它总在召唤着什么'来'到你的面前！",
+  "derivatives": [
+    {
+      "word": "adventure",
+      "meaning": "冒险",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "ture",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "convention",
+      "meaning": "会议；惯例",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intervene",
+      "meaning": "干预",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "之间",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prevent",
+      "meaning": "预防",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "前",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "revenue",
+      "meaning": "收入",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "ue",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "venture",
+      "meaning": "冒险",
+      "breakdown": [
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "ture",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "avenue",
+      "meaning": "大街",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "ue",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "convenient",
+      "meaning": "方便的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "来",
+          "type": "root"
+        },
+        {
+          "text": "ient",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

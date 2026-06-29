@@ -1,0 +1,145 @@
+{
+  "id": "meter",
+  "root": "meter",
+  "meaning": [
+    "测量"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'meter'源自希腊语'metron'，意思是'测量'。想象一下，古希腊科学家们用各种仪器测量世界，就像我们今天用尺子、温度计一样。记住：'meter'就像一把魔法尺子，藏在许多测量相关的单词里！",
+  "derivatives": [
+    {
+      "word": "thermometer",
+      "meaning": "温度计",
+      "breakdown": [
+        {
+          "text": "thermo",
+          "meaning": "热",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "barometer",
+      "meaning": "气压计",
+      "breakdown": [
+        {
+          "text": "baro",
+          "meaning": "压力",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "speedometer",
+      "meaning": "速度计",
+      "breakdown": [
+        {
+          "text": "speed",
+          "meaning": "速度",
+          "type": "prefix"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "odometer",
+      "meaning": "里程表",
+      "breakdown": [
+        {
+          "text": "odo",
+          "meaning": "路程",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "diameter",
+      "meaning": "直径",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "geometry",
+      "meaning": "几何学",
+      "breakdown": [
+        {
+          "text": "geo",
+          "meaning": "土地",
+          "type": "prefix"
+        },
+        {
+          "text": "metry",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "symmetry",
+      "meaning": "对称",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "相同",
+          "type": "prefix"
+        },
+        {
+          "text": "metry",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "perimeter",
+      "meaning": "周长",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

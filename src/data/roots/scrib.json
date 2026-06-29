@@ -1,0 +1,149 @@
+{
+  "id": "scrib",
+  "root": "scrib",
+  "meaning": [
+    "写"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'scrib' 来自拉丁语 'scribere'，意思是'写'。想象一下古代人用羽毛笔在羊皮纸上沙沙写字的样子——'scrib'就像笔尖划过纸面的声音！记住：所有带'scrib'的单词都和'写'有关，就像用笔在纸上留下痕迹一样。",
+  "derivatives": [
+    {
+      "word": "describe",
+      "meaning": "描述",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prescribe",
+      "meaning": "开处方",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先",
+          "type": "prefix"
+        },
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subscribe",
+      "meaning": "订阅",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inscribe",
+      "meaning": "刻写",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "script",
+      "meaning": "剧本",
+      "breakdown": [
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "pt",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manuscript",
+      "meaning": "手稿",
+      "breakdown": [
+        {
+          "text": "manu",
+          "meaning": "手",
+          "type": "prefix"
+        },
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "pt",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "scribble",
+      "meaning": "潦草地写",
+      "breakdown": [
+        {
+          "text": "scrib",
+          "meaning": "写",
+          "type": "root"
+        },
+        {
+          "text": "ble",
+          "meaning": "重复动作",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

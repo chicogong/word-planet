@@ -1,0 +1,142 @@
+{
+  "id": "tract",
+  "root": "tract",
+  "meaning": [
+    "拉",
+    "拖",
+    "抽"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'tract'来自拉丁语'trahere'，意思是'拉'或'拖'。想象一下拖拉机（tractor）在田地里拉着重物前进的画面，就能轻松记住这个词根的含义。许多包含'tract'的单词都与'拉'的动作有关，比如'attract'（吸引）就像把东西拉向自己。",
+  "derivatives": [
+    {
+      "word": "tractor",
+      "meaning": "拖拉机",
+      "breakdown": [
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "表示人或物的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "attract",
+      "meaning": "吸引",
+      "breakdown": [
+        {
+          "text": "at",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extract",
+      "meaning": "提取",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "contract",
+      "meaning": "合同；收缩",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "subtract",
+      "meaning": "减去",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "下",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "distract",
+      "meaning": "分散注意力",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retract",
+      "meaning": "缩回",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "protract",
+      "meaning": "延长",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

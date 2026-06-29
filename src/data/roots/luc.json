@@ -1,0 +1,149 @@
+{
+  "id": "luc",
+  "root": "luc",
+  "meaning": [
+    "光"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根'luc'源自拉丁语'lucere'，意为'发光'。想象一下，'路西法'(Lucifer)是传说中的光之使者，虽然后来堕落了，但名字里依然带着'光'的含义。记住：所有带'luc'的单词，都和'光'有关，就像灯泡(luc)照亮黑暗一样简单！",
+  "derivatives": [
+    {
+      "word": "lucid",
+      "meaning": "清晰的，明亮的",
+      "breakdown": [
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀，表'具有...性质的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elucidate",
+      "meaning": "阐明，说明",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "idate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "translucent",
+      "meaning": "半透明的",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "穿过",
+          "type": "prefix"
+        },
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luciferin",
+      "meaning": "萤光素（生物发光物质）",
+      "breakdown": [
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "化学物质后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminous",
+      "meaning": "发光的，明亮的",
+      "breakdown": [
+        {
+          "text": "lum",
+          "meaning": "光（luc的变体）",
+          "type": "root"
+        },
+        {
+          "text": "inous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lucubrate",
+      "meaning": "挑灯夜读",
+      "breakdown": [
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ubr",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pellucid",
+      "meaning": "透明的，清晰的",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

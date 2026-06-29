@@ -1,0 +1,145 @@
+{
+  "id": "spec",
+  "root": "spec",
+  "meaning": [
+    "看"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'spec'来自拉丁语'specere'，意思是'看'。想象一下，'spec'就像一只眼睛（eye）在观察（inspect）世界。每次看到'spec'，就想到'看'的动作，比如用显微镜（microscope）看微小物体，或者期待（expect）未来。",
+  "derivatives": [
+    {
+      "word": "inspect",
+      "meaning": "检查",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "respect",
+      "meaning": "尊重",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "spectacle",
+      "meaning": "景象",
+      "breakdown": [
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "acle",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "suspect",
+      "meaning": "怀疑",
+      "breakdown": [
+        {
+          "text": "sus",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "pect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "expect",
+      "meaning": "期待",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "pect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "spectator",
+      "meaning": "观众",
+      "breakdown": [
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "introspect",
+      "meaning": "内省",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "perspective",
+      "meaning": "视角",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "通过",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

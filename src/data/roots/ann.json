@@ -1,0 +1,179 @@
+{
+  "id": "ann",
+  "root": "ann",
+  "meaning": [
+    "年"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'ann' 来自拉丁语 'annus'，意思是'年'。想象一下，'ann' 就像一本厚厚的年历（annual），每一页都记录着一年中的重要时刻。记住这个词根，就能轻松理解很多与'年'相关的单词啦！",
+  "derivatives": [
+    {
+      "word": "annual",
+      "meaning": "每年的，年刊",
+      "breakdown": [
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "u",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "anniversary",
+      "meaning": "周年纪念",
+      "breakdown": [
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "vers",
+          "meaning": "转",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "annuity",
+      "meaning": "年金",
+      "breakdown": [
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "u",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biannual",
+      "meaning": "一年两次的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "两",
+          "type": "prefix"
+        },
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "u",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "superannuated",
+      "meaning": "过时的，退休的",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超过",
+          "type": "prefix"
+        },
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "u",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ated",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "annals",
+      "meaning": "编年史",
+      "breakdown": [
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "s",
+          "meaning": "复数形式",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "perennial",
+      "meaning": "多年生的，长期的",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "贯穿",
+          "type": "prefix"
+        },
+        {
+          "text": "enn",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

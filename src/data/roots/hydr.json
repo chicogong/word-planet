@@ -1,0 +1,149 @@
+{
+  "id": "hydr",
+  "root": "hydr",
+  "meaning": [
+    "水"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'hydr' 来自希腊语 'hydor'，意思是水。想象一下，水是生命之源，而 'hydr' 就像一条蜿蜒的小溪，流淌在许多与水相关的单词中。记住它，你就能轻松理解许多与水有关的词汇！",
+  "derivatives": [
+    {
+      "word": "hydrant",
+      "meaning": "消防栓",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydrate",
+      "meaning": "水合物",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dehydrate",
+      "meaning": "脱水",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去除",
+          "type": "prefix"
+        },
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydroelectric",
+      "meaning": "水力发电的",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "electric",
+          "meaning": "电的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hydrophobia",
+      "meaning": "恐水症",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hydrology",
+      "meaning": "水文学",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydroponics",
+      "meaning": "水培法",
+      "breakdown": [
+        {
+          "text": "hydr",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ponics",
+          "meaning": "培养",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "rect",
+  "root": "rect",
+  "meaning": [
+    "直",
+    "正"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'rect' 源自拉丁语 'rectus'，意思是 '直的' 或 '正确的'。想象一下，古代罗马人用直尺（rect-）画直线，所以所有与 'rect' 相关的单词都带有 '直' 或 '正' 的概念。比如 'correct'（正确的）就像用直尺修正错误，让一切变得笔直无误！",
+  "derivatives": [
+    {
+      "word": "correct",
+      "meaning": "正确的",
+      "breakdown": [
+        {
+          "text": "cor",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "rect",
+          "meaning": "直/正",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rectangle",
+      "meaning": "长方形",
+      "breakdown": [
+        {
+          "text": "rect",
+          "meaning": "直",
+          "type": "root"
+        },
+        {
+          "text": "angle",
+          "meaning": "角",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "direct",
+      "meaning": "直接的",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "rect",
+          "meaning": "直",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "erect",
+      "meaning": "直立的",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "rect",
+          "meaning": "直",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rectify",
+      "meaning": "纠正",
+      "breakdown": [
+        {
+          "text": "rect",
+          "meaning": "直/正",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rectitude",
+      "meaning": "正直",
+      "breakdown": [
+        {
+          "text": "rect",
+          "meaning": "直/正",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rectilinear",
+      "meaning": "直线的",
+      "breakdown": [
+        {
+          "text": "rect",
+          "meaning": "直",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "linear",
+          "meaning": "线的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rectum",
+      "meaning": "直肠",
+      "breakdown": [
+        {
+          "text": "rect",
+          "meaning": "直",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

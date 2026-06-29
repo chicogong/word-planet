@@ -1,0 +1,136 @@
+{
+  "id": "corp",
+  "root": "corp",
+  "meaning": [
+    "身体",
+    "团体"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'corp' 源自拉丁语 'corpus'，意为'身体'。想象一下，一个公司（corporation）就像一个大身体，由许多员工（成员）组成，共同运作。记住：'corp' 就像人体的骨架，支撑着整个单词的意义！",
+  "derivatives": [
+    {
+      "word": "corporation",
+      "meaning": "公司，法人团体",
+      "breakdown": [
+        {
+          "text": "corpor",
+          "meaning": "团体",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "corpse",
+      "meaning": "尸体",
+      "breakdown": [
+        {
+          "text": "corp",
+          "meaning": "身体",
+          "type": "root"
+        },
+        {
+          "text": "se",
+          "meaning": "无生命的状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "corporate",
+      "meaning": "公司的，法人的",
+      "breakdown": [
+        {
+          "text": "corpor",
+          "meaning": "团体",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incorporate",
+      "meaning": "合并，包含",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "corpor",
+          "meaning": "团体",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "corps",
+      "meaning": "军团，团体",
+      "breakdown": [
+        {
+          "text": "corps",
+          "meaning": "团体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "corpulent",
+      "meaning": "肥胖的",
+      "breakdown": [
+        {
+          "text": "corp",
+          "meaning": "身体",
+          "type": "root"
+        },
+        {
+          "text": "ulent",
+          "meaning": "充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "corpus",
+      "meaning": "文集，语料库",
+      "breakdown": [
+        {
+          "text": "corpus",
+          "meaning": "身体/集合",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "corporeal",
+      "meaning": "肉体的，物质的",
+      "breakdown": [
+        {
+          "text": "corpor",
+          "meaning": "身体",
+          "type": "root"
+        },
+        {
+          "text": "eal",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

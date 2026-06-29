@@ -1,0 +1,142 @@
+{
+  "id": "gen",
+  "root": "gen",
+  "meaning": [
+    "生",
+    "起源",
+    "种类"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'gen' 源自拉丁语 'genus'，意为 '生' 或 '种类'。想象一下，'基因'（gene）是生命的密码，决定了我们的种类和特征。'Gen' 就像一颗种子，孕育着无数可能。记住它，就像记住生命的起源！",
+  "derivatives": [
+    {
+      "word": "generate",
+      "meaning": "产生，生成",
+      "breakdown": [
+        {
+          "text": "gener",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "generation",
+      "meaning": "一代，产生",
+      "breakdown": [
+        {
+          "text": "gener",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genetic",
+      "meaning": "遗传的，基因的",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "etic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genius",
+      "meaning": "天才，天赋",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "ius",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gentle",
+      "meaning": "温和的，文雅的",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "tle",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "general",
+      "meaning": "一般的，普遍的",
+      "breakdown": [
+        {
+          "text": "gener",
+          "meaning": "种类",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genuine",
+      "meaning": "真正的，真实的",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "生",
+          "type": "root"
+        },
+        {
+          "text": "uine",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gender",
+      "meaning": "性别",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "种类",
+          "type": "root"
+        },
+        {
+          "text": "der",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "fin",
+  "root": "fin",
+  "meaning": [
+    "结束",
+    "界限"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fin' 来自拉丁语 'finis'，意思是'结束'或'界限'。想象一下，古代罗马人在道路尽头竖起一块石碑（finis），表示这里是边界线。这样你就能记住 'fin' 与'结束'和'界限'相关啦！",
+  "derivatives": [
+    {
+      "word": "final",
+      "meaning": "最终的",
+      "breakdown": [
+        {
+          "text": "fin",
+          "meaning": "结束",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "finish",
+      "meaning": "完成",
+      "breakdown": [
+        {
+          "text": "fin",
+          "meaning": "结束",
+          "type": "root"
+        },
+        {
+          "text": "ish",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "finite",
+      "meaning": "有限的",
+      "breakdown": [
+        {
+          "text": "fin",
+          "meaning": "界限",
+          "type": "root"
+        },
+        {
+          "text": "ite",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infinite",
+      "meaning": "无限的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定前缀",
+          "type": "prefix"
+        },
+        {
+          "text": "fin",
+          "meaning": "界限",
+          "type": "root"
+        },
+        {
+          "text": "ite",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "define",
+      "meaning": "下定义",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "fin",
+          "meaning": "界限",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "confine",
+      "meaning": "限制",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "fin",
+          "meaning": "界限",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refine",
+      "meaning": "精炼",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "fin",
+          "meaning": "界限",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "finance",
+      "meaning": "金融",
+      "breakdown": [
+        {
+          "text": "fin",
+          "meaning": "结束（原指债务清算）",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

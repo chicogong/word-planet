@@ -1,0 +1,144 @@
+{
+  "id": "man",
+  "root": "man",
+  "meaning": [
+    "手"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'man'源自拉丁语'manus'，意思是'手'。想象一下，人类最早的工具就是双手，所以很多与手相关的单词都包含这个词根。比如'manual'（手工的）就是用手完成的工作。记住：'man'就像一只张开的手掌，帮你抓住知识的钥匙！",
+  "derivatives": [
+    {
+      "word": "manual",
+      "meaning": "手工的；手册",
+      "breakdown": [
+        {
+          "text": "man",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manufacture",
+      "meaning": "制造",
+      "breakdown": [
+        {
+          "text": "manu",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "fact",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manuscript",
+      "meaning": "手稿",
+      "breakdown": [
+        {
+          "text": "manu",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "script",
+          "meaning": "写",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "manage",
+      "meaning": "管理",
+      "breakdown": [
+        {
+          "text": "man",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manipulate",
+      "meaning": "操纵",
+      "breakdown": [
+        {
+          "text": "mani",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "pul",
+          "meaning": "拉",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "manacle",
+      "meaning": "手铐",
+      "breakdown": [
+        {
+          "text": "man",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "acle",
+          "meaning": "工具",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "emancipate",
+      "meaning": "解放",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "man",
+          "meaning": "手",
+          "type": "root"
+        },
+        {
+          "text": "cip",
+          "meaning": "拿",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

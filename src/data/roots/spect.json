@@ -1,39 +1,140 @@
 {
+  "id": "spect",
   "root": "spect",
-  "meaning": "look, see (看)",
-  "origin": "Latin",
+  "meaning": [
+    "看"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根'spect'来自拉丁语'spectare'，意思是'看'。想象一下，你戴着'spectacles'(眼镜)在'观察'(inspect)一只'spectacular'(壮观的)孔雀开屏，它的羽毛像'光谱'(spectrum)一样绚丽。这样就能轻松记住'spect'家族的单词都和'看'有关啦！",
   "derivatives": [
     {
       "word": "inspect",
-      "level": "B2",
-      "translation": "检查，视察",
-      "context_sentence": "The safety officer will ___ the building tomorrow.",
-      "expected_audio_target": "inspect",
-      "breakdown": "in (into) + spect (look) = look into"
-    },
-    {
-      "word": "prospect",
-      "level": "C1",
-      "translation": "前景，展望",
-      "context_sentence": "There is no ___ of an early end to the conflict.",
-      "expected_audio_target": "prospect",
-      "breakdown": "pro (forward) + spect (look) = look forward"
+      "meaning": "检查，视察",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
     },
     {
       "word": "respect",
-      "level": "B1",
-      "translation": "尊重",
-      "context_sentence": "You must learn to ___ other people's opinions.",
-      "expected_audio_target": "respect",
-      "breakdown": "re (back) + spect (look) = look back (with regard)"
+      "meaning": "尊敬",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "spectator",
+      "meaning": "观众",
+      "breakdown": [
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "做...的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "suspect",
+      "meaning": "怀疑",
+      "breakdown": [
+        {
+          "text": "sus",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "pect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
     },
     {
       "word": "spectacle",
-      "level": "C1",
-      "translation": "壮观的景象，奇观",
-      "context_sentence": "The sunrise over the mountains was a magnificent ___.",
-      "expected_audio_target": "spectacle",
-      "breakdown": "spect (look) + acle (means of) = something to look at"
+      "meaning": "景象；眼镜",
+      "breakdown": [
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "acle",
+          "meaning": "物品",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prospect",
+      "meaning": "前景",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retrospect",
+      "meaning": "回顾",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "spectrum",
+      "meaning": "光谱",
+      "breakdown": [
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "rum",
+          "meaning": "结果",
+          "type": "suffix"
+        }
+      ]
     }
   ]
 }
