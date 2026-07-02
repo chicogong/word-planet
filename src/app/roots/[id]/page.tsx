@@ -2,6 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import { getRootData, getAllRootIds } from "@/lib/roots";
 import { LightUpButton } from "@/components/LightUpButton";
+import { WordAlchemistGame } from "@/components/WordAlchemistGame";
 import { ArrowRight, BookOpen, Compass, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { Metadata } from "next";
@@ -133,6 +134,14 @@ export default async function RootDetailPage({ params }: PageProps) {
                 </div>
               ))}
             </div>
+          </section>
+
+          {/* Gamification Section */}
+          <section className="mt-16 relative z-10">
+            <h2 className="text-xl font-bold text-slate-800 flex items-center gap-2 mb-6">
+              <span className="text-2xl">🕹️</span> 开启星际训练
+            </h2>
+            <WordAlchemistGame rootData={rootData} />
           </section>
         </article>
       </main>
