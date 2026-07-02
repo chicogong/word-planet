@@ -29,9 +29,9 @@ export default async function Home({
   // Handle server action for the search form
   async function search(formData: FormData) {
     "use server";
-    const q = formData.get("q")?.toString() || "";
+    const q = formData.get("q")?.toString().toLowerCase().trim() || "";
     if (q) {
-      redirect(`/?q=${encodeURIComponent(q)}`);
+      redirect(`/roots/${encodeURIComponent(q)}`);
     } else {
       redirect(`/`);
     }
