@@ -1,149 +1,82 @@
 {
-  "id": "scrib",
-  "root": "scrib",
+  "root": "scrib, script",
   "meaning": [
-    "写"
+    "write (写)"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'scrib' 来自拉丁语 'scribere'，意思是'写'。想象一下古代人用羽毛笔在羊皮纸上沙沙写字的样子——'scrib'就像笔尖划过纸面的声音！记住：所有带'scrib'的单词都和'写'有关，就像用笔在纸上留下痕迹一样。",
+  "origin": "Latin scribere, scriptus",
   "derivatives": [
     {
       "word": "describe",
-      "meaning": "描述",
       "breakdown": [
         {
           "text": "de",
-          "meaning": "向下",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "down"
         },
         {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "text": "scribe",
+          "type": "root",
+          "meaning": "write"
         }
-      ]
+      ],
+      "meaning": "to write down or tell about (描述)"
     },
     {
       "word": "prescribe",
-      "meaning": "开处方",
       "breakdown": [
         {
           "text": "pre",
-          "meaning": "预先",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "before"
         },
         {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "text": "scribe",
+          "type": "root",
+          "meaning": "write"
         }
-      ]
-    },
-    {
-      "word": "subscribe",
-      "meaning": "订阅",
-      "breakdown": [
-        {
-          "text": "sub",
-          "meaning": "在...下面",
-          "type": "prefix"
-        },
-        {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "inscribe",
-      "meaning": "刻写",
-      "breakdown": [
-        {
-          "text": "in",
-          "meaning": "进入",
-          "type": "prefix"
-        },
-        {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "script",
-      "meaning": "剧本",
-      "breakdown": [
-        {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "pt",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "to write down an order or rule beforehand (开处方，规定)"
     },
     {
       "word": "manuscript",
-      "meaning": "手稿",
       "breakdown": [
         {
           "text": "manu",
-          "meaning": "手",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "hand"
         },
         {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
-        },
-        {
-          "text": "pt",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "script",
+          "type": "root",
+          "meaning": "write"
         }
-      ]
+      ],
+      "meaning": "a document written by hand (手稿)"
     },
     {
-      "word": "scribble",
-      "meaning": "潦草地写",
+      "word": "inscription",
       "breakdown": [
         {
-          "text": "scrib",
-          "meaning": "写",
-          "type": "root"
+          "text": "in",
+          "type": "prefix",
+          "meaning": "in, on"
         },
         {
-          "text": "ble",
-          "meaning": "重复动作",
-          "type": "suffix"
+          "text": "script",
+          "type": "root",
+          "meaning": "write"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or process"
         }
-      ]
+      ],
+      "meaning": "words written on or in a surface (题词，铭文)"
     }
-  ]
+  ],
+  "id": "scrib",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin scribere, scriptus"
 }

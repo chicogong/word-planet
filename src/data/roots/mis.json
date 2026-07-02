@@ -1,0 +1,77 @@
+{
+  "root": "mis, mit",
+  "meaning": [
+    "send (发送)"
+  ],
+  "origin": "Latin 'mittere', 'missus'",
+  "derivatives": [
+    {
+      "word": "submit",
+      "breakdown": [
+        {
+          "text": "sub",
+          "type": "prefix",
+          "meaning": "under"
+        },
+        {
+          "text": "mit",
+          "type": "root",
+          "meaning": "send"
+        }
+      ],
+      "meaning": "to present or hand in (提交，屈服)"
+    },
+    {
+      "word": "mission",
+      "breakdown": [
+        {
+          "text": "miss",
+          "type": "root",
+          "meaning": "send"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act/state"
+        }
+      ],
+      "meaning": "an important assignment (任务，使命)"
+    },
+    {
+      "word": "transmit",
+      "breakdown": [
+        {
+          "text": "trans",
+          "type": "prefix",
+          "meaning": "across"
+        },
+        {
+          "text": "mit",
+          "type": "root",
+          "meaning": "send"
+        }
+      ],
+      "meaning": "to pass on from one place to another (传输，传达)"
+    },
+    {
+      "word": "dismiss",
+      "breakdown": [
+        {
+          "text": "dis",
+          "type": "prefix",
+          "meaning": "away"
+        },
+        {
+          "text": "miss",
+          "type": "root",
+          "meaning": "send"
+        }
+      ],
+      "meaning": "to send away (解雇，解散)"
+    }
+  ],
+  "id": "mis",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'mittere', 'missus'"
+}

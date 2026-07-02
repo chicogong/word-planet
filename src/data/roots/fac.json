@@ -1,151 +1,82 @@
 {
-  "id": "fac",
-  "root": "fac",
+  "root": "fac, fic",
   "meaning": [
-    "做",
-    "制造"
+    "make, do (做，制作)"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'fac' 来自拉丁语 'facere'，意思是 '做' 或 '制造'。想象一下，'工厂'（factory）就是一个制造东西的地方，而 '方便'（facile）就是做事容易。记住 'fac' 就像一个小工匠，每天都在制造新东西！",
+  "origin": "Latin 'facere'",
   "derivatives": [
     {
-      "word": "factory",
-      "meaning": "工厂",
+      "word": "factor",
       "breakdown": [
         {
           "text": "fact",
-          "meaning": "做，制造",
-          "type": "root"
-        },
-        {
-          "text": "ory",
-          "meaning": "表示地方的名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "facile",
-      "meaning": "容易的",
-      "breakdown": [
-        {
-          "text": "fac",
-          "meaning": "做",
-          "type": "root"
-        },
-        {
-          "text": "ile",
-          "meaning": "形容词后缀，表示易于...",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "manufacture",
-      "meaning": "制造",
-      "breakdown": [
-        {
-          "text": "manu",
-          "meaning": "手",
-          "type": "prefix"
-        },
-        {
-          "text": "fact",
-          "meaning": "做",
-          "type": "root"
-        },
-        {
-          "text": "ure",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "benefactor",
-      "meaning": "恩人",
-      "breakdown": [
-        {
-          "text": "bene",
-          "meaning": "好",
-          "type": "prefix"
-        },
-        {
-          "text": "fact",
-          "meaning": "做",
-          "type": "root"
+          "type": "root",
+          "meaning": "make, do"
         },
         {
           "text": "or",
-          "meaning": "表示人的名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "person or thing that does"
         }
-      ]
+      ],
+      "meaning": "A circumstance, fact, or influence that contributes to a result (因素)"
     },
     {
-      "word": "facility",
-      "meaning": "设施",
+      "word": "factory",
       "breakdown": [
         {
-          "text": "fac",
-          "meaning": "做",
-          "type": "root"
+          "text": "fact",
+          "type": "root",
+          "meaning": "make"
         },
         {
-          "text": "ility",
-          "meaning": "名词后缀，表示能力或场所",
-          "type": "suffix"
+          "text": "ory",
+          "type": "suffix",
+          "meaning": "place for"
         }
-      ]
+      ],
+      "meaning": "A place where goods are made (工厂)"
     },
     {
-      "word": "affect",
-      "meaning": "影响",
+      "word": "fiction",
       "breakdown": [
         {
-          "text": "af",
-          "meaning": "向，加强",
-          "type": "prefix"
+          "text": "fict",
+          "type": "root",
+          "meaning": "make, invent"
         },
         {
-          "text": "fect",
-          "meaning": "做",
-          "type": "root"
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
         }
-      ]
+      ],
+      "meaning": "Something invented or made up (小说，虚构)"
     },
     {
-      "word": "perfect",
-      "meaning": "完美的",
+      "word": "efficient",
       "breakdown": [
         {
-          "text": "per",
-          "meaning": "完全",
-          "type": "prefix"
+          "text": "ef",
+          "type": "prefix",
+          "meaning": "out"
         },
         {
-          "text": "fect",
-          "meaning": "做",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "defect",
-      "meaning": "缺陷",
-      "breakdown": [
-        {
-          "text": "de",
-          "meaning": "离开",
-          "type": "prefix"
+          "text": "fic",
+          "type": "root",
+          "meaning": "do"
         },
         {
-          "text": "fect",
-          "meaning": "做",
-          "type": "root"
+          "text": "ient",
+          "type": "suffix",
+          "meaning": "performing an action"
         }
-      ]
+      ],
+      "meaning": "Doing something effectively (高效的)"
     }
-  ]
+  ],
+  "id": "fac",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'facere'"
 }

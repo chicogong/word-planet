@@ -1,146 +1,82 @@
 {
-  "id": "geo",
   "root": "geo",
   "meaning": [
-    "地球",
-    "土地"
+    "earth (地球，土地)"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'geo' 来自希腊语 'gē'，意思是地球或土地。想象一下，古希腊人站在高山上俯瞰大地，感叹 'geo' 的壮丽。你可以把 'geo' 想象成地球的形状，或者一个农夫在 'geo'（土地）上辛勤耕作的样子。",
+  "origin": "Greek 'gē'",
   "derivatives": [
     {
       "word": "geography",
-      "meaning": "地理学",
       "breakdown": [
         {
           "text": "geo",
-          "meaning": "地球",
-          "type": "root"
+          "type": "root",
+          "meaning": "earth"
         },
         {
           "text": "graphy",
-          "meaning": "写或记录",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "writing, description"
         }
-      ]
+      ],
+      "meaning": "The study of the physical features of the earth (地理学)"
     },
     {
       "word": "geology",
-      "meaning": "地质学",
       "breakdown": [
         {
           "text": "geo",
-          "meaning": "地球",
-          "type": "root"
+          "type": "root",
+          "meaning": "earth"
         },
         {
           "text": "logy",
-          "meaning": "学科",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "study of"
         }
-      ]
+      ],
+      "meaning": "The science that deals with the earth's physical structure (地质学)"
     },
     {
       "word": "geometry",
-      "meaning": "几何学",
       "breakdown": [
         {
           "text": "geo",
-          "meaning": "土地",
-          "type": "root"
+          "type": "root",
+          "meaning": "earth"
         },
         {
           "text": "metry",
-          "meaning": "测量",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "measurement"
         }
-      ]
+      ],
+      "meaning": "The branch of mathematics involving points, lines, and shapes (几何学)"
     },
     {
       "word": "geocentric",
-      "meaning": "以地球为中心的",
       "breakdown": [
         {
           "text": "geo",
-          "meaning": "地球",
-          "type": "root"
+          "type": "root",
+          "meaning": "earth"
         },
         {
-          "text": "centric",
-          "meaning": "中心的",
-          "type": "suffix"
+          "text": "centr",
+          "type": "root",
+          "meaning": "center"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "pertaining to"
         }
-      ]
-    },
-    {
-      "word": "geothermal",
-      "meaning": "地热的",
-      "breakdown": [
-        {
-          "text": "geo",
-          "meaning": "地球",
-          "type": "root"
-        },
-        {
-          "text": "thermal",
-          "meaning": "热的",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "geopolitics",
-      "meaning": "地缘政治学",
-      "breakdown": [
-        {
-          "text": "geo",
-          "meaning": "地球",
-          "type": "root"
-        },
-        {
-          "text": "politics",
-          "meaning": "政治",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "geode",
-      "meaning": "晶洞",
-      "breakdown": [
-        {
-          "text": "geo",
-          "meaning": "地球",
-          "type": "root"
-        },
-        {
-          "text": "de",
-          "meaning": "形状",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "geomorphology",
-      "meaning": "地貌学",
-      "breakdown": [
-        {
-          "text": "geo",
-          "meaning": "地球",
-          "type": "root"
-        },
-        {
-          "text": "morpho",
-          "meaning": "形状",
-          "type": "prefix"
-        },
-        {
-          "text": "logy",
-          "meaning": "学科",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "Having the earth as the center (以地球为中心的)"
     }
-  ]
+  ],
+  "id": "geo",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Greek 'gē'"
 }

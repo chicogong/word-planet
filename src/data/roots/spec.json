@@ -1,145 +1,77 @@
 {
-  "id": "spec",
-  "root": "spec",
+  "root": "spec, spect",
   "meaning": [
-    "看"
+    "look (看)"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根'spec'来自拉丁语'specere'，意思是'看'。想象一下，'spec'就像一只眼睛（eye）在观察（inspect）世界。每次看到'spec'，就想到'看'的动作，比如用显微镜（microscope）看微小物体，或者期待（expect）未来。",
+  "origin": "Latin specere, spectus",
   "derivatives": [
     {
       "word": "inspect",
-      "meaning": "检查",
       "breakdown": [
         {
           "text": "in",
-          "meaning": "向内",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "into"
         },
         {
           "text": "spect",
-          "meaning": "看",
-          "type": "root"
+          "type": "root",
+          "meaning": "look"
         }
-      ]
-    },
-    {
-      "word": "respect",
-      "meaning": "尊重",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "再次",
-          "type": "prefix"
-        },
-        {
-          "text": "spect",
-          "meaning": "看",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "spectacle",
-      "meaning": "景象",
-      "breakdown": [
-        {
-          "text": "spect",
-          "meaning": "看",
-          "type": "root"
-        },
-        {
-          "text": "acle",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "suspect",
-      "meaning": "怀疑",
-      "breakdown": [
-        {
-          "text": "sus",
-          "meaning": "在下面",
-          "type": "prefix"
-        },
-        {
-          "text": "pect",
-          "meaning": "看",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "expect",
-      "meaning": "期待",
-      "breakdown": [
-        {
-          "text": "ex",
-          "meaning": "向外",
-          "type": "prefix"
-        },
-        {
-          "text": "pect",
-          "meaning": "看",
-          "type": "root"
-        }
-      ]
+      ],
+      "meaning": "to look into carefully (检查)"
     },
     {
       "word": "spectator",
-      "meaning": "观众",
       "breakdown": [
         {
           "text": "spect",
-          "meaning": "看",
-          "type": "root"
+          "type": "root",
+          "meaning": "look"
         },
         {
           "text": "ator",
-          "meaning": "人",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "person who"
         }
-      ]
+      ],
+      "meaning": "a person who watches or looks on (观众)"
     },
     {
-      "word": "introspect",
-      "meaning": "内省",
+      "word": "respect",
       "breakdown": [
         {
-          "text": "intro",
-          "meaning": "向内",
-          "type": "prefix"
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back, again"
         },
         {
           "text": "spect",
-          "meaning": "看",
-          "type": "root"
+          "type": "root",
+          "meaning": "look"
         }
-      ]
+      ],
+      "meaning": "to look back at with high regard (尊重)"
     },
     {
-      "word": "perspective",
-      "meaning": "视角",
+      "word": "prospect",
       "breakdown": [
         {
-          "text": "per",
-          "meaning": "通过",
-          "type": "prefix"
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "forward"
         },
         {
           "text": "spect",
-          "meaning": "看",
-          "type": "root"
-        },
-        {
-          "text": "ive",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "type": "root",
+          "meaning": "look"
         }
-      ]
+      ],
+      "meaning": "looking forward; expectation (前景，预期)"
     }
-  ]
+  ],
+  "id": "spec",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin specere, spectus"
 }

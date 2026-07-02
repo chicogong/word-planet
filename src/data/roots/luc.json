@@ -1,149 +1,87 @@
 {
-  "id": "luc",
-  "root": "luc",
+  "root": "luc, lum",
   "meaning": [
-    "光"
+    "light (光)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'luc'源自拉丁语'lucere'，意为'发光'。想象一下，'路西法'(Lucifer)是传说中的光之使者，虽然后来堕落了，但名字里依然带着'光'的含义。记住：所有带'luc'的单词，都和'光'有关，就像灯泡(luc)照亮黑暗一样简单！",
+  "origin": "Latin 'lucere', 'lumen'",
   "derivatives": [
     {
       "word": "lucid",
-      "meaning": "清晰的，明亮的",
       "breakdown": [
         {
           "text": "luc",
-          "meaning": "光",
-          "type": "root"
+          "type": "root",
+          "meaning": "light"
         },
         {
           "text": "id",
-          "meaning": "形容词后缀，表'具有...性质的'",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "having the quality of"
         }
-      ]
+      ],
+      "meaning": "clear and easy to understand (清晰的，易懂的)"
     },
     {
-      "word": "elucidate",
-      "meaning": "阐明，说明",
+      "word": "illuminate",
       "breakdown": [
         {
-          "text": "e",
-          "meaning": "向外",
-          "type": "prefix"
+          "text": "il",
+          "type": "prefix",
+          "meaning": "in/upon"
         },
         {
-          "text": "luc",
-          "meaning": "光",
-          "type": "root"
-        },
-        {
-          "text": "idate",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "translucent",
-      "meaning": "半透明的",
-      "breakdown": [
-        {
-          "text": "trans",
-          "meaning": "穿过",
-          "type": "prefix"
-        },
-        {
-          "text": "luc",
-          "meaning": "光",
-          "type": "root"
-        },
-        {
-          "text": "ent",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "luciferin",
-      "meaning": "萤光素（生物发光物质）",
-      "breakdown": [
-        {
-          "text": "luc",
-          "meaning": "光",
-          "type": "root"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        },
-        {
-          "text": "in",
-          "meaning": "化学物质后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "luminous",
-      "meaning": "发光的，明亮的",
-      "breakdown": [
-        {
-          "text": "lum",
-          "meaning": "光（luc的变体）",
-          "type": "root"
-        },
-        {
-          "text": "inous",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "lucubrate",
-      "meaning": "挑灯夜读",
-      "breakdown": [
-        {
-          "text": "luc",
-          "meaning": "光",
-          "type": "root"
-        },
-        {
-          "text": "ubr",
-          "meaning": "夜晚",
-          "type": "root"
+          "text": "lumin",
+          "type": "root",
+          "meaning": "light"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "make"
         }
-      ]
+      ],
+      "meaning": "to light up (照亮，阐明)"
     },
     {
-      "word": "pellucid",
-      "meaning": "透明的，清晰的",
+      "word": "translucent",
       "breakdown": [
         {
-          "text": "per",
-          "meaning": "完全",
-          "type": "prefix"
+          "text": "trans",
+          "type": "prefix",
+          "meaning": "through"
         },
         {
           "text": "luc",
-          "meaning": "光",
-          "type": "root"
+          "type": "root",
+          "meaning": "light"
         },
         {
-          "text": "id",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "being"
         }
-      ]
+      ],
+      "meaning": "allowing light to pass through (半透明的)"
+    },
+    {
+      "word": "luminous",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "type": "root",
+          "meaning": "light"
+        },
+        {
+          "text": "ous",
+          "type": "suffix",
+          "meaning": "full of"
+        }
+      ],
+      "meaning": "emitting or reflecting light (发光的，明亮的)"
     }
-  ]
+  ],
+  "id": "luc",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'lucere', 'lumen'"
 }

@@ -1,172 +1,82 @@
 {
-  "id": "log",
-  "root": "log",
+  "root": "log, logue",
   "meaning": [
-    "说",
-    "言语",
-    "思想"
+    "word, thought, speech (词语，思想，说话)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'log'源自希腊语'logos'，意为'言语'或'思想'。想象一下，古希腊哲学家们围坐在橄榄树下'对话'(dialogue)，用'逻辑'(logic)辩论，这就是'log'的起源。记住：'log'就像大脑里的语言芯片，负责一切与'说'和'想'相关的功能！",
+  "origin": "Greek 'logos'",
   "derivatives": [
     {
-      "word": "dialogue",
-      "meaning": "对话",
-      "breakdown": [
-        {
-          "text": "dia",
-          "meaning": "穿过",
-          "type": "prefix"
-        },
-        {
-          "text": "log",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "ue",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "monologue",
-      "meaning": "独白",
-      "breakdown": [
-        {
-          "text": "mono",
-          "meaning": "单独",
-          "type": "prefix"
-        },
-        {
-          "text": "log",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "ue",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "apology",
-      "meaning": "道歉",
-      "breakdown": [
-        {
-          "text": "apo",
-          "meaning": "远离",
-          "type": "prefix"
-        },
-        {
-          "text": "log",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
       "word": "logic",
-      "meaning": "逻辑",
       "breakdown": [
         {
           "text": "log",
-          "meaning": "思想",
-          "type": "root"
+          "type": "root",
+          "meaning": "thought, reason"
         },
         {
           "text": "ic",
-          "meaning": "学科后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "pertaining to"
         }
-      ]
+      ],
+      "meaning": "Reasoning conducted or assessed according to strict principles (逻辑)"
     },
     {
-      "word": "biology",
-      "meaning": "生物学",
+      "word": "dialogue",
       "breakdown": [
         {
-          "text": "bio",
-          "meaning": "生命",
-          "type": "prefix"
+          "text": "dia",
+          "type": "prefix",
+          "meaning": "across, between"
+        },
+        {
+          "text": "logue",
+          "type": "root",
+          "meaning": "speech, word"
+        }
+      ],
+      "meaning": "Conversation between two or more people (对话)"
+    },
+    {
+      "word": "apology",
+      "breakdown": [
+        {
+          "text": "apo",
+          "type": "prefix",
+          "meaning": "away"
         },
         {
           "text": "log",
-          "meaning": "学科",
-          "type": "root"
+          "type": "root",
+          "meaning": "speech"
         },
         {
           "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "act or state"
         }
-      ]
+      ],
+      "meaning": "A regretful acknowledgment of an offense or failure (道歉)"
     },
     {
-      "word": "psychology",
-      "meaning": "心理学",
+      "word": "monologue",
       "breakdown": [
         {
-          "text": "psycho",
-          "meaning": "心理",
-          "type": "prefix"
+          "text": "mono",
+          "type": "prefix",
+          "meaning": "one, single"
         },
         {
-          "text": "log",
-          "meaning": "学科",
-          "type": "root"
-        },
-        {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "logue",
+          "type": "root",
+          "meaning": "speech"
         }
-      ]
-    },
-    {
-      "word": "analogy",
-      "meaning": "类比",
-      "breakdown": [
-        {
-          "text": "ana",
-          "meaning": "根据",
-          "type": "prefix"
-        },
-        {
-          "text": "log",
-          "meaning": "关系",
-          "type": "root"
-        },
-        {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "catalog",
-      "meaning": "目录",
-      "breakdown": [
-        {
-          "text": "cata",
-          "meaning": "完全",
-          "type": "prefix"
-        },
-        {
-          "text": "log",
-          "meaning": "列举",
-          "type": "root"
-        }
-      ]
+      ],
+      "meaning": "A long speech by one actor in a play or movie (独白)"
     }
-  ]
+  ],
+  "id": "log",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Greek 'logos'"
 }

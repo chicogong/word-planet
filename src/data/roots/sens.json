@@ -1,161 +1,77 @@
 {
-  "id": "sens",
-  "root": "sens",
+  "root": "sens, sent",
   "meaning": [
-    "感觉",
-    "感知"
+    "feel (感觉)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'sens'源自拉丁语'sentire'，意为'感觉'。想象一下，你的感官(senses)像天线一样接收周围的信息。比如，当你闻到花香时，鼻子里的'sens'天线就启动了！这个词根就像身体的'传感器'，帮助我们感知世界。",
+  "origin": "Latin sentire, sensus",
   "derivatives": [
     {
-      "word": "sense",
-      "meaning": "感觉，感官",
-      "breakdown": [
-        {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
       "word": "sensitive",
-      "meaning": "敏感的",
       "breakdown": [
         {
           "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
+          "type": "root",
+          "meaning": "feel"
         },
         {
           "text": "itive",
-          "meaning": "形容词后缀，表示'有...性质的'",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "having the quality of"
         }
-      ]
+      ],
+      "meaning": "quick to feel or perceive (敏感的)"
     },
     {
-      "word": "sensation",
-      "meaning": "轰动，感觉",
-      "breakdown": [
-        {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "ation",
-          "meaning": "名词后缀，表示状态或结果",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "nonsense",
-      "meaning": "胡说，无意义的话",
-      "breakdown": [
-        {
-          "text": "non",
-          "meaning": "无，不",
-          "type": "prefix"
-        },
-        {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "consensus",
-      "meaning": "共识",
+      "word": "consent",
       "breakdown": [
         {
           "text": "con",
-          "meaning": "共同",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "with, together"
         },
         {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "us",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "sent",
+          "type": "root",
+          "meaning": "feel"
         }
-      ]
+      ],
+      "meaning": "to feel together; to agree (同意)"
     },
     {
-      "word": "sensor",
-      "meaning": "传感器",
+      "word": "sensation",
       "breakdown": [
         {
           "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
+          "type": "root",
+          "meaning": "feel"
         },
         {
-          "text": "or",
-          "meaning": "名词后缀，表示'做...的人或物'",
-          "type": "suffix"
+          "text": "ation",
+          "type": "suffix",
+          "meaning": "action or process"
         }
-      ]
+      ],
+      "meaning": "a feeling or experience (感觉，轰动)"
     },
     {
-      "word": "desensitize",
-      "meaning": "使不敏感",
+      "word": "dissent",
       "breakdown": [
         {
-          "text": "de",
-          "meaning": "去除",
-          "type": "prefix"
+          "text": "dis",
+          "type": "prefix",
+          "meaning": "apart, differently"
         },
         {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "itize",
-          "meaning": "动词后缀，表示'使...化'",
-          "type": "suffix"
+          "text": "sent",
+          "type": "root",
+          "meaning": "feel"
         }
-      ]
-    },
-    {
-      "word": "extrasensory",
-      "meaning": "超感官的",
-      "breakdown": [
-        {
-          "text": "extra",
-          "meaning": "超出",
-          "type": "prefix"
-        },
-        {
-          "text": "sens",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "ory",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "to feel differently; to disagree (不同意)"
     }
-  ]
+  ],
+  "id": "sens",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin sentire, sensus"
 }

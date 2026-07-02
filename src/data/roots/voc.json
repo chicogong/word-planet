@@ -1,176 +1,87 @@
 {
-  "id": "voc",
-  "root": "voc",
+  "root": "voc, vok",
   "meaning": [
-    "声音",
-    "喊叫"
+    "call (呼喊，叫)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'voc'来自拉丁语'vocare'，意思是'喊叫'或'召唤'。想象一下，古罗马的传令官(vocifer)在广场上大声喊叫(vocal)召集民众，或者你最喜欢的歌手(vocalist)用声音征服全场。记住'voc'就是与'声音'相关的核心！",
+  "origin": "Latin 'vocare'",
   "derivatives": [
     {
       "word": "vocal",
-      "meaning": "声音的，发声的",
       "breakdown": [
         {
           "text": "voc",
-          "meaning": "声音",
-          "type": "root"
+          "type": "root",
+          "meaning": "call"
         },
         {
           "text": "al",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "relating to"
         }
-      ]
-    },
-    {
-      "word": "advocate",
-      "meaning": "提倡，拥护",
-      "breakdown": [
-        {
-          "text": "ad",
-          "meaning": "向，加强",
-          "type": "prefix"
-        },
-        {
-          "text": "voc",
-          "meaning": "喊叫",
-          "type": "root"
-        },
-        {
-          "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "relating to the human voice (声音的)"
     },
     {
       "word": "vocabulary",
-      "meaning": "词汇",
       "breakdown": [
         {
           "text": "voc",
-          "meaning": "声音",
-          "type": "root"
+          "type": "root",
+          "meaning": "call"
         },
         {
-          "text": "abul",
-          "meaning": "能...的",
-          "type": "infix"
-        },
-        {
-          "text": "ary",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "abulary",
+          "type": "suffix",
+          "meaning": "collection of words"
         }
-      ]
-    },
-    {
-      "word": "vocation",
-      "meaning": "职业，天职",
-      "breakdown": [
-        {
-          "text": "voc",
-          "meaning": "召唤",
-          "type": "root"
-        },
-        {
-          "text": "ation",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "revoke",
-      "meaning": "撤销，取消",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "回",
-          "type": "prefix"
-        },
-        {
-          "text": "vok",
-          "meaning": "喊叫(voc的变体)",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "collection of words (词汇)"
     },
     {
       "word": "provoke",
-      "meaning": "激怒，挑衅",
       "breakdown": [
         {
           "text": "pro",
-          "meaning": "向前",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "forth"
         },
         {
           "text": "vok",
-          "meaning": "喊叫",
-          "type": "root"
+          "type": "root",
+          "meaning": "call"
         },
         {
           "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "verb ending"
         }
-      ]
+      ],
+      "meaning": "call forth, incite (挑衅，激起)"
     },
     {
-      "word": "equivocal",
-      "meaning": "模棱两可的",
+      "word": "revoke",
       "breakdown": [
         {
-          "text": "equi",
-          "meaning": "相等",
-          "type": "prefix"
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
         },
         {
-          "text": "voc",
-          "meaning": "声音",
-          "type": "root"
+          "text": "vok",
+          "type": "root",
+          "meaning": "call"
         },
         {
-          "text": "al",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb ending"
         }
-      ]
-    },
-    {
-      "word": "vociferous",
-      "meaning": "喧嚷的，大叫大嚷的",
-      "breakdown": [
-        {
-          "text": "voc",
-          "meaning": "喊叫",
-          "type": "root"
-        },
-        {
-          "text": "i",
-          "meaning": "连接字母",
-          "type": "infix"
-        },
-        {
-          "text": "fer",
-          "meaning": "带来",
-          "type": "root"
-        },
-        {
-          "text": "ous",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "call back, cancel (撤销)"
     }
-  ]
+  ],
+  "id": "voc",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'vocare'"
 }

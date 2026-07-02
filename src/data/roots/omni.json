@@ -1,0 +1,82 @@
+{
+  "root": "omni",
+  "meaning": [
+    "all (全部)"
+  ],
+  "origin": "Latin 'omnis'",
+  "derivatives": [
+    {
+      "word": "omnipotent",
+      "breakdown": [
+        {
+          "text": "omni",
+          "type": "root",
+          "meaning": "all"
+        },
+        {
+          "text": "potent",
+          "type": "root",
+          "meaning": "powerful"
+        }
+      ],
+      "meaning": "having unlimited power (全能的)"
+    },
+    {
+      "word": "omnipresent",
+      "breakdown": [
+        {
+          "text": "omni",
+          "type": "root",
+          "meaning": "all"
+        },
+        {
+          "text": "present",
+          "type": "root",
+          "meaning": "being there"
+        }
+      ],
+      "meaning": "widely or constantly encountered (无所不在的)"
+    },
+    {
+      "word": "omniscient",
+      "breakdown": [
+        {
+          "text": "omni",
+          "type": "root",
+          "meaning": "all"
+        },
+        {
+          "text": "sci",
+          "type": "root",
+          "meaning": "know"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "state of"
+        }
+      ],
+      "meaning": "knowing everything (无所不知的)"
+    },
+    {
+      "word": "omnivore",
+      "breakdown": [
+        {
+          "text": "omni",
+          "type": "root",
+          "meaning": "all"
+        },
+        {
+          "text": "vore",
+          "type": "root",
+          "meaning": "eat/swallow"
+        }
+      ],
+      "meaning": "an animal or person that eats food of both plant and animal origin (杂食动物)"
+    }
+  ],
+  "id": "omni",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'omnis'"
+}

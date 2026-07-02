@@ -1,167 +1,87 @@
 {
-  "id": "path",
   "root": "path",
   "meaning": [
-    "感觉",
-    "情感",
-    "痛苦"
+    "feeling, disease (感情，疾病)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'path'源自希腊语'pathos'，意为'感觉'或'痛苦'。想象一位病人（patient）躺在医院里，因为痛苦（pain）而呻吟，医生用同情心（sympathy）安慰他。这些词都共享'path'这个词根，表示与情感或痛苦相关的概念。记住'path'就像记住一条情感的小路，路上有快乐也有痛苦。",
+  "origin": "Greek 'pathos'",
   "derivatives": [
     {
       "word": "sympathy",
-      "meaning": "同情",
       "breakdown": [
         {
           "text": "sym",
-          "meaning": "共同",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "together/with"
         },
         {
           "text": "path",
-          "meaning": "感觉",
-          "type": "root"
+          "type": "root",
+          "meaning": "feeling"
         },
         {
           "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "state/condition"
         }
-      ]
+      ],
+      "meaning": "feelings of pity and sorrow for someone else's misfortune (同情，共鸣)"
     },
     {
       "word": "apathy",
-      "meaning": "冷漠",
       "breakdown": [
         {
           "text": "a",
-          "meaning": "无",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "without"
         },
         {
           "text": "path",
-          "meaning": "感觉",
-          "type": "root"
+          "type": "root",
+          "meaning": "feeling"
         },
         {
           "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "state/condition"
         }
-      ]
-    },
-    {
-      "word": "empathy",
-      "meaning": "同理心",
-      "breakdown": [
-        {
-          "text": "em",
-          "meaning": "进入",
-          "type": "prefix"
-        },
-        {
-          "text": "path",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "pathetic",
-      "meaning": "可怜的",
-      "breakdown": [
-        {
-          "text": "path",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "etic",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "lack of interest, enthusiasm, or concern (冷漠，无感)"
     },
     {
       "word": "pathology",
-      "meaning": "病理学",
       "breakdown": [
         {
-          "text": "path",
-          "meaning": "痛苦",
-          "type": "root"
+          "text": "patho",
+          "type": "root",
+          "meaning": "disease"
         },
         {
-          "text": "ology",
-          "meaning": "学科",
-          "type": "suffix"
+          "text": "logy",
+          "type": "suffix",
+          "meaning": "study of"
         }
-      ]
+      ],
+      "meaning": "the science of the causes and effects of diseases (病理学)"
     },
     {
-      "word": "antipathy",
-      "meaning": "反感",
+      "word": "pathetic",
       "breakdown": [
         {
-          "text": "anti",
-          "meaning": "反对",
-          "type": "prefix"
-        },
-        {
           "text": "path",
-          "meaning": "感觉",
-          "type": "root"
+          "type": "root",
+          "meaning": "feeling"
         },
         {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "etic",
+          "type": "suffix",
+          "meaning": "pertaining to"
         }
-      ]
-    },
-    {
-      "word": "telepathy",
-      "meaning": "心灵感应",
-      "breakdown": [
-        {
-          "text": "tele",
-          "meaning": "远程",
-          "type": "prefix"
-        },
-        {
-          "text": "path",
-          "meaning": "感觉",
-          "type": "root"
-        },
-        {
-          "text": "y",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "psychopath",
-      "meaning": "精神病患者",
-      "breakdown": [
-        {
-          "text": "psycho",
-          "meaning": "心理",
-          "type": "prefix"
-        },
-        {
-          "text": "path",
-          "meaning": "痛苦",
-          "type": "root"
-        }
-      ]
+      ],
+      "meaning": "arousing pity, especially through vulnerability or sadness (可怜的，悲惨的)"
     }
-  ]
+  ],
+  "id": "path",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Greek 'pathos'"
 }

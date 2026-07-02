@@ -1,155 +1,82 @@
 {
-  "id": "dict",
   "root": "dict",
   "meaning": [
-    "说"
+    "speak (说)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'dict' 来自拉丁语 'dicere'，意思是'说'。想象一下，古代的国王坐在宝座上，'dictate'（命令）臣民做事，就像在'说'出不可违抗的指令。'Dictator'（独裁者）就是靠'说'来统治的人。记住：'dict' 就是'说'的密码，藏在许多单词里！",
+  "origin": "Latin dicere",
   "derivatives": [
     {
       "word": "dictate",
-      "meaning": "口述；命令",
       "breakdown": [
         {
           "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "type": "root",
+          "meaning": "speak"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "cause to be"
         }
-      ]
+      ],
+      "meaning": "say or read aloud (口述/命令)"
     },
     {
       "word": "dictionary",
-      "meaning": "词典",
       "breakdown": [
         {
           "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "type": "root",
+          "meaning": "speak"
         },
         {
           "text": "ion",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "act or state"
         },
         {
           "text": "ary",
-          "meaning": "与...相关的",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "place for or relating to"
         }
-      ]
+      ],
+      "meaning": "a book or electronic resource that lists the words of a language (字典)"
     },
     {
       "word": "predict",
-      "meaning": "预测",
       "breakdown": [
         {
           "text": "pre",
-          "meaning": "提前",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "before"
         },
         {
           "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "type": "root",
+          "meaning": "speak"
         }
-      ]
+      ],
+      "meaning": "say or estimate that a specified thing will happen (预测)"
     },
     {
       "word": "contradict",
-      "meaning": "反驳",
       "breakdown": [
         {
           "text": "contra",
-          "meaning": "反对",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "against"
         },
         {
           "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "type": "root",
+          "meaning": "speak"
         }
-      ]
-    },
-    {
-      "word": "verdict",
-      "meaning": "裁决",
-      "breakdown": [
-        {
-          "text": "ver",
-          "meaning": "真实",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "addict",
-      "meaning": "上瘾者",
-      "breakdown": [
-        {
-          "text": "ad",
-          "meaning": "向",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "indicate",
-      "meaning": "指示",
-      "breakdown": [
-        {
-          "text": "in",
-          "meaning": "向里",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "benediction",
-      "meaning": "祝福",
-      "breakdown": [
-        {
-          "text": "bene",
-          "meaning": "好",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "ion",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "deny the truth of a statement by asserting the opposite (反驳)"
     }
-  ]
+  ],
+  "id": "dict",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin dicere"
 }

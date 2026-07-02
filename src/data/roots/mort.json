@@ -1,0 +1,82 @@
+{
+  "root": "mort",
+  "meaning": [
+    "death (死亡)"
+  ],
+  "origin": "Latin 'mors', 'mortis'",
+  "derivatives": [
+    {
+      "word": "mortal",
+      "breakdown": [
+        {
+          "text": "mort",
+          "type": "root",
+          "meaning": "death"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ],
+      "meaning": "subject to death (凡人的，致命的)"
+    },
+    {
+      "word": "immortal",
+      "breakdown": [
+        {
+          "text": "im",
+          "type": "prefix",
+          "meaning": "not"
+        },
+        {
+          "text": "mort",
+          "type": "root",
+          "meaning": "death"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ],
+      "meaning": "living forever (不朽的，长生的)"
+    },
+    {
+      "word": "mortify",
+      "breakdown": [
+        {
+          "text": "mort",
+          "type": "root",
+          "meaning": "death"
+        },
+        {
+          "text": "ify",
+          "type": "suffix",
+          "meaning": "cause to be"
+        }
+      ],
+      "meaning": "to cause someone to feel embarrassed (使窘迫，使羞愧)"
+    },
+    {
+      "word": "mortuary",
+      "breakdown": [
+        {
+          "text": "mort",
+          "type": "root",
+          "meaning": "death"
+        },
+        {
+          "text": "uary",
+          "type": "suffix",
+          "meaning": "place for"
+        }
+      ],
+      "meaning": "a place where dead bodies are kept (停尸房，殡仪馆)"
+    }
+  ],
+  "id": "mort",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'mors', 'mortis'"
+}

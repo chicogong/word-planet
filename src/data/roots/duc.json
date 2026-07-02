@@ -1,181 +1,87 @@
 {
-  "id": "duc",
-  "root": "duc",
+  "root": "duc, duct",
   "meaning": [
-    "引导",
-    "带领"
+    "lead (引导)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'duc' 源自拉丁语 'ducere'，意为 '引导' 或 '带领'。想象一下，古代的罗马将军（Dux）就像一位导游（Duke），带领士兵们前进。你可以把 'duc' 想象成一根绳子，牵着人或动物往前走，这样更容易记住它的含义！",
+  "origin": "Latin ducere",
   "derivatives": [
     {
-      "word": "introduce",
-      "meaning": "介绍",
-      "breakdown": [
-        {
-          "text": "intro",
-          "meaning": "向内",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "produce",
-      "meaning": "生产",
-      "breakdown": [
-        {
-          "text": "pro",
-          "meaning": "向前",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "reduce",
-      "meaning": "减少",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "向后",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "educate",
-      "meaning": "教育",
-      "breakdown": [
-        {
-          "text": "e",
-          "meaning": "向外",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
       "word": "conduct",
-      "meaning": "引导，行为",
       "breakdown": [
         {
           "text": "con",
-          "meaning": "一起",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "together or with"
+        },
+        {
+          "text": "duct",
+          "type": "root",
+          "meaning": "lead"
+        }
+      ],
+      "meaning": "organize and carry out (进行/引导)"
+    },
+    {
+      "word": "educate",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
         },
         {
           "text": "duc",
-          "meaning": "引导",
-          "type": "root"
+          "type": "root",
+          "meaning": "lead"
         },
         {
-          "text": "t",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make or cause to be"
         }
-      ]
+      ],
+      "meaning": "give intellectual, moral, and social instruction (教育)"
     },
     {
-      "word": "deduce",
-      "meaning": "推断",
+      "word": "produce",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "forward"
+        },
+        {
+          "text": "duc",
+          "type": "root",
+          "meaning": "lead"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ],
+      "meaning": "make or manufacture from components or raw materials (生产)"
+    },
+    {
+      "word": "deduct",
       "breakdown": [
         {
           "text": "de",
-          "meaning": "向下",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "down or away"
         },
         {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "text": "duct",
+          "type": "root",
+          "meaning": "lead"
         }
-      ]
-    },
-    {
-      "word": "induce",
-      "meaning": "诱导",
-      "breakdown": [
-        {
-          "text": "in",
-          "meaning": "向内",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "abduct",
-      "meaning": "绑架",
-      "breakdown": [
-        {
-          "text": "ab",
-          "meaning": "离开",
-          "type": "prefix"
-        },
-        {
-          "text": "duc",
-          "meaning": "引导",
-          "type": "root"
-        },
-        {
-          "text": "t",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "subtract or take away from a total (扣除)"
     }
-  ]
+  ],
+  "id": "duc",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin ducere"
 }

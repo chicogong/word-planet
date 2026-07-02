@@ -1,0 +1,92 @@
+{
+  "root": "bene",
+  "meaning": [
+    "good (好)"
+  ],
+  "origin": "Latin bene",
+  "derivatives": [
+    {
+      "word": "benefit",
+      "breakdown": [
+        {
+          "text": "bene",
+          "type": "root",
+          "meaning": "good"
+        },
+        {
+          "text": "fit",
+          "type": "root",
+          "meaning": "do or make"
+        }
+      ],
+      "meaning": "advantage or profit (益处)"
+    },
+    {
+      "word": "beneficial",
+      "breakdown": [
+        {
+          "text": "bene",
+          "type": "root",
+          "meaning": "good"
+        },
+        {
+          "text": "fic",
+          "type": "root",
+          "meaning": "do or make"
+        },
+        {
+          "text": "ial",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ],
+      "meaning": "favorable or advantageous (有益的)"
+    },
+    {
+      "word": "benefactor",
+      "breakdown": [
+        {
+          "text": "bene",
+          "type": "root",
+          "meaning": "good"
+        },
+        {
+          "text": "fact",
+          "type": "root",
+          "meaning": "do or make"
+        },
+        {
+          "text": "or",
+          "type": "suffix",
+          "meaning": "person who"
+        }
+      ],
+      "meaning": "a person who gives money or help (恩人/捐助者)"
+    },
+    {
+      "word": "benediction",
+      "breakdown": [
+        {
+          "text": "bene",
+          "type": "root",
+          "meaning": "good"
+        },
+        {
+          "text": "dict",
+          "type": "root",
+          "meaning": "speak"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
+        }
+      ],
+      "meaning": "a blessing (祝福)"
+    }
+  ],
+  "id": "bene",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin bene"
+}

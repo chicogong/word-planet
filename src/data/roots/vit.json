@@ -1,0 +1,82 @@
+{
+  "root": "vit, viv",
+  "meaning": [
+    "life (生命)"
+  ],
+  "origin": "Latin 'vita' / 'vivere'",
+  "derivatives": [
+    {
+      "word": "vital",
+      "breakdown": [
+        {
+          "text": "vit",
+          "type": "root",
+          "meaning": "life"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ],
+      "meaning": "essential to life (至关重要的)"
+    },
+    {
+      "word": "vitamin",
+      "breakdown": [
+        {
+          "text": "vit",
+          "type": "root",
+          "meaning": "life"
+        },
+        {
+          "text": "amin",
+          "type": "suffix",
+          "meaning": "amine (chemical compound)"
+        }
+      ],
+      "meaning": "organic compound essential for life (维生素)"
+    },
+    {
+      "word": "survive",
+      "breakdown": [
+        {
+          "text": "sur",
+          "type": "prefix",
+          "meaning": "over, beyond"
+        },
+        {
+          "text": "viv",
+          "type": "root",
+          "meaning": "life"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb ending"
+        }
+      ],
+      "meaning": "continue to live (幸存)"
+    },
+    {
+      "word": "vivid",
+      "breakdown": [
+        {
+          "text": "viv",
+          "type": "root",
+          "meaning": "life"
+        },
+        {
+          "text": "id",
+          "type": "suffix",
+          "meaning": "state of"
+        }
+      ],
+      "meaning": "full of life, bright (生动的)"
+    }
+  ],
+  "id": "vit",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'vita' / 'vivere'"
+}

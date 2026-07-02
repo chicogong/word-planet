@@ -1,142 +1,82 @@
 {
-  "id": "gen",
   "root": "gen",
   "meaning": [
-    "生",
-    "起源",
-    "种类"
+    "birth, produce, kind (出生，产生，种类)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'gen' 源自拉丁语 'genus'，意为 '生' 或 '种类'。想象一下，'基因'（gene）是生命的密码，决定了我们的种类和特征。'Gen' 就像一颗种子，孕育着无数可能。记住它，就像记住生命的起源！",
+  "origin": "Greek 'genos', Latin 'genus'",
   "derivatives": [
     {
       "word": "generate",
-      "meaning": "产生，生成",
       "breakdown": [
         {
           "text": "gener",
-          "meaning": "生",
-          "type": "root"
+          "type": "root",
+          "meaning": "produce"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "make or do"
         }
-      ]
+      ],
+      "meaning": "To produce or create (产生，创造)"
     },
     {
       "word": "generation",
-      "meaning": "一代，产生",
       "breakdown": [
         {
           "text": "gener",
-          "meaning": "生",
-          "type": "root"
+          "type": "root",
+          "meaning": "birth, produce"
         },
         {
           "text": "ation",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "action or process"
         }
-      ]
+      ],
+      "meaning": "All people born at about the same time (一代人，产生)"
     },
     {
-      "word": "genetic",
-      "meaning": "遗传的，基因的",
+      "word": "genetics",
       "breakdown": [
         {
           "text": "gen",
-          "meaning": "生",
-          "type": "root"
+          "type": "root",
+          "meaning": "birth, origin"
         },
         {
-          "text": "etic",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "genius",
-      "meaning": "天才，天赋",
-      "breakdown": [
-        {
-          "text": "gen",
-          "meaning": "生",
-          "type": "root"
+          "text": "et",
+          "type": "suffix",
+          "meaning": "little"
         },
         {
-          "text": "ius",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "ics",
+          "type": "suffix",
+          "meaning": "study of"
         }
-      ]
-    },
-    {
-      "word": "gentle",
-      "meaning": "温和的，文雅的",
-      "breakdown": [
-        {
-          "text": "gen",
-          "meaning": "生",
-          "type": "root"
-        },
-        {
-          "text": "tle",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "general",
-      "meaning": "一般的，普遍的",
-      "breakdown": [
-        {
-          "text": "gener",
-          "meaning": "种类",
-          "type": "root"
-        },
-        {
-          "text": "al",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "The study of heredity and inherited characteristics (遗传学)"
     },
     {
       "word": "genuine",
-      "meaning": "真正的，真实的",
       "breakdown": [
         {
-          "text": "gen",
-          "meaning": "生",
-          "type": "root"
+          "text": "genu",
+          "type": "root",
+          "meaning": "natural, birth"
         },
         {
-          "text": "uine",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "text": "ine",
+          "type": "suffix",
+          "meaning": "nature of"
         }
-      ]
-    },
-    {
-      "word": "gender",
-      "meaning": "性别",
-      "breakdown": [
-        {
-          "text": "gen",
-          "meaning": "种类",
-          "type": "root"
-        },
-        {
-          "text": "der",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "Truly what something is said to be; authentic (真正的，真实的)"
     }
-  ]
+  ],
+  "id": "gen",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Greek 'genos', Latin 'genus'"
 }

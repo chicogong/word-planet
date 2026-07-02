@@ -1,0 +1,82 @@
+{
+  "root": "jur, jus",
+  "meaning": [
+    "law, right (法律，权利，公正)"
+  ],
+  "origin": "Latin 'jus', 'juris'",
+  "derivatives": [
+    {
+      "word": "jury",
+      "breakdown": [
+        {
+          "text": "jur",
+          "type": "root",
+          "meaning": "law, swear"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "group, condition"
+        }
+      ],
+      "meaning": "A body of people sworn to give a verdict in a legal case (陪审团)"
+    },
+    {
+      "word": "justice",
+      "breakdown": [
+        {
+          "text": "just",
+          "type": "root",
+          "meaning": "fair, law"
+        },
+        {
+          "text": "ice",
+          "type": "suffix",
+          "meaning": "state or quality"
+        }
+      ],
+      "meaning": "Just behavior or treatment; fairness (公正，正义)"
+    },
+    {
+      "word": "justify",
+      "breakdown": [
+        {
+          "text": "just",
+          "type": "root",
+          "meaning": "fair, right"
+        },
+        {
+          "text": "ify",
+          "type": "suffix",
+          "meaning": "to make"
+        }
+      ],
+      "meaning": "To show or prove to be right or reasonable (证明...有理)"
+    },
+    {
+      "word": "jurisdiction",
+      "breakdown": [
+        {
+          "text": "juris",
+          "type": "root",
+          "meaning": "law"
+        },
+        {
+          "text": "dict",
+          "type": "root",
+          "meaning": "say, speak"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
+        }
+      ],
+      "meaning": "The official power to make legal decisions and judgments (司法权，管辖权)"
+    }
+  ],
+  "id": "jur",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'jus', 'juris'"
+}

@@ -1,0 +1,82 @@
+{
+  "root": "terr",
+  "meaning": [
+    "earth (土地)"
+  ],
+  "origin": "Latin 'terra'",
+  "derivatives": [
+    {
+      "word": "terrain",
+      "breakdown": [
+        {
+          "text": "terr",
+          "type": "root",
+          "meaning": "earth"
+        },
+        {
+          "text": "ain",
+          "type": "suffix",
+          "meaning": "related to"
+        }
+      ],
+      "meaning": "stretch of land (地形)"
+    },
+    {
+      "word": "territory",
+      "breakdown": [
+        {
+          "text": "terr",
+          "type": "root",
+          "meaning": "earth"
+        },
+        {
+          "text": "itory",
+          "type": "suffix",
+          "meaning": "place of"
+        }
+      ],
+      "meaning": "area of land under jurisdiction (领土)"
+    },
+    {
+      "word": "terrestrial",
+      "breakdown": [
+        {
+          "text": "terr",
+          "type": "root",
+          "meaning": "earth"
+        },
+        {
+          "text": "estrial",
+          "type": "suffix",
+          "meaning": "pertaining to"
+        }
+      ],
+      "meaning": "of, on, or relating to the earth (地球的)"
+    },
+    {
+      "word": "extraterrestrial",
+      "breakdown": [
+        {
+          "text": "extra",
+          "type": "prefix",
+          "meaning": "outside"
+        },
+        {
+          "text": "terr",
+          "type": "root",
+          "meaning": "earth"
+        },
+        {
+          "text": "estrial",
+          "type": "suffix",
+          "meaning": "pertaining to"
+        }
+      ],
+      "meaning": "from outside the earth (外星的)"
+    }
+  ],
+  "id": "terr",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'terra'"
+}

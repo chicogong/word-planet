@@ -1,0 +1,92 @@
+{
+  "root": "phil",
+  "meaning": [
+    "love (爱)"
+  ],
+  "origin": "Greek philos",
+  "derivatives": [
+    {
+      "word": "philanthropy",
+      "breakdown": [
+        {
+          "text": "phil",
+          "type": "root",
+          "meaning": "love"
+        },
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "human"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "state or condition"
+        }
+      ],
+      "meaning": "love of humanity (慈善)"
+    },
+    {
+      "word": "philosophy",
+      "breakdown": [
+        {
+          "text": "phil",
+          "type": "root",
+          "meaning": "love"
+        },
+        {
+          "text": "o",
+          "type": "suffix",
+          "meaning": "connective"
+        },
+        {
+          "text": "sophy",
+          "type": "root",
+          "meaning": "wisdom"
+        }
+      ],
+      "meaning": "love of wisdom (哲学)"
+    },
+    {
+      "word": "philharmonic",
+      "breakdown": [
+        {
+          "text": "phil",
+          "type": "root",
+          "meaning": "love"
+        },
+        {
+          "text": "harmon",
+          "type": "root",
+          "meaning": "harmony"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "pertaining to"
+        }
+      ],
+      "meaning": "loving harmony or music (交响乐的)"
+    },
+    {
+      "word": "bibliophile",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "type": "prefix",
+          "meaning": "book"
+        },
+        {
+          "text": "phile",
+          "type": "root",
+          "meaning": "love"
+        }
+      ],
+      "meaning": "a person who loves books (爱书者)"
+    }
+  ],
+  "id": "phil",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Greek philos"
+}

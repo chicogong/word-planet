@@ -1,0 +1,82 @@
+{
+  "root": "vid, vis",
+  "meaning": [
+    "see (看)"
+  ],
+  "origin": "Latin 'videre'",
+  "derivatives": [
+    {
+      "word": "video",
+      "breakdown": [
+        {
+          "text": "vid",
+          "type": "root",
+          "meaning": "see"
+        },
+        {
+          "text": "eo",
+          "type": "suffix",
+          "meaning": "I do"
+        }
+      ],
+      "meaning": "visual multimedia (视频)"
+    },
+    {
+      "word": "vision",
+      "breakdown": [
+        {
+          "text": "vis",
+          "type": "root",
+          "meaning": "see"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
+        }
+      ],
+      "meaning": "ability to see (视力，愿景)"
+    },
+    {
+      "word": "visible",
+      "breakdown": [
+        {
+          "text": "vis",
+          "type": "root",
+          "meaning": "see"
+        },
+        {
+          "text": "ible",
+          "type": "suffix",
+          "meaning": "able to be"
+        }
+      ],
+      "meaning": "able to be seen (可见的)"
+    },
+    {
+      "word": "evidence",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "vid",
+          "type": "root",
+          "meaning": "see"
+        },
+        {
+          "text": "ence",
+          "type": "suffix",
+          "meaning": "state of"
+        }
+      ],
+      "meaning": "that which makes plain to see (证据)"
+    }
+  ],
+  "id": "vid",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Origin: Latin 'videre'"
+}
