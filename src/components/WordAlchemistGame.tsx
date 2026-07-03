@@ -133,7 +133,7 @@ export function WordAlchemistGame({ rootData }: Props) {
             <div className="text-center mb-12 max-w-lg">
               <h4 className="text-teal-500 font-bold tracking-widest uppercase text-xs mb-3">目标释义 (Target Meaning)</h4>
               <p className="text-2xl md:text-3xl text-white font-medium leading-relaxed">
-                "{currentWord.meaning}"
+                &quot;{currentWord.meaning}&quot;
               </p>
             </div>
 
