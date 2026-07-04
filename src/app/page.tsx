@@ -1,9 +1,10 @@
 import React from "react";
 import { Search, Compass, Stars, ArrowRight, BookOpen } from "lucide-react";
-import { getRootData, getAllRootIds } from "@/lib/roots";
+import { getRootData, getAllRootIds, getAllRootsData } from "@/lib/roots";
 import { redirect } from "next/navigation";
 import { LightUpButton } from "@/components/LightUpButton";
 import { MyUniverse } from "@/components/MyUniverse";
+import { RootGalaxy } from "@/components/RootGalaxy";
 
 // Server Component for handling search params
 export default async function Home({
@@ -12,7 +13,8 @@ export default async function Home({
   searchParams: Promise<{ q?: string }>;
 }) {
   const query = (await searchParams).q?.toLowerCase() || "";
-  const totalRootsCount = getAllRootIds().length;
+  const allRoots = getAllRootsData();
+  const totalRootsCount = allRoots.length;
   
   // Default to 'struct' if no query or if query not found
   let rootData = getRootData(query);
@@ -23,7 +25,7 @@ export default async function Home({
     // Fallback to struct for demonstration
     rootData = getRootData("struct");
   } else if (!query) {
-    rootData = getRootData("struct");
+    rootData = null; // Don't show a specific root card if there's no query
   }
 
   // Handle server action for the search form
@@ -163,6 +165,9 @@ export default async function Home({
             </div>
           </div>
         )}
+        
+        {/* All Roots Galaxy View */}
+        {!query && <RootGalaxy allRoots={allRoots} />}
       </main>
 
       <footer className="border-t border-slate-200 py-8 bg-white text-center text-sm text-slate-500">

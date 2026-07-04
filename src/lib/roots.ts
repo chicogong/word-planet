@@ -46,3 +46,9 @@ export function getAllRootIds(): string[] {
     return [];
   }
 }
+
+export function getAllRootsData(): RootData[] {
+  const ids = getAllRootIds();
+  const roots = ids.map(id => getRootData(id)).filter(Boolean) as RootData[];
+  return roots.sort((a, b) => a.id.localeCompare(b.id));
+}
