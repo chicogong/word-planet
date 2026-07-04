@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { LightUpButton } from "@/components/LightUpButton";
 import { MyUniverse } from "@/components/MyUniverse";
 import { RootGalaxy } from "@/components/RootGalaxy";
+import { LiveSearchBar } from "@/components/LiveSearchBar";
 
 // Server Component for handling search params
 export default async function Home({
@@ -28,16 +29,7 @@ export default async function Home({
     rootData = null; // Don't show a specific root card if there's no query
   }
 
-  // Handle server action for the search form
-  async function search(formData: FormData) {
-    "use server";
-    const q = formData.get("q")?.toString().toLowerCase().trim() || "";
-    if (q) {
-      redirect(`/roots/${encodeURIComponent(q)}`);
-    } else {
-      redirect(`/`);
-    }
-  }
+  // Server action removed as we handle routing in LiveSearchBar on the client
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-teal-200">
@@ -74,23 +66,8 @@ export default async function Home({
             </span>
           </h1>
           
-          {/* Search Bar */}
-          <form action={search} className="relative max-w-xl mx-auto group mt-10">
-            <div className="absolute inset-0 bg-teal-400/20 rounded-2xl blur-xl group-hover:bg-teal-400/30 transition-all duration-300"></div>
-            <div className="relative flex items-center bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden focus-within:ring-2 focus-within:ring-teal-500 focus-within:border-teal-500 transition-all">
-              <Search className="ml-4 text-slate-400" size={20} />
-              <input 
-                type="text" 
-                name="q"
-                defaultValue={query}
-                placeholder="探索词根，例如: struct..." 
-                className="w-full px-4 py-4 outline-none text-slate-700 placeholder:text-slate-400 bg-transparent"
-              />
-              <button type="submit" className="mr-2 px-6 py-2 bg-teal-600 hover:bg-teal-700 text-white font-medium rounded-xl transition-colors">
-                探索
-              </button>
-            </div>
-          </form>
+          {/* Live Search Bar */}
+          <LiveSearchBar allRoots={allRoots} initialQuery={query} />
 
           {notFound && (
             <div className="mt-6 text-orange-600 bg-orange-50 px-4 py-2 rounded-lg inline-block text-sm">
