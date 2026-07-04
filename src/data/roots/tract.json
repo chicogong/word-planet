@@ -1,9 +1,14 @@
 {
+  "id": "tract",
   "root": "tract",
   "meaning": [
-    "pull, draw (拉，拖)"
+    "draw (拉)",
+    "pull (拖)"
   ],
-  "origin": "Latin 'trahere'",
+  "origin": "Latin 'trahere' (to pull)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "Think of a heavy tractor pulling a plow across a field. 'Tract' means to draw or pull. When you are 'attracted' to someone, you are pulled toward them. If a noise 'distracts' you, your attention is pulled away.",
   "derivatives": [
     {
       "word": "attract",
@@ -11,7 +16,7 @@
         {
           "text": "at",
           "type": "prefix",
-          "meaning": "to, toward"
+          "meaning": "to"
         },
         {
           "text": "tract",
@@ -19,7 +24,7 @@
           "meaning": "pull"
         }
       ],
-      "meaning": "draw toward (吸引)"
+      "meaning": "吸引 (pull to)"
     },
     {
       "word": "distract",
@@ -35,43 +40,7 @@
           "meaning": "pull"
         }
       ],
-      "meaning": "draw attention away (分心)"
-    },
-    {
-      "word": "extract",
-      "breakdown": [
-        {
-          "text": "ex",
-          "type": "prefix",
-          "meaning": "out"
-        },
-        {
-          "text": "tract",
-          "type": "root",
-          "meaning": "pull"
-        }
-      ],
-      "meaning": "pull out (提取)"
-    },
-    {
-      "word": "contract",
-      "breakdown": [
-        {
-          "text": "con",
-          "type": "prefix",
-          "meaning": "together"
-        },
-        {
-          "text": "tract",
-          "type": "root",
-          "meaning": "pull"
-        }
-      ],
-      "meaning": "draw together, a formal agreement (合同，收缩)"
+      "meaning": "分心 (pull away)"
     }
-  ],
-  "id": "tract",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'trahere'"
+  ]
 }

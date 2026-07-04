@@ -1,0 +1,46 @@
+{
+  "id": "serv",
+  "root": "serv",
+  "meaning": ["保存", "服务"],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'serv' 有两层含义：一是'保存、保留'，比如 preserve 是提前保存好（保护）；二是'服务'，比如 servant (仆人)。",
+  "derivatives": [
+    {
+      "word": "preserve",
+      "meaning": "保护，保存",
+      "breakdown": [
+        {"text": "pre", "meaning": "提前", "type": "prefix"},
+        {"text": "serv", "meaning": "保存", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "reserve",
+      "meaning": "保留，预订",
+      "breakdown": [
+        {"text": "re", "meaning": "向后", "type": "prefix"},
+        {"text": "serv", "meaning": "保存", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "conserve",
+      "meaning": "保存，节约",
+      "breakdown": [
+        {"text": "con", "meaning": "一起，完全", "type": "prefix"},
+        {"text": "serv", "meaning": "保存", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "observe",
+      "meaning": "观察，遵守",
+      "breakdown": [
+        {"text": "ob", "meaning": "加强语气", "type": "prefix"},
+        {"text": "serv", "meaning": "保存（看作：把事物保存在视线内）", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

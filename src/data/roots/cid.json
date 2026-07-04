@@ -1,0 +1,62 @@
+{
+  "id": "cid",
+  "root": "cid",
+  "meaning": [
+    "fall (落下)",
+    "cut (切)",
+    "kill (杀)"
+  ],
+  "origin": "Latin 'cadere' (to fall) or 'caedere' (to cut, kill)",
+  "level": "四六级",
+  "ageRange": "18+岁",
+  "story": "The root 'cid' is quite dark, meaning to fall, cut, or kill. An 'accident' is something unexpected that falls upon you. 'Suicide' means to kill oneself, and a 'pesticide' kills pests.",
+  "derivatives": [
+    {
+      "word": "accident",
+      "breakdown": [
+        {
+          "text": "ac",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "cid",
+          "type": "root",
+          "meaning": "fall"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "noun suffix"
+        }
+      ],
+      "meaning": "事故，意外 (something that falls to you)"
+    },
+    {
+      "word": "pesticide",
+      "breakdown": [
+        {
+          "text": "pest",
+          "type": "root",
+          "meaning": "pest"
+        },
+        {
+          "text": "i",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "cid",
+          "type": "root",
+          "meaning": "kill"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "杀虫剂 (pest killer)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cip",
+  "root": "cip",
+  "meaning": ["拿", "抓", "取"],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cip' 是 'cap' 的变体，意思也是'拿'或'抓'。比如 participate（参与）就是拿自己的一部分去参与其中。",
+  "derivatives": [
+    {
+      "word": "participate",
+      "meaning": "参与，参加",
+      "breakdown": [
+        {"text": "parti", "meaning": "部分", "type": "root"},
+        {"text": "cip", "meaning": "拿", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "anticipate",
+      "meaning": "预期，预料",
+      "breakdown": [
+        {"text": "anti", "meaning": "之前", "type": "prefix"},
+        {"text": "cip", "meaning": "拿", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "recipe",
+      "meaning": "食谱，秘诀",
+      "breakdown": [
+        {"text": "re", "meaning": "向后，回", "type": "prefix"},
+        {"text": "cip", "meaning": "拿取", "type": "root"},
+        {"text": "e", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "recipient",
+      "meaning": "接受者，领受人",
+      "breakdown": [
+        {"text": "re", "meaning": "回", "type": "prefix"},
+        {"text": "cip", "meaning": "拿取", "type": "root"},
+        {"text": "ient", "meaning": "名词后缀，表示人", "type": "suffix"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "mot",
+  "root": "mot",
+  "meaning": [
+    "move (移动)"
+  ],
+  "origin": "Latin 'movere' (to move)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "Picture a car engine humming. The root 'mot' is all about movement. A 'motor' makes things move. When you 'promote' someone, you move them forward to a higher position.",
+  "derivatives": [
+    {
+      "word": "promote",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "forward"
+        },
+        {
+          "text": "mot",
+          "type": "root",
+          "meaning": "move"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "促进，晋升 (move forward)"
+    },
+    {
+      "word": "remote",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "mot",
+          "type": "root",
+          "meaning": "move"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "遥远的 (moved back)"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hab",
+  "root": "hab",
+  "meaning": ["拥有", "持有", "居住"],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'hab' 来源于拉丁语，表示'拥有'或'持续处于某种状态'。拥有某种经常性的行为就是 habit（习惯），长期居住的地方就是 habitat（栖息地）。",
+  "derivatives": [
+    {
+      "word": "habit",
+      "meaning": "习惯",
+      "breakdown": [
+        {"text": "hab", "meaning": "拥有，持有", "type": "root"},
+        {"text": "it", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "habitat",
+      "meaning": "栖息地",
+      "breakdown": [
+        {"text": "habit", "meaning": "居住", "type": "root"},
+        {"text": "at", "meaning": "名词后缀，表示地点", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "inhabit",
+      "meaning": "居住于，栖息于",
+      "breakdown": [
+        {"text": "in", "meaning": "在里面", "type": "prefix"},
+        {"text": "hab", "meaning": "居住", "type": "root"},
+        {"text": "it", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "habitable",
+      "meaning": "适于居住的",
+      "breakdown": [
+        {"text": "habit", "meaning": "居住", "type": "root"},
+        {"text": "able", "meaning": "形容词后缀，能...的", "type": "suffix"}
+      ]
+    }
+  ]
+}

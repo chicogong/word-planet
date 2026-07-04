@@ -1,0 +1,45 @@
+{
+  "id": "hib",
+  "root": "hib",
+  "meaning": ["拥有", "持有", "保持"],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hib' 是 'hab' 的变体，多在词缀之后发生音变，意思同样是'持有'或'保持'。比如 prohibit 是在前面把某事拿住，即'禁止'。",
+  "derivatives": [
+    {
+      "word": "prohibit",
+      "meaning": "禁止，阻止",
+      "breakdown": [
+        {"text": "pro", "meaning": "向前", "type": "prefix"},
+        {"text": "hib", "meaning": "拿住", "type": "root"},
+        {"text": "it", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "exhibit",
+      "meaning": "展览，展示",
+      "breakdown": [
+        {"text": "ex", "meaning": "向外", "type": "prefix"},
+        {"text": "hib", "meaning": "拿，持有", "type": "root"},
+        {"text": "it", "meaning": "动词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "inhibit",
+      "meaning": "抑制，阻碍",
+      "breakdown": [
+        {"text": "in", "meaning": "向内", "type": "prefix"},
+        {"text": "hib", "meaning": "拿住", "type": "root"},
+        {"text": "it", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "inhibition",
+      "meaning": "抑制，压抑",
+      "breakdown": [
+        {"text": "inhibit", "meaning": "抑制", "type": "root"},
+        {"text": "ion", "meaning": "名词后缀，表示状态", "type": "suffix"}
+      ]
+    }
+  ]
+}

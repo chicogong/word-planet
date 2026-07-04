@@ -1,0 +1,55 @@
+{
+  "id": "spir",
+  "root": "spir",
+  "meaning": [
+    "breathe (呼吸)"
+  ],
+  "origin": "Latin 'spirare' (to breathe)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Take a deep breath. The root 'spir' is all about breathing and spirit. When you 'inspire' someone, you breathe life or ideas into them. When you 'expire', you breathe out for the last time.",
+  "derivatives": [
+    {
+      "word": "inspire",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "into"
+        },
+        {
+          "text": "spir",
+          "type": "root",
+          "meaning": "breathe"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "启发，鼓舞 (breathe into)"
+    },
+    {
+      "word": "expire",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "spir",
+          "type": "root",
+          "meaning": "breathe"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "到期，断气 (breathe out)"
+    }
+  ]
+}

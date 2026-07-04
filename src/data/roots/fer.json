@@ -1,145 +1,41 @@
 {
   "id": "fer",
   "root": "fer",
-  "meaning": [
-    "携带",
-    "运送"
-  ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'fer' 源自拉丁语 'ferre'，意思是'携带'或'运送'。想象一个快递员（ferryman）每天运送（transfer）包裹，就像古罗马人用马车运输货物一样。记住'fer'就像记住'运货'的动作，这样就能轻松联想到相关单词啦！",
+  "meaning": ["拿来", "带来", "承受"],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fer' 像一个搬运工，意思是'拿'或'带'。例如 transfer 是从一个地方带到另一个地方（转移），prefer 则是提前拿到自己面前（更喜欢）。",
   "derivatives": [
     {
       "word": "transfer",
-      "meaning": "转移，传输",
+      "meaning": "转移，调动",
       "breakdown": [
-        {
-          "text": "trans",
-          "meaning": "跨越",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "运送",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "offer",
-      "meaning": "提供",
-      "breakdown": [
-        {
-          "text": "of",
-          "meaning": "向",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        }
+        {"text": "trans", "meaning": "跨越", "type": "prefix"},
+        {"text": "fer", "meaning": "带来，拿", "type": "root"}
       ]
     },
     {
       "word": "refer",
-      "meaning": "参考，提及",
+      "meaning": "参考，提到",
       "breakdown": [
-        {
-          "text": "re",
-          "meaning": "回",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "confer",
-      "meaning": "商议，授予",
-      "breakdown": [
-        {
-          "text": "con",
-          "meaning": "共同",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        }
+        {"text": "re", "meaning": "回", "type": "prefix"},
+        {"text": "fer", "meaning": "拿", "type": "root"}
       ]
     },
     {
       "word": "prefer",
       "meaning": "更喜欢",
       "breakdown": [
-        {
-          "text": "pre",
-          "meaning": "先于",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        }
+        {"text": "pre", "meaning": "在前面", "type": "prefix"},
+        {"text": "fer", "meaning": "拿", "type": "root"}
       ]
     },
     {
-      "word": "ferry",
-      "meaning": "渡船",
+      "word": "confer",
+      "meaning": "商讨，授予",
       "breakdown": [
-        {
-          "text": "fer",
-          "meaning": "运送",
-          "type": "root"
-        },
-        {
-          "text": "ry",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "fertile",
-      "meaning": "肥沃的",
-      "breakdown": [
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        },
-        {
-          "text": "tile",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "different",
-      "meaning": "不同的",
-      "breakdown": [
-        {
-          "text": "dif",
-          "meaning": "分开",
-          "type": "prefix"
-        },
-        {
-          "text": "fer",
-          "meaning": "携带",
-          "type": "root"
-        },
-        {
-          "text": "ent",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
+        {"text": "con", "meaning": "一起", "type": "prefix"},
+        {"text": "fer", "meaning": "带来", "type": "root"}
       ]
     }
   ]

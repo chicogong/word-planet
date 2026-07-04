@@ -2,139 +2,44 @@
   "id": "struct",
   "root": "struct",
   "meaning": [
-    "建造",
-    "构造"
+    "build (建造，结构)"
   ],
+  "origin": "Latin 'struere' (to build)",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "词根 'struct' 来自拉丁语 'struere'，意思是 '建造'。想象一下，你是一个小小建筑师，用积木（struct）搭建各种结构。每次看到 'struct'，就想到堆叠积木的动作，这样就能轻松记住这个词根啦！",
+  "story": "Imagine a construction site with cranes and hard hats. The root 'struct' is the builder of words. You 'construct' a building by putting pieces together, and you 'instruct' someone by building knowledge in their mind.",
   "derivatives": [
     {
       "word": "construct",
-      "meaning": "建造，构造",
       "breakdown": [
         {
           "text": "con",
-          "meaning": "一起",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "together"
         },
         {
           "text": "struct",
-          "meaning": "建造",
-          "type": "root"
+          "type": "root",
+          "meaning": "build"
         }
-      ]
+      ],
+      "meaning": "建造，构建 (build together)"
     },
     {
-      "word": "structure",
-      "meaning": "结构，建筑物",
-      "breakdown": [
-        {
-          "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        },
-        {
-          "text": "ure",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "destruction",
-      "meaning": "破坏",
+      "word": "destruct",
       "breakdown": [
         {
           "text": "de",
-          "meaning": "向下，相反",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "down, away"
         },
         {
           "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        },
-        {
-          "text": "ion",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "type": "root",
+          "meaning": "build"
         }
-      ]
-    },
-    {
-      "word": "instruct",
-      "meaning": "指导，教授",
-      "breakdown": [
-        {
-          "text": "in",
-          "meaning": "向内",
-          "type": "prefix"
-        },
-        {
-          "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "reconstruct",
-      "meaning": "重建",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "重新",
-          "type": "prefix"
-        },
-        {
-          "text": "con",
-          "meaning": "一起",
-          "type": "prefix"
-        },
-        {
-          "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "obstruct",
-      "meaning": "阻碍，阻挡",
-      "breakdown": [
-        {
-          "text": "ob",
-          "meaning": "反对",
-          "type": "prefix"
-        },
-        {
-          "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "infrastructure",
-      "meaning": "基础设施",
-      "breakdown": [
-        {
-          "text": "infra",
-          "meaning": "在...之下",
-          "type": "prefix"
-        },
-        {
-          "text": "struct",
-          "meaning": "建造",
-          "type": "root"
-        },
-        {
-          "text": "ure",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "破坏 (tear down a building)"
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "cede",
+  "root": "cede",
+  "meaning": [
+    "go (走)",
+    "yield (屈服，让步)"
+  ],
+  "origin": "Latin 'cedere' (to go, yield)",
+  "level": "四六级",
+  "ageRange": "18+岁",
+  "story": "Imagine a king stepping forward to yield his throne. 'Cede' means to go or yield. When you 'precede' someone, you go before them. When a flood 'recedes', the water goes back.",
+  "derivatives": [
+    {
+      "word": "precede",
+      "breakdown": [
+        {
+          "text": "pre",
+          "type": "prefix",
+          "meaning": "before"
+        },
+        {
+          "text": "cede",
+          "type": "root",
+          "meaning": "go"
+        }
+      ],
+      "meaning": "在...之前，领先 (go before)"
+    },
+    {
+      "word": "recede",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "cede",
+          "type": "root",
+          "meaning": "go"
+        }
+      ],
+      "meaning": "后退，减弱 (go back)"
+    }
+  ]
+}

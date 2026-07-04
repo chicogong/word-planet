@@ -1,0 +1,42 @@
+{
+  "id": "prehend",
+  "root": "prehend",
+  "meaning": ["抓住", "理解"],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'prehend' 表示'抓住'。不仅指身体上抓住某个物体，还指在思想上'抓住'某个概念，也就是'理解'。比如 comprehend 就是把所有信息都抓住，从而'理解'。",
+  "derivatives": [
+    {
+      "word": "comprehend",
+      "meaning": "理解，包含",
+      "breakdown": [
+        {"text": "com", "meaning": "一起", "type": "prefix"},
+        {"text": "prehend", "meaning": "抓住", "type": "root"}
+      ]
+    },
+    {
+      "word": "apprehend",
+      "meaning": "逮捕，理解，担忧",
+      "breakdown": [
+        {"text": "ap", "meaning": "加强语气", "type": "prefix"},
+        {"text": "prehend", "meaning": "抓住", "type": "root"}
+      ]
+    },
+    {
+      "word": "reprehend",
+      "meaning": "谴责，责难",
+      "breakdown": [
+        {"text": "re", "meaning": "回，反", "type": "prefix"},
+        {"text": "prehend", "meaning": "抓", "type": "root"}
+      ]
+    },
+    {
+      "word": "prehensile",
+      "meaning": "能抓住的（如猴子的尾巴）",
+      "breakdown": [
+        {"text": "prehens", "meaning": "抓住（prehend变体）", "type": "root"},
+        {"text": "ile", "meaning": "形容词后缀，能...的", "type": "suffix"}
+      ]
+    }
+  ]
+}

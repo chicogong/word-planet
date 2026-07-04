@@ -1,0 +1,44 @@
+{
+  "id": "curr",
+  "root": "curr",
+  "meaning": ["跑", "流动"],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'curr' 表示'跑'或'流动'。水流在跑就是 current（水流，现在的），两个事物跑到一起就是 concur（同时发生，同意）。",
+  "derivatives": [
+    {
+      "word": "current",
+      "meaning": "现在的，流通的，潮流",
+      "breakdown": [
+        {"text": "curr", "meaning": "跑，流动", "type": "root"},
+        {"text": "ent", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "occurrence",
+      "meaning": "发生，事件",
+      "breakdown": [
+        {"text": "oc", "meaning": "迎面", "type": "prefix"},
+        {"text": "curr", "meaning": "跑", "type": "root"},
+        {"text": "ence", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "concurrent",
+      "meaning": "同时发生的",
+      "breakdown": [
+        {"text": "con", "meaning": "一起", "type": "prefix"},
+        {"text": "curr", "meaning": "跑", "type": "root"},
+        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "currency",
+      "meaning": "货币，流通",
+      "breakdown": [
+        {"text": "curr", "meaning": "流通，跑", "type": "root"},
+        {"text": "ency", "meaning": "名词后缀，表示状态", "type": "suffix"}
+      ]
+    }
+  ]
+}

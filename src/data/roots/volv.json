@@ -1,0 +1,55 @@
+{
+  "id": "volv",
+  "root": "volv",
+  "meaning": [
+    "roll (滚动，卷)"
+  ],
+  "origin": "Latin 'volvere' (to roll)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Picture a wheel rolling down a hill. 'Volv' means to roll. To 'involve' someone is to roll them into a situation. As time 'evolves', things roll out and develop gradually.",
+  "derivatives": [
+    {
+      "word": "involve",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "into"
+        },
+        {
+          "text": "volv",
+          "type": "root",
+          "meaning": "roll"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "卷入，包含 (roll into)"
+    },
+    {
+      "word": "evolve",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "volv",
+          "type": "root",
+          "meaning": "roll"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "进化，发展 (roll out)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "grad",
+  "root": "grad",
+  "meaning": [
+    "step (步，级)"
+  ],
+  "origin": "Latin 'gradi' (to step, walk)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "Think of a staircase. Each 'grad' is a step you take. When you 'graduate', you take a step up in your education. Something that happens 'gradually' happens step by step.",
+  "derivatives": [
+    {
+      "word": "grade",
+      "breakdown": [
+        {
+          "text": "grad",
+          "type": "root",
+          "meaning": "step"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "等级，年级 (a step)"
+    },
+    {
+      "word": "gradual",
+      "breakdown": [
+        {
+          "text": "grad",
+          "type": "root",
+          "meaning": "step"
+        },
+        {
+          "text": "ual",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ],
+      "meaning": "逐渐的 (step by step)"
+    }
+  ]
+}

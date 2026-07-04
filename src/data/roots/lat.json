@@ -1,0 +1,46 @@
+{
+  "id": "lat",
+  "root": "lat",
+  "meaning": ["拿来", "带来", "运送"],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lat' 其实是 'fer' 的过去分词形式，同样表示'拿'或'带'。比如 translate 把语言从一种形式带到另一种形式（翻译）。",
+  "derivatives": [
+    {
+      "word": "translate",
+      "meaning": "翻译，转化",
+      "breakdown": [
+        {"text": "trans", "meaning": "跨越，转移", "type": "prefix"},
+        {"text": "lat", "meaning": "拿，运送", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "relate",
+      "meaning": "联系，讲述",
+      "breakdown": [
+        {"text": "re", "meaning": "回", "type": "prefix"},
+        {"text": "lat", "meaning": "拿", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "collate",
+      "meaning": "核对，整理",
+      "breakdown": [
+        {"text": "col", "meaning": "一起", "type": "prefix"},
+        {"text": "lat", "meaning": "拿，带来", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "legislate",
+      "meaning": "立法",
+      "breakdown": [
+        {"text": "legis", "meaning": "法律", "type": "root"},
+        {"text": "lat", "meaning": "拿来，提出", "type": "root"},
+        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

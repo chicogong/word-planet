@@ -1,0 +1,46 @@
+{
+  "id": "pend",
+  "root": "pend",
+  "meaning": [
+    "hang (悬挂)",
+    "weigh (称量)"
+  ],
+  "origin": "Latin 'pendere' (to hang, to weigh)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Picture a pendulum swinging back and forth, or an old scale weighing gold. 'Pend' means to hang or weigh. When you 'depend' on someone, you hang down from them for support. When a decision is 'pending', it's left hanging in the air.",
+  "derivatives": [
+    {
+      "word": "depend",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "down"
+        },
+        {
+          "text": "pend",
+          "type": "root",
+          "meaning": "hang"
+        }
+      ],
+      "meaning": "依赖 (hang down)"
+    },
+    {
+      "word": "suspend",
+      "breakdown": [
+        {
+          "text": "sus",
+          "type": "prefix",
+          "meaning": "under, up"
+        },
+        {
+          "text": "pend",
+          "type": "root",
+          "meaning": "hang"
+        }
+      ],
+      "meaning": "悬挂，暂停 (hang up)"
+    }
+  ]
+}

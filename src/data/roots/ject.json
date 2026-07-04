@@ -2,140 +2,60 @@
   "id": "ject",
   "root": "ject",
   "meaning": [
-    "投掷",
-    "扔"
+    "throw (投掷)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根'ject'源自拉丁语'jacere'，意为'投掷'。想象你在玩投掷游戏，每次扔出物体时都在喊'ject！'。比如'reject'（拒绝）就是把东西扔回去，'project'（项目）是把想法向前投掷。记住：'ject'就像你手中的魔法飞镖！",
+  "origin": "Latin 'jacere' (to throw)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "Imagine a catapult throwing a heavy rock forward. The root 'ject' is just like that catapult, throwing things in different directions. For example, if you 'reject' something, you throw it back. If you 'inject' medicine, you throw it into the body.",
   "derivatives": [
     {
-      "word": "reject",
-      "meaning": "拒绝",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "回",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
-    },
-    {
       "word": "project",
-      "meaning": "项目；投射",
       "breakdown": [
         {
           "text": "pro",
-          "meaning": "向前",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "forward"
         },
         {
           "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
+          "type": "root",
+          "meaning": "throw"
         }
-      ]
+      ],
+      "meaning": "计划，投射 (throw forward)"
+    },
+    {
+      "word": "reject",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "ject",
+          "type": "root",
+          "meaning": "throw"
+        }
+      ],
+      "meaning": "拒绝 (throw back)"
     },
     {
       "word": "inject",
-      "meaning": "注射",
       "breakdown": [
         {
           "text": "in",
-          "meaning": "进入",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "into"
         },
         {
           "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
+          "type": "root",
+          "meaning": "throw"
         }
-      ]
-    },
-    {
-      "word": "eject",
-      "meaning": "弹出；驱逐",
-      "breakdown": [
-        {
-          "text": "e",
-          "meaning": "出",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "subject",
-      "meaning": "主题；使服从",
-      "breakdown": [
-        {
-          "text": "sub",
-          "meaning": "在...下",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "object",
-      "meaning": "物体；反对",
-      "breakdown": [
-        {
-          "text": "ob",
-          "meaning": "对抗",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "interject",
-      "meaning": "插话",
-      "breakdown": [
-        {
-          "text": "inter",
-          "meaning": "在...之间",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "deject",
-      "meaning": "使沮丧",
-      "breakdown": [
-        {
-          "text": "de",
-          "meaning": "向下",
-          "type": "prefix"
-        },
-        {
-          "text": "ject",
-          "meaning": "投掷",
-          "type": "root"
-        }
-      ]
+      ],
+      "meaning": "注射 (throw into)"
     }
   ]
 }

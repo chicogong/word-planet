@@ -1,0 +1,45 @@
+{
+  "id": "tort",
+  "root": "tort",
+  "meaning": [
+    "twist (扭曲)"
+  ],
+  "origin": "Latin 'torquere' (to twist)",
+  "level": "四六级",
+  "ageRange": "18+岁",
+  "story": "Imagine wringing out a wet towel. 'Tort' is the action of twisting. If you 'distort' the truth, you twist it into something false. 'Torture' historically involved twisting the body to cause pain.",
+  "derivatives": [
+    {
+      "word": "distort",
+      "breakdown": [
+        {
+          "text": "dis",
+          "type": "prefix",
+          "meaning": "apart"
+        },
+        {
+          "text": "tort",
+          "type": "root",
+          "meaning": "twist"
+        }
+      ],
+      "meaning": "扭曲，曲解 (twist apart)"
+    },
+    {
+      "word": "extort",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "tort",
+          "type": "root",
+          "meaning": "twist"
+        }
+      ],
+      "meaning": "勒索，敲诈 (twist out)"
+    }
+  ]
+}

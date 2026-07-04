@@ -1,0 +1,56 @@
+{
+  "id": "clud",
+  "root": "clud",
+  "meaning": [
+    "shut (关闭)",
+    "close (关)"
+  ],
+  "origin": "Latin 'claudere' (to shut)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "Think of closing a heavy wooden door. 'Clud' means to shut. When you 'include' someone, you shut them inside the group. When you 'exclude' them, you shut them out.",
+  "derivatives": [
+    {
+      "word": "include",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "in"
+        },
+        {
+          "text": "clud",
+          "type": "root",
+          "meaning": "shut"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "包含 (shut in)"
+    },
+    {
+      "word": "exclude",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "clud",
+          "type": "root",
+          "meaning": "shut"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": ""
+        }
+      ],
+      "meaning": "排除 (shut out)"
+    }
+  ]
+}

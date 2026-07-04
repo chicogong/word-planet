@@ -1,0 +1,45 @@
+{
+  "id": "flect",
+  "root": "flect",
+  "meaning": [
+    "bend (弯曲)"
+  ],
+  "origin": "Latin 'flectere' (to bend)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Imagine looking into a mirror and seeing your image bend back to your eyes. 'Flect' means to bend. A 'reflecting' pool bends light back to you. When you 'deflect' a ball, you bend its path away.",
+  "derivatives": [
+    {
+      "word": "reflect",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "flect",
+          "type": "root",
+          "meaning": "bend"
+        }
+      ],
+      "meaning": "反射，反省 (bend back)"
+    },
+    {
+      "word": "deflect",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "away"
+        },
+        {
+          "text": "flect",
+          "type": "root",
+          "meaning": "bend"
+        }
+      ],
+      "meaning": "使偏斜，转向 (bend away)"
+    }
+  ]
+}

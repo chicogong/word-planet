@@ -1,0 +1,45 @@
+{
+  "id": "flex",
+  "root": "flex",
+  "meaning": [
+    "bend (弯曲)"
+  ],
+  "origin": "Latin 'flectere' (to bend)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Think of a gymnast bending their body effortlessly. 'Flex' is the root of bending. A 'flexible' person can bend easily. When you 'flex' your muscles, you are bending your arm to show them off.",
+  "derivatives": [
+    {
+      "word": "flexible",
+      "breakdown": [
+        {
+          "text": "flex",
+          "type": "root",
+          "meaning": "bend"
+        },
+        {
+          "text": "ible",
+          "type": "suffix",
+          "meaning": "able to"
+        }
+      ],
+      "meaning": "灵活的，可弯曲的 (able to bend)"
+    },
+    {
+      "word": "reflex",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "flex",
+          "type": "root",
+          "meaning": "bend"
+        }
+      ],
+      "meaning": "反射，本能反应 (bend back)"
+    }
+  ]
+}

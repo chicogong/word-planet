@@ -2,145 +2,45 @@
   "id": "pel",
   "root": "pel",
   "meaning": [
-    "推",
-    "驱动"
+    "drive (驱使)",
+    "push (推)"
   ],
+  "origin": "Latin 'pellere' (to drive, push)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'pel' 源自拉丁语 'pellere'，意为'推'或'驱动'。想象一下，你在玩弹珠游戏，每次用手指'推'弹珠（pellet）时，它就会滚动。这个词根就像无形的力量，推动着许多英语单词的形成。记住：'pel' 就是那股让你前进的推力！",
+  "story": "Imagine a strong wind pushing a boat forward. 'Pel' means to drive or push. To 'propel' something is to push it forward. If a bad smell makes you turn away, it 'repels' you.",
   "derivatives": [
     {
-      "word": "compel",
-      "meaning": "强迫，迫使",
-      "breakdown": [
-        {
-          "text": "com",
-          "meaning": "一起",
-          "type": "prefix"
-        },
-        {
-          "text": "pel",
-          "meaning": "推",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "expel",
-      "meaning": "驱逐，开除",
-      "breakdown": [
-        {
-          "text": "ex",
-          "meaning": "出",
-          "type": "prefix"
-        },
-        {
-          "text": "pel",
-          "meaning": "推",
-          "type": "root"
-        }
-      ]
-    },
-    {
       "word": "propel",
-      "meaning": "推进，推动",
       "breakdown": [
         {
           "text": "pro",
-          "meaning": "向前",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "forward"
         },
         {
           "text": "pel",
-          "meaning": "推",
-          "type": "root"
+          "type": "root",
+          "meaning": "drive"
         }
-      ]
+      ],
+      "meaning": "推进，驱使 (drive forward)"
     },
     {
       "word": "repel",
-      "meaning": "击退，排斥",
       "breakdown": [
         {
           "text": "re",
-          "meaning": "回",
-          "type": "prefix"
+          "type": "prefix",
+          "meaning": "back"
         },
         {
           "text": "pel",
-          "meaning": "推",
-          "type": "root"
+          "type": "root",
+          "meaning": "drive"
         }
-      ]
-    },
-    {
-      "word": "dispel",
-      "meaning": "驱散，消除",
-      "breakdown": [
-        {
-          "text": "dis",
-          "meaning": "分开",
-          "type": "prefix"
-        },
-        {
-          "text": "pel",
-          "meaning": "推",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "impel",
-      "meaning": "驱使，激励",
-      "breakdown": [
-        {
-          "text": "im",
-          "meaning": "向内",
-          "type": "prefix"
-        },
-        {
-          "text": "pel",
-          "meaning": "推",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "pulse",
-      "meaning": "脉搏，脉冲",
-      "breakdown": [
-        {
-          "text": "pul",
-          "meaning": "推（pel的变体）",
-          "type": "root"
-        },
-        {
-          "text": "se",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "compulsion",
-      "meaning": "强迫，冲动",
-      "breakdown": [
-        {
-          "text": "com",
-          "meaning": "一起",
-          "type": "prefix"
-        },
-        {
-          "text": "pul",
-          "meaning": "推（pel的变体）",
-          "type": "root"
-        },
-        {
-          "text": "sion",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "击退，排斥 (drive back)"
     }
   ]
 }

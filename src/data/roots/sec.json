@@ -1,0 +1,45 @@
+{
+  "id": "sec",
+  "root": "sec",
+  "meaning": [
+    "cut (切)"
+  ],
+  "origin": "Latin 'secare' (to cut)",
+  "level": "四六级",
+  "ageRange": "18+岁",
+  "story": "Picture a sharp knife slicing a pie into parts. 'Sec' means to cut. A 'section' is a part of something that has been cut off. 'Intersecting' roads cut across each other.",
+  "derivatives": [
+    {
+      "word": "section",
+      "breakdown": [
+        {
+          "text": "sec",
+          "type": "root",
+          "meaning": "cut"
+        },
+        {
+          "text": "tion",
+          "type": "suffix",
+          "meaning": "noun suffix"
+        }
+      ],
+      "meaning": "部分，部门 (a piece cut off)"
+    },
+    {
+      "word": "intersect",
+      "breakdown": [
+        {
+          "text": "inter",
+          "type": "prefix",
+          "meaning": "between"
+        },
+        {
+          "text": "sect",
+          "type": "root",
+          "meaning": "cut"
+        }
+      ],
+      "meaning": "相交，交叉 (cut between)"
+    }
+  ]
+}

@@ -1,151 +1,41 @@
 {
   "id": "ten",
   "root": "ten",
-  "meaning": [
-    "握",
-    "持",
-    "保持"
-  ],
+  "meaning": ["拿住", "保持", "握住"],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'ten' 源自拉丁语 'tenere'，意思是 '握住' 或 '保持'。想象一下，你紧紧握住（ten）一根绳子，保持（ten）平衡不摔倒。这个动作就是 'ten' 的核心含义。许多英语单词都包含这个词根，比如 'tenant'（租户）就是 '握住' 房子的人。",
+  "story": "词根 'ten' 和 'tain' 是同源的，都来自拉丁语 'tenere'。它表示'紧紧握住不放'的状态，比如 tenant 是'持有'房子的人（租客）。",
   "derivatives": [
     {
       "word": "tenant",
-      "meaning": "租户",
+      "meaning": "房客，租户",
       "breakdown": [
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "ant",
-          "meaning": "表示人的后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "tenacious",
-      "meaning": "顽强的",
-      "breakdown": [
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "acious",
-          "meaning": "形容词后缀，表示 '有...倾向的'",
-          "type": "suffix"
-        }
+        {"text": "ten", "meaning": "拿住，持有", "type": "root"},
+        {"text": "ant", "meaning": "名词后缀，表示人", "type": "suffix"}
       ]
     },
     {
       "word": "tenure",
-      "meaning": "任期",
+      "meaning": "任期，终身职位",
       "breakdown": [
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "ure",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
+        {"text": "ten", "meaning": "拿住，持有", "type": "root"},
+        {"text": "ure", "meaning": "名词后缀，表示状态或结果", "type": "suffix"}
       ]
     },
     {
-      "word": "content",
-      "meaning": "内容",
+      "word": "tenacious",
+      "meaning": "顽强的，固执的",
       "breakdown": [
-        {
-          "text": "con",
-          "meaning": "一起",
-          "type": "prefix"
-        },
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "t",
-          "meaning": "无意义",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "maintain",
-      "meaning": "维持",
-      "breakdown": [
-        {
-          "text": "main",
-          "meaning": "手",
-          "type": "prefix"
-        },
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "retention",
-      "meaning": "保留",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "回",
-          "type": "prefix"
-        },
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "tion",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "tenable",
-      "meaning": "可维持的",
-      "breakdown": [
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "able",
-          "meaning": "可...的",
-          "type": "suffix"
-        }
+        {"text": "ten", "meaning": "拿住，坚持", "type": "root"},
+        {"text": "acious", "meaning": "形容词后缀，表示多...的，有...倾向的", "type": "suffix"}
       ]
     },
     {
       "word": "tenet",
-      "meaning": "信条",
+      "meaning": "原则，信条",
       "breakdown": [
-        {
-          "text": "ten",
-          "meaning": "握",
-          "type": "root"
-        },
-        {
-          "text": "et",
-          "meaning": "无意义",
-          "type": "suffix"
-        }
+        {"text": "ten", "meaning": "拿住，持有", "type": "root"},
+        {"text": "et", "meaning": "名词后缀", "type": "suffix"}
       ]
     }
   ]

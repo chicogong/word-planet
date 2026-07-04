@@ -1,0 +1,42 @@
+{
+  "id": "sta",
+  "root": "sta",
+  "meaning": ["站", "立", "停"],
+  "level": "小学",
+  "ageRange": "8-12岁",
+  "story": "词根 'sta' 是英语中最常见的词根之一，表示'站立'或'不动'。站得稳就是 stable（稳定的），站的地方就是 station（车站）。",
+  "derivatives": [
+    {
+      "word": "station",
+      "meaning": "车站，站点",
+      "breakdown": [
+        {"text": "sta", "meaning": "站立", "type": "root"},
+        {"text": "tion", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "stable",
+      "meaning": "稳定的",
+      "breakdown": [
+        {"text": "sta", "meaning": "站立", "type": "root"},
+        {"text": "ble", "meaning": "形容词后缀，能...的", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "status",
+      "meaning": "地位，状态",
+      "breakdown": [
+        {"text": "sta", "meaning": "站立", "type": "root"},
+        {"text": "tus", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "stay",
+      "meaning": "停留，保持",
+      "breakdown": [
+        {"text": "sta", "meaning": "站，停", "type": "root"},
+        {"text": "y", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

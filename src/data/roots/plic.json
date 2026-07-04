@@ -1,0 +1,55 @@
+{
+  "id": "plic",
+  "root": "plic",
+  "meaning": [
+    "fold (折叠)"
+  ],
+  "origin": "Latin 'plicare' (to fold)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "Picture folding a piece of paper over and over. 'Plic' means to fold. A 'complicated' problem has many folds and layers. If you 'duplicate' a paper, you fold it into two identical copies.",
+  "derivatives": [
+    {
+      "word": "complicated",
+      "breakdown": [
+        {
+          "text": "com",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "plic",
+          "type": "root",
+          "meaning": "fold"
+        },
+        {
+          "text": "ated",
+          "type": "suffix",
+          "meaning": "adjective suffix"
+        }
+      ],
+      "meaning": "复杂的 (folded together)"
+    },
+    {
+      "word": "duplicate",
+      "breakdown": [
+        {
+          "text": "du",
+          "type": "prefix",
+          "meaning": "two"
+        },
+        {
+          "text": "plic",
+          "type": "root",
+          "meaning": "fold"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "verb/noun suffix"
+        }
+      ],
+      "meaning": "复制 (fold in two)"
+    }
+  ]
+}
