@@ -10,7 +10,8 @@
     "validate": "node scripts/validate.mjs",
     "validate:strict": "node scripts/validate.mjs --strict",
     "build-planet": "node scripts/build-planet.mjs",
-    "generate-batch": "node scripts/generate-batch.mjs"
+    "generate-batch": "node scripts/generate-batch.mjs",
+    "export-image-prompts": "node scripts/export-image-prompts.mjs"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",

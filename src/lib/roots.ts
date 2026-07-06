@@ -5,6 +5,8 @@ export interface RootDerivative {
   word: string;
   breakdown: { text: string; type: string; meaning?: string }[];
   meaning: string;
+  imagePrompt?: string;
+  imageUrl?: string;
 }
 
 export interface DerivativeCrossReference {
@@ -22,6 +24,8 @@ export interface RootData {
   story: string;
   level?: string;
   ageRange?: string;
+  imagePrompt?: string;
+  imageUrl?: string;
   derivatives: RootDerivative[];
 }
 
@@ -82,4 +86,59 @@ export function getDerivativeCrossReferences(rootData: RootData): Record<string,
   }
 
   return references;
+}
+
+export interface DuplicateDerivativeGroup {
+  word: string;
+  roots: DerivativeCrossReference[];
+}
+
+export interface DerivativeRootEntry extends DerivativeCrossReference {
+  derivative: RootDerivative;
+}
+
+function normalizeDerivativeWord(value: string) {
+  return value.toLowerCase().replace(/[^a-z]/g, '');
+}
+
+export function getDuplicateDerivativeGroups(): DuplicateDerivativeGroup[] {
+  const groups = new Map<string, DerivativeCrossReference[]>();
+
+  for (const root of getAllRootsData()) {
+    const seenInRoot = new Set<string>();
+    for (const derivative of root.derivatives) {
+      const word = normalizeDerivativeWord(derivative.word);
+      if (!word || seenInRoot.has(word)) continue;
+      seenInRoot.add(word);
+      groups.set(word, [
+        ...(groups.get(word) || []),
+        { id: root.id, root: root.root, meaning: root.meaning },
+      ]);
+    }
+  }
+
+  return Array.from(groups.entries())
+    .filter(([, roots]) => roots.length > 1)
+    .map(([word, roots]) => ({ word, roots }))
+    .sort((a, b) => a.word.localeCompare(b.word));
+}
+
+export function getDerivativeRootEntries(word: string): DerivativeRootEntry[] {
+  const target = normalizeDerivativeWord(word);
+  if (!target) return [];
+
+  const entries: DerivativeRootEntry[] = [];
+  for (const root of getAllRootsData()) {
+    for (const derivative of root.derivatives) {
+      if (normalizeDerivativeWord(derivative.word) !== target) continue;
+      entries.push({
+        id: root.id,
+        root: root.root,
+        meaning: root.meaning,
+        derivative,
+      });
+    }
+  }
+
+  return entries.sort((a, b) => a.id.localeCompare(b.id));
 }

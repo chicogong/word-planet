@@ -26,7 +26,7 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
   const heroWord = rootData.derivatives[0]?.word || rootData.root;
   const supportWords = rootData.derivatives.slice(1, 4).map(item => item.word);
   const palette = palettes[hashText(rootData.id) % palettes.length];
-  const prompt = `A vivid educational memory card for the English root "${rootData.root}" meaning "${meaning}", featuring the word "${heroWord}", child-friendly, magical planet, clean typography, bright colors, no clutter`;
+  const prompt = rootData.imagePrompt || `A vivid educational memory card for the English root "${rootData.root}" meaning "${meaning}", featuring the word "${heroWord}", child-friendly, magical planet, clean typography, bright colors, no clutter`;
 
   return (
     <section className="relative z-10 mb-10 overflow-hidden rounded-3xl border border-white/70 bg-slate-950 text-white shadow-[0_24px_80px_-32px_rgba(15,23,42,0.7)]">
@@ -55,13 +55,19 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
         </div>
 
         <div className="flex flex-col justify-between gap-4 rounded-3xl border border-white/20 bg-slate-950/35 p-6 backdrop-blur-md">
+          {rootData.imageUrl ? (
+            <div className="overflow-hidden rounded-3xl border border-white/20 bg-black/20">
+              <img src={rootData.imageUrl} alt={`${rootData.root} visual memory card`} className="h-52 w-full object-cover" />
+            </div>
+          ) : null}
+
           <div className="flex items-center gap-3">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-slate-950">
               <Image size={22} />
             </div>
             <div>
               <div className="text-sm font-bold text-white">Image2 Prompt</div>
-              <div className="text-xs text-white/60">后续可直接用于生成配图</div>
+              <div className="text-xs text-white/60">可缓存为 imageUrl 后直接展示</div>
             </div>
           </div>
 

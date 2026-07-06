@@ -5,6 +5,8 @@ const args = process.argv.slice(2);
 const strict = args.includes('--strict');
 const json = args.includes('--json');
 const failOnWarnings = args.includes('--fail-on-warnings');
+const showDuplicates = args.includes('--show-duplicates') || args.includes('--duplicates=details');
+const hideDuplicates = args.includes('--hide-duplicates') || args.includes('--duplicates=none');
 const fileArg = args.find(arg => arg.startsWith('--file='));
 const rootsDir = process.env.ROOT_OUTPUT_DIR || path.join(process.cwd(), 'src/data/roots');
 
@@ -60,10 +62,14 @@ if (json) {
     if (allWarnings.length > 80) console.log(`- ...and ${allWarnings.length - 80} more`);
   }
 
-  if (summary.duplicateDerivativeGroups.length > 0) {
+  if (!hideDuplicates && summary.duplicateDerivativeGroups.length > 0) {
     console.log(`\nDuplicate derivative groups: ${summary.duplicateDerivativeGroups.length}`);
-    summary.duplicateDerivativeGroups.slice(0, 20).forEach(group => console.log(`- ${group.word}: ${group.files.join(', ')}`));
-    if (summary.duplicateDerivativeGroups.length > 20) console.log(`- ...and ${summary.duplicateDerivativeGroups.length - 20} more`);
+    if (showDuplicates) {
+      summary.duplicateDerivativeGroups.slice(0, 80).forEach(group => console.log(`- ${group.word}: ${group.files.join(', ')}`));
+      if (summary.duplicateDerivativeGroups.length > 80) console.log(`- ...and ${summary.duplicateDerivativeGroups.length - 80} more`);
+    } else {
+      console.log('Run with --show-duplicates to list duplicate derivative groups.');
+    }
   }
 }
 

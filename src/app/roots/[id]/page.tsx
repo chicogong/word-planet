@@ -137,6 +137,9 @@ export default async function RootDetailPage({ params }: PageProps) {
                     <span className="text-slate-500 mt-1">{item.meaning}</span>
                     {derivativeCrossReferences[item.word.toLowerCase()]?.length ? (
                       <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+                        <Link href={`/derivatives/${item.word.toLowerCase()}`} className="font-semibold text-amber-700 hover:text-amber-800 hover:underline">
+                          多词根拆解
+                        </Link>
                         <span>也连接到</span>
                         {derivativeCrossReferences[item.word.toLowerCase()].map((reference) => (
                           <Link
