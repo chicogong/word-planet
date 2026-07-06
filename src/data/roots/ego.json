@@ -68,6 +68,22 @@
         }
       ],
       "meaning": "另一个自我，知己 (a person's secondary or alternative personality)"
+    },
+    {
+      "word": "egotism",
+      "breakdown": [
+        {
+          "text": "ego",
+          "type": "root",
+          "meaning": "自我"
+        },
+        {
+          "text": "tism",
+          "type": "suffix",
+          "meaning": "主义，状态"
+        }
+      ],
+      "meaning": "自负，自我中心 (excessive self-importance)"
     }
   ]
 }

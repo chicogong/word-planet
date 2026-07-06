@@ -1,11 +1,15 @@
 {
   "id": "ec",
   "root": "ec",
+  "aliases": [
+    "ex",
+    "ecto"
+  ],
   "meaning": [
     "出",
     "外"
   ],
-  "origin": "Greek",
+  "origin": "From Greek ek/ex, meaning out or outside; ec is a variant before some consonants.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'ec' (或 ex) 来源于希腊语，意思是 '出' 或 '外面'。当一个人行为古怪、偏离中心（center）时，我们就说他是 eccentric（古怪的）。'ec' 总是带有一种向外拓展或逃离常规的意味！",
@@ -80,6 +84,22 @@
         {
           "text": "tomy",
           "meaning": "切",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "ecstatic",
+      "meaning": "狂喜的，入迷的",
+      "breakdown": [
+        {
+          "text": "ec",
+          "meaning": "出，外",
+          "type": "prefix"
+        },
+        {
+          "text": "static",
+          "meaning": "站立，状态",
           "type": "root"
         }
       ]

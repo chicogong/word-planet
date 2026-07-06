@@ -5,7 +5,7 @@
     "甜",
     "愉悦"
   ],
-  "origin": "Latin",
+  "origin": "From Latin dulcis, meaning sweet.",
   "level": "大学",
   "ageRange": "18+岁",
   "story": "词根 'dulc' 来源于拉丁语 'dulcis'，意思是 '甜的'。想象悠扬悦耳的音乐，听起来非常 dulcet（甜美的）。生活中很多美好的事物都能给你带来 'dulc'（甜）的感受！",
@@ -80,6 +80,22 @@
         {
           "text": "ate",
           "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dulcitude",
+      "meaning": "甜美，愉悦",
+      "breakdown": [
+        {
+          "text": "dulc",
+          "meaning": "甜，愉悦",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "性质，状态",
           "type": "suffix"
         }
       ]

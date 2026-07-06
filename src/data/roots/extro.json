@@ -4,7 +4,7 @@
   "meaning": [
     "向外"
   ],
-  "origin": "Latin",
+  "origin": "From Latin extra/extro- by way of psychological terms such as extrovert, meaning turned outward.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "前缀 'extro' 是 'extra' 的变体，特别表示 '向外' 的方向。如果你的性格倾向于向外（extro），转向（vert）他人和世界，那你就是一个 extrovert（外向的人）！",
@@ -80,6 +80,27 @@
           "text": "orse",
           "meaning": "转向（vers的变体）",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extroversive",
+      "meaning": "外向的，向外转的",
+      "breakdown": [
+        {
+          "text": "extro",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "vers",
+          "meaning": "转",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
         }
       ]
     }

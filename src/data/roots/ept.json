@@ -82,7 +82,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "adeptly",
+      "meaning": "熟练地，内行地",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "去，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "ept",
+          "meaning": "能力，适应",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Variant related to Latin aptus, meaning fitted or suitable; ept appears in adept and inept."
 }

@@ -1,6 +1,10 @@
 {
   "id": "equ",
   "root": "equ",
+  "aliases": [
+    "equi",
+    "equat"
+  ],
   "meaning": [
     "相等",
     "公平"
@@ -78,6 +82,22 @@
         }
       ],
       "meaning": "等价的，相等的 (equal in value, amount, function, meaning, etc.)"
+    },
+    {
+      "word": "equilibrium",
+      "breakdown": [
+        {
+          "text": "equi",
+          "type": "root",
+          "meaning": "相等，平衡"
+        },
+        {
+          "text": "librium",
+          "type": "suffix",
+          "meaning": "平衡相关部分"
+        }
+      ],
+      "meaning": "平衡，均衡 (a state of balance)"
     }
   ]
 }

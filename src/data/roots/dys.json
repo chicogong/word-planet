@@ -6,7 +6,7 @@
     "困难",
     "异常"
   ],
-  "origin": "Greek",
+  "origin": "From Greek dys-, meaning bad, difficult, impaired, or abnormal.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'dys' 来源于希腊语，意思是 '坏的' 或 '异常的'，经常出现在医学词汇中。如果一个系统的功能（function）出现问题，那就是 dysfunction（功能失调）。遇到 'dys'，就要警惕有不好的事情发生！",
@@ -71,6 +71,22 @@
         {
           "text": "pepsia",
           "meaning": "消化",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dysphoria",
+      "meaning": "烦躁不安，情绪低落",
+      "breakdown": [
+        {
+          "text": "dys",
+          "meaning": "坏，异常，困难",
+          "type": "root"
+        },
+        {
+          "text": "phoria",
+          "meaning": "承受，情绪状态",
           "type": "root"
         }
       ]

@@ -1,6 +1,9 @@
 {
   "id": "drom",
   "root": "drom",
+  "aliases": [
+    "drome"
+  ],
   "meaning": [
     "跑",
     "步"
@@ -72,7 +75,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "dromedary",
+      "meaning": "单峰骆驼",
+      "breakdown": [
+        {
+          "text": "drom",
+          "meaning": "跑，善跑",
+          "type": "root"
+        },
+        {
+          "text": "edary",
+          "meaning": "动物名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek dromos, meaning running or racecourse."
 }

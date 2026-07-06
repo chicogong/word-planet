@@ -1,6 +1,10 @@
 {
   "id": "dont",
   "root": "dont",
+  "aliases": [
+    "odont",
+    "odon"
+  ],
   "meaning": [
     "牙齿"
   ],
@@ -86,7 +90,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "odontology",
+      "meaning": "牙科学",
+      "breakdown": [
+        {
+          "text": "odont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek odous/odontos, meaning tooth; English often shows dont, odont, or odon forms."
 }

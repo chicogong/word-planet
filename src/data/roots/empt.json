@@ -1,6 +1,10 @@
 {
   "id": "empt",
   "root": "empt",
+  "aliases": [
+    "eem",
+    "exempt"
+  ],
   "meaning": [
     "买",
     "拿",
@@ -78,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "redeem",
+      "meaning": "赎回，挽回",
+      "breakdown": [
+        {
+          "text": "red",
+          "meaning": "向回，re的变体",
+          "type": "prefix"
+        },
+        {
+          "text": "eem",
+          "meaning": "买，拿，empt变体",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin emere/emptus, meaning to buy, take, or obtain."
 }

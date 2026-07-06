@@ -6,7 +6,7 @@
     "环境",
     "生态"
   ],
-  "origin": "Greek",
+  "origin": "From Greek oikos, meaning house, household, or environment.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'eco' 来源于希腊语 'oikos'，意思是 '家' 或 '房屋'。后来它被引申为大家共同的家园——地球环境。所以 ecology 是研究我们这个'大家庭'的生态学，而 economy 最初是指管理家庭事务的经济学！",
@@ -72,6 +72,22 @@
           "text": "friendly",
           "meaning": "友好的",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "ecological",
+      "meaning": "生态的，生态学的",
+      "breakdown": [
+        {
+          "text": "eco",
+          "meaning": "生态，环境",
+          "type": "root"
+        },
+        {
+          "text": "logical",
+          "meaning": "学科相关的",
+          "type": "suffix"
         }
       ]
     }

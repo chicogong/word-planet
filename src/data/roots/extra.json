@@ -5,7 +5,7 @@
     "在...之外",
     "超越"
   ],
-  "origin": "Latin",
+  "origin": "From Latin extra, meaning outside or beyond.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "前缀 'extra' 来源于拉丁语，意思是 '外面' 或 '超越'。如果某物不仅好，而且超越了普通（ordinary），它就是 extraordinary（非凡的）。它就像是给词汇加了一点额外的‘魔法’！",
@@ -75,6 +75,22 @@
         {
           "text": "vagant",
           "meaning": "漫游（原意：超出常规的游荡）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extralegal",
+      "meaning": "法律之外的，法外的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "在……之外",
+          "type": "prefix"
+        },
+        {
+          "text": "legal",
+          "meaning": "法律的",
           "type": "root"
         }
       ]

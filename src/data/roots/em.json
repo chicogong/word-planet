@@ -1,6 +1,10 @@
 {
   "id": "em",
   "root": "em",
+  "aliases": [
+    "hem",
+    "emia"
+  ],
   "meaning": [
     "血"
   ],
@@ -91,7 +95,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "septicemia",
+      "meaning": "败血症",
+      "breakdown": [
+        {
+          "text": "septic",
+          "meaning": "感染的，腐败的",
+          "type": "root"
+        },
+        {
+          "text": "em",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "疾病状态后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Variant of Greek haima, meaning blood; medical words often use hem-, hemat-, or -emia forms."
 }

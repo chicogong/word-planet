@@ -1,6 +1,9 @@
 {
   "id": "dyn",
   "root": "dyn",
+  "aliases": [
+    "dynam"
+  ],
   "meaning": [
     "力量",
     "能力",
@@ -84,6 +87,22 @@
         }
       ],
       "meaning": "空气动力学 (the study of the properties of moving air and the interaction between the air and solid bodies)"
+    },
+    {
+      "word": "dynamo",
+      "breakdown": [
+        {
+          "text": "dynam",
+          "type": "root",
+          "meaning": "力量，动力"
+        },
+        {
+          "text": "o",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "发电机；精力充沛的人 (a machine or energetic person)"
     }
   ]
 }

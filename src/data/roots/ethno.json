@@ -1,11 +1,14 @@
 {
   "id": "ethno",
   "root": "ethno",
+  "aliases": [
+    "ethn"
+  ],
   "meaning": [
     "民族",
     "种族"
   ],
-  "origin": "Greek",
+  "origin": "From Greek ethnos, meaning nation, people, or ethnic group.",
   "level": "大学",
   "ageRange": "18+岁",
   "story": "词根 'ethno' 来源于希腊语 'ethnos'，意思是 '民族' 或 '国家'。当你研究不同文化和民族的习惯时，你就在接触 ethnic（民族的）相关的知识，比如 ethnology（民族学）可以带你领略世界各地的风土人情！",
@@ -75,6 +78,22 @@
         {
           "text": "graphy",
           "meaning": "写，记录",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ethnographer",
+      "meaning": "民族志学者，人种志研究者",
+      "breakdown": [
+        {
+          "text": "ethno",
+          "meaning": "民族，种族",
+          "type": "root"
+        },
+        {
+          "text": "grapher",
+          "meaning": "记录者，书写者",
           "type": "suffix"
         }
       ]

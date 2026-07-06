@@ -71,7 +71,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "dormouse",
+      "meaning": "睡鼠",
+      "breakdown": [
+        {
+          "text": "dorm",
+          "meaning": "睡",
+          "type": "root"
+        },
+        {
+          "text": "ouse",
+          "meaning": "小动物名词部分",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin dormire, meaning to sleep."
 }

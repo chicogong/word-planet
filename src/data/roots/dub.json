@@ -1,10 +1,14 @@
 {
   "id": "dub",
   "root": "dub",
+  "aliases": [
+    "doubt",
+    "dubi"
+  ],
   "meaning": [
     "怀疑"
   ],
-  "origin": "Latin",
+  "origin": "From Latin dubitare, meaning to doubt or hesitate.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'dub' 来源于拉丁语 'dubitare'，意思是 '怀疑' 或 '犹豫'。当你对某事感到 dubious（可疑的），你的心里就充满了 dub（怀疑）。记住，没有疑问（doubt）就没有真理的发现！",
@@ -79,6 +83,22 @@
         {
           "text": "able",
           "meaning": "形容词后缀，表示 '能够'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dubiety",
+      "meaning": "怀疑，不确定",
+      "breakdown": [
+        {
+          "text": "dubi",
+          "meaning": "怀疑，dub变体",
+          "type": "root"
+        },
+        {
+          "text": "ety",
+          "meaning": "性质，状态",
           "type": "suffix"
         }
       ]

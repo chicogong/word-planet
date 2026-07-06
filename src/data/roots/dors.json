@@ -1,6 +1,11 @@
 {
   "id": "dors",
   "root": "dors",
+  "aliases": [
+    "dorse",
+    "dorso",
+    "endorse"
+  ],
   "meaning": [
     "背"
   ],
@@ -71,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "dorsoventral",
+      "meaning": "背腹的",
+      "breakdown": [
+        {
+          "text": "dorso",
+          "meaning": "背部",
+          "type": "root"
+        },
+        {
+          "text": "ventral",
+          "meaning": "腹部的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin dorsum, meaning back."
 }

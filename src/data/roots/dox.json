@@ -79,6 +79,22 @@
         }
       ],
       "meaning": "赞美诗 (a liturgical formula of praise to God)"
+    },
+    {
+      "word": "doxastic",
+      "breakdown": [
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "观点，信念"
+        },
+        {
+          "text": "astic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "信念的，观点的 (relating to belief or opinion)"
     }
   ]
 }
