@@ -2,15 +2,18 @@
   "id": "meso",
   "root": "meso",
   "meaning": [
-    "中间"
+    "中间",
+    "中部",
+    "中等"
   ],
-  "level": "高中",
+  "origin": "From Ancient Greek mesos, meaning middle.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'meso' 来自希腊语，表示“中间的”。比如地球大气的中间层（mesosphere），或者两河之间的美索不达米亚平原（Mesopotamia）。",
+  "story": "meso 来自古希腊语 mesos，意思是“中间的”。你可以把它想象成一个人站在队伍正中间，前后都有人。看到 meso，就想到“夹在中间”。比如 mesosphere 是大气层中间的一层，Mesopotamia 是“两河之间”的地区。",
   "derivatives": [
     {
       "word": "mesosphere",
-      "meaning": "中间层",
+      "meaning": "中间层；中间圈，尤指大气中间层",
       "breakdown": [
         {
           "text": "meso",
@@ -19,30 +22,14 @@
         },
         {
           "text": "sphere",
-          "meaning": "层，球体",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "Mesozoic",
-      "meaning": "中生代的",
-      "breakdown": [
-        {
-          "text": "meso",
-          "meaning": "中间",
+          "meaning": "球体；范围；层圈",
           "type": "root"
-        },
-        {
-          "text": "zoic",
-          "meaning": "动物的，生命的",
-          "type": "suffix"
         }
       ]
     },
     {
       "word": "mesoderm",
-      "meaning": "中胚层",
+      "meaning": "中胚层，动物胚胎发育中的中间细胞层",
       "breakdown": [
         {
           "text": "meso",
@@ -51,17 +38,70 @@
         },
         {
           "text": "derm",
-          "meaning": "皮肤，层",
+          "meaning": "皮肤；层",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mesophyll",
+      "meaning": "叶肉，叶片中间的组织",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "phyll",
+          "meaning": "叶子",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mesomorph",
+      "meaning": "中胚型体质者；肌肉较发达、体型适中的人",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间；中等",
+          "type": "root"
+        },
+        {
+          "text": "morph",
+          "meaning": "形状；形态",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "Mesozoic",
+      "meaning": "中生代的；中生代",
+      "breakdown": [
+        {
+          "text": "Meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "zo",
+          "meaning": "生命；动物",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的，形容词后缀",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "Mesopotamia",
-      "meaning": "美索不达米亚",
+      "meaning": "美索不达米亚，两河之间的古代地区",
       "breakdown": [
         {
-          "text": "meso",
+          "text": "Meso",
           "meaning": "中间",
           "type": "root"
         },
@@ -72,11 +112,31 @@
         },
         {
           "text": "ia",
-          "meaning": "地方",
+          "meaning": "地区；地方，名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "Mesolithic",
+      "meaning": "中石器时代的；中石器时代",
+      "breakdown": [
+        {
+          "text": "Meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的，形容词后缀",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

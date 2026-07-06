@@ -1,32 +1,22 @@
 {
   "id": "mill",
   "root": "mill",
-  "meaning": [
-    "千"
+  "aliases": [
+    "milli",
+    "mille"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'mill' 来源于拉丁语，意思是“一千”。它也是英语中“百万”（million，即一千个一千）的词源。",
+  "meaning": [
+    "千",
+    "千分之一（在计量单位前缀 milli- 中）"
+  ],
+  "origin": "From Latin mille, meaning “thousand”; the scientific prefix milli- means “one thousandth”.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "词根 mill 来自拉丁语 mille，意思是“千”。你可以想象一个古罗马士兵在数金币：一枚、十枚、百枚，数到 mille 就是“一千”！后来它进入英语，变成 million（一百万）、millennium（一千年）。在科学单位里，milli- 又表示“千分之一”，比如 millimeter 就是“一米的千分之一”。记住：mill 和“千”总是好朋友。",
   "derivatives": [
     {
-      "word": "millimeter",
-      "meaning": "毫米",
-      "breakdown": [
-        {
-          "text": "milli",
-          "meaning": "千分之一",
-          "type": "prefix"
-        },
-        {
-          "text": "meter",
-          "meaning": "米",
-          "type": "root"
-        }
-      ]
-    },
-    {
       "word": "million",
-      "meaning": "百万",
+      "meaning": "一百万",
       "breakdown": [
         {
           "text": "mill",
@@ -35,14 +25,14 @@
         },
         {
           "text": "ion",
-          "meaning": "大词尾，表示数量极大",
+          "meaning": "名词后缀，构成数量名词",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "millennium",
-      "meaning": "千年，千禧年",
+      "word": "millionaire",
+      "meaning": "百万富翁",
       "breakdown": [
         {
           "text": "mill",
@@ -50,12 +40,97 @@
           "type": "root"
         },
         {
-          "text": "enn",
-          "meaning": "年",
+          "text": "ion",
+          "meaning": "构成 million（一百万）的一部分",
+          "type": "suffix"
+        },
+        {
+          "text": "aire",
+          "meaning": "表示“拥有……的人”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "millimeter",
+      "meaning": "毫米，一米的千分之一",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千分之一",
           "type": "root"
         },
         {
-          "text": "ium",
+          "text": "meter",
+          "meaning": "米，长度单位",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "milligram",
+      "meaning": "毫克，一克的千分之一",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千分之一",
+          "type": "root"
+        },
+        {
+          "text": "gram",
+          "meaning": "克，重量单位",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "milliliter",
+      "meaning": "毫升，一升的千分之一",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千分之一",
+          "type": "root"
+        },
+        {
+          "text": "liter",
+          "meaning": "升，容量单位",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "millisecond",
+      "meaning": "毫秒，一秒的千分之一",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千分之一",
+          "type": "root"
+        },
+        {
+          "text": "second",
+          "meaning": "秒，时间单位",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "millennium",
+      "meaning": "一千年，千禧年",
+      "breakdown": [
+        {
+          "text": "mill",
+          "meaning": "千",
+          "type": "root"
+        },
+        {
+          "text": "enni",
+          "meaning": "年，来自拉丁语 annus 的相关形式",
+          "type": "connector"
+        },
+        {
+          "text": "um",
           "meaning": "名词后缀",
           "type": "suffix"
         }
@@ -63,20 +138,19 @@
     },
     {
       "word": "millipede",
-      "meaning": "千足虫",
+      "meaning": "千足虫，马陆",
       "breakdown": [
         {
           "text": "milli",
           "meaning": "千",
-          "type": "prefix"
+          "type": "root"
         },
         {
           "text": "pede",
-          "meaning": "脚",
+          "meaning": "脚，足",
           "type": "root"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

@@ -1,83 +1,173 @@
 {
   "id": "min",
   "root": "min",
+  "aliases": [
+    "minim",
+    "minor",
+    "minu"
+  ],
   "meaning": [
     "小",
-    "少"
+    "少",
+    "较少"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'min' 意为“微小，减少”。当我们需要把某样东西变小，或者描述微不足道的事物时，就会看到它的身影。",
+  "origin": "From Latin minus meaning less, smaller, and minimus meaning smallest.",
+  "level": "高中",
+  "ageRange": "13-16岁",
+  "story": "词根 min 来自拉丁语，意思是“更小、更少”。你可以把它想象成一个魔法缩小器：东西一碰到 min，就会变小、变少。比如 minimum 是“最小量”，minor 是“较小的、不重要的”，minimize 是“使变小”。记住：看到 min，就先想到“小”和“少”。",
   "derivatives": [
     {
-      "word": "minor",
-      "meaning": "较小的，次要的",
+      "word": "minimum",
+      "meaning": "最小值；最低限度",
       "breakdown": [
         {
           "text": "min",
-          "meaning": "小",
+          "meaning": "小；少",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀，表示事物或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minimal",
+      "meaning": "最小的；极少的",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小；少",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minimize",
+      "meaning": "使减少；使最小化；轻视",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小；少",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示“使成为”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minor",
+      "meaning": "较小的；次要的；未成年人",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小；少",
           "type": "root"
         },
         {
           "text": "or",
-          "meaning": "比较级后缀",
+          "meaning": "比较含义的后缀，可表示“较……的”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "minute",
-      "meaning": "分钟，微小的",
+      "word": "minority",
+      "meaning": "少数；少数派",
       "breakdown": [
         {
           "text": "min",
-          "meaning": "小",
+          "meaning": "小；少",
           "type": "root"
         },
         {
-          "text": "ute",
-          "meaning": "后缀",
+          "text": "or",
+          "meaning": "表示“较小、较少”的后缀部分",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态或性质",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "minimum",
-      "meaning": "最小值，极小",
+      "word": "minus",
+      "meaning": "减去；负的；减号",
       "breakdown": [
         {
           "text": "min",
-          "meaning": "小",
+          "meaning": "小；少",
           "type": "root"
         },
         {
-          "text": "imum",
-          "meaning": "最高级后缀",
+          "text": "us",
+          "meaning": "后缀，构成词形",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "diminish",
-      "meaning": "减少",
+      "meaning": "减少；降低；变小",
       "breakdown": [
         {
           "text": "di",
-          "meaning": "向下，离开",
+          "meaning": "分开；向下；离开",
           "type": "prefix"
         },
         {
           "text": "min",
-          "meaning": "小",
+          "meaning": "小；少",
           "type": "root"
         },
         {
           "text": "ish",
-          "meaning": "动词后缀",
+          "meaning": "动词后缀，表示动作",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minute",
+      "meaning": "微小的；极小的",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小；少",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "后缀，构成形容词",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin minus/minor/minuere by context, commonly taught as small, less, or reduce."
+  ]
 }

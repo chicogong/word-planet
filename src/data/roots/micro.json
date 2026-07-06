@@ -1,12 +1,18 @@
 {
   "id": "micro",
   "root": "micro",
-  "meaning": [
-    "微小"
+  "aliases": [
+    "micr"
   ],
-  "level": "小学",
-  "ageRange": "9-12岁",
-  "story": "词根 'micro' 表示非常非常小的事物。我们要用显微镜（microscope）才能看清这些微小的奇妙世界。",
+  "meaning": [
+    "小",
+    "微小",
+    "百万分之一"
+  ],
+  "origin": "From Greek mikros, meaning small; later used in scientific English as the combining form micro-, meaning small or very tiny.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "micro 来自希腊语 mikros，意思是“小、微小”。你可以想象自己变成一个小小的探险家，钻进显微镜下的世界：细胞像房子，细菌像小怪兽，芯片里的线路像迷你城市。看到 micro，就想到“缩小镜”按钮，一按下去，所有东西都变得非常非常小！",
   "derivatives": [
     {
       "word": "microscope",
@@ -14,23 +20,60 @@
       "breakdown": [
         {
           "text": "micro",
-          "meaning": "微小",
+          "meaning": "微小的",
           "type": "root"
         },
         {
           "text": "scope",
-          "meaning": "观看的仪器",
+          "meaning": "看；观察的工具",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "microscopic",
+      "meaning": "极小的；显微镜的",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小的",
+          "type": "root"
+        },
+        {
+          "text": "scop",
+          "meaning": "看；观察",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "microwave",
-      "meaning": "微波",
+      "word": "microphone",
+      "meaning": "麦克风；话筒",
       "breakdown": [
         {
           "text": "micro",
-          "meaning": "微小",
+          "meaning": "小；微小的",
+          "type": "root"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "microwave",
+      "meaning": "微波；微波炉",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小的",
           "type": "root"
         },
         {
@@ -41,37 +84,83 @@
       ]
     },
     {
-      "word": "microbe",
-      "meaning": "微生物",
+      "word": "microchip",
+      "meaning": "微芯片；芯片",
       "breakdown": [
         {
           "text": "micro",
-          "meaning": "微小",
+          "meaning": "微小的",
           "type": "root"
         },
         {
-          "text": "be",
-          "meaning": "生命",
+          "text": "chip",
+          "meaning": "芯片；小片",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "microbiology",
+      "meaning": "微生物学",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小的",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科；研究",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "microphone",
-      "meaning": "麦克风",
+      "word": "microorganism",
+      "meaning": "微生物",
       "breakdown": [
         {
           "text": "micro",
-          "meaning": "微小",
+          "meaning": "微小的",
           "type": "root"
         },
         {
-          "text": "phone",
-          "meaning": "声音",
+          "text": "organ",
+          "meaning": "器官；有组织的结构",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示“事物、体系或生物体”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microcomputer",
+      "meaning": "微型计算机",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "小型的；微型的",
+          "type": "root"
+        },
+        {
+          "text": "comput",
+          "meaning": "计算",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "表示“物品或工具”的名词后缀",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Greek mikros, meaning small."
+  ]
 }

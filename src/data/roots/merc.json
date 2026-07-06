@@ -1,83 +1,162 @@
 {
   "id": "merc",
   "root": "merc",
-  "meaning": [
-    "贸易",
-    "商品"
+  "aliases": [
+    "merch",
+    "merci"
   ],
-  "level": "高中",
+  "meaning": [
+    "买卖",
+    "商品",
+    "报酬"
+  ],
+  "origin": "From Latin merx, mercis meaning goods or merchandise, and merces meaning wages, reward, or payment.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'merc' 来自拉丁语 'merx'，意思是商品、货物。古罗马的商业之神墨丘利（Mercury）的名字也来源于此。",
+  "story": "merc 来自拉丁语，最早和“商品、买卖、报酬”有关。你可以想象一个古罗马商人站在市场里大喊：“我的 merchandise 商品很棒！”别人来 commerce 交易，merchant 商人收到了 money 作为报酬。后来“报酬、恩惠”的含义还发展出了 mercy（仁慈）。记住：merc 就像 market 里的买卖和回报。",
   "derivatives": [
     {
-      "word": "merchant",
-      "meaning": "商人",
+      "word": "commerce",
+      "meaning": "商业；贸易",
       "breakdown": [
         {
+          "text": "com",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
           "text": "merc",
-          "meaning": "贸易",
+          "meaning": "买卖，商品",
           "type": "root"
         },
         {
-          "text": "hant",
-          "meaning": "名词后缀，表示人",
+          "text": "e",
+          "meaning": "名词结尾",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "commerce",
-      "meaning": "商业，贸易",
-      "breakdown": [
-        {
-          "text": "com",
-          "meaning": "共同",
-          "type": "prefix"
-        },
-        {
-          "text": "merce",
-          "meaning": "贸易",
-          "type": "root"
-        }
-      ]
-    },
-    {
       "word": "commercial",
-      "meaning": "商业的",
+      "meaning": "商业的；商业广告",
       "breakdown": [
         {
           "text": "com",
-          "meaning": "共同",
+          "meaning": "共同，一起",
           "type": "prefix"
         },
         {
           "text": "merc",
-          "meaning": "贸易",
+          "meaning": "买卖，商品",
           "type": "root"
         },
         {
           "text": "ial",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "merchant",
+      "meaning": "商人；批发商",
+      "breakdown": [
+        {
+          "text": "merch",
+          "meaning": "买卖，商品",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "表示人或事物的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "merchandise",
+      "meaning": "商品；货物",
+      "breakdown": [
+        {
+          "text": "merch",
+          "meaning": "买卖，商品",
+          "type": "root"
+        },
+        {
+          "text": "andise",
+          "meaning": "名词后缀，表示物品或相关事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mercantile",
+      "meaning": "商业的；贸易的",
+      "breakdown": [
+        {
+          "text": "merc",
+          "meaning": "买卖，商品",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "表示相关的人或事物",
+          "type": "suffix"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "mercenary",
-      "meaning": "雇佣兵，唯利是图的",
+      "meaning": "雇佣兵；唯利是图的",
       "breakdown": [
         {
           "text": "merc",
-          "meaning": "金钱",
+          "meaning": "报酬，钱财",
           "type": "root"
         },
         {
           "text": "enary",
-          "meaning": "名词或形容词后缀",
+          "meaning": "形容词或名词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mercy",
+      "meaning": "仁慈；怜悯；宽恕",
+      "breakdown": [
+        {
+          "text": "merc",
+          "meaning": "报酬，恩惠",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "merciful",
+      "meaning": "仁慈的；宽大的",
+      "breakdown": [
+        {
+          "text": "merci",
+          "meaning": "仁慈，恩惠",
+          "type": "root"
+        },
+        {
+          "text": "ful",
+          "meaning": "形容词后缀，表示“充满……的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

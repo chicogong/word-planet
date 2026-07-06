@@ -1,59 +1,98 @@
 {
   "id": "mers",
   "root": "mers",
-  "meaning": [
-    "沉入",
-    "浸入"
+  "aliases": [
+    "merse",
+    "merg",
+    "merge"
   ],
-  "level": "高中",
+  "meaning": [
+    "沉",
+    "浸",
+    "没入水中"
+  ],
+  "origin": "From Latin mergere, mersus, meaning to dip, sink, or plunge.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'mers' 是 'merg' 的另一种形式，表示“沉入，浸水”。想象一个人完全 immerse 在水中或知识里，就像整个人沉进去一样。",
+  "story": "词根 mers 来自拉丁语 mergere，意思是“沉下去、浸入水中”。你可以想象一个小石子扑通一声掉进湖里，慢慢“沉没”到水下，这就是 mers 的核心画面。很多含有 mers、merg、merse 的单词都和“进入、沉入、浸入”有关，比如 immerse 表示“使沉浸”，submerge 表示“淹没”。记住这个水下画面，就容易理解这些词了。",
   "derivatives": [
     {
       "word": "immerse",
-      "meaning": "沉浸",
+      "meaning": "使沉浸；使浸没",
       "breakdown": [
         {
           "text": "im",
-          "meaning": "进入",
+          "meaning": "进入、向内",
           "type": "prefix"
         },
         {
-          "text": "mers",
-          "meaning": "沉入",
+          "text": "merse",
+          "meaning": "沉、浸",
           "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "后缀",
-          "type": "suffix"
         }
       ]
     },
     {
       "word": "immersion",
-      "meaning": "沉浸",
+      "meaning": "沉浸；浸入",
       "breakdown": [
         {
           "text": "im",
-          "meaning": "进入",
+          "meaning": "进入、向内",
           "type": "prefix"
         },
         {
           "text": "mers",
-          "meaning": "沉入",
+          "meaning": "沉、浸",
           "type": "root"
         },
         {
           "text": "ion",
-          "meaning": "名词后缀",
+          "meaning": "名词后缀，表示行为或状态",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "submersible",
-      "meaning": "可潜水的",
+      "word": "immersive",
+      "meaning": "沉浸式的；让人身临其境的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "进入、向内",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉、浸",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀，表示具有……性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "submerge",
+      "meaning": "淹没；潜入水中",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "merge",
+          "meaning": "沉、浸",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "submersion",
+      "meaning": "淹没；浸没",
       "breakdown": [
         {
           "text": "sub",
@@ -62,37 +101,73 @@
         },
         {
           "text": "mers",
-          "meaning": "沉入",
+          "meaning": "沉、浸",
           "type": "root"
         },
         {
-          "text": "ible",
-          "meaning": "能够...的",
+          "text": "ion",
+          "meaning": "名词后缀，表示行为或状态",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "emersion",
-      "meaning": "浮出水面",
+      "word": "submersible",
+      "meaning": "可潜水的；潜水器",
       "breakdown": [
         {
-          "text": "e",
-          "meaning": "出",
+          "text": "sub",
+          "meaning": "在下面",
           "type": "prefix"
         },
         {
           "text": "mers",
-          "meaning": "沉入",
+          "meaning": "沉、浸",
           "type": "root"
         },
         {
-          "text": "ion",
-          "meaning": "名词后缀",
+          "text": "ible",
+          "meaning": "形容词后缀，表示能够……的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "emerge",
+      "meaning": "出现；浮现；露出",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出来、向外",
+          "type": "prefix"
+        },
+        {
+          "text": "merge",
+          "meaning": "沉、浸",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "emergence",
+      "meaning": "出现；显现",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出来、向外",
+          "type": "prefix"
+        },
+        {
+          "text": "merg",
+          "meaning": "沉、浸",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀，表示状态或过程",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  ]
 }

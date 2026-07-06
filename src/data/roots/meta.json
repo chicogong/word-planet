@@ -2,58 +2,82 @@
   "id": "meta",
   "root": "meta",
   "meaning": [
+    "在……之后",
     "超越",
-    "改变"
+    "变化",
+    "关于自身的"
   ],
-  "level": "高中",
+  "origin": "From Ancient Greek meta, meaning after, beyond, with, or change; in modern English it often means beyond or about itself.",
+  "level": "高中、四六级、托福雅思",
   "ageRange": "15-18岁",
-  "story": "词根 'meta' 源自希腊语，意思是“在...之后”、“超越”或“改变”。现代常用在诸如“元数据（metadata）”这样的词汇中。",
+  "story": "meta 来自古希腊语，原来有“在……之后、超越、变化”的意思。你可以想象自己站在一扇普通的门前，推开门后进入“更高一层”的世界：从普通知识到“关于知识的知识”，从普通宇宙到“超越宇宙”。所以看到 meta，就联想到“跳到更高层、发生变化、超越原本的东西”。",
   "derivatives": [
+    {
+      "word": "metaphor",
+      "meaning": "隐喻；比喻",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "跨越；转移",
+          "type": "root"
+        },
+        {
+          "text": "phor",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "metamorphosis",
+      "meaning": "变形；蜕变",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "变化",
+          "type": "root"
+        },
+        {
+          "text": "morph",
+          "meaning": "形状；形态",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "过程；状态，名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
     {
       "word": "metabolism",
       "meaning": "新陈代谢",
       "breakdown": [
         {
           "text": "meta",
-          "meaning": "改变",
+          "meaning": "变化",
           "type": "root"
         },
         {
           "text": "bol",
-          "meaning": "抛",
+          "meaning": "抛；投，引申为变化",
           "type": "root"
         },
         {
           "text": "ism",
-          "meaning": "名词后缀",
+          "meaning": "过程；机制，名词后缀",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "metaphor",
-      "meaning": "隐喻",
-      "breakdown": [
-        {
-          "text": "meta",
-          "meaning": "超越",
-          "type": "root"
-        },
-        {
-          "text": "phor",
-          "meaning": "带来",
-          "type": "root"
-        }
-      ]
-    },
-    {
       "word": "metadata",
-      "meaning": "元数据",
+      "meaning": "元数据；描述数据的数据",
       "breakdown": [
         {
           "text": "meta",
-          "meaning": "超越，元",
-          "type": "prefix"
+          "meaning": "关于自身的；更高层的",
+          "type": "root"
         },
         {
           "text": "data",
@@ -63,26 +87,62 @@
       ]
     },
     {
-      "word": "metamorphosis",
-      "meaning": "变形",
+      "word": "metacognition",
+      "meaning": "元认知；对自己思考过程的认识",
       "breakdown": [
         {
           "text": "meta",
-          "meaning": "改变",
-          "type": "prefix"
-        },
-        {
-          "text": "morph",
-          "meaning": "形状",
+          "meaning": "关于自身的；更高层的",
           "type": "root"
         },
         {
-          "text": "osis",
-          "meaning": "名词后缀，表示过程",
+          "text": "cognit",
+          "meaning": "知道；认识",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "行为或状态，名词后缀",
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "metaphysics",
+      "meaning": "形而上学；研究存在、本质等超越具体事物的问题的学科",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "在……之后；超越",
+          "type": "root"
+        },
+        {
+          "text": "physic",
+          "meaning": "自然；物理",
+          "type": "root"
+        },
+        {
+          "text": "s",
+          "meaning": "学科名词常见结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "metaverse",
+      "meaning": "元宇宙；虚拟的超现实数字世界",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "超越；更高层的",
+          "type": "root"
+        },
+        {
+          "text": "verse",
+          "meaning": "宇宙；世界",
+          "type": "root"
+        }
+      ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

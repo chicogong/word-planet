@@ -1,93 +1,142 @@
 {
   "id": "merg",
   "root": "merg",
-  "meaning": [
-    "沉入",
-    "融合"
+  "aliases": [
+    "merge",
+    "mers",
+    "merse"
   ],
-  "level": "高中",
+  "meaning": [
+    "沉",
+    "浸入",
+    "没入水中"
+  ],
+  "origin": "From Latin mergere, mersus, meaning to dip, sink, or plunge into water",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'merg' 意为“投入水中”或“合并”。想象两条河流汇聚在一起，互相融合（merge）。",
+  "story": "merg 来自拉丁语 mergere，意思是“沉下去、浸入水中”。你可以想象一块石头“咚”地掉进湖里，慢慢 merg 到水下。后来这个动作也引申为“消失、出现、融合”：东西从水里浮出来就是 emerge，沉到水下就是 submerge，两条河流汇到一起就是 merge。记住“水里沉浮”，就能抓住 merg 的核心意思。",
   "derivatives": [
     {
       "word": "merge",
-      "meaning": "合并",
+      "meaning": "合并；融合",
       "breakdown": [
         {
-          "text": "merg",
-          "meaning": "融合",
+          "text": "merge",
+          "meaning": "沉入、融入；这里引申为合到一起",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "merger",
+      "meaning": "合并；并购",
+      "breakdown": [
+        {
+          "text": "merge",
+          "meaning": "合并、融合",
           "type": "root"
         },
         {
-          "text": "e",
-          "meaning": "后缀",
+          "text": "r",
+          "meaning": "名词后缀，表示行为或结果",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "emerge",
-      "meaning": "出现，浮现",
+      "meaning": "出现；浮现；显露",
       "breakdown": [
         {
           "text": "e",
-          "meaning": "出",
+          "meaning": "向外，出来，相当于 ex- 的变体",
           "type": "prefix"
         },
         {
-          "text": "merg",
-          "meaning": "沉入",
+          "text": "merge",
+          "meaning": "沉入、浸入；从沉没处出来",
           "type": "root"
-        },
-        {
-          "text": "e",
-          "meaning": "后缀",
-          "type": "suffix"
         }
       ]
     },
     {
-      "word": "submerge",
-      "meaning": "淹没",
+      "word": "emergence",
+      "meaning": "出现；浮现；兴起",
       "breakdown": [
         {
-          "text": "sub",
-          "meaning": "在下面",
+          "text": "e",
+          "meaning": "向外，出来，相当于 ex- 的变体",
           "type": "prefix"
         },
         {
           "text": "merg",
-          "meaning": "沉入",
+          "meaning": "沉、浸入；这里表示从隐藏处出来",
           "type": "root"
         },
         {
-          "text": "e",
-          "meaning": "后缀",
+          "text": "ence",
+          "meaning": "名词后缀，表示状态或过程",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "emergency",
-      "meaning": "紧急情况",
+      "meaning": "紧急情况；突发事件",
       "breakdown": [
         {
           "text": "e",
-          "meaning": "出",
+          "meaning": "向外，出来，相当于 ex- 的变体",
           "type": "prefix"
         },
         {
           "text": "merg",
-          "meaning": "浮现",
+          "meaning": "沉、浸入；这里引申为突然出现",
           "type": "root"
         },
         {
           "text": "ency",
-          "meaning": "名词后缀",
+          "meaning": "名词后缀，表示状态或情况",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "submerge",
+      "meaning": "使浸没；潜入水中；淹没",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面，向下",
+          "type": "prefix"
+        },
+        {
+          "text": "merge",
+          "meaning": "沉、浸入",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "immerse",
+      "meaning": "使沉浸；使浸入；专心投入",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "进入，在里面，相当于 in- 的变体",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉、浸入，是 merg 的变体",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "不发音字母，构成动词拼写",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin mergere, meaning to dip, sink, or immerse."
+  ]
 }

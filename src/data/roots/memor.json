@@ -1,78 +1,140 @@
 {
   "id": "memor",
   "root": "memor",
-  "meaning": [
-    "记忆",
-    "记住"
+  "aliases": [
+    "memori"
   ],
-  "level": "小学",
-  "ageRange": "9-12岁",
-  "story": "词根 'memor' 来自拉丁语，表示“记忆”。我们的大脑就像一个巨大的宝库，里面装满了我们‘记住’（memorize）的点点滴滴。",
+  "meaning": [
+    "记住",
+    "记忆",
+    "提醒"
+  ],
+  "origin": "From Latin memor, meaning mindful or remembering, with related memoria meaning memory and memorare meaning to remind or mention.",
+  "level": "高中、四六级",
+  "ageRange": "13-18岁",
+  "story": "memor 来自拉丁语，意思是“记得、留心”。你可以把它想象成大脑里的“记忆小精灵”，每当重要的事出现，它就举牌提醒你：别忘了！所以看到 memor，就想到 memory（记忆）、memorial（纪念物）这类和“记住”有关的单词。",
   "derivatives": [
     {
       "word": "memory",
-      "meaning": "记忆",
+      "meaning": "记忆；记忆力；回忆",
       "breakdown": [
         {
           "text": "memor",
-          "meaning": "记忆",
+          "meaning": "记忆，记住",
           "type": "root"
         },
         {
           "text": "y",
-          "meaning": "名词后缀",
+          "meaning": "名词后缀，表示事物或状态",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "memorize",
-      "meaning": "记住",
+      "meaning": "记住；背熟",
       "breakdown": [
         {
           "text": "memor",
-          "meaning": "记忆",
+          "meaning": "记忆，记住",
           "type": "root"
         },
         {
           "text": "ize",
-          "meaning": "动词后缀，表示做...",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "memorial",
-      "meaning": "纪念的，纪念碑",
-      "breakdown": [
-        {
-          "text": "memor",
-          "meaning": "记忆",
-          "type": "root"
-        },
-        {
-          "text": "ial",
-          "meaning": "名词或形容词后缀",
+          "meaning": "动词后缀，表示“使……化、做……”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "memorable",
-      "meaning": "难忘的",
+      "meaning": "难忘的；值得记住的",
       "breakdown": [
         {
           "text": "memor",
-          "meaning": "记忆",
+          "meaning": "记忆，记住",
           "type": "root"
         },
         {
           "text": "able",
-          "meaning": "形容词后缀，表示能够...的",
+          "meaning": "形容词后缀，表示“能够……的、值得……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "memorial",
+      "meaning": "纪念物；纪念碑；纪念的",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆，记住",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词或名词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "memorandum",
+      "meaning": "备忘录；便笺",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆，记住",
+          "type": "root"
+        },
+        {
+          "text": "andum",
+          "meaning": "名词后缀，表示“需要被记下的东西”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "commemorate",
+      "meaning": "纪念；庆祝以表示纪念",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同，一起；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "memor",
+          "meaning": "记忆，记住",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“做、使成为”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "immemorial",
+      "meaning": "远古的；久远得无法记忆的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "不，无",
+          "type": "prefix"
+        },
+        {
+          "text": "memor",
+          "meaning": "记忆，记住",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀，表示“与……有关的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

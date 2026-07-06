@@ -1,88 +1,170 @@
 {
   "id": "minist",
   "root": "minist",
+  "aliases": [
+    "ministr"
+  ],
   "meaning": [
     "服务",
-    "协助"
+    "照料",
+    "管理"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'minist' 源自拉丁语 'minister'，意思是“仆人”或“助手”。如今它常被用来指代那些为公众服务的高级官员或部长。",
+  "origin": "From Latin minister, meaning servant or attendant, and ministrare, meaning to serve, attend to, or manage; related to minus, meaning less, because a servant was originally someone in a lower position who helped others.",
+  "level": "高中、四六级",
+  "ageRange": "14-18岁",
+  "story": "minist 来自拉丁语 minister，原意是“仆人、助手”。可以想象一位学校活动的“小管家”，他不是发号施令的大老板，而是忙着服务大家、安排事务、照料细节。所以看到 minist 或 ministr，就联想到“服务”和“管理”。",
   "derivatives": [
     {
       "word": "minister",
-      "meaning": "部长，大臣",
+      "meaning": "部长；牧师；服务者",
       "breakdown": [
         {
           "text": "minist",
-          "meaning": "服务",
+          "meaning": "服务；照料；管理",
           "type": "root"
         },
         {
           "text": "er",
-          "meaning": "名词后缀，表示人",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "administer",
-      "meaning": "管理，执行",
-      "breakdown": [
-        {
-          "text": "ad",
-          "meaning": "去",
-          "type": "prefix"
-        },
-        {
-          "text": "minist",
-          "meaning": "服务",
-          "type": "root"
-        },
-        {
-          "text": "er",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "administration",
-      "meaning": "行政，管理",
-      "breakdown": [
-        {
-          "text": "ad",
-          "meaning": "去",
-          "type": "prefix"
-        },
-        {
-          "text": "minist",
-          "meaning": "服务",
-          "type": "root"
-        },
-        {
-          "text": "ration",
-          "meaning": "名词后缀",
+          "meaning": "表示人，……的人",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "ministry",
-      "meaning": "内阁，部",
+      "meaning": "政府部门；牧师职责；服务工作",
       "breakdown": [
         {
-          "text": "minist",
-          "meaning": "服务",
+          "text": "ministr",
+          "meaning": "服务；照料；管理",
           "type": "root"
         },
         {
-          "text": "ry",
-          "meaning": "名词后缀，表示机构",
+          "text": "y",
+          "meaning": "名词后缀，表示状态、机构或职责",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ministerial",
+      "meaning": "部长的；牧师的",
+      "breakdown": [
+        {
+          "text": "minist",
+          "meaning": "服务；照料；管理",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "表示人，……的人",
+          "type": "suffix"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administer",
+      "meaning": "管理；执行；给予（药物等）",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向；去；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务；照料；管理",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "动词后缀，使成为动词",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administration",
+      "meaning": "管理；行政部门；政府",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向；去；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务；照料；管理",
+          "type": "root"
+        },
+        {
+          "text": "r",
+          "meaning": "连接字母，使发音和拼写更自然",
+          "type": "connector"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示行为、过程或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administrator",
+      "meaning": "管理者；行政人员",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向；去；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务；照料；管理",
+          "type": "root"
+        },
+        {
+          "text": "r",
+          "meaning": "连接字母，使发音和拼写更自然",
+          "type": "connector"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示“做某事的人”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administrative",
+      "meaning": "行政的；管理的",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向；去；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务；照料；管理",
+          "type": "root"
+        },
+        {
+          "text": "r",
+          "meaning": "连接字母，使发音和拼写更自然",
+          "type": "connector"
+        },
+        {
+          "text": "ative",
+          "meaning": "形容词后缀，表示“具有……性质的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

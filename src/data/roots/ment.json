@@ -1,43 +1,149 @@
 {
   "id": "ment",
   "root": "ment",
-  "meaning": ["心智", "思考"],
-  "origin": "拉丁语",
-  "level": "高中",
+  "aliases": [
+    "mens"
+  ],
+  "meaning": [
+    "心智",
+    "思想",
+    "思考"
+  ],
+  "origin": "From Latin mens, genitive mentis, meaning mind; ultimately from Proto-Indo-European *men-, meaning to think.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'ment' 来源于拉丁语 'mens' 或 'mentis'，意思是'头脑'或'心智'。当你集中精神（mental）思考时，你的大脑就像一台精密的计算机。注意区分作为词根的 'ment' 和作为名词后缀的 '-ment'！",
+  "story": "ment 来自拉丁语 mens / mentis，意思是“心、思想”。你可以把 ment 想象成 mind（头脑）的亲戚：当一个想法进入头脑，就会被 mention（提到）；用头脑判断后说出 comment（评论）；一个人的 mental 状态就是“心理的”。记住：ment 常和“脑中想法、心理活动”有关。但要注意，很多单词结尾的 -ment 只是名词后缀，不一定表示“心智”。",
   "derivatives": [
     {
       "word": "mental",
-      "meaning": "精神的，大脑的",
+      "meaning": "心理的；精神的；智力的",
       "breakdown": [
-        {"text": "ment", "meaning": "心智", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mentality",
-      "meaning": "心态，思想方法",
+      "meaning": "心态；思维方式",
       "breakdown": [
-        {"text": "ment", "meaning": "心智", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"},
-        {"text": "ity", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示“性质、状态”",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mention",
-      "meaning": "提及，说到",
+      "meaning": "提到；说起",
       "breakdown": [
-        {"text": "ment", "meaning": "思考，记忆", "type": "root"},
-        {"text": "ion", "meaning": "名词/动词后缀", "type": "suffix"}
+        {
+          "text": "ment",
+          "meaning": "心智，思想；脑中想到的内容",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，也可表示动作或结果",
+          "type": "suffix"
+        }
       ]
     },
     {
-      "word": "mentor",
-      "meaning": "导师，顾问",
+      "word": "comment",
+      "meaning": "评论；意见；发表意见",
       "breakdown": [
-        {"text": "ment", "meaning": "心智，建议", "type": "root"},
-        {"text": "or", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "com",
+          "meaning": "共同；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "commentary",
+      "meaning": "评论；解说；实况报道",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示“与……有关的事物”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dementia",
+      "meaning": "痴呆症；认知障碍",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "离开；失去；向下",
+          "type": "prefix"
+        },
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，常表示“疾病或状态”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "demented",
+      "meaning": "精神错乱的；发疯的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "离开；失去",
+          "type": "prefix"
+        },
+        {
+          "text": "ment",
+          "meaning": "心智，思想",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀，表示“处于……状态的”",
+          "type": "suffix"
+        }
       ]
     }
   ]

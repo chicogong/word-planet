@@ -1,73 +1,157 @@
 {
   "id": "mend",
   "root": "mend",
-  "meaning": [
-    "修补",
-    "缺陷"
+  "aliases": [
+    "emend",
+    "amend"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'mend' 源于拉丁语，指“错误”或“缺点”。后来引申为“修正错误”、“修补”。",
+  "meaning": [
+    "修理",
+    "改正",
+    "使变好"
+  ],
+  "origin": "From Latin emendare, meaning to correct or free from fault, related to menda / mendum meaning a fault or defect; it entered English through Old French amender and Middle English amenden.",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "mend 这个词根和“修理、改正”有关。它的远祖来自拉丁语，原本表示“把错误或缺点去掉”。你可以想象一个小修理匠拿着工具箱，看到破洞就补，看到错字就改：衣服破了要 mend，文章有错要 amend，古书文字有误要 emend。记住：mend 就像“修补小能手”，核心意思是“修好、改好”。",
   "derivatives": [
     {
-      "word": "amend",
-      "meaning": "修改，改进",
+      "word": "mend",
+      "meaning": "修理；改善；恢复",
       "breakdown": [
         {
-          "text": "a",
-          "meaning": "出",
-          "type": "prefix"
-        },
-        {
           "text": "mend",
-          "meaning": "缺陷",
+          "meaning": "修理；改正；使变好",
           "type": "root"
         }
       ]
     },
     {
-      "word": "mend",
-      "meaning": "修补",
+      "word": "mender",
+      "meaning": "修理者；修补工",
       "breakdown": [
         {
           "text": "mend",
-          "meaning": "修补",
+          "meaning": "修理；改正；使变好",
           "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "表示人：……的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mending",
+      "meaning": "修补；需要修补的东西",
+      "breakdown": [
+        {
+          "text": "mend",
+          "meaning": "修理；改正；使变好",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "名词或动名词后缀，表示动作或事情",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amend",
+      "meaning": "修改；修正；改进",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "使……，加强动作",
+          "type": "prefix"
+        },
+        {
+          "text": "mend",
+          "meaning": "修理；改正；使变好",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "amendment",
+      "meaning": "修正；修正案；改进",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "使……，加强动作",
+          "type": "prefix"
+        },
+        {
+          "text": "mend",
+          "meaning": "修理；改正；使变好",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示行为、结果或事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amends",
+      "meaning": "赔偿；补偿；弥补过错，常见搭配 make amends",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "使……，加强动作",
+          "type": "prefix"
+        },
+        {
+          "text": "mend",
+          "meaning": "修理；改正；使变好",
+          "type": "root"
+        },
+        {
+          "text": "s",
+          "meaning": "名词复数后缀",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "emend",
-      "meaning": "校订",
+      "meaning": "校订；订正，尤指修改文章或古籍中的错误",
       "breakdown": [
         {
           "text": "e",
-          "meaning": "出",
+          "meaning": "向外；去掉",
           "type": "prefix"
         },
         {
           "text": "mend",
-          "meaning": "缺陷",
+          "meaning": "修理；改正；使变好",
           "type": "root"
         }
       ]
     },
     {
-      "word": "mendacious",
-      "meaning": "虚假的",
+      "word": "emendation",
+      "meaning": "校订；订正；修改处",
       "breakdown": [
         {
+          "text": "e",
+          "meaning": "向外；去掉",
+          "type": "prefix"
+        },
+        {
           "text": "mend",
-          "meaning": "错误",
+          "meaning": "修理；改正；使变好",
           "type": "root"
         },
         {
-          "text": "acious",
-          "meaning": "形容词后缀，多...的",
+          "text": "ation",
+          "meaning": "名词后缀，表示行为、过程或结果",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }
