@@ -78,7 +78,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "grieving",
+      "meaning": "悲伤的，哀悼中的",
+      "breakdown": [
+        {
+          "text": "griev",
+          "meaning": "沉重，悲伤",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词/动名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin gravis through Old French grever/grief, meaning heavy, serious, or burdensome."
 }

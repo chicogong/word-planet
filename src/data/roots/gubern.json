@@ -1,6 +1,9 @@
 {
   "id": "gubern",
   "root": "gubern",
+  "aliases": [
+    "govern"
+  ],
   "meaning": [
     "统治",
     "管理",
@@ -73,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "governance",
+      "meaning": "治理，管理方式",
+      "breakdown": [
+        {
+          "text": "govern",
+          "meaning": "管理，统治",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀，状态或行为",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin gubernare, from Greek kybernan, meaning to steer, govern, or pilot a ship."
 }

@@ -1,6 +1,11 @@
 {
   "id": "hem",
   "root": "hem",
+  "aliases": [
+    "hemo",
+    "hemat",
+    "hemato"
+  ],
   "meaning": [
     "血"
   ],
@@ -76,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "hematoma",
+      "meaning": "血肿",
+      "breakdown": [
+        {
+          "text": "hemat",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "oma",
+          "meaning": "肿块，肿瘤样结构",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek haima/haimatos, meaning blood; English medical terms often use hem-, hemo-, hemat-, or hemato-."
 }

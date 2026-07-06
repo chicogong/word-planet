@@ -1,6 +1,10 @@
 {
   "id": "gyn",
   "root": "gyn",
+  "aliases": [
+    "gyno",
+    "gyne"
+  ],
   "meaning": [
     "妇女",
     "女性"
@@ -92,7 +96,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "gynophobia",
+      "meaning": "恐女症，对女性的恐惧",
+      "breakdown": [
+        {
+          "text": "gyno",
+          "meaning": "女性，gyn变体",
+          "type": "root"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek gyne/gynaikos, meaning woman or female."
 }

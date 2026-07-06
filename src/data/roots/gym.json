@@ -67,7 +67,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "gymnastic",
+      "meaning": "体操的，体育训练的",
+      "breakdown": [
+        {
+          "text": "gym",
+          "meaning": "运动，训练",
+          "type": "root"
+        },
+        {
+          "text": "nastic",
+          "meaning": "形容词后缀，与运动有关的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek gymnos, meaning naked; ancient athletic training led to the gymnasium sense."
 }

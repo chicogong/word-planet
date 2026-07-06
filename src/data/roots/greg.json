@@ -88,6 +88,27 @@
           "meaning": "make/do"
         }
       ]
+    },
+    {
+      "word": "egregious",
+      "meaning": "极坏的，异乎寻常的",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "greg",
+          "type": "root",
+          "meaning": "flock"
+        },
+        {
+          "text": "ious",
+          "type": "suffix",
+          "meaning": "full of"
+        }
+      ]
     }
   ]
 }

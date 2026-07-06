@@ -1,6 +1,9 @@
 {
   "id": "haur",
   "root": "haur",
+  "aliases": [
+    "haust"
+  ],
   "meaning": [
     "抽",
     "拉",
@@ -88,7 +91,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "exhaustible",
+      "meaning": "会被耗尽的，可用尽的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取，haur变体",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "可以……的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin haurire/haustus, meaning to draw up, drink, or drain."
 }

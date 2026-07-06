@@ -78,7 +78,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "degust",
+      "meaning": "品尝，鉴赏味道",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "gust",
+          "meaning": "品尝",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin gustare/gustus, meaning to taste."
 }

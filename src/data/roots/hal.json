@@ -86,7 +86,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "inhalation",
+      "meaning": "吸入，吸气",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "hal",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek hals/halos, meaning salt or sea."
+  "origin": "From Latin halare, meaning to breathe."
 }

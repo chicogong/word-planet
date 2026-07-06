@@ -73,6 +73,22 @@
           "meaning": "written"
         }
       ]
+    },
+    {
+      "word": "anagram",
+      "meaning": "变位词，字母重组词",
+      "breakdown": [
+        {
+          "text": "ana",
+          "type": "prefix",
+          "meaning": "back, again"
+        },
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "written"
+        }
+      ]
     }
   ]
 }
