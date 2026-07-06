@@ -77,7 +77,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "reiteration",
+      "meaning": "重申，反复说明",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再一次",
+          "type": "prefix"
+        },
+        {
+          "text": "iter",
+          "meaning": "重复",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，行为或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iterum, meaning again, and iterare, meaning to repeat or do again."
 }

@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "isometric",
+      "meaning": "等距的，等量的",
+      "breakdown": [
+        {
+          "text": "iso",
+          "meaning": "相等，相同",
+          "type": "prefix"
+        },
+        {
+          "text": "metric",
+          "meaning": "测量的",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek isos, meaning equal or same, common in scientific terms for equal measure, position, or condition."
 }

@@ -82,6 +82,27 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "intracellular",
+      "meaning": "细胞内的",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "内部，在……之内",
+          "type": "prefix"
+        },
+        {
+          "text": "cell",
+          "meaning": "细胞",
+          "type": "root"
+        },
+        {
+          "text": "ular",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin intra, meaning within or inside."

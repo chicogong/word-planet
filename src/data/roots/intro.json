@@ -82,6 +82,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "introversion",
+      "meaning": "内向，内倾",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "vers",
+          "meaning": "转，转向",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin intro, meaning inward or within."

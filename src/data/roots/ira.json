@@ -1,6 +1,9 @@
 {
   "id": "ira",
   "root": "ira",
+  "aliases": [
+    "ir"
+  ],
   "meaning": [
     "愤怒"
   ],
@@ -71,7 +74,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "irately",
+      "meaning": "愤怒地，气冲冲地",
+      "breakdown": [
+        {
+          "text": "ir",
+          "meaning": "愤怒，ira 的变体",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词构词成分",
+          "type": "suffix"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin ira, meaning anger; English ire and irate preserve the same anger sense through later French and Latin forms."
 }

@@ -1,6 +1,9 @@
 {
   "id": "init",
   "root": "init",
+  "aliases": [
+    "initi"
+  ],
   "meaning": [
     "开始",
     "进入"
@@ -72,7 +75,33 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "initializer",
+      "meaning": "初始化程序，初始化器",
+      "breakdown": [
+        {
+          "text": "init",
+          "meaning": "开始，初始化",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词构词成分",
+          "type": "suffix"
+        },
+        {
+          "text": "iz",
+          "meaning": "使成为，使做",
+          "type": "suffix"
+        },
+        {
+          "text": "er",
+          "meaning": "执行者或工具",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin initium, meaning beginning or entrance, related to inire, meaning to go in or begin."
 }

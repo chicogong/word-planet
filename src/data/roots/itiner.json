@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "itinerancy",
+      "meaning": "巡回，流动生活",
+      "breakdown": [
+        {
+          "text": "itiner",
+          "meaning": "旅程，行走",
+          "type": "root"
+        },
+        {
+          "text": "ancy",
+          "meaning": "状态，性质",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iter, with stem itiner-, meaning journey, road, or route."
 }

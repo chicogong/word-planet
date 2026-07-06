@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "insular",
+      "meaning": "岛屿的；孤立的",
+      "breakdown": [
+        {
+          "text": "insul",
+          "meaning": "岛屿，隔离",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin insula, meaning island. English insulation extends the island idea to separation or isolation."
 }
