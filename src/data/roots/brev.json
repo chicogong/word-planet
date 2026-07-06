@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "缩写词 (a shortened form of a word or phrase)"
+    },
+    {
+      "word": "breviary",
+      "breakdown": [
+        {
+          "text": "brevi",
+          "type": "root",
+          "meaning": "短，简略"
+        },
+        {
+          "text": "ary",
+          "type": "suffix",
+          "meaning": "名词后缀，书或集合"
+        }
+      ],
+      "meaning": "日课经书，摘要 (a short book or summary)"
     }
   ]
 }

@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cauterant",
+      "meaning": "烧灼剂，腐蚀剂",
+      "breakdown": [
+        {
+          "text": "caut",
+          "meaning": "烧，烙",
+          "type": "root"
+        },
+        {
+          "text": "erant",
+          "meaning": "表示物或作用者的后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin cautus/cavere, commonly taught as careful, guarded, or beware."
+  "origin": "From Greek kauter/kauterion, meaning a burning or branding iron; related to medical cauterizing by burning."
 }

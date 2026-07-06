@@ -73,6 +73,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "caption",
+      "meaning": "标题，说明文字",
+      "breakdown": [
+        {
+          "text": "capt",
+          "meaning": "抓取，拿住",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin capere/caput by context, commonly taught as take, seize, head, or chief."

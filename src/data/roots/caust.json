@@ -72,7 +72,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "encaustic",
+      "meaning": "蜡画法的，烧蜡画的",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "在……中，使进入",
+          "type": "prefix"
+        },
+        {
+          "text": "caust",
+          "meaning": "燃烧，烧热",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek kaustos, meaning burned or combustible, from kaiein, to burn."
 }

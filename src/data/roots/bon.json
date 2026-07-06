@@ -71,7 +71,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "bonhomie",
+      "meaning": "亲切，和蔼，友善",
+      "breakdown": [
+        {
+          "text": "bon",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "hom",
+          "meaning": "人，来自 homme（人）",
+          "type": "root"
+        },
+        {
+          "text": "ie",
+          "meaning": "名词后缀，表示状态或性质",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "French-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin bonus (good), often entering English through French forms such as bon and bonne."
 }

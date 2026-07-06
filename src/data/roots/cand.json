@@ -72,6 +72,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "incandescent",
+      "meaning": "白炽的，发光的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入，使处于",
+          "type": "prefix"
+        },
+        {
+          "text": "cand",
+          "meaning": "发光，白亮",
+          "type": "root"
+        },
+        {
+          "text": "escent",
+          "meaning": "开始变成……的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin candidus/candere, meaning white, bright, or glowing."

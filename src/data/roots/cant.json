@@ -76,6 +76,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "descant",
+      "meaning": "高声部旋律；详述",
+      "breakdown": [
+        {
+          "text": "des",
+          "meaning": "分开，向下",
+          "type": "prefix"
+        },
+        {
+          "text": "cant",
+          "meaning": "唱",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Latin cantare, meaning to sing."

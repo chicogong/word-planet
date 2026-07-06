@@ -67,6 +67,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "encamp",
+      "meaning": "扎营，安营",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "使进入，使处于",
+          "type": "prefix"
+        },
+        {
+          "text": "camp",
+          "meaning": "营地",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Latin campus, meaning field or open ground."

@@ -37,7 +37,7 @@
         {
           "text": "i",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "vore",
@@ -79,6 +79,32 @@
         {
           "text": "ate",
           "meaning": "动词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "carnivorous",
+      "meaning": "食肉的",
+      "breakdown": [
+        {
+          "text": "carn",
+          "meaning": "肉",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词",
+          "type": "connector"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
           "type": "suffix"
         }
       ]

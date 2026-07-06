@@ -82,6 +82,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cascade",
+      "meaning": "瀑布，倾泻",
+      "breakdown": [
+        {
+          "text": "cas",
+          "meaning": "落下，cad变体",
+          "type": "root"
+        },
+        {
+          "text": "cade",
+          "meaning": "名词后缀，表示结果或事物",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin cadere, meaning to fall."

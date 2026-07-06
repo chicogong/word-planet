@@ -78,6 +78,22 @@
         }
       ],
       "meaning": "人均的 (for each person)"
+    },
+    {
+      "word": "capitol",
+      "breakdown": [
+        {
+          "text": "capit",
+          "type": "root",
+          "meaning": "头，首要"
+        },
+        {
+          "text": "ol",
+          "type": "suffix",
+          "meaning": "名词后缀，地点或建筑"
+        }
+      ],
+      "meaning": "国会大厦，议会大厦 (a chief government building)"
     }
   ]
 }

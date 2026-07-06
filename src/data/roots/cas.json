@@ -77,6 +77,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "occasional",
+      "meaning": "偶尔的，偶然的",
+      "breakdown": [
+        {
+          "text": "oc",
+          "meaning": "朝向，发生",
+          "type": "prefix"
+        },
+        {
+          "text": "cas",
+          "meaning": "发生，降临",
+          "type": "root"
+        },
+        {
+          "text": "ional",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Variant form of a related root; verify exact source form before classroom citation."
