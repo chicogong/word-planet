@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "doctorate",
+      "meaning": "博士学位",
+      "breakdown": [
+        {
+          "text": "doctor",
+          "meaning": "博士，有学问的人",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "名词后缀，表示资格或地位",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "From Latin docere/doctus, meaning to teach or instruct; doct is the taught/learned form seen in doctor and doctrine."
 }

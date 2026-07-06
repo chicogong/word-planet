@@ -1,6 +1,11 @@
 {
   "id": "doc",
   "root": "doc",
+  "aliases": [
+    "docu",
+    "document",
+    "doctr"
+  ],
   "meaning": [
     "教"
   ],
@@ -71,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "doctrine",
+      "meaning": "教义，学说",
+      "breakdown": [
+        {
+          "text": "doc",
+          "meaning": "教",
+          "type": "root"
+        },
+        {
+          "text": "trine",
+          "meaning": "名词后缀，表示被教导的内容",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin docere/doctus, meaning to teach or instruct."
 }

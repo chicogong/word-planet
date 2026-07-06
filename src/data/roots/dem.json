@@ -88,6 +88,22 @@
         }
       ],
       "meaning": "大流行病 (prevalent over a whole country or the world)"
+    },
+    {
+      "word": "demagogue",
+      "breakdown": [
+        {
+          "text": "dem",
+          "type": "root",
+          "meaning": "人民，民众"
+        },
+        {
+          "text": "agogue",
+          "type": "suffix",
+          "meaning": "领导者，煽动者"
+        }
+      ],
+      "meaning": "煽动民众的政客 (a leader who appeals to popular desires and prejudices)"
     }
   ]
 }

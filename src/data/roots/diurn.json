@@ -1,6 +1,9 @@
 {
   "id": "diurn",
   "root": "diurn",
+  "aliases": [
+    "journ"
+  ],
   "meaning": [
     "白天",
     "每日"
@@ -77,7 +80,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "sojourn",
+      "meaning": "短暂停留，旅居",
+      "breakdown": [
+        {
+          "text": "so",
+          "meaning": "在……下，停留",
+          "type": "prefix"
+        },
+        {
+          "text": "journ",
+          "meaning": "日子，一天的停留",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin diurnus, meaning daily or of the day; later French jour/journ forms appear in journal and journey."
 }

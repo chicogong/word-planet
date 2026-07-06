@@ -77,7 +77,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "occur",
+      "meaning": "发生，出现",
+      "breakdown": [
+        {
+          "text": "oc",
+          "meaning": "朝向，遇到",
+          "type": "prefix"
+        },
+        {
+          "text": "cur",
+          "meaning": "跑，发生，curr变体",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin currere/cursus, meaning to run; curr is common in current and currency."
 }

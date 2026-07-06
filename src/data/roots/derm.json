@@ -87,6 +87,22 @@
         }
       ],
       "meaning": "厚皮动物，如大象或犀牛 (a very large mammal with thick skin)"
+    },
+    {
+      "word": "dermis",
+      "breakdown": [
+        {
+          "text": "derm",
+          "type": "root",
+          "meaning": "皮肤"
+        },
+        {
+          "text": "is",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "真皮 (the layer of skin below the epidermis)"
     }
   ]
 }

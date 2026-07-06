@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "deny the truth of a statement by asserting the opposite (反驳)"
+    },
+    {
+      "word": "verdict",
+      "breakdown": [
+        {
+          "text": "ver",
+          "type": "root",
+          "meaning": "true"
+        },
+        {
+          "text": "dict",
+          "type": "root",
+          "meaning": "speak"
+        }
+      ],
+      "meaning": "a formal decision or judgment (裁决，判决)"
     }
   ],
   "id": "dict",

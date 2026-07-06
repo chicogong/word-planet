@@ -77,7 +77,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "dextrorotary",
+      "meaning": "右旋的",
+      "breakdown": [
+        {
+          "text": "dextro",
+          "meaning": "右，向右",
+          "type": "root"
+        },
+        {
+          "text": "rotary",
+          "meaning": "旋转的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin dexter, meaning right-hand or skillful."
 }

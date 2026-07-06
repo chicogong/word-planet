@@ -71,7 +71,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "demisemiquaver",
+      "meaning": "三十二分音符",
+      "breakdown": [
+        {
+          "text": "demi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "quaver",
+          "meaning": "八分音符",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Old French demi, from Latin dimidius, meaning half."
 }
