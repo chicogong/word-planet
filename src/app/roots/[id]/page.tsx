@@ -1,6 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import { getRootData, getAllRootIds } from "@/lib/roots";
+import { getRootData, getAllRootIds, getDerivativeCrossReferences } from "@/lib/roots";
 import { LightUpButton } from "@/components/LightUpButton";
 import { WordAlchemistGame } from "@/components/WordAlchemistGame";
 import { MemoryVisualCard } from "@/components/MemoryVisualCard";
@@ -44,6 +44,8 @@ export default async function RootDetailPage({ params }: PageProps) {
   if (!rootData) {
     notFound();
   }
+
+  const derivativeCrossReferences = getDerivativeCrossReferences(rootData);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-teal-200">
@@ -133,6 +135,21 @@ export default async function RootDetailPage({ params }: PageProps) {
                   <div className="w-full md:w-6/12 flex flex-col">
                     <span className="text-slate-900 font-bold text-xl">{item.word}</span>
                     <span className="text-slate-500 mt-1">{item.meaning}</span>
+                    {derivativeCrossReferences[item.word.toLowerCase()]?.length ? (
+                      <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-400">
+                        <span>也连接到</span>
+                        {derivativeCrossReferences[item.word.toLowerCase()].map((reference) => (
+                          <Link
+                            key={reference.id}
+                            href={`/roots/${reference.id}`}
+                            className="rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 font-semibold text-amber-700 transition-colors hover:border-amber-300 hover:bg-amber-100"
+                            title={reference.meaning.join(", ")}
+                          >
+                            {reference.root}
+                          </Link>
+                        ))}
+                      </div>
+                    ) : null}
                   </div>
                 </div>
               ))}

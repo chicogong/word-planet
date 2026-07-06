@@ -7,6 +7,12 @@ export interface RootDerivative {
   meaning: string;
 }
 
+export interface DerivativeCrossReference {
+  id: string;
+  root: string;
+  meaning: string[];
+}
+
 export interface RootData {
   id: string;
   root: string;
@@ -52,4 +58,28 @@ export function getAllRootsData(): RootData[] {
   const ids = getAllRootIds();
   const roots = ids.map(id => getRootData(id)).filter(Boolean) as RootData[];
   return roots.sort((a, b) => a.id.localeCompare(b.id));
+}
+
+export function getDerivativeCrossReferences(rootData: RootData): Record<string, DerivativeCrossReference[]> {
+  const currentId = rootData.id.toLowerCase();
+  const words = new Set(rootData.derivatives.map((derivative) => derivative.word.toLowerCase()));
+  const references: Record<string, DerivativeCrossReference[]> = {};
+
+  for (const root of getAllRootsData()) {
+    if (root.id.toLowerCase() === currentId) continue;
+
+    for (const derivative of root.derivatives) {
+      const wordKey = derivative.word.toLowerCase();
+      if (!words.has(wordKey)) continue;
+
+      references[wordKey] ??= [];
+      references[wordKey].push({
+        id: root.id,
+        root: root.root,
+        meaning: root.meaning,
+      });
+    }
+  }
+
+  return references;
 }
