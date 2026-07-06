@@ -1,6 +1,9 @@
 {
   "id": "dic",
   "root": "dic",
+  "aliases": [
+    "dict"
+  ],
   "meaning": [
     "speak (说)",
     "declare (宣布)"
@@ -56,14 +59,9 @@
           "meaning": "before"
         },
         {
-          "text": "dic",
+          "text": "dict",
           "type": "root",
           "meaning": "speak"
-        },
-        {
-          "text": "t",
-          "type": "suffix",
-          "meaning": "拼写补足"
         }
       ],
       "meaning": "预测 (say before it happens)"
@@ -77,17 +75,28 @@
           "meaning": "against"
         },
         {
-          "text": "dic",
+          "text": "dict",
           "type": "root",
           "meaning": "speak"
-        },
-        {
-          "text": "t",
-          "type": "suffix",
-          "meaning": "拼写补足"
         }
       ],
       "meaning": "反驳 (speak against)"
+    },
+    {
+      "word": "verdict",
+      "breakdown": [
+        {
+          "text": "ver",
+          "type": "root",
+          "meaning": "true"
+        },
+        {
+          "text": "dict",
+          "type": "root",
+          "meaning": "speak"
+        }
+      ],
+      "meaning": "裁决，判决 (a true saying or formal decision)"
     }
   ]
 }

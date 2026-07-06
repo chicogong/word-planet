@@ -24,6 +24,10 @@ function rootVariants(value) {
     .filter(Boolean);
 }
 
+function uniqueValues(values) {
+  return Array.from(new Set(values.filter(Boolean)));
+}
+
 export function cleanModelJson(content) {
   const trimmed = String(content || '').trim();
   return trimmed
@@ -41,6 +45,7 @@ export function validateRootData(data, options = {}) {
   const expectedRoot = normalizeWord(expectedId || data.id);
   const strictChinese = Boolean(options.strictChinese);
   const generated = Boolean(options.generated);
+  const acceptedRootForms = new Set([expectedRoot]);
 
   if (!isPlainObject(data)) {
     add(errors, 'invalid_root_object', 'Root data must be a JSON object.');
@@ -62,6 +67,22 @@ export function validateRootData(data, options = {}) {
     add(errors, 'missing_root', "Missing or invalid 'root'.");
   } else if (expectedRoot && !rootVariants(data.root).includes(expectedRoot)) {
     add(generated ? errors : warnings, 'root_identity_mismatch', `'root' should include expected id '${expectedRoot}'.`);
+  }
+
+  if (typeof data.root === 'string') {
+    rootVariants(data.root).forEach(value => acceptedRootForms.add(value));
+  }
+
+  if (data.aliases !== undefined) {
+    if (!Array.isArray(data.aliases)) {
+      add(errors, 'invalid_aliases', "Optional 'aliases' should be an array of root variant strings.");
+    } else {
+      const normalizedAliases = uniqueValues(data.aliases.flatMap(rootVariants));
+      if (normalizedAliases.length !== data.aliases.length) {
+        add(warnings, 'aliases_normalization', "'aliases' should contain unique lowercase root forms without punctuation.");
+      }
+      normalizedAliases.forEach(value => acceptedRootForms.add(value));
+    }
   }
 
   if (!Array.isArray(data.meaning) || data.meaning.length === 0) {
@@ -158,9 +179,10 @@ export function validateRootData(data, options = {}) {
     const rootParts = deriv.breakdown.filter(part => part && part.type === 'root');
     if (rootParts.length === 0) {
       add(errors, 'breakdown_missing_root', `Derivative '${deriv.word}' breakdown should include a root part.`);
-    } else if (expectedRoot && !rootParts.some(part => normalizeWord(part.text) === expectedRoot)) {
+    } else if (expectedRoot && !rootParts.some(part => acceptedRootForms.has(normalizeWord(part.text)))) {
       if (generated) {
-        add(errors, 'breakdown_missing_target_root', `Derivative '${deriv.word}' should include root part '${expectedRoot}'.`);
+        const forms = Array.from(acceptedRootForms).join("' or '");
+        add(errors, 'breakdown_missing_target_root', `Derivative '${deriv.word}' should include root part '${forms}'.`);
       }
     }
 

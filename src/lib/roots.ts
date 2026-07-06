@@ -10,6 +10,7 @@ export interface RootDerivative {
 export interface RootData {
   id: string;
   root: string;
+  aliases?: string[];
   origin?: string;
   meaning: string[];
   story: string;

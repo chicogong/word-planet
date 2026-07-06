@@ -160,6 +160,7 @@ JSON 结构要求如下：
 {
   "id": "${rootName}",
   "root": "${rootName}",
+  "aliases": ["可选：该词根在英语单词中常见的拼写变体，比如 duc 的 duct；没有就省略或填 []"],
   "meaning": ["这里填该词根的核心中文含义，比如 '看'"],
   "origin": "该词根真实可靠的来源，例如 Latin trahere, tractus, meaning to pull or draw",
   "level": "难度级别，如：初中、高中、四六级、托福雅思",
@@ -186,6 +187,7 @@ JSON 结构要求如下：
 5. 只选择真实、常见、适合教学的英语单词；不要编造冷僻派生词。
 6. 每个 breakdown 必须包含至少一个 { "type": "root" } 部分。
 7. breakdown.type 只能使用 "prefix"、"root"、"suffix"、"connector" 四种值；词根部分必须写 "root"，禁止使用 "base"、"stem"、"combining" 等其他类型。
+8. 如果真实单词中常用的是变体（如 duc -> duct），请把变体写入 aliases，并在 breakdown 中使用真实拼写。
 `;
 
   const content = await requestChatCompletion(rootName, prompt);

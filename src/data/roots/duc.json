@@ -1,6 +1,9 @@
 {
   "id": "duc",
   "root": "duc",
+  "aliases": [
+    "duct"
+  ],
   "meaning": [
     "lead (引导)"
   ],
@@ -60,14 +63,9 @@
           "meaning": "together"
         },
         {
-          "text": "duc",
+          "text": "duct",
           "type": "root",
           "meaning": "lead"
-        },
-        {
-          "text": "t",
-          "type": "suffix",
-          "meaning": "拼写补足"
         }
       ],
       "meaning": "引导，指挥 (lead together)"
@@ -81,17 +79,33 @@
           "meaning": "down/away"
         },
         {
+          "text": "duct",
+          "type": "root",
+          "meaning": "lead"
+        }
+      ],
+      "meaning": "扣除 (lead away)"
+    },
+    {
+      "word": "produce",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "forward"
+        },
+        {
           "text": "duc",
           "type": "root",
           "meaning": "lead"
         },
         {
-          "text": "t",
+          "text": "e",
           "type": "suffix",
           "meaning": "拼写补足"
         }
       ],
-      "meaning": "扣除 (lead away)"
+      "meaning": "生产，产生 (lead forward, bring out)"
     }
   ]
 }
