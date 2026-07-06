@@ -68,6 +68,22 @@
         }
       ],
       "meaning": "to carry out to another country (出口)"
+    },
+    {
+      "word": "support",
+      "breakdown": [
+        {
+          "text": "sup",
+          "type": "prefix",
+          "meaning": "under, up from below"
+        },
+        {
+          "text": "port",
+          "type": "root",
+          "meaning": "carry"
+        }
+      ],
+      "meaning": "to hold up or help carry (支持，支撑)"
     }
   ],
   "id": "port",

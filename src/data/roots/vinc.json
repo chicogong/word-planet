@@ -7,7 +7,7 @@
   ],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'vinc' 来源于拉丁语 'vincere'，意思是'征服'或'战胜'。想象一个战无不胜（invincible）的将军，在战场上征服了一切。只要你有决心，就能克服（convince）任何困难！",
+  "story": "词根 'vinc' 来源于拉丁语 'vincere'，意思是'征服'或'战胜'。想象一个战无不胜（invincible）的将军，在战场上征服了一切。convince 原本带有'完全征服'的意思，后来常表示'说服、使确信'。",
   "derivatives": [
     {
       "word": "convince",
@@ -92,7 +92,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "victor",
+      "meaning": "胜利者",
+      "breakdown": [
+        {
+          "text": "vict",
+          "meaning": "征服，vinc的变体",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，人",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vincere, victus, meaning to conquer or overcome."
 }

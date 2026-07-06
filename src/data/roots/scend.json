@@ -77,7 +77,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "condescend",
+      "meaning": "屈尊，俯就",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬，攀登",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin scandere, meaning to climb."
 }

@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "semiconscious",
+      "meaning": "半清醒的，半有意识的",
+      "breakdown": [
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "conscious",
+          "meaning": "有意识的",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin semi, meaning half."
 }

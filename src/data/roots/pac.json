@@ -1,42 +1,120 @@
 {
   "id": "pac",
   "root": "pac",
-  "meaning": ["和平"],
-  "origin": "拉丁语",
+  "aliases": [
+    "peace",
+    "pact"
+  ],
+  "meaning": [
+    "和平",
+    "安抚",
+    "使平静"
+  ],
+  "origin": "From Latin pax, genitive pacis, meaning peace; and Latin pacare, meaning to make peaceful or to pacify.",
   "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'pac' 来源于拉丁语 'pax'，意思是'和平'。太平洋（Pacific Ocean）的名字就是因为航海家麦哲伦觉得这片海域非常平静而得名的。所以 'pac' 总是和安静、和平有关。",
+  "ageRange": "13-18岁",
+  "story": "pac 来自拉丁语 pax，意思是“和平”。古罗马人谈到停战、和解时，就会想到 pax。你可以把 pac 想象成一只白鸽叼着橄榄枝飞来，让吵闹的战场安静下来。所以看到 pac，就联想到“和平、安抚、让人平静”。peace 和 pact 也与这个“和平、约定”的来源有关。",
   "derivatives": [
     {
-      "word": "pacific",
-      "meaning": "和平的，太平洋的",
-      "breakdown": [
-        {"text": "pac", "meaning": "和平", "type": "root"},
-        {"text": "ific", "meaning": "形容词后缀，使...的", "type": "suffix"}
-      ]
-    },
-    {
       "word": "pacify",
-      "meaning": "使平静，安抚",
+      "meaning": "安抚；使平静；平息",
       "breakdown": [
-        {"text": "pac", "meaning": "和平", "type": "root"},
-        {"text": "ify", "meaning": "动词后缀，使...", "type": "suffix"}
+        {
+          "text": "pac",
+          "meaning": "和平，安抚",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "使……；使变成……",
+          "type": "suffix"
+        }
       ]
     },
     {
-      "word": "pacifist",
-      "meaning": "和平主义者",
+      "word": "pacific",
+      "meaning": "和平的；爱好和平的；太平洋的",
       "breakdown": [
-        {"text": "pac", "meaning": "和平", "type": "root"},
-        {"text": "ifist", "meaning": "名词后缀，主义者", "type": "suffix"}
+        {
+          "text": "pac",
+          "meaning": "和平",
+          "type": "root"
+        },
+        {
+          "text": "ific",
+          "meaning": "造成……的；具有……性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pacification",
+      "meaning": "平息；安抚；和平化",
+      "breakdown": [
+        {
+          "text": "pac",
+          "meaning": "和平，安抚",
+          "type": "root"
+        },
+        {
+          "text": "ification",
+          "meaning": "使……的过程；名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pacifier",
+      "meaning": "安抚者；调停者；安抚奶嘴",
+      "breakdown": [
+        {
+          "text": "pac",
+          "meaning": "安抚，使平静",
+          "type": "root"
+        },
+        {
+          "text": "ifier",
+          "meaning": "使……的人或物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "peace",
+      "meaning": "和平；平静；安宁",
+      "breakdown": [
+        {
+          "text": "peace",
+          "meaning": "和平，平静",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "peaceful",
+      "meaning": "和平的；平静的；安宁的",
+      "breakdown": [
+        {
+          "text": "peace",
+          "meaning": "和平，平静",
+          "type": "root"
+        },
+        {
+          "text": "ful",
+          "meaning": "充满……的；形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "pact",
-      "meaning": "条约，协定",
+      "meaning": "协定；条约；契约",
       "breakdown": [
-        {"text": "pac", "meaning": "和平（引申为和平协议）", "type": "root"},
-        {"text": "t", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "pact",
+          "meaning": "协议，和解，约定",
+          "type": "root"
+        }
       ]
     }
   ]

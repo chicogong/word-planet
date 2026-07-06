@@ -1,82 +1,176 @@
 {
+  "id": "phon",
   "root": "phon",
-  "meaning": [
-    "sound (声音)"
+  "aliases": [
+    "phono",
+    "phone"
   ],
-  "origin": "Greek phone",
+  "meaning": [
+    "声音",
+    "嗓音"
+  ],
+  "origin": "From Greek phōnē (φωνή), meaning voice or sound, through the combining forms phon- and phono- in English.",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "phon 来自希腊语 phōnē，意思是“声音、嗓音”。你可以想象一个“发声小精灵”躲在单词里，只要看到 phon，就像听到“phone 电话”响了：叮铃铃！microphone 是让小声音变大的麦克风，telephone 是把声音传到远方的电话。记住：phon 一出现，多半和“声音”有关。",
   "derivatives": [
     {
+      "word": "phone",
+      "meaning": "电话；给……打电话",
+      "breakdown": [
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "单词结尾字母",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
       "word": "telephone",
+      "meaning": "电话",
       "breakdown": [
         {
           "text": "tele",
-          "type": "prefix",
-          "meaning": "far"
-        },
-        {
-          "text": "phone",
-          "type": "root",
-          "meaning": "sound"
-        }
-      ],
-      "meaning": "device to transmit sound over distance (电话)"
-    },
-    {
-      "word": "symphony",
-      "breakdown": [
-        {
-          "text": "sym",
-          "type": "prefix",
-          "meaning": "together"
+          "meaning": "远的，远距离的",
+          "type": "prefix"
         },
         {
           "text": "phon",
-          "type": "root",
-          "meaning": "sound"
+          "meaning": "声音",
+          "type": "root"
         },
         {
-          "text": "y",
-          "type": "suffix",
-          "meaning": "state or condition"
+          "text": "e",
+          "meaning": "单词结尾字母",
+          "type": "suffix"
         }
-      ],
-      "meaning": "sounds played together (交响乐)"
+      ]
     },
     {
       "word": "microphone",
+      "meaning": "麦克风，话筒",
       "breakdown": [
         {
           "text": "micro",
-          "type": "prefix",
-          "meaning": "small"
+          "meaning": "小的，微小的",
+          "type": "prefix"
         },
         {
-          "text": "phone",
-          "type": "root",
-          "meaning": "sound"
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "单词结尾字母",
+          "type": "suffix"
         }
-      ],
-      "meaning": "device to amplify small sounds (麦克风)"
+      ]
     },
     {
-      "word": "phonetics",
+      "word": "megaphone",
+      "meaning": "扩音器，喇叭筒",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "大的，巨大的",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "单词结尾字母",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "homophone",
+      "meaning": "同音词",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同的",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "单词结尾字母",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "phonics",
+      "meaning": "自然拼读法，语音教学法",
       "breakdown": [
         {
           "text": "phon",
-          "type": "root",
-          "meaning": "sound"
+          "meaning": "声音",
+          "type": "root"
         },
         {
-          "text": "etics",
-          "type": "suffix",
-          "meaning": "study of"
+          "text": "ic",
+          "meaning": "……的，和……有关的",
+          "type": "suffix"
+        },
+        {
+          "text": "s",
+          "meaning": "名词后缀，表示学科或方法",
+          "type": "suffix"
         }
-      ],
-      "meaning": "the study of speech sounds (语音学)"
+      ]
+    },
+    {
+      "word": "phonograph",
+      "meaning": "留声机",
+      "breakdown": [
+        {
+          "text": "phono",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "symphony",
+      "meaning": "交响乐；交响曲",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "一起，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ],
-  "id": "phon",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'phon' 来自希腊语，意思是'声音'。telephone 是远距离传声，phonics 是语音学习。看到 phon，就想到耳朵听到的声音。"
+  ]
 }

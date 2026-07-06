@@ -40,7 +40,7 @@
         },
         {
           "text": "omore",
-          "meaning": "愚蠢",
+          "meaning": "可能与“愚蠢”相关的成分",
           "type": "suffix"
         }
       ]
@@ -76,7 +76,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "theosophy",
+      "meaning": "神智学，通神论",
+      "breakdown": [
+        {
+          "text": "theo",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "soph",
+          "meaning": "智慧",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek sophos, meaning wise or skilled, and sophia, meaning wisdom."
 }

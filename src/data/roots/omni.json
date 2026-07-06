@@ -1,43 +1,152 @@
 {
   "id": "omni",
   "root": "omni",
-  "meaning": ["全部", "一切"],
-  "origin": "拉丁语",
-  "level": "高中",
+  "meaning": [
+    "全部",
+    "所有",
+    "无所不包"
+  ],
+  "origin": "From Latin omnis, meaning all, every; the combining form omni- means all or everywhere.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'omni' 来源于拉丁语，意思是'所有，全部'。在科幻小说或神话中，拥有神力的人往往是无所不知的（omniscient）和无所不能的（omnipotent）。",
+  "story": "omni 来自拉丁语 omnis，意思是“全部、所有”。你可以把它想象成一个超级遥控器：按下 omni 键，所有灯都亮、所有门都开、所有方向都能到达。所以看到 omni，就联想到“全能覆盖、无所不包”。",
   "derivatives": [
     {
-      "word": "omnipresent",
-      "meaning": "无所不在的",
+      "word": "omnivore",
+      "meaning": "杂食动物；什么都吃的人",
       "breakdown": [
-        {"text": "omni", "meaning": "全部，到处", "type": "prefix"},
-        {"text": "present", "meaning": "存在的，出席的", "type": "root"}
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "vore",
+          "meaning": "吃，吞食",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "omnivorous",
+      "meaning": "杂食的；什么都吃的",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃，吞食",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "omnipotent",
-      "meaning": "无所不能的",
+      "meaning": "全能的；有无限权力的",
       "breakdown": [
-        {"text": "omni", "meaning": "全部", "type": "prefix"},
-        {"text": "potent", "meaning": "有能力的", "type": "root"}
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "potent",
+          "meaning": "有力量的，有能力的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "omnipresent",
+      "meaning": "无处不在的",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全部，所有，到处",
+          "type": "root"
+        },
+        {
+          "text": "present",
+          "meaning": "在场的，存在的",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "omniscient",
       "meaning": "无所不知的",
       "breakdown": [
-        {"text": "omni", "meaning": "全部", "type": "prefix"},
-        {"text": "sci", "meaning": "知道，知识", "type": "root"},
-        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "scient",
+          "meaning": "知道，知识",
+          "type": "root"
+        }
       ]
     },
     {
-      "word": "omnivore",
-      "meaning": "杂食动物",
+      "word": "omniscience",
+      "meaning": "无所不知；全知",
       "breakdown": [
-        {"text": "omni", "meaning": "全部", "type": "prefix"},
-        {"text": "vore", "meaning": "吃...", "type": "root"}
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "science",
+          "meaning": "知识，知道",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "omnidirectional",
+      "meaning": "全方向的；各方向都能接收或发送的",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "direction",
+          "meaning": "方向",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "omnichannel",
+      "meaning": "全渠道的；多渠道整合的",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "channel",
+          "meaning": "渠道，通道",
+          "type": "root"
+        }
       ]
     }
   ]

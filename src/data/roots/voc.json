@@ -78,6 +78,27 @@
         }
       ],
       "meaning": "call back, cancel (撤销)"
+    },
+    {
+      "word": "invoke",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "upon, in"
+        },
+        {
+          "text": "vok",
+          "type": "root",
+          "meaning": "call"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb ending"
+        }
+      ],
+      "meaning": "call upon, appeal to (援引，调用)"
     }
   ],
   "id": "voc",

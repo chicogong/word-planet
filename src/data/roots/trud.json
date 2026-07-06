@@ -92,7 +92,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "detrude",
+      "meaning": "推下，逐出",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "下，离开",
+          "type": "prefix"
+        },
+        {
+          "text": "trud",
+          "meaning": "推",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin trudere, trusus, meaning to thrust or push."
 }

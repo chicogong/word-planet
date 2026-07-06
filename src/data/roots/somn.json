@@ -86,7 +86,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "somniloquy",
+      "meaning": "梦呓，说梦话",
+      "breakdown": [
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "loquy",
+          "meaning": "说话",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin somnus, meaning sleep."
 }

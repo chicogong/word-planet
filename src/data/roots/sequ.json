@@ -81,7 +81,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "sequential",
+      "meaning": "按顺序的，连续的",
+      "breakdown": [
+        {
+          "text": "sequ",
+          "meaning": "跟随",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词连接成分",
+          "type": "suffix"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin sequi, meaning to follow, with secut-/sequ- forms in English derivatives."
 }

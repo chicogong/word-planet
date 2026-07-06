@@ -73,6 +73,27 @@
         }
       ],
       "meaning": "words written on or in a surface (题词，铭文)"
+    },
+    {
+      "word": "subscription",
+      "breakdown": [
+        {
+          "text": "sub",
+          "type": "prefix",
+          "meaning": "under"
+        },
+        {
+          "text": "script",
+          "type": "root",
+          "meaning": "write"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or result"
+        }
+      ],
+      "meaning": "an agreement to receive or support something regularly (订阅，订购)"
     }
   ],
   "id": "scrib",

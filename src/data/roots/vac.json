@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "vacate",
+      "meaning": "腾出，空出",
+      "breakdown": [
+        {
+          "text": "vac",
+          "meaning": "空",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vacare, meaning to be empty or free, and vacuus, meaning empty."
 }

@@ -86,7 +86,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "vitalize",
+      "meaning": "赋予生命，使有活力",
+      "breakdown": [
+        {
+          "text": "vit",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vita, meaning life."
 }

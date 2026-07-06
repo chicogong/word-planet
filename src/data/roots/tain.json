@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "sustain",
+      "meaning": "维持，支撑",
+      "breakdown": [
+        {
+          "text": "sus",
+          "meaning": "从下面，在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "拿住，保持",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin tenere, meaning to hold; -tain is a French-influenced English form in contain, retain, and related words."
 }

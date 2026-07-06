@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "persist",
+      "meaning": "坚持，持续存在",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "贯穿，始终",
+          "type": "prefix"
+        },
+        {
+          "text": "sist",
+          "meaning": "站立",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin sistere, meaning to stand, place, or cause to stand."
 }

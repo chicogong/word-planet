@@ -73,7 +73,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "tenable",
+      "meaning": "站得住脚的，可维持的",
+      "breakdown": [
+        {
+          "text": "ten",
+          "meaning": "拿住，保持",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin tenere, meaning to hold."
 }

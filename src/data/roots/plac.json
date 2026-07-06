@@ -1,13 +1,18 @@
 {
   "id": "plac",
   "root": "plac",
-  "meaning": [
-    "使满意",
-    "平静"
+  "aliases": [
+    "pleas",
+    "plais"
   ],
-  "level": "高中",
+  "meaning": [
+    "取悦，使高兴",
+    "安抚，使平静"
+  ],
+  "origin": "From Latin placēre, meaning \"to please\", and placāre, meaning \"to soothe, calm, or appease\".",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'plac' 源自拉丁语，意为 '使满意' 或 '平静'。一个平静的地方总是让人感到安宁（placid）。当我们去安抚（placate）别人，或者吃下安慰剂（placebo）时，都是为了获得一份平静和满意。",
+  "story": "plac 来自拉丁语，原本有“让人高兴、使人平静”的意思。你可以想象一个人拿着一块写着 plac 的魔法牌，对生气的人轻轻一挥，对方就被安抚了；对难过的人一挥，对方就开心了。所以看到 plac、pleas 这类拼写时，可以联想到“取悦、安抚、平静”。",
   "derivatives": [
     {
       "word": "placid",
@@ -15,69 +20,147 @@
       "breakdown": [
         {
           "text": "plac",
-          "meaning": "平静",
+          "meaning": "取悦；安抚，使平静",
           "type": "root"
         },
         {
           "text": "id",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“具有……性质的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "placate",
-      "meaning": "安抚，平息",
+      "meaning": "安抚，平息怒气",
       "breakdown": [
         {
           "text": "plac",
-          "meaning": "使满意",
+          "meaning": "安抚，使平静",
           "type": "root"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "placebo",
-      "meaning": "安慰剂",
-      "breakdown": [
-        {
-          "text": "plac",
-          "meaning": "使满意",
-          "type": "root"
-        },
-        {
-          "text": "ebo",
-          "meaning": "名词后缀",
+          "meaning": "动词后缀，表示“使……”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "complacent",
-      "meaning": "自满的，得意的",
+      "meaning": "自满的，沾沾自喜的",
       "breakdown": [
         {
           "text": "com",
-          "meaning": "加强语气",
+          "meaning": "共同；完全",
           "type": "prefix"
         },
         {
           "text": "plac",
-          "meaning": "使满意",
+          "meaning": "取悦，使满意",
           "type": "root"
         },
         {
           "text": "ent",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "complacency",
+      "meaning": "自满，满足于现状",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同；完全",
+          "type": "prefix"
+        },
+        {
+          "text": "plac",
+          "meaning": "取悦，使满意",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀，表示“状态、性质”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "implacable",
+      "meaning": "难以平息的，无法安抚的，不肯和解的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "不，不能",
+          "type": "prefix"
+        },
+        {
+          "text": "plac",
+          "meaning": "安抚，使平静",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，表示“能够……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pleasant",
+      "meaning": "令人愉快的，友好的",
+      "breakdown": [
+        {
+          "text": "pleas",
+          "meaning": "取悦，使高兴",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unpleasant",
+      "meaning": "令人不快的，不友好的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "不，非",
+          "type": "prefix"
+        },
+        {
+          "text": "pleas",
+          "meaning": "取悦，使高兴",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pleasure",
+      "meaning": "快乐，愉快，乐趣",
+      "breakdown": [
+        {
+          "text": "pleas",
+          "meaning": "取悦，使高兴",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，表示“状态或结果”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

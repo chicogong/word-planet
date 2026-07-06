@@ -81,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "temporize",
+      "meaning": "拖延，敷衍",
+      "breakdown": [
+        {
+          "text": "tempor",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，使...化",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin tempus, temporis, meaning time."
 }

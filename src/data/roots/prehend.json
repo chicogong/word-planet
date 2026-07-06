@@ -77,7 +77,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "prehensile",
+      "meaning": "能抓握的",
+      "breakdown": [
+        {
+          "text": "prehens",
+          "meaning": "抓住（prehend 的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin prehendere, meaning to seize or grasp."
 }

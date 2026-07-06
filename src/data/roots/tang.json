@@ -7,7 +7,7 @@
   ],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'tang' 与 'tact' 同源，意为 '接触'。探戈 (tango) 也是一种需要两人密切接触的舞蹈哦！",
+  "story": "词根 'tang' 与 'tact' 同源，意为 '接触'。tangible 是可以触摸到的，intangible 则表示无形、触摸不到的事物。",
   "derivatives": [
     {
       "word": "tangible",
@@ -74,6 +74,27 @@
         {
           "text": "ent",
           "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "contagious",
+      "meaning": "传染性的，有感染力的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，互相",
+          "type": "prefix"
+        },
+        {
+          "text": "tag",
+          "meaning": "接触（tang 的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
           "type": "suffix"
         }
       ]

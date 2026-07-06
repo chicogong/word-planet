@@ -87,7 +87,33 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "predestine",
+      "meaning": "预先注定",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先",
+          "type": "prefix"
+        },
+        {
+          "text": "de",
+          "meaning": "向下，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "stin",
+          "meaning": "确立，指定",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin stimulus and instigare-related forms, used in English words about urging or inciting; verify individual derivatives for exact paths."
 }

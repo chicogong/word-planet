@@ -46,7 +46,7 @@
       "breakdown": [
         {
           "text": "zodi",
-          "meaning": "动物，zo的变体",
+          "meaning": "动物，zo的变体形式",
           "type": "root"
         },
         {
@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "zooplankton",
+      "meaning": "浮游动物",
+      "breakdown": [
+        {
+          "text": "zoo",
+          "meaning": "动物，zo的组合形式",
+          "type": "root"
+        },
+        {
+          "text": "plankton",
+          "meaning": "浮游生物",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek zoion, meaning animal or living being, and zoe, meaning life."
 }

@@ -1,78 +1,175 @@
 {
   "id": "phob",
   "root": "phob",
-  "meaning": [
-    "恐惧",
-    "害怕"
+  "aliases": [
+    "phobo"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'phob' 源自希腊语，意为 '恐惧'。它像一个小幽灵，常常出现在各种恐惧症的结尾。比如害怕水就是 'hydrophobia'。了解它，就能战胜各种未知的恐惧！",
+  "meaning": [
+    "害怕",
+    "恐惧"
+  ],
+  "origin": "From Ancient Greek phobos (φόβος), meaning fear, panic, or terror; it entered English especially through the combining forms -phobia and -phobic.",
+  "level": "高中、四六级",
+  "ageRange": "14-18岁",
+  "story": "phob 来自古希腊语 phobos，意思是“恐惧、害怕”。你可以想象一个人看到可怕的东西时大喊：“I have a phobia!” 只要看到单词里有 phob，通常就和“怕某物、恐惧某事”有关。比如 arachnophobia 是“蜘蛛恐惧症”，techno­phobia 是“害怕科技”。记住 phob，就像记住心里那个“怕怕”的小警报。",
   "derivatives": [
     {
       "word": "phobia",
-      "meaning": "恐惧症",
+      "meaning": "恐惧症；强烈的害怕",
       "breakdown": [
         {
           "text": "phob",
-          "meaning": "恐惧",
+          "meaning": "害怕，恐惧",
           "type": "root"
         },
         {
           "text": "ia",
-          "meaning": "名词后缀，表示疾病或状态",
+          "meaning": "名词后缀，表示状态或病症",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "claustrophobia",
-      "meaning": "幽闭恐惧症",
+      "word": "phobic",
+      "meaning": "恐惧的；有恐惧症的",
       "breakdown": [
         {
-          "text": "claustro",
-          "meaning": "封闭空间",
+          "text": "phob",
+          "meaning": "害怕，恐惧",
           "type": "root"
         },
         {
-          "text": "phobia",
-          "meaning": "恐惧症",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "acrophobia",
-      "meaning": "恐高症",
-      "breakdown": [
-        {
-          "text": "acro",
-          "meaning": "高处",
-          "type": "root"
-        },
-        {
-          "text": "phobia",
-          "meaning": "恐惧症",
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "xenophobia",
-      "meaning": "仇外，排外",
+      "meaning": "仇外心理；对外国人或外来事物的恐惧或排斥",
       "breakdown": [
         {
           "text": "xeno",
-          "meaning": "外国人，陌生人",
+          "meaning": "外来的，陌生的，外国人的",
           "type": "root"
         },
         {
-          "text": "phobia",
-          "meaning": "恐惧症",
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claustrophobia",
+      "meaning": "幽闭恐惧症；对封闭空间的恐惧",
+      "breakdown": [
+        {
+          "text": "claustro",
+          "meaning": "封闭的空间",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrophobia",
+      "meaning": "恐高症；对高处的恐惧",
+      "breakdown": [
+        {
+          "text": "acro",
+          "meaning": "高处，顶端",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydrophobia",
+      "meaning": "恐水症；怕水",
+      "breakdown": [
+        {
+          "text": "hydro",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arachnophobia",
+      "meaning": "蜘蛛恐惧症；害怕蜘蛛",
+      "breakdown": [
+        {
+          "text": "arachno",
+          "meaning": "蜘蛛",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "technophobia",
+      "meaning": "科技恐惧；害怕或排斥新技术",
+      "breakdown": [
+        {
+          "text": "techno",
+          "meaning": "技术，科技",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕，恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态或病症",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

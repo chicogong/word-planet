@@ -71,7 +71,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "sanitize",
+      "meaning": "消毒，使卫生",
+      "breakdown": [
+        {
+          "text": "san",
+          "meaning": "健康，卫生",
+          "type": "root"
+        },
+        {
+          "text": "itize",
+          "meaning": "动词后缀，使...化",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin sanus, meaning healthy, sound, or whole."
 }

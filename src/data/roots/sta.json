@@ -73,6 +73,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "stasis",
+      "meaning": "停滞，静止状态",
+      "breakdown": [
+        {
+          "text": "sta",
+          "meaning": "站立，停止",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin stare/status, meaning to stand."

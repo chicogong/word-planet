@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "dispose",
+      "meaning": "处理，布置",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "pose",
+          "meaning": "放",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin ponere, positus, meaning to place or put; pos- appears in words about position and placement."
 }

@@ -1,75 +1,103 @@
 {
   "id": "phil",
   "root": "phil",
+  "aliases": [
+    "philo",
+    "phile",
+    "philic"
+  ],
   "meaning": [
     "爱",
-    "喜欢"
+    "喜爱",
+    "友好"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'phil' 源自希腊语，意为 '爱' 或 '喜欢'。如果你爱智慧（sophia），你就是一个哲学家（philosopher）。这个词根就像一颗爱心，把对各种事物的喜爱连接在一起！",
+  "origin": "From Greek philos, meaning loving, dear, beloved, and Greek philein, meaning to love.",
+  "level": "高中、四六级",
+  "ageRange": "14-18岁",
+  "story": "phil 来自希腊语，意思是“爱、喜爱”。你可以把它想象成一个特别有爱心的小人 Phil：他爱智慧，所以有 philosophy；他爱人类，所以有 philanthropy；他爱书，所以是 bibliophile。看到 phil、philo、phile 时，就想起“喜欢、热爱”的感觉，很多看似高级的单词就容易理解了。",
   "derivatives": [
     {
       "word": "philosophy",
-      "meaning": "哲学",
+      "meaning": "哲学；人生观",
       "breakdown": [
         {
           "text": "philo",
-          "meaning": "爱",
+          "meaning": "爱，喜爱",
           "type": "root"
         },
         {
           "text": "sophy",
-          "meaning": "智慧",
+          "meaning": "智慧，学问",
           "type": "root"
         }
       ]
     },
     {
-      "word": "philanthropy",
-      "meaning": "慈善",
+      "word": "philosopher",
+      "meaning": "哲学家；善于思考的人",
       "breakdown": [
         {
-          "text": "phil",
-          "meaning": "爱",
+          "text": "philo",
+          "meaning": "爱，喜爱",
           "type": "root"
         },
         {
-          "text": "anthrop",
-          "meaning": "人类",
+          "text": "soph",
+          "meaning": "智慧",
           "type": "root"
         },
         {
-          "text": "y",
-          "meaning": "名词后缀",
+          "text": "er",
+          "meaning": "表示人，……者",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "philharmonic",
-      "meaning": "交响乐团的，爱好音乐的",
+      "word": "philanthropy",
+      "meaning": "慈善；博爱；关爱人类",
       "breakdown": [
         {
           "text": "phil",
-          "meaning": "爱",
+          "meaning": "爱，喜爱",
           "type": "root"
         },
         {
-          "text": "harmon",
-          "meaning": "和谐，音乐",
+          "text": "anthrop",
+          "meaning": "人类，人",
           "type": "root"
         },
         {
-          "text": "ic",
-          "meaning": "形容词后缀",
+          "text": "y",
+          "meaning": "名词后缀，表示行为或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "philanthropist",
+      "meaning": "慈善家；博爱主义者",
+      "breakdown": [
+        {
+          "text": "phil",
+          "meaning": "爱，喜爱",
+          "type": "root"
+        },
+        {
+          "text": "anthrop",
+          "meaning": "人类，人",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "表示人，……者",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "bibliophile",
-      "meaning": "藏书家，爱书的人",
+      "meaning": "爱书的人；藏书爱好者",
       "breakdown": [
         {
           "text": "biblio",
@@ -78,11 +106,68 @@
         },
         {
           "text": "phile",
-          "meaning": "爱...的人",
+          "meaning": "爱好者，喜爱……的人",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "anglophile",
+      "meaning": "亲英人士；喜爱英国文化的人",
+      "breakdown": [
+        {
+          "text": "anglo",
+          "meaning": "英国的，英格兰的",
+          "type": "prefix"
+        },
+        {
+          "text": "phile",
+          "meaning": "爱好者，喜爱……的人",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hydrophilic",
+      "meaning": "亲水的；易吸水的",
+      "breakdown": [
+        {
+          "text": "hydro",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "phil",
+          "meaning": "爱，喜爱，亲近",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示……的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "philology",
+      "meaning": "语文学；文献学；语言文字研究",
+      "breakdown": [
+        {
+          "text": "phil",
+          "meaning": "爱，喜爱",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

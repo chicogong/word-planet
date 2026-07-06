@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "potency",
+      "meaning": "效力，力量",
+      "breakdown": [
+        {
+          "text": "pot",
+          "meaning": "力量，能力",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀，表示状态或性质",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin posse and potens, meaning to be able or powerful."
 }

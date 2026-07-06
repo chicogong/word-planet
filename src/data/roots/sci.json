@@ -82,7 +82,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "prescient",
+      "meaning": "有先见之明的，预知的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先",
+          "type": "prefix"
+        },
+        {
+          "text": "sci",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin scire, meaning to know."
 }

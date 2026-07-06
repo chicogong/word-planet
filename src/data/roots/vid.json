@@ -73,6 +73,27 @@
         }
       ],
       "meaning": "that which makes plain to see (证据)"
+    },
+    {
+      "word": "provide",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "before, ahead"
+        },
+        {
+          "text": "vid",
+          "type": "root",
+          "meaning": "see"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb ending"
+        }
+      ],
+      "meaning": "supply after seeing ahead (提供)"
     }
   ],
   "id": "vid",

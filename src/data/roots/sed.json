@@ -71,7 +71,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "resident",
+      "meaning": "居民，居住的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "向后，停留",
+          "type": "prefix"
+        },
+        {
+          "text": "sid",
+          "meaning": "坐，居住（sed 的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin sedere, meaning to sit."
 }

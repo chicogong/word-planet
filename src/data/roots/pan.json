@@ -1,43 +1,149 @@
 {
   "id": "pan",
   "root": "pan",
-  "meaning": ["全部", "广泛"],
-  "origin": "希腊语",
-  "level": "高中",
+  "aliases": [
+    "panto"
+  ],
+  "meaning": [
+    "全部",
+    "所有",
+    "广泛的"
+  ],
+  "origin": "From Greek pan, neuter form of pas, meaning all or every.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'pan' 来自希腊语，意思是'所有、全部'。当你站在山顶看到全方位的景色时，那就是全景（panorama）。如果一种疾病在全球所有地方爆发，那就是大流行病（pandemic）。",
+  "story": "pan 来自希腊语，意思是“全部、所有”。你可以把它想象成一个超大的平底锅 pan，把世界上所有东西都装进去：所有人、所有颜色、所有风景都在里面。所以看到 pandemic、panorama 这类单词时，就可以先想到“全、广、所有”，再结合后面的部分猜意思。",
   "derivatives": [
     {
-      "word": "panorama",
-      "meaning": "全景，全貌",
-      "breakdown": [
-        {"text": "pan", "meaning": "全部", "type": "prefix"},
-        {"text": "orama", "meaning": "观看，景色", "type": "root"}
-      ]
-    },
-    {
       "word": "pandemic",
-      "meaning": "大流行的（疾病），流行病",
+      "meaning": "大流行病；全国或全球传播的疾病",
       "breakdown": [
-        {"text": "pan", "meaning": "全部", "type": "prefix"},
-        {"text": "dem", "meaning": "人民", "type": "root"},
-        {"text": "ic", "meaning": "形容词/名词后缀", "type": "suffix"}
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "dem",
+          "meaning": "人民，人群",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词或名词后缀，表示“……的”或“相关事物”",
+          "type": "suffix"
+        }
       ]
     },
     {
-      "word": "pantheon",
-      "meaning": "万神殿，名流群",
+      "word": "panorama",
+      "meaning": "全景；全貌",
       "breakdown": [
-        {"text": "pan", "meaning": "全部", "type": "prefix"},
-        {"text": "theon", "meaning": "神", "type": "root"}
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "orama",
+          "meaning": "景象，所看到的东西",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "panoramic",
+      "meaning": "全景的；视野开阔的",
+      "breakdown": [
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "oram",
+          "meaning": "景象，观看",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "panacea",
-      "meaning": "万能药",
+      "meaning": "万能药；解决一切问题的方法",
       "breakdown": [
-        {"text": "pan", "meaning": "全部", "type": "prefix"},
-        {"text": "acea", "meaning": "治疗", "type": "root"}
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "acea",
+          "meaning": "治疗，治愈",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pantheon",
+      "meaning": "万神殿；某一领域的名人群体",
+      "breakdown": [
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀，表示地点或事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pantomime",
+      "meaning": "哑剧；用动作表达的表演",
+      "breakdown": [
+        {
+          "text": "panto",
+          "meaning": "全部，各种各样",
+          "type": "root"
+        },
+        {
+          "text": "mime",
+          "meaning": "模仿；哑剧表演",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "panchromatic",
+      "meaning": "全色的；能感受所有颜色的",
+      "breakdown": [
+        {
+          "text": "pan",
+          "meaning": "全部，所有",
+          "type": "root"
+        },
+        {
+          "text": "chrom",
+          "meaning": "颜色",
+          "type": "root"
+        },
+        {
+          "text": "atic",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
       ]
     }
   ]

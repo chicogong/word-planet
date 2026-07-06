@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "primer",
+      "meaning": "初级读本，入门书",
+      "breakdown": [
+        {
+          "text": "prim",
+          "meaning": "第一，初级",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin primus, meaning first."
 }

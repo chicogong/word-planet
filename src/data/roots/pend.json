@@ -1,22 +1,122 @@
 {
   "id": "pend",
   "root": "pend",
+  "aliases": [
+    "pens"
+  ],
   "meaning": [
     "悬挂",
     "称量",
-    "支付"
+    "依靠",
+    "支付或补偿"
   ],
+  "origin": "From Latin pendere, pensus, meaning \"to hang\" or \"to weigh\"; later related to ideas of paying, considering, and depending.",
   "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'pend' 源自拉丁语，意为 '悬挂' 或 '称量'。古时候人们用天平悬挂着称量金银来支付。所以，无论是悬挂的吊坠（pendant），还是依赖别人（depend，像挂在别人身上），都和悬挂有关！",
+  "ageRange": "13-18岁",
+  "story": "词根 pend 来自拉丁语 pendere，意思是“悬挂”或“称量”。你可以想象一个东西挂在天平上，左右摇摆，正在被称重量。后来，人们把“挂着”联想到“依靠”，把“称量”联想到“权衡、支付”。所以 depend 就像“挂在某人身上”，表示依靠；suspend 像“挂在下面”，表示悬挂或暂停。",
   "derivatives": [
     {
       "word": "depend",
-      "meaning": "依赖",
+      "meaning": "依靠；取决于",
       "breakdown": [
         {
           "text": "de",
-          "meaning": "向下",
+          "meaning": "向下；离开；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "pend",
+          "meaning": "悬挂；依靠",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dependent",
+      "meaning": "依赖的；取决于……的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "pend",
+          "meaning": "悬挂；依靠",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "independent",
+      "meaning": "独立的；不依赖他人的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不；否定",
+          "type": "prefix"
+        },
+        {
+          "text": "de",
+          "meaning": "向下；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "pend",
+          "meaning": "悬挂；依靠",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "suspend",
+      "meaning": "悬挂；暂停；使中止",
+      "breakdown": [
+        {
+          "text": "sus",
+          "meaning": "在……下面；sub 的变体",
+          "type": "prefix"
+        },
+        {
+          "text": "pend",
+          "meaning": "悬挂",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pending",
+      "meaning": "待定的；即将发生的；在等待处理中的",
+      "breakdown": [
+        {
+          "text": "pend",
+          "meaning": "悬挂；未决，像事情还“挂着”没有落定",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词或现在分词后缀，表示“正在……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "append",
+      "meaning": "附加；添加",
+      "breakdown": [
+        {
+          "text": "ap",
+          "meaning": "向；靠近，ad 的变体",
           "type": "prefix"
         },
         {
@@ -28,7 +128,7 @@
     },
     {
       "word": "pendant",
-      "meaning": "吊坠",
+      "meaning": "吊坠；垂饰",
       "breakdown": [
         {
           "text": "pend",
@@ -37,43 +137,31 @@
         },
         {
           "text": "ant",
-          "meaning": "名词后缀，表示物",
+          "meaning": "名词或形容词后缀，表示“……的东西”或“……的”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "suspend",
-      "meaning": "悬挂，暂停",
+      "word": "compensate",
+      "meaning": "补偿；赔偿；弥补",
       "breakdown": [
         {
-          "text": "sus",
-          "meaning": "在下面",
+          "text": "com",
+          "meaning": "共同；一起；加强语气",
           "type": "prefix"
         },
         {
-          "text": "pend",
-          "meaning": "悬挂",
+          "text": "pens",
+          "meaning": "称量；支付；补偿，是 pend 的变体",
           "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "expend",
-      "meaning": "花费",
-      "breakdown": [
-        {
-          "text": "ex",
-          "meaning": "出",
-          "type": "prefix"
         },
         {
-          "text": "pend",
-          "meaning": "称量，支付",
-          "type": "root"
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”或“做……”",
+          "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

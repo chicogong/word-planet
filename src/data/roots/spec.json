@@ -68,6 +68,22 @@
         }
       ],
       "meaning": "looking forward; expectation (前景，预期)"
+    },
+    {
+      "word": "spectacle",
+      "breakdown": [
+        {
+          "text": "spect",
+          "type": "root",
+          "meaning": "look"
+        },
+        {
+          "text": "acle",
+          "type": "suffix",
+          "meaning": "thing connected with"
+        }
+      ],
+      "meaning": "something striking to look at (壮观场面，景象)"
     }
   ],
   "id": "spec",

@@ -1,78 +1,149 @@
 {
   "id": "pop",
-  "root": "pop/popul",
+  "root": "pop",
+  "aliases": [
+    "popul"
+  ],
   "meaning": [
     "人民",
-    "民众"
+    "大众"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'pop' 或 'popul' 源自拉丁语，意为 '人民' 或 '大众'。一个受大众欢迎的人就是流行的（popular）。我们所生活的地方，有许许多多的人口（population）组成了我们的社会！",
+  "origin": "From Latin populus, meaning people or nation; many English words entered through Old French and Middle English.",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "词根 pop 来自拉丁语 populus，意思是“人民、大众”。你可以把它想象成一个广场上“砰（pop）”的一声，突然冒出一大群人！所以看到 popular、population 这类词时，就可以联想到“很多人、大家、大众”。记住：pop/popul 常常和“人群”有关。",
   "derivatives": [
     {
       "word": "popular",
-      "meaning": "受欢迎的，流行的",
+      "meaning": "受欢迎的；流行的；大众的",
       "breakdown": [
         {
           "text": "popul",
-          "meaning": "人民",
+          "meaning": "人民，大众",
           "type": "root"
         },
         {
           "text": "ar",
-          "meaning": "形容词后缀，表示...的",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "popularity",
+      "meaning": "受欢迎；流行；普及",
+      "breakdown": [
+        {
+          "text": "popul",
+          "meaning": "人民，大众",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示“状态、性质”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "population",
-      "meaning": "人口，全体居民",
+      "meaning": "人口；全体居民",
       "breakdown": [
         {
           "text": "popul",
-          "meaning": "人民",
+          "meaning": "人民，大众",
           "type": "root"
         },
         {
-          "text": "ation",
-          "meaning": "名词后缀，表示状态或集合",
+          "text": "at",
+          "meaning": "构词连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示“行为、结果或状态”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "populate",
-      "meaning": "居住于，构成...的人口",
+      "meaning": "居住于；使人口聚居于",
       "breakdown": [
         {
           "text": "popul",
-          "meaning": "人民",
+          "meaning": "人民，大众",
           "type": "root"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
+          "meaning": "动词后缀，表示“使成为、做”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "populace",
-      "meaning": "平民，大众",
+      "word": "populous",
+      "meaning": "人口众多的；人口稠密的",
       "breakdown": [
         {
           "text": "popul",
-          "meaning": "人民",
+          "meaning": "人民，大众",
           "type": "root"
         },
         {
-          "text": "ace",
-          "meaning": "名词后缀",
+          "text": "ous",
+          "meaning": "形容词后缀，表示“多……的、充满……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "depopulate",
+      "meaning": "使人口减少；使人烟稀少",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，表示“减少、除去、向下”",
+          "type": "prefix"
+        },
+        {
+          "text": "popul",
+          "meaning": "人民，大众",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使成为、做”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "overpopulate",
+      "meaning": "使人口过多；人口过度密集",
+      "breakdown": [
+        {
+          "text": "over",
+          "meaning": "前缀，表示“过度、太多”",
+          "type": "prefix"
+        },
+        {
+          "text": "popul",
+          "meaning": "人民，大众",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使成为、做”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

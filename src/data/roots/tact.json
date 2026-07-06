@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "tactful",
+      "meaning": "机敏圆滑的，得体的",
+      "breakdown": [
+        {
+          "text": "tact",
+          "meaning": "接触，处理",
+          "type": "root"
+        },
+        {
+          "text": "ful",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin tangere, tactus, meaning to touch."
 }

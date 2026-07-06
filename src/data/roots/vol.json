@@ -7,7 +7,7 @@
   ],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'vol' 来源于拉丁语 'volo'，意为'我愿意'或'意志'。当你自愿（volunteer）去做某事时，就是顺从了自己的心意。'vol' 提醒我们，很多事情都源于我们内心的选择和意愿！",
+  "story": "词根 'vol' 来源于拉丁语 'volo'，意为'我愿意'或'意志'。当你自愿（volunteer）去做某事时，就是顺从了自己的心意。'vol' 提醒我们，很多事情都源于内心的选择和意愿！",
   "derivatives": [
     {
       "word": "volunteer",
@@ -21,7 +21,7 @@
         {
           "text": "unt",
           "meaning": "连接字母",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "eer",
@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "volition",
+      "meaning": "意志，意愿",
+      "breakdown": [
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin velle, meaning to wish or will, with vol- forms in English words of willingness and choice."
 }

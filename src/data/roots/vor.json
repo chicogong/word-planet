@@ -20,7 +20,7 @@
         },
         {
           "text": "vour",
-          "meaning": "吃，vor的变体",
+          "meaning": "吃，vor的变体形式",
           "type": "root"
         }
       ]
@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "voracious",
+      "meaning": "贪吃的，贪婪的",
+      "breakdown": [
+        {
+          "text": "vor",
+          "meaning": "吃，吞噬",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vorare, meaning to devour or swallow greedily."
 }

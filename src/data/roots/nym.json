@@ -1,43 +1,133 @@
 {
   "id": "nym",
   "root": "nym",
-  "meaning": ["名字", "词语"],
-  "origin": "希腊语",
-  "level": "高中",
+  "aliases": [
+    "onym"
+  ],
+  "meaning": [
+    "名字",
+    "名称"
+  ],
+  "origin": "From Greek onyma/onoma, meaning name.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'nym'（或 onym）来自希腊语，意思是'名字'或'词'。比如意思相同的词叫同义词（synonym），意思相反的词叫反义词（antonym），而没有留下名字的作者就是匿名的（anonymous）。",
+  "story": "词根 nym 来自希腊语 onyma 或 onoma，意思是“名字、名称”。你可以想象一个“名字小精灵 Nym”，专门给世上的东西贴标签：相同意思的词贴成 synonym，反义的词贴成 antonym，假名字贴成 pseudonym。只要看到 nym 或 onym，就先想到“名字”，很多单词就容易理解了。",
   "derivatives": [
     {
       "word": "synonym",
       "meaning": "同义词",
       "breakdown": [
-        {"text": "syn", "meaning": "相同，共同", "type": "prefix"},
-        {"text": "onym", "meaning": "名字，词", "type": "root"}
+        {
+          "text": "syn",
+          "meaning": "相同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "antonym",
       "meaning": "反义词",
       "breakdown": [
-        {"text": "ant", "meaning": "相反", "type": "prefix"},
-        {"text": "onym", "meaning": "词", "type": "root"}
+        {
+          "text": "ant",
+          "meaning": "相反，对立",
+          "type": "prefix"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
       ]
     },
     {
-      "word": "anonymous",
-      "meaning": "匿名的",
+      "word": "homonym",
+      "meaning": "同形同音异义词；同名异物",
       "breakdown": [
-        {"text": "an", "meaning": "无，没有", "type": "prefix"},
-        {"text": "onym", "meaning": "名字", "type": "root"},
-        {"text": "ous", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "hom",
+          "meaning": "相同",
+          "type": "prefix"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "acronym",
+      "meaning": "首字母缩略词，例如 NASA",
+      "breakdown": [
+        {
+          "text": "acro",
+          "meaning": "顶端，开头",
+          "type": "prefix"
+        },
+        {
+          "text": "nym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "pseudonym",
       "meaning": "假名，笔名",
       "breakdown": [
-        {"text": "pseud", "meaning": "假的", "type": "prefix"},
-        {"text": "onym", "meaning": "名字", "type": "root"}
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪装的",
+          "type": "prefix"
+        },
+        {
+          "text": "nym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "anonymous",
+      "meaning": "匿名的；无名的",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "没有，不",
+          "type": "prefix"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，名称",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "eponym",
+      "meaning": "以某人名字命名的名称；名祖",
+      "breakdown": [
+        {
+          "text": "ep",
+          "meaning": "在……之上，依据",
+          "type": "prefix"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，名称",
+          "type": "root"
+        }
       ]
     }
   ]

@@ -1,87 +1,182 @@
 {
+  "id": "path",
   "root": "path",
-  "meaning": [
-    "feeling, disease (感情，疾病)"
+  "aliases": [
+    "patho",
+    "pathy"
   ],
-  "origin": "Greek 'pathos'",
+  "meaning": [
+    "感受",
+    "痛苦",
+    "疾病"
+  ],
+  "origin": "From Ancient Greek pathos, meaning suffering, feeling, experience, or disease.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "path 来自古希腊语 pathos，原意是“感受、痛苦、经历”。你可以想象一个人走进医院，医生问他哪里痛、有什么感觉，这些“痛苦和感受”就是 path。后来它也常用来表示“疾病”。记住：path 不是这里的“小路”，而是心里或身体上的“感受”。",
   "derivatives": [
     {
+      "word": "empathy",
+      "meaning": "同理心；共情",
+      "breakdown": [
+        {
+          "text": "em",
+          "meaning": "在……里面；进入",
+          "type": "prefix"
+        },
+        {
+          "text": "path",
+          "meaning": "感受",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
       "word": "sympathy",
+      "meaning": "同情；赞同",
       "breakdown": [
         {
           "text": "sym",
-          "type": "prefix",
-          "meaning": "together/with"
+          "meaning": "共同；一起",
+          "type": "prefix"
         },
         {
           "text": "path",
-          "type": "root",
-          "meaning": "feeling"
+          "meaning": "感受",
+          "type": "root"
         },
         {
           "text": "y",
-          "type": "suffix",
-          "meaning": "state/condition"
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "feelings of pity and sorrow for someone else's misfortune (同情，共鸣)"
+      ]
     },
     {
       "word": "apathy",
+      "meaning": "冷漠；无兴趣",
       "breakdown": [
         {
           "text": "a",
-          "type": "prefix",
-          "meaning": "without"
+          "meaning": "无；不",
+          "type": "prefix"
         },
         {
           "text": "path",
-          "type": "root",
-          "meaning": "feeling"
+          "meaning": "感受",
+          "type": "root"
         },
         {
           "text": "y",
-          "type": "suffix",
-          "meaning": "state/condition"
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "lack of interest, enthusiasm, or concern (冷漠，无感)"
+      ]
+    },
+    {
+      "word": "antipathy",
+      "meaning": "反感；厌恶",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对；相反",
+          "type": "prefix"
+        },
+        {
+          "text": "path",
+          "meaning": "感受",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "telepathy",
+      "meaning": "心灵感应",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远的；远距离的",
+          "type": "prefix"
+        },
+        {
+          "text": "path",
+          "meaning": "感受",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "pathology",
-      "breakdown": [
-        {
-          "text": "patho",
-          "type": "root",
-          "meaning": "disease"
-        },
-        {
-          "text": "logy",
-          "type": "suffix",
-          "meaning": "study of"
-        }
-      ],
-      "meaning": "the science of the causes and effects of diseases (病理学)"
-    },
-    {
-      "word": "pathetic",
+      "meaning": "病理学；病理",
       "breakdown": [
         {
           "text": "path",
-          "type": "root",
-          "meaning": "feeling"
+          "meaning": "疾病；痛苦",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科；研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pathogen",
+      "meaning": "病原体；致病菌",
+      "breakdown": [
+        {
+          "text": "path",
+          "meaning": "疾病",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "gen",
+          "meaning": "产生；造成",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pathetic",
+      "meaning": "可怜的；令人同情的；差劲的",
+      "breakdown": [
+        {
+          "text": "path",
+          "meaning": "痛苦；感受",
+          "type": "root"
         },
         {
           "text": "etic",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "arousing pity, especially through vulnerability or sadness (可怜的，悲惨的)"
+      ]
     }
-  ],
-  "id": "path",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'path' 表示'感受、疾病'。sympathy 是共同感受，pathology 是研究疾病。看到 path，就想到情感体验或病理状态。"
+  ]
 }

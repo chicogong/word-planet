@@ -1,45 +1,172 @@
 {
   "id": "ortho",
   "root": "ortho",
-  "meaning": ["正", "直", "正确"],
-  "origin": "希腊语",
-  "level": "高中",
+  "meaning": [
+    "直的",
+    "正确的",
+    "端正的"
+  ],
+  "origin": "From Greek orthos, meaning straight, upright, right, or correct.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'ortho' 源自希腊语，意思是'直的'或'正确的'。如果牙齿长歪了，我们需要去看正畸医生（orthodontist）把它们矫正。传统的、正统的观点被称为 orthodox。",
+  "story": "ortho 来自希腊语 orthos，意思是“直的、正确的”。你可以想象一位古希腊老师拿着尺子，把歪歪扭扭的牙齿、文字和线条都“扶正”。所以看到 ortho，就想到“把东西变直、变正、变正确”：牙齿矫正是 orthodontics，正确书写是 orthography，正统观点是 orthodox。",
   "derivatives": [
     {
       "word": "orthodox",
-      "meaning": "正统的，传统的",
+      "meaning": "正统的；传统的；公认正确的",
       "breakdown": [
-        {"text": "ortho", "meaning": "正，正确", "type": "prefix"},
-        {"text": "dox", "meaning": "观点，意见", "type": "root"}
+        {
+          "text": "ortho",
+          "meaning": "正确的；正的",
+          "type": "root"
+        },
+        {
+          "text": "dox",
+          "meaning": "观点；看法",
+          "type": "root"
+        }
       ]
     },
     {
-      "word": "orthogonal",
-      "meaning": "正交的，垂直的",
+      "word": "orthodontics",
+      "meaning": "正畸学；牙齿矫正学",
       "breakdown": [
-        {"text": "ortho", "meaning": "直，正", "type": "prefix"},
-        {"text": "gon", "meaning": "角", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "ortho",
+          "meaning": "直的；端正的",
+          "type": "root"
+        },
+        {
+          "text": "dont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ics",
+          "meaning": "学科；技术",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "orthodontist",
-      "meaning": "正畸医生",
+      "meaning": "正畸医生；牙齿矫正医生",
       "breakdown": [
-        {"text": "ortho", "meaning": "正，直", "type": "prefix"},
-        {"text": "dont", "meaning": "牙齿", "type": "root"},
-        {"text": "ist", "meaning": "名词后缀，表示从事...的人", "type": "suffix"}
+        {
+          "text": "ortho",
+          "meaning": "直的；端正的",
+          "type": "root"
+        },
+        {
+          "text": "dont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "从事某职业的人；专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "orthopedic",
+      "meaning": "骨科的；矫形的",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "meaning": "直的；矫正的",
+          "type": "root"
+        },
+        {
+          "text": "ped",
+          "meaning": "儿童；引申为身体矫形相关",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "orthopedics",
-      "meaning": "骨科，矫形外科",
+      "meaning": "骨科学；矫形外科学",
       "breakdown": [
-        {"text": "ortho", "meaning": "直", "type": "prefix"},
-        {"text": "ped", "meaning": "儿童（引申为身体矫正）", "type": "root"},
-        {"text": "ics", "meaning": "学科后缀", "type": "suffix"}
+        {
+          "text": "ortho",
+          "meaning": "直的；矫正的",
+          "type": "root"
+        },
+        {
+          "text": "ped",
+          "meaning": "儿童；引申为身体矫形相关",
+          "type": "root"
+        },
+        {
+          "text": "ics",
+          "meaning": "学科；医学领域",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "orthography",
+      "meaning": "正字法；正确拼写法",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "meaning": "正确的",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；书写",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "orthogonal",
+      "meaning": "正交的；直角的",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "meaning": "直的；正的",
+          "type": "root"
+        },
+        {
+          "text": "gon",
+          "meaning": "角",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "……的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "orthocenter",
+      "meaning": "垂心；三角形三条高的交点",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "meaning": "直的；垂直的",
+          "type": "root"
+        },
+        {
+          "text": "center",
+          "meaning": "中心；中心点",
+          "type": "root"
+        }
       ]
     }
   ]

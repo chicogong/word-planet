@@ -1,68 +1,70 @@
 {
   "id": "pon",
   "root": "pon",
+  "aliases": [
+    "pos",
+    "posit",
+    "pose"
+  ],
   "meaning": [
     "放",
-    "放置"
+    "放置",
+    "摆放"
   ],
-  "level": "高中",
+  "origin": "From Latin ponere, past participle positus, meaning “to put, to place”（放置，摆放）.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'pon' 和 'pos' 是一对兄弟，都表示'放'。'pon' 多出现在以 -ent 结尾的词中，比如 opponent（被放在对面的人，即对手）。",
+  "story": "词根 pon 来自拉丁语 ponere，意思是“放、放置”。你可以想象一个人把积木一块块“放”到桌上：放在一起就是 compose，放在后面就是 postpone，放在某个位置就是 position。记住“pon/pos/pose = 放”，很多看似复杂的单词就能拆开理解了。",
   "derivatives": [
     {
-      "word": "postpone",
-      "meaning": "推迟，延期",
+      "word": "position",
+      "meaning": "位置；职位；立场",
       "breakdown": [
         {
-          "text": "post",
-          "meaning": "在...之后",
-          "type": "prefix"
-        },
-        {
-          "text": "pon",
-          "meaning": "放",
+          "text": "posit",
+          "meaning": "放，放置",
           "type": "root"
         },
         {
-          "text": "e",
-          "meaning": "动词后缀",
+          "text": "ion",
+          "meaning": "名词后缀，表示状态或结果",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "component",
-      "meaning": "成分，部件",
+      "meaning": "组成部分；零部件",
       "breakdown": [
         {
           "text": "com",
-          "meaning": "一起",
+          "meaning": "共同，一起",
           "type": "prefix"
         },
         {
           "text": "pon",
-          "meaning": "放",
+          "meaning": "放，放置",
           "type": "root"
         },
         {
           "text": "ent",
-          "meaning": "名词后缀，表示物",
+          "meaning": "名词后缀，表示事物或人",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "opponent",
-      "meaning": "对手，反对者",
+      "meaning": "对手；反对者",
       "breakdown": [
         {
           "text": "op",
-          "meaning": "反，相对",
+          "meaning": "反对，相对",
           "type": "prefix"
         },
         {
           "text": "pon",
-          "meaning": "放",
+          "meaning": "放，放置",
           "type": "root"
         },
         {
@@ -74,16 +76,16 @@
     },
     {
       "word": "proponent",
-      "meaning": "支持者，拥护者",
+      "meaning": "支持者；倡导者",
       "breakdown": [
         {
           "text": "pro",
-          "meaning": "向前",
+          "meaning": "向前；支持",
           "type": "prefix"
         },
         {
           "text": "pon",
-          "meaning": "放",
+          "meaning": "放，放置",
           "type": "root"
         },
         {
@@ -92,7 +94,75 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "postpone",
+      "meaning": "推迟；延期",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在后，之后",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放，放置",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾，不发音",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "compose",
+      "meaning": "组成；创作；作曲",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "pose",
+          "meaning": "放，放置",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "expose",
+      "meaning": "暴露；揭露；使接触",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外，出来",
+          "type": "prefix"
+        },
+        {
+          "text": "pose",
+          "meaning": "放，放置",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "deposit",
+      "meaning": "存放；存款；押金",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下；离开",
+          "type": "prefix"
+        },
+        {
+          "text": "posit",
+          "meaning": "放，放置",
+          "type": "root"
+        }
+      ]
     }
-  ],
-  "origin": "Latin ponere/positus, meaning to put or place."
+  ]
 }

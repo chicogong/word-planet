@@ -77,7 +77,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "punctuality",
+      "meaning": "准时，守时",
+      "breakdown": [
+        {
+          "text": "punct",
+          "meaning": "点",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin punctum, meaning point or prick, from pungere, to prick."
 }

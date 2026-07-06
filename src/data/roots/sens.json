@@ -68,6 +68,22 @@
         }
       ],
       "meaning": "to feel differently; to disagree (不同意)"
+    },
+    {
+      "word": "sensor",
+      "breakdown": [
+        {
+          "text": "sens",
+          "type": "root",
+          "meaning": "feel, perceive"
+        },
+        {
+          "text": "or",
+          "type": "suffix",
+          "meaning": "thing that does"
+        }
+      ],
+      "meaning": "a device that detects or feels changes (传感器)"
     }
   ],
   "id": "sens",

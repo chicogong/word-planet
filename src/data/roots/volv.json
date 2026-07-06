@@ -92,7 +92,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "convolve",
+      "meaning": "卷绕，盘绕",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "volv",
+          "meaning": "卷，滚动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin volvere, volutus, meaning to roll or turn."
 }

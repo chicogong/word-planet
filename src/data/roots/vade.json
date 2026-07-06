@@ -66,17 +66,38 @@
           "type": "prefix"
         },
         {
-          "text": "vade",
-          "meaning": "走",
+          "text": "vad",
+          "meaning": "走，vade的变体形式",
           "type": "root"
         },
         {
-          "text": "r",
+          "text": "er",
           "meaning": "名词后缀，人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pervasion",
+      "meaning": "弥漫，遍布",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "穿过，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "vas",
+          "meaning": "走，vade的变体",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
           "type": "suffix"
         }
       ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vadere, meaning to go or walk."
 }

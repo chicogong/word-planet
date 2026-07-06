@@ -92,6 +92,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "servant",
+      "meaning": "仆人，服务者",
+      "breakdown": [
+        {
+          "text": "serv",
+          "meaning": "服务",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin servare/servus by context, commonly taught as save, keep, or serve."

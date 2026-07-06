@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "vivify",
+      "meaning": "使有生气，使生动",
+      "breakdown": [
+        {
+          "text": "viv",
+          "meaning": "活的",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin vivere, meaning to live, and vivus, meaning alive."
 }
