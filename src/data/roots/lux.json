@@ -1,6 +1,9 @@
 {
   "id": "lux",
   "root": "lux",
+  "aliases": [
+    "luxur"
+  ],
   "meaning": [
     "奢华",
     "过量"
@@ -72,7 +75,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "luxuriance",
+      "meaning": "繁茂，丰富",
+      "breakdown": [
+        {
+          "text": "luxur",
+          "meaning": "丰富，过剩",
+          "type": "root"
+        },
+        {
+          "text": "iance",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin luxus, meaning excess, extravagance, or luxury; distinct from Latin lux meaning light."
 }

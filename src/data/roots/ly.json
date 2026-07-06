@@ -1,6 +1,11 @@
 {
   "id": "ly",
   "root": "ly",
+  "aliases": [
+    "lys",
+    "lyze",
+    "lysis"
+  ],
   "meaning": [
     "松开",
     "溶解"
@@ -72,7 +77,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "lysis",
+      "meaning": "溶解，分解",
+      "breakdown": [
+        {
+          "text": "lys",
+          "meaning": "松开，溶解",
+          "type": "root"
+        },
+        {
+          "text": "is",
+          "meaning": "名词后缀，表示过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek lysis, meaning loosening or dissolution, and lyein, meaning to loosen or dissolve."
 }

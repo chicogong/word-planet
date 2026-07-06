@@ -1,6 +1,9 @@
 {
   "id": "lus",
   "root": "lus",
+  "aliases": [
+    "lud"
+  ],
   "meaning": [
     "玩耍",
     "欺骗"
@@ -92,7 +95,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "collusion",
+      "meaning": "串通，勾结",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "lus",
+          "meaning": "欺骗，玩弄",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin ludere, meaning to play, with lus- from the past participle lusus; the sense extends from play to trickery or illusion."
 }

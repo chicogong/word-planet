@@ -1,6 +1,10 @@
 {
   "id": "lustr",
   "root": "lustr",
+  "aliases": [
+    "lust",
+    "luster"
+  ],
   "meaning": [
     "光亮",
     "照亮"
@@ -57,7 +61,7 @@
       "breakdown": [
         {
           "text": "lust",
-          "meaning": "光亮",
+          "meaning": "光亮，lustr 的变体",
           "type": "root"
         },
         {
@@ -82,7 +86,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "illustration",
+      "meaning": "说明，插图",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "lustr",
+          "meaning": "照亮",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin lustrare, meaning to purify, brighten, or illuminate; luster/lustre preserves the brightness sense."
 }

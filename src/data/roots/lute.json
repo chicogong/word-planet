@@ -1,6 +1,10 @@
 {
   "id": "lute",
   "root": "lute",
+  "aliases": [
+    "lut",
+    "luv"
+  ],
   "meaning": [
     "洗",
     "冲洗"
@@ -82,7 +86,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "elute",
+      "meaning": "洗脱，用溶剂洗出",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出，离开",
+          "type": "prefix"
+        },
+        {
+          "text": "lute",
+          "meaning": "洗，冲洗",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin luere/lavere-related forms meaning to wash, with lut- in ablution and dilution words; not related to the musical instrument lute."
 }
