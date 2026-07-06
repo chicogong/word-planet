@@ -1,6 +1,9 @@
 {
   "id": "maj",
   "root": "maj",
+  "aliases": [
+    "major"
+  ],
   "meaning": [
     "大",
     "伟大"
@@ -77,7 +80,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "majuscule",
+      "meaning": "大写字母",
+      "breakdown": [
+        {
+          "text": "maj",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "uscule",
+          "meaning": "表示较小形式的后缀成分",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin maior/major, meaning greater, comparative of magnus, meaning great."
 }

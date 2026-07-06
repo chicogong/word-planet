@@ -36,8 +36,8 @@
         },
         {
           "text": "lo",
-          "meaning": "连接字母",
-          "type": "root"
+          "meaning": "连接成分",
+          "type": "connector"
         },
         {
           "text": "polis",
@@ -77,7 +77,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "megawatt",
+      "meaning": "兆瓦，百万瓦",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "百万",
+          "type": "prefix"
+        },
+        {
+          "text": "watt",
+          "meaning": "瓦特",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek megas, meaning great or large; in modern scientific units mega- means one million."
 }

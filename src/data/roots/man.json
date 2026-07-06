@@ -1,9 +1,14 @@
 {
-  "root": "man, manu",
-  "meaning": [
-    "hand (手)"
+  "root": "man",
+  "aliases": [
+    "manu",
+    "mani"
   ],
-  "origin": "Latin 'manus'",
+  "meaning": [
+    "手",
+    "操作"
+  ],
+  "origin": "From Latin manus, meaning hand; manu- and mani- are common combining variants.",
   "derivatives": [
     {
       "word": "manual",
@@ -11,15 +16,15 @@
         {
           "text": "manu",
           "type": "root",
-          "meaning": "hand"
+          "meaning": "手"
         },
         {
           "text": "al",
           "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "有关的"
         }
       ],
-      "meaning": "done with the hands (手工的，体力的)"
+      "meaning": "手工的，体力的"
     },
     {
       "word": "manufacture",
@@ -27,20 +32,20 @@
         {
           "text": "manu",
           "type": "root",
-          "meaning": "hand"
+          "meaning": "手"
         },
         {
           "text": "fact",
           "type": "root",
-          "meaning": "make"
+          "meaning": "做，制造"
         },
         {
           "text": "ure",
           "type": "suffix",
-          "meaning": "process"
+          "meaning": "过程或结果"
         }
       ],
-      "meaning": "to make on a large scale (制造，加工)"
+      "meaning": "制造，加工"
     },
     {
       "word": "manage",
@@ -48,15 +53,15 @@
         {
           "text": "man",
           "type": "root",
-          "meaning": "hand"
+          "meaning": "手，操作"
         },
         {
           "text": "age",
           "type": "suffix",
-          "meaning": "action/result"
+          "meaning": "行为或结果"
         }
       ],
-      "meaning": "to be in charge of (管理，经营)"
+      "meaning": "管理，经营"
     },
     {
       "word": "manipulate",
@@ -64,20 +69,36 @@
         {
           "text": "mani",
           "type": "root",
-          "meaning": "hand"
+          "meaning": "手，操作"
         },
         {
           "text": "pul",
           "type": "root",
-          "meaning": "fill/handle"
+          "meaning": "充满，处理"
         },
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "make/act"
+          "meaning": "动词后缀"
         }
       ],
-      "meaning": "to handle or control skillfully (操纵，控制)"
+      "meaning": "操纵，控制"
+    },
+    {
+      "word": "manuscript",
+      "breakdown": [
+        {
+          "text": "manu",
+          "type": "root",
+          "meaning": "手"
+        },
+        {
+          "text": "script",
+          "type": "root",
+          "meaning": "写"
+        }
+      ],
+      "meaning": "手稿，原稿"
     }
   ],
   "id": "man",

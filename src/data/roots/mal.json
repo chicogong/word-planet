@@ -2,7 +2,7 @@
   "id": "mal",
   "root": "mal",
   "meaning": ["坏", "恶", "不良"],
-  "origin": "拉丁语",
+  "origin": "From Latin malus, meaning bad, evil, or harmful.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'mal' 源自拉丁语 'malus'，意思是'坏'。当你看到一个单词以 'mal' 开头时，它通常带有一种负面或不好的含义。想象一个专门搞破坏的小恶魔（malice），它的出现总是伴随着麻烦（malfunction）。",
@@ -36,9 +36,17 @@
       "meaning": "恶意的，恶毒的",
       "breakdown": [
         {"text": "mal", "meaning": "坏，恶", "type": "root"},
-        {"text": "e", "meaning": "连接字母", "type": "suffix"},
+        {"text": "e", "meaning": "连接字母", "type": "connector"},
         {"text": "vol", "meaning": "意愿", "type": "root"},
         {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "malnutrition",
+      "meaning": "营养不良",
+      "breakdown": [
+        {"text": "mal", "meaning": "不良，坏", "type": "prefix"},
+        {"text": "nutrition", "meaning": "营养", "type": "root"}
       ]
     }
   ]

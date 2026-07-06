@@ -1,6 +1,9 @@
 {
   "id": "malign",
   "root": "malign",
+  "aliases": [
+    "malignit"
+  ],
   "meaning": [
     "坏",
     "恶"
@@ -67,7 +70,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "malignly",
+      "meaning": "恶意地，有害地",
+      "breakdown": [
+        {
+          "text": "malign",
+          "meaning": "恶，坏",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin malignus, meaning wicked, spiteful, or harmful, from malus, meaning bad."
 }

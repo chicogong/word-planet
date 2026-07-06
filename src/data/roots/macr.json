@@ -1,6 +1,9 @@
 {
   "id": "macr",
   "root": "macr",
+  "aliases": [
+    "macro"
+  ],
   "meaning": [
     "大",
     "长"
@@ -72,7 +75,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "macrobiotic",
+      "meaning": "长寿饮食的；宏生物的",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大，长",
+          "type": "root"
+        },
+        {
+          "text": "biotic",
+          "meaning": "生命的，生物的",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek makros, meaning long or large; macro- is the common English combining form."
 }

@@ -71,7 +71,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "melanocyte",
+      "meaning": "黑色素细胞",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑色",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "cyte",
+          "meaning": "细胞",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek melas, melanos, meaning black or dark."
 }

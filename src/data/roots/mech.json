@@ -72,7 +72,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "mechanize",
+      "meaning": "使机械化",
+      "breakdown": [
+        {
+          "text": "mech",
+          "meaning": "机器",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek mekhane, meaning machine, device, or contrivance."
 }

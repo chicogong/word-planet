@@ -1,6 +1,9 @@
 {
   "id": "matr",
   "root": "matr",
+  "aliases": [
+    "mater"
+  ],
   "meaning": [
     "母亲"
   ],
@@ -71,7 +74,33 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "matrilineal",
+      "meaning": "母系的，按母系继承的",
+      "breakdown": [
+        {
+          "text": "matr",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "line",
+          "meaning": "血统，家系",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin mater, meaning mother, with matr- as the stem in many family and origin words."
 }

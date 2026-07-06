@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "megalomania",
+      "meaning": "妄自尊大；权力狂",
+      "breakdown": [
+        {
+          "text": "megalo",
+          "meaning": "巨大，夸大",
+          "type": "prefix"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热，痴迷",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek mania, meaning madness, frenzy, or excessive enthusiasm."
 }

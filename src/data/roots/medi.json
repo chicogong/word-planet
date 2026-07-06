@@ -1,8 +1,11 @@
 {
   "id": "medi",
   "root": "medi",
+  "aliases": [
+    "med"
+  ],
   "meaning": ["中间"],
-  "origin": "拉丁语",
+  "origin": "From Latin medius, meaning middle or in the middle.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'medi' 源自拉丁语 'medius'，意为'中间'。很多时候我们需要找到平衡，处于'中间'状态。比如媒介（medium）是连接两端的中间物，中世纪（medieval）是处于古代和现代之间的时期。",
@@ -40,6 +43,14 @@
         {"text": "medi", "meaning": "中间", "type": "root"},
         {"text": "ev", "meaning": "时代，年龄", "type": "root"},
         {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mediate",
+      "meaning": "调解，居中斡旋",
+      "breakdown": [
+        {"text": "medi", "meaning": "中间", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
       ]
     }
   ]

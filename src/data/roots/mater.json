@@ -1,8 +1,11 @@
 {
   "id": "mater",
   "root": "mater",
+  "aliases": [
+    "matr"
+  ],
   "meaning": ["母亲"],
-  "origin": "拉丁语",
+  "origin": "From Latin mater, meaning mother; matr- is the stem used before many suffixes.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'mater' 和它的变体 'matr' 源自拉丁语，意思是'母亲'。就像母亲孕育生命、提供庇护一样，包含这个词根的单词常常传递出'母性、起源、基础'的概念，例如母校（alma mater）就像滋养我们成长的知识之母。",
@@ -12,7 +15,7 @@
       "meaning": "母亲的，母性的",
       "breakdown": [
         {"text": "mater", "meaning": "母亲", "type": "root"},
-        {"text": "n", "meaning": "连接字母", "type": "suffix"},
+        {"text": "n", "meaning": "连接字母", "type": "connector"},
         {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
       ]
     },
@@ -21,7 +24,7 @@
       "meaning": "母性，产妇的",
       "breakdown": [
         {"text": "mater", "meaning": "母亲", "type": "root"},
-        {"text": "n", "meaning": "连接字母", "type": "suffix"},
+        {"text": "n", "meaning": "连接字母", "type": "connector"},
         {"text": "ity", "meaning": "名词后缀，表示状态", "type": "suffix"}
       ]
     },
@@ -30,7 +33,7 @@
       "meaning": "女家长，女族长",
       "breakdown": [
         {"text": "matr", "meaning": "母亲", "type": "root"},
-        {"text": "i", "meaning": "连接字母", "type": "suffix"},
+        {"text": "i", "meaning": "连接字母", "type": "connector"},
         {"text": "arch", "meaning": "统治，首脑", "type": "root"}
       ]
     },
@@ -40,6 +43,16 @@
       "breakdown": [
         {"text": "mater", "meaning": "母亲（引申为本源、物质）", "type": "root"},
         {"text": "ial", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "maternalism",
+      "meaning": "母性主义；母亲式关怀",
+      "breakdown": [
+        {"text": "mater", "meaning": "母亲", "type": "root"},
+        {"text": "n", "meaning": "连接字母", "type": "connector"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"},
+        {"text": "ism", "meaning": "名词后缀，表示主义或行为", "type": "suffix"}
       ]
     }
   ]

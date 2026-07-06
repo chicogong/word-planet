@@ -1,6 +1,9 @@
 {
   "id": "max",
   "root": "max",
+  "aliases": [
+    "maxim"
+  ],
   "meaning": [
     "最大"
   ],
@@ -81,7 +84,33 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "maximizer",
+      "meaning": "使最大化的人或事物",
+      "breakdown": [
+        {
+          "text": "max",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "极值",
+          "type": "root"
+        },
+        {
+          "text": "iz",
+          "meaning": "动词化成分",
+          "type": "suffix"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人或物",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin maximus, meaning greatest or largest, superlative of magnus."
 }
