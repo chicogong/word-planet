@@ -1,8 +1,11 @@
 {
   "id": "mut",
   "root": "mut",
+  "aliases": [
+    "mutat"
+  ],
   "meaning": ["改变", "交换"],
-  "origin": "拉丁语",
+  "origin": "From Latin mutare, meaning to change or exchange.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'mut' 来自拉丁语，意思是'改变'。自然界的基因有时会发生突变（mutation）。如果你每天在城市之间乘车上下班，这种改变位置的行为就叫通勤（commute）。",
@@ -25,7 +28,7 @@
     },
     {
       "word": "commute",
-      "meaning": "通勤，代偿",
+      "meaning": "通勤，交换，减刑",
       "breakdown": [
         {"text": "com", "meaning": "共同，强调", "type": "prefix"},
         {"text": "mut", "meaning": "交换，改变", "type": "root"},
@@ -37,6 +40,14 @@
       "meaning": "不可改变的",
       "breakdown": [
         {"text": "im", "meaning": "不", "type": "prefix"},
+        {"text": "mut", "meaning": "改变", "type": "root"},
+        {"text": "able", "meaning": "形容词后缀，能够...的", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mutable",
+      "meaning": "可改变的",
+      "breakdown": [
         {"text": "mut", "meaning": "改变", "type": "root"},
         {"text": "able", "meaning": "形容词后缀，能够...的", "type": "suffix"}
       ]

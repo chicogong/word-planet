@@ -1,6 +1,9 @@
 {
   "id": "nasc",
   "root": "nasc",
+  "aliases": [
+    "nascent"
+  ],
   "meaning": [
     "出生",
     "产生"
@@ -82,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "nascence",
+      "meaning": "初生，发生",
+      "breakdown": [
+        {
+          "text": "nasc",
+          "meaning": "出生，产生",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nasci, meaning to be born or come into being."
 }

@@ -1,6 +1,9 @@
 {
   "id": "myc",
   "root": "myc",
+  "aliases": [
+    "myco"
+  ],
   "meaning": [
     "真菌",
     "蘑菇"
@@ -21,7 +24,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "logy",
@@ -42,7 +45,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "logist",
@@ -82,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "mycorrhiza",
+      "meaning": "菌根",
+      "breakdown": [
+        {
+          "text": "myco",
+          "meaning": "真菌",
+          "type": "root"
+        },
+        {
+          "text": "rrhiza",
+          "meaning": "根",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek mykes, meaning fungus or mushroom; myco- is the common scientific combining form."
 }

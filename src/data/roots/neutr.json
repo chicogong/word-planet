@@ -1,6 +1,9 @@
 {
   "id": "neutr",
   "root": "neutr",
+  "aliases": [
+    "neut"
+  ],
   "meaning": [
     "中立",
     "两者都不"
@@ -82,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "neuter",
+      "meaning": "中性的，两者都不的",
+      "breakdown": [
+        {
+          "text": "neut",
+          "meaning": "两者都不，中立",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin neuter, meaning neither one nor the other."
 }

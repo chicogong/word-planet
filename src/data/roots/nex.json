@@ -1,6 +1,9 @@
 {
   "id": "nex",
   "root": "nex",
+  "aliases": [
+    "nect"
+  ],
   "meaning": [
     "连接",
     "结合"
@@ -64,7 +67,7 @@
     },
     {
       "word": "connexion",
-      "meaning": "连接，关系（同connection）",
+      "meaning": "连接，关系（connection 的变体拼法）",
       "breakdown": [
         {
           "text": "con",
@@ -82,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "nexal",
+      "meaning": "连接的，关联的",
+      "breakdown": [
+        {
+          "text": "nex",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nectere, nexus, meaning to bind, tie, or connect."
 }

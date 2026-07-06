@@ -1,6 +1,10 @@
 {
   "id": "mnem",
   "root": "mnem",
+  "aliases": [
+    "mnes",
+    "mnemon"
+  ],
   "meaning": [
     "记忆"
   ],
@@ -81,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "mnemic",
+      "meaning": "记忆的",
+      "breakdown": [
+        {
+          "text": "mnem",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek mneme, meaning memory, and Mnemosyne, the mythological personification of memory."
 }

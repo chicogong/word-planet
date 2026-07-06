@@ -1,6 +1,10 @@
 {
   "id": "mir",
   "root": "mir",
+  "aliases": [
+    "mirac",
+    "miror"
+  ],
   "meaning": [
     "惊奇",
     "看"
@@ -77,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "miraculous",
+      "meaning": "奇迹般的，令人惊奇的",
+      "breakdown": [
+        {
+          "text": "mir",
+          "meaning": "惊奇",
+          "type": "root"
+        },
+        {
+          "text": "aculous",
+          "meaning": "形容词后缀，具有...性质的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin mirari, meaning to wonder at or admire, and mirus, meaning wonderful or astonishing."
 }

@@ -1,6 +1,10 @@
 {
   "id": "noct",
   "root": "noct",
+  "aliases": [
+    "nocti",
+    "nox"
+  ],
   "meaning": [
     "夜晚",
     "黑夜"
@@ -87,7 +91,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "noctivagant",
+      "meaning": "夜间游荡的",
+      "breakdown": [
+        {
+          "text": "nocti",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "vag",
+          "meaning": "漫游",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nox, noctis, meaning night."
 }

@@ -1,6 +1,9 @@
 {
   "id": "misc",
   "root": "misc",
+  "aliases": [
+    "mix"
+  ],
   "meaning": [
     "混合"
   ],
@@ -30,7 +33,7 @@
       "breakdown": [
         {
           "text": "mix",
-          "meaning": "混合（由 misc 演变而来）",
+          "meaning": "混合（与 misc 同源）",
           "type": "root"
         }
       ]
@@ -71,7 +74,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "immiscible",
+      "meaning": "不能混合的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "不，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "misc",
+          "meaning": "混合",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，能够...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin miscere, meaning to mix, mingle, or blend; mix is a later English spelling relative."
 }

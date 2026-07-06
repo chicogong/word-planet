@@ -2,7 +2,7 @@
   "id": "mort",
   "root": "mort",
   "meaning": ["死亡"],
-  "origin": "拉丁语",
+  "origin": "From Latin mors, mortis, meaning death.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'mort' 来自拉丁语，意为'死亡'。人类是必死的凡人（mortal），而神话中的神灵则被认为是不朽的（immortal）。有些事情让你感到极其丢脸，恨不得找个地缝钻进去，这叫做使...羞愧（mortify）。",
@@ -36,8 +36,16 @@
       "word": "mortify",
       "meaning": "使受辱，使羞愧",
       "breakdown": [
-        {"text": "mort", "meaning": "死亡（引申为难堪得要死）", "type": "root"},
+        {"text": "mort", "meaning": "死亡（引申为强烈压抑或羞辱）", "type": "root"},
         {"text": "ify", "meaning": "动词后缀，表示使...", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mortality",
+      "meaning": "死亡率，必死性",
+      "breakdown": [
+        {"text": "mort", "meaning": "死亡", "type": "root"},
+        {"text": "ality", "meaning": "名词后缀，表示状态或性质", "type": "suffix"}
       ]
     }
   ]

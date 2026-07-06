@@ -11,7 +11,7 @@
   "derivatives": [
     {
       "word": "narcotic",
-      "meaning": "麻醉剂，致幻的",
+      "meaning": "麻醉剂，麻醉的",
       "breakdown": [
         {
           "text": "narco",
@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "narcomania",
+      "meaning": "麻醉药成瘾",
+      "breakdown": [
+        {
+          "text": "narco",
+          "meaning": "麻醉，麻木",
+          "type": "root"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热，成瘾",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek narke, meaning numbness or stupor; narco- later came to mark sleep, narcotics, or anesthesia."
 }

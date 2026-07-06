@@ -1,6 +1,9 @@
 {
   "id": "noc",
   "root": "noc",
+  "aliases": [
+    "nox"
+  ],
   "meaning": [
     "伤害",
     "毒害"
@@ -82,7 +85,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "innocuously",
+      "meaning": "无害地，不冒犯地",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "noc",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "uously",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nocere, meaning to harm or hurt, and noxius, meaning harmful."
 }

@@ -1,8 +1,12 @@
 {
   "id": "nat",
   "root": "nat",
+  "aliases": [
+    "nasc",
+    "natus"
+  ],
   "meaning": ["出生", "诞生"],
-  "origin": "拉丁语",
+  "origin": "From Latin natus, meaning born, the past participle of nasci.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'nat' 源于拉丁语 'natus'，意为'出生'。我们一出生就拥有的东西，比如大自然（nature），或者我们天生的才能（innate）。同一个出生地的人们聚集在一起，就形成了国家（nation）。",
@@ -38,6 +42,15 @@
       "breakdown": [
         {"text": "nat", "meaning": "出生", "type": "root"},
         {"text": "ion", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "natural",
+      "meaning": "自然的，天生的",
+      "breakdown": [
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "ur", "meaning": "状态，性质", "type": "suffix"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
       ]
     }
   ]

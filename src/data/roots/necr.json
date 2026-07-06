@@ -1,6 +1,9 @@
 {
   "id": "necr",
   "root": "necr",
+  "aliases": [
+    "necro"
+  ],
   "meaning": [
     "死亡",
     "死尸"
@@ -37,7 +40,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "polis",
@@ -48,7 +51,7 @@
     },
     {
       "word": "necromancy",
-      "meaning": "通灵术，巫术",
+      "meaning": "死灵占卜，巫术",
       "breakdown": [
         {
           "text": "necr",
@@ -58,7 +61,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "mancy",
@@ -79,7 +82,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "suffix"
+          "type": "connector"
         },
         {
           "text": "psy",
@@ -87,7 +90,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "necrotic",
+      "meaning": "坏死的",
+      "breakdown": [
+        {
+          "text": "necr",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "otic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek nekros, meaning dead body or corpse; necro- is the common combining form."
 }

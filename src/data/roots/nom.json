@@ -1,6 +1,9 @@
 {
   "id": "nom",
   "root": "nom",
+  "aliases": [
+    "nomy"
+  ],
   "meaning": [
     "规则",
     "法则",
@@ -93,7 +96,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "taxonomy",
+      "meaning": "分类学",
+      "breakdown": [
+        {
+          "text": "taxo",
+          "meaning": "排列，分类",
+          "type": "root"
+        },
+        {
+          "text": "nom",
+          "meaning": "规则，管理",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek nomos, meaning law, custom, arrangement, or management."
 }

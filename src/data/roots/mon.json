@@ -2,7 +2,7 @@
   "id": "mon",
   "root": "mon",
   "meaning": ["警告", "提醒"],
-  "origin": "拉丁语",
+  "origin": "From Latin monere, meaning to warn, advise, or remind.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'mon' 来源于拉丁语 'monere'，意思是'警告'或'提醒'。班长（monitor）在班级里起到提醒大家遵守纪律的作用，而纪念碑（monument）则是用来提醒后人记住历史的重要建筑。",
@@ -20,7 +20,7 @@
       "meaning": "纪念碑，纪念物",
       "breakdown": [
         {"text": "mon", "meaning": "提醒", "type": "root"},
-        {"text": "u", "meaning": "连接字母", "type": "suffix"},
+        {"text": "u", "meaning": "连接字母", "type": "connector"},
         {"text": "ment", "meaning": "名词后缀", "type": "suffix"}
       ]
     },
@@ -39,6 +39,14 @@
       "breakdown": [
         {"text": "pre", "meaning": "在...之前", "type": "prefix"},
         {"text": "mon", "meaning": "警告", "type": "root"},
+        {"text": "ition", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "monition",
+      "meaning": "警告，告诫",
+      "breakdown": [
+        {"text": "mon", "meaning": "警告，提醒", "type": "root"},
         {"text": "ition", "meaning": "名词后缀", "type": "suffix"}
       ]
     }
