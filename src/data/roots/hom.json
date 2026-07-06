@@ -1,6 +1,9 @@
 {
   "id": "hom",
   "root": "hom",
+  "aliases": [
+    "homo"
+  ],
   "meaning": [
     "相同",
     "同类"
@@ -77,7 +80,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "homologous",
+      "meaning": "同源的，相对应的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "关系，比例",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek homos, meaning same."
 }

@@ -72,6 +72,27 @@
           "meaning": "name"
         }
       ]
+    },
+    {
+      "word": "homologous",
+      "meaning": "同源的，相对应的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "type": "root",
+          "meaning": "same"
+        },
+        {
+          "text": "log",
+          "type": "root",
+          "meaning": "relation"
+        },
+        {
+          "text": "ous",
+          "type": "suffix",
+          "meaning": "adjective suffix"
+        }
+      ]
     }
   ]
 }

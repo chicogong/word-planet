@@ -1,6 +1,10 @@
 {
   "id": "hib",
   "root": "hib",
+  "aliases": [
+    "habit",
+    "hibit"
+  ],
   "meaning": [
     "拥有",
     "持有",
@@ -88,7 +92,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "prohibition",
+      "meaning": "禁止，禁令",
+      "breakdown": [
+        {
+          "text": "prohibit",
+          "meaning": "禁止，阻止",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，状态或行为",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Variant of Latin habere/habitus, meaning to have or hold; hib appears after prefixes in prohibit, exhibit, and inhibit."
 }

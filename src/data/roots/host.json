@@ -1,6 +1,9 @@
 {
   "id": "host",
   "root": "host",
+  "aliases": [
+    "hospit"
+  ],
   "meaning": [
     "主人",
     "客人",
@@ -68,7 +71,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "hospitality",
+      "meaning": "好客，款待",
+      "breakdown": [
+        {
+          "text": "hospit",
+          "meaning": "客人/主人，host同源变体",
+          "type": "root"
+        },
+        {
+          "text": "ality",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin hostis, meaning stranger or enemy, and related hospes, meaning host or guest."
 }

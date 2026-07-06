@@ -88,7 +88,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "hyperbole",
+      "meaning": "夸张法，夸大",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "超过，过度",
+          "type": "prefix"
+        },
+        {
+          "text": "bole",
+          "meaning": "投掷，表达",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hyper, meaning over, above, or beyond."
 }

@@ -1,6 +1,9 @@
 {
   "id": "hol",
   "root": "hol",
+  "aliases": [
+    "holo"
+  ],
   "meaning": [
     "全部",
     "整体"
@@ -77,7 +80,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "holism",
+      "meaning": "整体论，整体主义",
+      "breakdown": [
+        {
+          "text": "hol",
+          "meaning": "整体，全部",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义，理论",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek holos, meaning whole or entire."
 }

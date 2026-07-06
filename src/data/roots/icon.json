@@ -49,7 +49,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "root"
+          "type": "connector"
         },
         {
           "text": "clast",
@@ -70,7 +70,7 @@
         {
           "text": "o",
           "meaning": "连接词",
-          "type": "root"
+          "type": "connector"
         },
         {
           "text": "graphy",
@@ -78,7 +78,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "iconology",
+      "meaning": "图像解释学，图像学",
+      "breakdown": [
+        {
+          "text": "icon",
+          "meaning": "图像，肖像",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek eikon, meaning image, likeness, or icon."
 }

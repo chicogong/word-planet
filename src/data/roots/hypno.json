@@ -1,6 +1,9 @@
 {
   "id": "hypno",
   "root": "hypno",
+  "aliases": [
+    "hypnot"
+  ],
   "meaning": [
     "睡眠"
   ],
@@ -71,7 +74,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "hypnotism",
+      "meaning": "催眠术，催眠状态",
+      "breakdown": [
+        {
+          "text": "hypnot",
+          "meaning": "睡眠，催眠，hypno变体",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "术，理论或状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hypnos, meaning sleep."
 }

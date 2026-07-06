@@ -73,7 +73,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "idiosyncratic",
+      "meaning": "独特的，有个人特质的",
+      "breakdown": [
+        {
+          "text": "idio",
+          "meaning": "个人的，独特的",
+          "type": "root"
+        },
+        {
+          "text": "syncratic",
+          "meaning": "气质或混合相关的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek idios, meaning one's own, private, or peculiar."
 }

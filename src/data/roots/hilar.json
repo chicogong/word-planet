@@ -82,7 +82,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "exhilaration",
+      "meaning": "兴奋，振奋",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "hilar",
+          "meaning": "高兴，欢乐",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，状态或过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin hilaris, from Greek hilaros, meaning cheerful or merry."
 }

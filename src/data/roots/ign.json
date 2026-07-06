@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "ignitable",
+      "meaning": "可点燃的",
+      "breakdown": [
+        {
+          "text": "ign",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "itable",
+          "meaning": "可以……的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin ignis, meaning fire."
 }

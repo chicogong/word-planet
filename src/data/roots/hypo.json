@@ -82,7 +82,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "hypoglycemia",
+      "meaning": "低血糖",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "低于正常",
+          "type": "prefix"
+        },
+        {
+          "text": "glyc",
+          "meaning": "糖",
+          "type": "root"
+        },
+        {
+          "text": "emia",
+          "meaning": "血液状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hypo, meaning under, beneath, or below normal."
 }
