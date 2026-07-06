@@ -1,6 +1,10 @@
 {
   "id": "fum",
   "root": "fum",
+  "aliases": [
+    "fume",
+    "fumigat"
+  ],
   "meaning": [
     "烟",
     "气味"
@@ -69,6 +73,22 @@
         {
           "text": "ion",
           "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fumigator",
+      "meaning": "熏蒸器，熏蒸消毒者",
+      "breakdown": [
+        {
+          "text": "fumigat",
+          "meaning": "熏蒸",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "工具或执行者",
           "type": "suffix"
         }
       ]

@@ -1,6 +1,9 @@
 {
   "id": "funct",
   "root": "funct",
+  "aliases": [
+    "function"
+  ],
   "meaning": [
     "工作",
     "执行"
@@ -70,6 +73,22 @@
           "text": "funct",
           "meaning": "工作",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "functionality",
+      "meaning": "功能性，实用性",
+      "breakdown": [
+        {
+          "text": "function",
+          "meaning": "功能，工作",
+          "type": "root"
+        },
+        {
+          "text": "ality",
+          "meaning": "性质，状态",
+          "type": "suffix"
         }
       ]
     }

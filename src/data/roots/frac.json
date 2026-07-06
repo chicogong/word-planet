@@ -1,6 +1,10 @@
 {
   "id": "frac",
   "root": "frac",
+  "aliases": [
+    "fract",
+    "frag"
+  ],
   "meaning": [
     "break (打破)"
   ],
@@ -70,6 +74,22 @@
           "text": "ment",
           "type": "suffix",
           "meaning": "result of"
+        }
+      ]
+    },
+    {
+      "word": "fractious",
+      "meaning": "易怒的，难管的",
+      "breakdown": [
+        {
+          "text": "fract",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ious",
+          "type": "suffix",
+          "meaning": "full of"
         }
       ]
     }

@@ -67,6 +67,22 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "foundational",
+      "meaning": "基础的，根本的",
+      "breakdown": [
+        {
+          "text": "found",
+          "meaning": "建立，基础",
+          "type": "root"
+        },
+        {
+          "text": "ational",
+          "meaning": "形容词后缀，与……有关的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin fundare/fundus by context, commonly taught as bottom, base, or establish."

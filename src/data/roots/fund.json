@@ -1,6 +1,9 @@
 {
   "id": "fund",
   "root": "fund",
+  "aliases": [
+    "found"
+  ],
   "meaning": [
     "底部",
     "基础"
@@ -74,6 +77,22 @@
         {
           "text": "ing",
           "meaning": "名词/动名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fundament",
+      "meaning": "基础，根基",
+      "breakdown": [
+        {
+          "text": "fund",
+          "meaning": "底部，基础",
+          "type": "root"
+        },
+        {
+          "text": "ament",
+          "meaning": "名词后缀，事物或基础",
           "type": "suffix"
         }
       ]

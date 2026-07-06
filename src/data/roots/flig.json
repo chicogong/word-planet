@@ -1,6 +1,10 @@
 {
   "id": "flig",
   "root": "flig",
+  "aliases": [
+    "flict",
+    "proflig"
+  ],
   "meaning": [
     "打击",
     "击打"
@@ -73,31 +77,37 @@
       ]
     },
     {
-      "word": "unprofligate",
-      "meaning": "不挥霍的",
+      "word": "inflict",
+      "meaning": "使遭受，施加痛苦",
       "breakdown": [
         {
-          "text": "un",
-          "meaning": "前缀，否定",
+          "text": "in",
+          "meaning": "进入，加在...上",
           "type": "prefix"
         },
         {
-          "text": "pro",
-          "meaning": "前缀",
-          "type": "prefix"
-        },
-        {
-          "text": "flig",
-          "meaning": "摔打",
+          "text": "flict",
+          "meaning": "打击，flig变体",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "afflict",
+      "meaning": "使痛苦，折磨",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "朝向，加强",
+          "type": "prefix"
         },
         {
-          "text": "ate",
-          "meaning": "形容词后缀",
-          "type": "suffix"
+          "text": "flict",
+          "meaning": "打击，flig变体",
+          "type": "root"
         }
       ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin fligere/fligere-related forms, meaning to strike or dash; English often shows flict in afflict, conflict, and inflict."
 }

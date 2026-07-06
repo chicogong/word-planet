@@ -1,6 +1,11 @@
 {
   "id": "frig",
   "root": "frig",
+  "aliases": [
+    "frigid",
+    "friger",
+    "refrigerat"
+  ],
   "meaning": [
     "冷"
   ],
@@ -73,6 +78,27 @@
         {
           "text": "or",
           "meaning": "名词后缀，表示机器或人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refrigeration",
+      "meaning": "冷藏，制冷",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "一再，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "friger",
+          "meaning": "冷，frig变体",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，过程",
           "type": "suffix"
         }
       ]

@@ -67,6 +67,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "forefront",
+      "meaning": "最前线，最前沿",
+      "breakdown": [
+        {
+          "text": "fore",
+          "meaning": "前面，预先",
+          "type": "prefix"
+        },
+        {
+          "text": "front",
+          "meaning": "前面，前沿",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Latin frons/frontis, meaning forehead or front."

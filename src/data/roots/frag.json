@@ -1,6 +1,9 @@
 {
   "id": "frag",
   "root": "frag",
+  "aliases": [
+    "frang"
+  ],
   "meaning": [
     "打破",
     "碎裂"
@@ -77,7 +80,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "fragmentation",
+      "meaning": "碎片化，破碎",
+      "breakdown": [
+        {
+          "text": "frag",
+          "meaning": "碎裂，打破",
+          "type": "root"
+        },
+        {
+          "text": "mentation",
+          "meaning": "名词后缀，过程或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin frangere, meaning to break; related forms include frag, frang, frac, and fract."
 }

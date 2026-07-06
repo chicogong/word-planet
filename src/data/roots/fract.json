@@ -1,6 +1,10 @@
 {
   "id": "fract",
   "root": "fract",
+  "aliases": [
+    "frac",
+    "frag"
+  ],
   "meaning": [
     "打破",
     "折断"
@@ -82,7 +86,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "fractious",
+      "meaning": "易怒的，难管的",
+      "breakdown": [
+        {
+          "text": "fract",
+          "meaning": "打破，脱离",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "充满……的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "From Latin frangere/fractus, meaning to break; fract is the past-participle form seen in fraction and fracture."
 }
