@@ -76,7 +76,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "licensure",
+      "meaning": "执照授予，许可制度",
+      "breakdown": [
+        {
+          "text": "lic",
+          "meaning": "允许",
+          "type": "root"
+        },
+        {
+          "text": "ensure",
+          "meaning": "名词后缀，许可状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin licere, meaning to be allowed or lawful."
 }

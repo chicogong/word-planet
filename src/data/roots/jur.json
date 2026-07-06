@@ -1,14 +1,18 @@
 {
   "id": "jur",
   "root": "jur",
-  "meaning": [
-    "swear (发誓)",
-    "law (法律)"
+  "aliases": [
+    "juris"
   ],
-  "origin": "Latin 'jurare' (to swear)",
+  "meaning": [
+    "发誓",
+    "法律",
+    "权利"
+  ],
+  "origin": "From Latin ius/jus, meaning law or right, and iurare/jurare, meaning to swear. Juris is the genitive stem used in law words.",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'jur' 表示'法律、誓言'。jury 是陪审团，jurisdiction 是司法管辖权。看到 jur，就想到法律规则和郑重承诺。",
+  "story": "词根 'jur' 表示'法律、权利、誓言'。jury 是宣誓判断事实的人群，jurisdiction 是司法管辖权。看到 jur，就想到法律规则和郑重承诺。",
   "derivatives": [
     {
       "word": "jury",
@@ -17,12 +21,12 @@
         {
           "text": "jur",
           "type": "root",
-          "meaning": "swear"
+          "meaning": "发誓，法律"
         },
         {
           "text": "y",
           "type": "suffix",
-          "meaning": "group"
+          "meaning": "群体或名词后缀"
         }
       ]
     },
@@ -33,17 +37,17 @@
         {
           "text": "juris",
           "type": "root",
-          "meaning": "law"
+          "meaning": "法律，权利"
         },
         {
           "text": "dict",
           "type": "root",
-          "meaning": "speak"
+          "meaning": "说，宣布"
         },
         {
           "text": "ion",
           "type": "suffix",
-          "meaning": "action"
+          "meaning": "行为或状态"
         }
       ]
     },
@@ -54,17 +58,17 @@
         {
           "text": "in",
           "type": "prefix",
-          "meaning": "not"
+          "meaning": "不，违反"
         },
         {
           "text": "jur",
           "type": "root",
-          "meaning": "law/right"
+          "meaning": "法律，权利"
         },
         {
           "text": "e",
           "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词构词成分"
         }
       ]
     },
@@ -75,17 +79,33 @@
         {
           "text": "per",
           "type": "prefix",
-          "meaning": "wrong/away"
+          "meaning": "错误地，违背"
         },
         {
           "text": "jur",
           "type": "root",
-          "meaning": "swear"
+          "meaning": "发誓"
         },
         {
           "text": "y",
           "type": "suffix",
-          "meaning": "act of"
+          "meaning": "行为或状态"
+        }
+      ]
+    },
+    {
+      "word": "juror",
+      "meaning": "陪审员",
+      "breakdown": [
+        {
+          "text": "jur",
+          "type": "root",
+          "meaning": "发誓，法律"
+        },
+        {
+          "text": "or",
+          "type": "suffix",
+          "meaning": "执行者，人"
         }
       ]
     }

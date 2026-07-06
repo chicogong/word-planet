@@ -1,6 +1,10 @@
 {
   "id": "levis",
   "root": "levis",
+  "aliases": [
+    "lev",
+    "liev"
+  ],
   "meaning": [
     "轻",
     "升起"
@@ -87,7 +91,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "levitation",
+      "meaning": "悬浮，升空",
+      "breakdown": [
+        {
+          "text": "lev",
+          "meaning": "轻，升起",
+          "type": "root"
+        },
+        {
+          "text": "itation",
+          "meaning": "名词后缀，行为或状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin levis, meaning light, with lev- used in English derivatives about lightness, lifting, or relief."
 }

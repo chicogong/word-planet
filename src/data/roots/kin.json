@@ -1,6 +1,9 @@
 {
   "id": "kin",
   "root": "kin",
+  "aliases": [
+    "kins"
+  ],
   "meaning": [
     "亲属",
     "种族"
@@ -67,7 +70,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "kinsman",
+      "meaning": "男亲属，同族男子",
+      "breakdown": [
+        {
+          "text": "kins",
+          "meaning": "亲属，kin变体",
+          "type": "root"
+        },
+        {
+          "text": "man",
+          "meaning": "人，男子",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Old English-derived root; verify exact source form before classroom citation."
+  "origin": "From Old English cynn, meaning family, race, or kind, related to kin and kind."
 }

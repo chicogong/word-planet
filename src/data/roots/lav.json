@@ -71,7 +71,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "lavation",
+      "meaning": "洗涤，洗净",
+      "breakdown": [
+        {
+          "text": "lav",
+          "meaning": "洗",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，行为或过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin lavare, meaning to wash or bathe."
 }

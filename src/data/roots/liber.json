@@ -1,13 +1,17 @@
 {
   "id": "liber",
   "root": "liber",
-  "meaning": [
-    "free (自由)"
+  "aliases": [
+    "liver"
   ],
-  "origin": "Latin 'liber' (free)",
+  "meaning": [
+    "自由",
+    "释放"
+  ],
+  "origin": "From Latin liber, meaning free; deliver preserves a related French-influenced spelling with liver.",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'liber' 表示'自由'，也可和'书'相关。liberty 是自由，liberate 是解放。看到 liber，就想到摆脱束缚或打开知识之书。",
+  "story": "词根 'liber' 表示'自由、释放'。liberty 是自由，liberate 是解放，deliver 原本也有把人从束缚中释放出来的意思。看到 liber，就想到摆脱束缚。",
   "derivatives": [
     {
       "word": "liberty",
@@ -16,12 +20,12 @@
         {
           "text": "liber",
           "type": "root",
-          "meaning": "free"
+          "meaning": "自由"
         },
         {
           "text": "ty",
           "type": "suffix",
-          "meaning": "state of"
+          "meaning": "状态"
         }
       ]
     },
@@ -32,12 +36,12 @@
         {
           "text": "liber",
           "type": "root",
-          "meaning": "free"
+          "meaning": "自由"
         },
         {
           "text": "al",
           "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "有关的"
         }
       ]
     },
@@ -48,12 +52,12 @@
         {
           "text": "liber",
           "type": "root",
-          "meaning": "free"
+          "meaning": "自由，释放"
         },
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "make/do"
+          "meaning": "使成为，动词后缀"
         }
       ]
     },
@@ -64,12 +68,28 @@
         {
           "text": "de",
           "type": "prefix",
-          "meaning": "completely"
+          "meaning": "完全，离开"
         },
         {
           "text": "liver",
           "type": "root",
-          "meaning": "free"
+          "meaning": "释放，liber 的变体"
+        }
+      ]
+    },
+    {
+      "word": "liberation",
+      "meaning": "解放，释放",
+      "breakdown": [
+        {
+          "text": "liber",
+          "type": "root",
+          "meaning": "自由，释放"
+        },
+        {
+          "text": "ation",
+          "type": "suffix",
+          "meaning": "行为或状态"
         }
       ]
     }

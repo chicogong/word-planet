@@ -1,6 +1,9 @@
 {
   "id": "jac",
   "root": "jac",
+  "aliases": [
+    "ject"
+  ],
   "meaning": [
     "投掷",
     "扔"
@@ -92,7 +95,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "ejaculation",
+      "meaning": "突然喊出；射出",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "jac",
+          "meaning": "投掷，射出",
+          "type": "root"
+        },
+        {
+          "text": "ulation",
+          "meaning": "名词后缀，行为或过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iacere/jacere, meaning to throw or cast; English often shows the variant ject."
 }

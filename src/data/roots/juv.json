@@ -81,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "juvenilia",
+      "meaning": "少年时期作品",
+      "breakdown": [
+        {
+          "text": "juv",
+          "meaning": "年轻",
+          "type": "root"
+        },
+        {
+          "text": "enilia",
+          "meaning": "名词后缀，少年相关作品",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iuvenis/juvenis, meaning young person or youthful."
 }

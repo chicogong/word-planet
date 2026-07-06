@@ -1,11 +1,15 @@
 {
   "id": "lev",
   "root": "lev",
-  "meaning": [
-    "light (轻)",
-    "raise (举起)"
+  "aliases": [
+    "liev"
   ],
-  "origin": "Latin 'levare' (to raise)",
+  "meaning": [
+    "轻",
+    "举起",
+    "减轻"
+  ],
+  "origin": "From Latin levis, meaning light, and levare, meaning to raise or make light.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'lev' 表示'轻、举起'。elevate 是举高，levitate 是飘起。看到 lev，就想象重物变轻并被抬起来。",
@@ -17,17 +21,17 @@
         {
           "text": "e",
           "type": "prefix",
-          "meaning": "out/up"
+          "meaning": "向外，向上"
         },
         {
           "text": "lev",
           "type": "root",
-          "meaning": "raise"
+          "meaning": "举起"
         },
         {
           "text": "ator",
           "type": "suffix",
-          "meaning": "thing that"
+          "meaning": "执行者或机器"
         }
       ]
     },
@@ -38,17 +42,17 @@
         {
           "text": "e",
           "type": "prefix",
-          "meaning": "out/up"
+          "meaning": "向外，向上"
         },
         {
           "text": "lev",
           "type": "root",
-          "meaning": "raise"
+          "meaning": "举起"
         },
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词后缀"
         }
       ]
     },
@@ -59,17 +63,17 @@
         {
           "text": "re",
           "type": "prefix",
-          "meaning": "again/back"
+          "meaning": "重新，向回"
         },
         {
           "text": "liev",
           "type": "root",
-          "meaning": "light"
+          "meaning": "轻，减轻"
         },
         {
           "text": "e",
           "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词构词成分"
         }
       ]
     },
@@ -80,12 +84,33 @@
         {
           "text": "lev",
           "type": "root",
-          "meaning": "light"
+          "meaning": "轻，升起"
         },
         {
           "text": "itate",
           "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词后缀"
+        }
+      ]
+    },
+    {
+      "word": "elevation",
+      "meaning": "提升，海拔，高度",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "向外，向上"
+        },
+        {
+          "text": "lev",
+          "type": "root",
+          "meaning": "举起"
+        },
+        {
+          "text": "ation",
+          "type": "suffix",
+          "meaning": "行为或结果"
         }
       ]
     }

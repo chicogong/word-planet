@@ -73,7 +73,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "selection",
+      "meaning": "选择，选集",
+      "breakdown": [
+        {
+          "text": "se",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "选择",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，行为或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin legere, meaning to gather, choose, or read, with the participial stem lect-."
 }

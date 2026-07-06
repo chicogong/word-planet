@@ -1,13 +1,19 @@
 {
   "id": "jud",
   "root": "jud",
-  "meaning": [
-    "judge (判断，法官)"
+  "aliases": [
+    "judg",
+    "judic"
   ],
-  "origin": "Latin 'judex' (judge)",
+  "meaning": [
+    "判断",
+    "法官",
+    "法律裁决"
+  ],
+  "origin": "From Latin iudex/judex, meaning judge, formed from ius/jus (law, right) and dicere (to say).",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "词根 'jud' 表示'判断、法律'。judge 是法官或判断，judicial 和司法有关。看到 jud，就想到法庭上做出判断。",
+  "story": "词根 'jud' 表示'判断、法官、法律裁决'。judge 是法官或判断，judicial 和司法有关。看到 jud，就想到法庭上根据法律说出判决。",
   "derivatives": [
     {
       "word": "judge",
@@ -16,12 +22,12 @@
         {
           "text": "jud",
           "type": "root",
-          "meaning": "judge"
+          "meaning": "判断，法官"
         },
         {
           "text": "ge",
           "type": "suffix",
-          "meaning": "noun/verb suffix"
+          "meaning": "名词或动词构词成分"
         }
       ]
     },
@@ -32,12 +38,12 @@
         {
           "text": "judg",
           "type": "root",
-          "meaning": "judge"
+          "meaning": "判断，法官"
         },
         {
           "text": "ment",
           "type": "suffix",
-          "meaning": "result of"
+          "meaning": "结果或行为"
         }
       ]
     },
@@ -48,12 +54,12 @@
         {
           "text": "judic",
           "type": "root",
-          "meaning": "judge"
+          "meaning": "司法判断"
         },
         {
           "text": "ial",
           "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "有关的"
         }
       ]
     },
@@ -64,17 +70,38 @@
         {
           "text": "pre",
           "type": "prefix",
-          "meaning": "before"
+          "meaning": "在前，预先"
         },
         {
           "text": "judic",
           "type": "root",
-          "meaning": "judge"
+          "meaning": "判断"
         },
         {
           "text": "e",
           "type": "suffix",
-          "meaning": "noun suffix"
+          "meaning": "名词构词成分"
+        }
+      ]
+    },
+    {
+      "word": "adjudicate",
+      "meaning": "裁决，判决",
+      "breakdown": [
+        {
+          "text": "ad",
+          "type": "prefix",
+          "meaning": "向，给予"
+        },
+        {
+          "text": "judic",
+          "type": "root",
+          "meaning": "判断，裁决"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
         }
       ]
     }

@@ -1,6 +1,9 @@
 {
   "id": "joc",
   "root": "joc",
+  "aliases": [
+    "jok"
+  ],
   "meaning": [
     "玩笑",
     "戏弄"
@@ -72,7 +75,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "jocularity",
+      "meaning": "诙谐，爱开玩笑",
+      "breakdown": [
+        {
+          "text": "joc",
+          "meaning": "玩笑，幽默",
+          "type": "root"
+        },
+        {
+          "text": "ularity",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iocus/jocus, meaning joke, jest, or playful speech; English joke reflects a k-spelling variant."
 }

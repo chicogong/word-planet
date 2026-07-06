@@ -1,6 +1,9 @@
 {
   "id": "libr",
   "root": "libr",
+  "aliases": [
+    "liber"
+  ],
   "meaning": [
     "书",
     "平衡"
@@ -82,7 +85,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "libretto",
+      "meaning": "歌剧脚本，小书",
+      "breakdown": [
+        {
+          "text": "libr",
+          "meaning": "书，libr/liber变体",
+          "type": "root"
+        },
+        {
+          "text": "etto",
+          "meaning": "小的事物，名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin liber, meaning book, and libra, meaning balance or scales; English libr- combines these two historical sources."
 }

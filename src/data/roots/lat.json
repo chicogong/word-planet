@@ -93,7 +93,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "translation",
+      "meaning": "翻译，转化",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "跨越",
+          "type": "prefix"
+        },
+        {
+          "text": "lat",
+          "meaning": "携带，转移",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，行为或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin latus, the past participle stem of ferre, meaning carried or brought; not the same source as later meaning side."
 }

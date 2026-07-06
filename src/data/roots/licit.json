@@ -72,7 +72,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "illicitness",
+      "meaning": "非法性，违禁性",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "否定，不",
+          "type": "prefix"
+        },
+        {
+          "text": "licit",
+          "meaning": "合法，允许",
+          "type": "root"
+        },
+        {
+          "text": "ness",
+          "meaning": "名词后缀，性质",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin licitus, meaning allowed or lawful, the past participial form of licere."
 }

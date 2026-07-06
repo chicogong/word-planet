@@ -2,9 +2,10 @@
   "id": "labor",
   "root": "labor",
   "meaning": [
-    "work (工作)"
+    "工作",
+    "劳动"
   ],
-  "origin": "Latin 'labor' (work)",
+  "origin": "From Latin labor, meaning toil, work, or exertion.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'labor' 表示'劳动、工作'。laboratory 原本是工作的地方，collaborate 是共同工作。看到 labor，就想到投入力气完成任务。",
@@ -16,7 +17,7 @@
         {
           "text": "labor",
           "type": "root",
-          "meaning": "work"
+          "meaning": "工作，劳动"
         }
       ]
     },
@@ -27,12 +28,12 @@
         {
           "text": "labor",
           "type": "root",
-          "meaning": "work"
+          "meaning": "工作，劳动"
         },
         {
           "text": "atory",
           "type": "suffix",
-          "meaning": "place where"
+          "meaning": "场所"
         }
       ]
     },
@@ -43,17 +44,17 @@
         {
           "text": "e",
           "type": "prefix",
-          "meaning": "out"
+          "meaning": "向外，彻底"
         },
         {
           "text": "labor",
           "type": "root",
-          "meaning": "work"
+          "meaning": "工作，劳动"
         },
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "verb/adj suffix"
+          "meaning": "动词或形容词后缀"
         }
       ]
     },
@@ -64,17 +65,33 @@
         {
           "text": "col",
           "type": "prefix",
-          "meaning": "together"
+          "meaning": "共同"
         },
         {
           "text": "labor",
           "type": "root",
-          "meaning": "work"
+          "meaning": "工作，劳动"
         },
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "make/do"
+          "meaning": "动词后缀"
+        }
+      ]
+    },
+    {
+      "word": "laborious",
+      "meaning": "费力的，辛苦的",
+      "breakdown": [
+        {
+          "text": "labor",
+          "type": "root",
+          "meaning": "工作，劳动"
+        },
+        {
+          "text": "ious",
+          "type": "suffix",
+          "meaning": "充满……的"
         }
       ]
     }

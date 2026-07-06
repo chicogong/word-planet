@@ -88,7 +88,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "collapsible",
+      "meaning": "可折叠的，会倒塌的",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "laps",
+          "meaning": "跌落，倒下",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "可以……的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin labi, meaning to slip or fall, with the stem laps- from lapsus, meaning slipped or fallen."
 }

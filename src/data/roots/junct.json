@@ -77,7 +77,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "juncture",
+      "meaning": "连接点，关键时刻",
+      "breakdown": [
+        {
+          "text": "junct",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，状态或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin iungere/jungere, meaning to join, and its past participle iunctus/junctus, meaning joined."
 }
