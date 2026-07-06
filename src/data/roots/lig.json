@@ -1,37 +1,97 @@
 {
   "id": "lig",
   "root": "lig",
+  "aliases": [
+    "ligat",
+    "lige"
+  ],
   "meaning": [
     "绑",
-    "约束"
+    "捆",
+    "约束",
+    "使有义务"
   ],
-  "level": "高中",
+  "origin": "From Latin ligare, ligatus, meaning to bind or tie",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'lig' 源自拉丁语 'ligare'，意思是 '绑' 或 '连接'。宗教（religion）就像是一条无形的纽带，把人们的心灵紧紧联系在一起。",
+  "story": "lig 来自拉丁语 ligare，意思是“绑、捆”。你可以想象一根绳子把两样东西 lig 在一起：身体里的 ligament 像绳子一样连接骨头；法律或承诺也能像看不见的绳子，让人产生 obligation“义务”。记住：lig 就像一条会“绑定”的小绳子。",
   "derivatives": [
     {
       "word": "ligament",
-      "meaning": "韧带，纽带",
+      "meaning": "韧带；连接骨头的组织",
       "breakdown": [
         {
           "text": "lig",
-          "meaning": "绑",
+          "meaning": "绑，连接",
           "type": "root"
         },
         {
-          "text": "ament",
-          "meaning": "名词后缀",
+          "text": "a",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ligature",
+      "meaning": "绑带；结扎线；连字",
+      "breakdown": [
+        {
+          "text": "ligat",
+          "meaning": "绑，捆；lig 的变体",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ligate",
+      "meaning": "结扎；绑住；系住",
+      "breakdown": [
+        {
+          "text": "lig",
+          "meaning": "绑，捆",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "oblige",
-      "meaning": "迫使，施恩于",
+      "meaning": "迫使；使有义务；帮忙，使感激",
       "breakdown": [
         {
           "text": "ob",
-          "meaning": "前缀，表示 '朝向' 或 '对着'",
+          "meaning": "朝向；对着；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "lige",
+          "meaning": "绑，约束；lig 的拼写变体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "obliging",
+      "meaning": "乐于助人的；愿意帮忙的",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "朝向；对着；加强语气",
           "type": "prefix"
         },
         {
@@ -40,54 +100,63 @@
           "type": "root"
         },
         {
-          "text": "e",
-          "meaning": "后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "religion",
-      "meaning": "宗教，信仰",
-      "breakdown": [
-        {
-          "text": "re",
-          "meaning": "前缀，表示 '重新' 或 '向后'",
-          "type": "prefix"
-        },
-        {
-          "text": "lig",
-          "meaning": "连接",
-          "type": "root"
-        },
-        {
-          "text": "ion",
-          "meaning": "名词后缀",
+          "text": "ing",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "obligation",
-      "meaning": "义务，责任",
+      "meaning": "义务；责任；必须做的事",
       "breakdown": [
         {
           "text": "ob",
-          "meaning": "前缀，表示 '朝向'",
+          "meaning": "朝向；对着；加强语气",
           "type": "prefix"
         },
         {
           "text": "lig",
-          "meaning": "约束",
+          "meaning": "绑，约束",
           "type": "root"
         },
         {
-          "text": "ation",
-          "meaning": "名词后缀，表示状态",
+          "text": "at",
+          "meaning": "构词成分，帮助构成名词",
+          "type": "suffix"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示行为、状态或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obligatory",
+      "meaning": "义务的；强制性的；必须的",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "朝向；对着；加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "lig",
+          "meaning": "绑，约束",
+          "type": "root"
+        },
+        {
+          "text": "at",
+          "meaning": "构词成分，帮助构成形容词",
+          "type": "suffix"
+        },
+        {
+          "text": "ory",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

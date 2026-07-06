@@ -1,26 +1,130 @@
 {
   "id": "lingu",
   "root": "lingu",
+  "aliases": [
+    "lingua"
+  ],
   "meaning": [
     "舌头",
     "语言"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'lingu' 源自拉丁语 'lingua'，意思是 '舌头'，后来引申为 '语言'。因为我们说话都需要用到灵活的舌头！",
+  "origin": "From Latin lingua, meaning “tongue” or “language”. The combining form lingu- is used in English words related to tongues, languages, and speech.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "lingu 来自拉丁语 lingua，原意是“舌头”，后来也表示“语言”。可以想象：人用舌头发音，说出不同的语言。所以看到 lingu，就联想到“舌头在动，说出语言”。比如 bilingual 是“会两种语言的”，linguist 是“研究语言的人”。",
   "derivatives": [
     {
-      "word": "language",
-      "meaning": "语言",
+      "word": "lingual",
+      "meaning": "舌头的；语言的",
       "breakdown": [
         {
-          "text": "langu",
-          "meaning": "舌头，语言（lingu变体）",
+          "text": "lingu",
+          "meaning": "舌头；语言",
           "type": "root"
         },
         {
-          "text": "age",
-          "meaning": "名词后缀",
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bilingual",
+      "meaning": "双语的；会说两种语言的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；双",
+          "type": "prefix"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "multilingual",
+      "meaning": "多语的；会多种语言的",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多；许多",
+          "type": "prefix"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monolingual",
+      "meaning": "单语的；只会一种语言的",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一；一个",
+          "type": "prefix"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "linguist",
+      "meaning": "语言学家；通晓多种语言的人",
+      "breakdown": [
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示“从事……的人”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "linguistic",
+      "meaning": "语言的；语言学的",
+      "breakdown": [
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "与某领域相关的人或学科",
+          "type": "suffix"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
@@ -35,54 +139,37 @@
           "type": "root"
         },
         {
-          "text": "istics",
-          "meaning": "名词后缀，表示学科",
+          "text": "ist",
+          "meaning": "与某领域相关的人或学科",
+          "type": "suffix"
+        },
+        {
+          "text": "ics",
+          "meaning": "名词后缀，表示“学科”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "bilingual",
-      "meaning": "双语的",
+      "word": "sublingual",
+      "meaning": "舌下的",
       "breakdown": [
         {
-          "text": "bi",
-          "meaning": "前缀，表示 '两个'",
+          "text": "sub",
+          "meaning": "在……下面",
           "type": "prefix"
         },
         {
           "text": "lingu",
-          "meaning": "语言",
+          "meaning": "舌头",
           "type": "root"
         },
         {
           "text": "al",
-          "meaning": "形容词后缀",
-          "type": "suffix"
-        }
-      ]
-    },
-    {
-      "word": "multilingual",
-      "meaning": "多种语言的",
-      "breakdown": [
-        {
-          "text": "multi",
-          "meaning": "前缀，表示 '多'",
-          "type": "prefix"
-        },
-        {
-          "text": "lingu",
-          "meaning": "语言",
-          "type": "root"
-        },
-        {
-          "text": "al",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

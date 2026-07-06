@@ -1,63 +1,47 @@
 {
   "id": "lith",
   "root": "lith",
-  "meaning": [
-    "石头"
+  "aliases": [
+    "litho"
   ],
-  "level": "高中",
+  "meaning": [
+    "石头",
+    "岩石"
+  ],
+  "origin": "From Ancient Greek lithos (λίθος), meaning stone or rock.",
+  "level": "高中、四六级、托福雅思",
   "ageRange": "15-18岁",
-  "story": "词根 'lith' 源自希腊语 'lithos'，意为“石头”。在考古学或地质学中经常出现。比如“旧石器时代”和“新石器时代”都会用到它。你可以把它想象成一块沉甸甸的古代岩石。",
+  "story": "lith 来自古希腊语 lithos，意思是“石头、岩石”。你可以想象一位古希腊学生在海边捡到一块石头，上面刻着 lith。后来，只要英语单词里出现 lith，就像看到那块“会说话的石头”，提醒你这个词多半和石头、岩石、矿物或石器时代有关。",
   "derivatives": [
     {
       "word": "monolith",
-      "meaning": "独块巨石",
+      "meaning": "巨石；独块石碑；庞大而单一的组织",
       "breakdown": [
         {
           "text": "mono",
-          "meaning": "单一的",
+          "meaning": "单一的，一个的",
           "type": "prefix"
         },
         {
           "text": "lith",
-          "meaning": "石头",
+          "meaning": "石头，岩石",
           "type": "root"
         }
       ]
     },
     {
-      "word": "lithograph",
-      "meaning": "石版画",
+      "word": "megalith",
+      "meaning": "巨石，尤指史前建筑中的大石块",
       "breakdown": [
         {
-          "text": "litho",
-          "meaning": "石头",
-          "type": "root"
-        },
-        {
-          "text": "graph",
-          "meaning": "写，画",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "paleolithic",
-      "meaning": "旧石器时代的",
-      "breakdown": [
-        {
-          "text": "paleo",
-          "meaning": "古老的",
+          "text": "mega",
+          "meaning": "大的，巨大的",
           "type": "prefix"
         },
         {
           "text": "lith",
-          "meaning": "石头",
+          "meaning": "石头，岩石",
           "type": "root"
-        },
-        {
-          "text": "ic",
-          "meaning": "形容词后缀",
-          "type": "suffix"
         }
       ]
     },
@@ -72,16 +56,104 @@
         },
         {
           "text": "lith",
-          "meaning": "石头",
+          "meaning": "石头，岩石",
           "type": "root"
         },
         {
           "text": "ic",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "paleolithic",
+      "meaning": "旧石器时代的",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "prefix"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头，岩石",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lithograph",
+      "meaning": "石版画；用石版印刷",
+      "breakdown": [
+        {
+          "text": "lith",
+          "meaning": "石头，岩石",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，画，记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lithography",
+      "meaning": "石版印刷术",
+      "breakdown": [
+        {
+          "text": "lith",
+          "meaning": "石头，岩石",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，画，记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示方法或过程",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lithosphere",
+      "meaning": "岩石圈，地球最外层的坚硬岩石部分",
+      "breakdown": [
+        {
+          "text": "lith",
+          "meaning": "石头，岩石",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "sphere",
+          "meaning": "球体，圈层",
+          "type": "root"
+        }
+      ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

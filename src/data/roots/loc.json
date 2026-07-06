@@ -1,80 +1,148 @@
 {
   "id": "loc",
   "root": "loc",
-  "meaning": [
-    "place (地方)"
+  "aliases": [
+    "locat"
   ],
-  "origin": "Latin 'locus' (place)",
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'loc' 表示'地方、位置'。location 是地点，allocate 是分配到某个位置。看到 loc，就先问：它在哪里？",
+  "meaning": [
+    "地方",
+    "位置",
+    "放置"
+  ],
+  "origin": "From Latin locus, meaning place, and locare, meaning to place or put.",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "loc 来自拉丁语 locus，意思是“地方、位置”。你可以把 loc 想象成地图上的一个小坐标点：老师说“loc 在哪里？”你就要找到它的位置。后来 loc 又和“放置”有关，因为把东西放下，就要给它一个位置。记住 loc = 位置，就能理解 local、locate、location 等单词。",
   "derivatives": [
     {
       "word": "local",
-      "meaning": "当地的，局部的",
+      "meaning": "当地的；本地的",
       "breakdown": [
         {
           "text": "loc",
-          "type": "root",
-          "meaning": "place"
+          "meaning": "地方，位置",
+          "type": "root"
         },
         {
           "text": "al",
-          "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "locate",
-      "meaning": "位于，找出",
+      "meaning": "找出……的位置；把……设置在某处",
       "breakdown": [
         {
           "text": "loc",
-          "type": "root",
-          "meaning": "place"
+          "meaning": "地方，位置",
+          "type": "root"
         },
         {
           "text": "ate",
-          "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "location",
-      "meaning": "位置，地点",
+      "meaning": "位置；地点",
       "breakdown": [
         {
           "text": "loc",
-          "type": "root",
-          "meaning": "place"
+          "meaning": "地方，位置",
+          "type": "root"
         },
         {
           "text": "ation",
-          "type": "suffix",
-          "meaning": "state/act"
+          "meaning": "名词后缀，表示“行为、结果或状态”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allocate",
+      "meaning": "分配；划拨",
+      "breakdown": [
+        {
+          "text": "al",
+          "meaning": "前缀，来自 ad- 的变化，表示“向、到”",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方，位置；放置",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "relocate",
-      "meaning": "重新安置，迁移",
+      "meaning": "重新安置；搬迁",
       "breakdown": [
         {
           "text": "re",
-          "type": "prefix",
-          "meaning": "again"
+          "meaning": "重新，再次",
+          "type": "prefix"
         },
         {
           "text": "loc",
-          "type": "root",
-          "meaning": "place"
+          "meaning": "地方，位置；放置",
+          "type": "root"
         },
         {
           "text": "ate",
-          "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dislocate",
+      "meaning": "使脱臼；使错位",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开；离开；相反",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方，位置",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "collocation",
+      "meaning": "词语搭配；并列放置",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方，位置；放置",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、结果或状态”",
+          "type": "suffix"
         }
       ]
     }

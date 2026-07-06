@@ -1,16 +1,34 @@
 {
   "id": "lumen",
   "root": "lumen",
-  "meaning": [
-    "光"
+  "aliases": [
+    "lumin",
+    "lum"
   ],
-  "level": "高中",
+  "meaning": [
+    "光",
+    "光线",
+    "发光"
+  ],
+  "origin": "Latin lumen, luminis, meaning light or lamp",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'lumen'（有时变体为 'lumin'）来自拉丁语，意思就是“光”。我们在科学课上学到的光通量单位“流明（lumen）”就直接用了这个词。只要看到 lumin 相关的词汇，大脑里就可以浮现出一束亮光！",
+  "story": "lumen 来自拉丁语，意思是“光”或“灯”。你可以想象古罗马人在黑暗的屋子里点起一盏小灯，灯光一下子照亮四周。英语里很多带 lumin 或 lum 的词，都像这盏灯一样，和“光、照亮、发亮”有关。记住：看到 lum，就想到 light！",
   "derivatives": [
     {
+      "word": "lumen",
+      "meaning": "流明；光通量单位；管腔",
+      "breakdown": [
+        {
+          "text": "lumen",
+          "meaning": "光",
+          "type": "root"
+        }
+      ]
+    },
+    {
       "word": "luminous",
-      "meaning": "发光的，明亮的",
+      "meaning": "发光的；明亮的",
       "breakdown": [
         {
           "text": "lumin",
@@ -19,18 +37,34 @@
         },
         {
           "text": "ous",
-          "meaning": "形容词后缀，多...的",
+          "meaning": "形容词后缀，表示“有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminary",
+      "meaning": "杰出人物；发光体",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词或形容词后缀，表示“与……有关的人或物”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "illuminate",
-      "meaning": "照亮，阐明",
+      "meaning": "照亮；阐明；使明白",
       "breakdown": [
         {
           "text": "il",
-          "meaning": "进入，使...",
+          "meaning": "进入、使……",
           "type": "prefix"
         },
         {
@@ -40,14 +74,35 @@
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
+          "meaning": "动词后缀，表示“使……”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "luminary",
-      "meaning": "发光体，杰出人物",
+      "word": "illumination",
+      "meaning": "照明；启发；阐明",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入、使……",
+          "type": "prefix"
+        },
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、过程或结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminescent",
+      "meaning": "发冷光的；发光的",
       "breakdown": [
         {
           "text": "lumin",
@@ -55,15 +110,15 @@
           "type": "root"
         },
         {
-          "text": "ary",
-          "meaning": "名词后缀，表示物或人",
+          "text": "escent",
+          "meaning": "形容词后缀，表示“开始具有……性质的”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "luminance",
-      "meaning": "亮度，发光度",
+      "word": "luminescence",
+      "meaning": "发光；冷光",
       "breakdown": [
         {
           "text": "lumin",
@@ -71,12 +126,32 @@
           "type": "root"
         },
         {
-          "text": "ance",
-          "meaning": "名词后缀，表示状态",
+          "text": "escence",
+          "meaning": "名词后缀，表示“逐渐形成的状态或性质”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bioluminescence",
+      "meaning": "生物发光，如萤火虫或深海生物发光",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "prefix"
+        },
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "escence",
+          "meaning": "名词后缀，表示“逐渐形成的状态或性质”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

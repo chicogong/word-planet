@@ -1,80 +1,179 @@
 {
   "id": "lud",
   "root": "lud",
-  "meaning": [
-    "play (玩)"
+  "aliases": [
+    "lus"
   ],
-  "origin": "Latin 'ludere' (to play)",
-  "level": "高中",
+  "meaning": [
+    "玩",
+    "戏弄",
+    "用玩笑方式暗示或欺骗"
+  ],
+  "origin": "From Latin ludere, meaning to play; its past participle form is lusus, which gives the English variant lus.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'lud' 表示'玩、游戏'。ludic 是游戏性的，prelude 像正式开始前的'前奏游戏'。看到 lud，就想到轻松的玩耍和表演。",
+  "story": "词根 lud 来自拉丁语 ludere，意思是“玩”。古罗马人看戏、玩游戏时，既可能只是娱乐，也可能用玩笑来暗示、戏弄别人。所以 lud 进入英语后，不仅表示“玩”，还常和“暗示、欺骗、逃避”有关。你可以想象一个人一边玩游戏，一边用小把戏迷惑对手，这样就能记住 lud 的核心感觉。",
   "derivatives": [
     {
-      "word": "ludicrous",
-      "meaning": "荒谬的，可笑的",
+      "word": "allude",
+      "meaning": "暗指，间接提到",
       "breakdown": [
         {
-          "text": "lud",
-          "type": "root",
-          "meaning": "play"
+          "text": "al",
+          "meaning": "向，朝；由 ad- 在 l 前变化而来",
+          "type": "prefix"
         },
         {
-          "text": "icrous",
-          "type": "suffix",
-          "meaning": "adjective suffix"
+          "text": "lud",
+          "meaning": "玩；用玩笑方式提到",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "illusion",
-      "meaning": "错觉，幻觉",
+      "meaning": "幻觉，错觉，假象",
       "breakdown": [
         {
           "text": "il",
-          "type": "prefix",
-          "meaning": "in/upon"
+          "meaning": "进入；在……上，由 in- 变化而来",
+          "type": "prefix"
         },
         {
           "text": "lus",
-          "type": "root",
-          "meaning": "play"
+          "meaning": "玩；戏弄；欺骗",
+          "type": "root"
         },
         {
           "text": "ion",
-          "type": "suffix",
-          "meaning": "act or state"
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
         }
       ]
     },
     {
-      "word": "allude",
-      "meaning": "暗指，影射",
+      "word": "delude",
+      "meaning": "欺骗，哄骗，使误信",
       "breakdown": [
         {
-          "text": "al",
-          "type": "prefix",
-          "meaning": "to"
+          "text": "de",
+          "meaning": "离开；向下；使脱离真实",
+          "type": "prefix"
         },
         {
-          "text": "lude",
-          "type": "root",
-          "meaning": "play"
+          "text": "lud",
+          "meaning": "玩；戏弄；欺骗",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elude",
+      "meaning": "逃避，避开；使想不起来",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外，离开；由 ex- 简化而来",
+          "type": "prefix"
+        },
+        {
+          "text": "lud",
+          "meaning": "玩；像游戏一样避开",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "collude",
+      "meaning": "勾结，串通",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，一起；由 com- 在 l 前变化而来",
+          "type": "prefix"
+        },
+        {
+          "text": "lud",
+          "meaning": "玩；一起玩把戏",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾",
+          "type": "suffix"
         }
       ]
     },
     {
       "word": "prelude",
-      "meaning": "前奏，序曲",
+      "meaning": "前奏，序幕",
       "breakdown": [
         {
           "text": "pre",
-          "type": "prefix",
-          "meaning": "before"
+          "meaning": "在……之前",
+          "type": "prefix"
         },
         {
-          "text": "lude",
-          "type": "root",
-          "meaning": "play"
+          "text": "lud",
+          "meaning": "玩；演奏",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词或动词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "interlude",
+      "meaning": "幕间休息，插曲，间奏",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "在……之间",
+          "type": "prefix"
+        },
+        {
+          "text": "lud",
+          "meaning": "玩；表演",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ludic",
+      "meaning": "游戏的，玩耍的",
+      "breakdown": [
+        {
+          "text": "lud",
+          "meaning": "玩，游戏",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
       ]
     }

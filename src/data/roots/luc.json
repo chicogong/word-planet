@@ -1,87 +1,156 @@
 {
-  "root": "luc, lum",
-  "meaning": [
-    "light (光)"
+  "id": "luc",
+  "root": "luc",
+  "aliases": [
+    "lumin",
+    "lum"
   ],
-  "origin": "Latin 'lucere', 'lumen'",
+  "meaning": [
+    "光",
+    "发光",
+    "明亮"
+  ],
+  "origin": "Latin lux (genitive lucis), meaning light; Latin lucere, meaning to shine; related to lumen/lumin-, meaning light",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "luc 来自拉丁语 lux，意思是“光”，也和 lucere（发光）有关。你可以想象夜晚的教室里突然亮起一束光，把黑板上的字照得清清楚楚。凡是带 luc 或 lumin 的词，常常和“光、明亮、清楚”有关。比如 lucid 像被光照亮的想法，表示“清晰的”；illuminate 就像把灯打开，表示“照亮”。",
   "derivatives": [
     {
       "word": "lucid",
+      "meaning": "清楚的；易懂的；头脑清醒的",
       "breakdown": [
         {
           "text": "luc",
-          "type": "root",
-          "meaning": "light"
+          "meaning": "光；明亮",
+          "type": "root"
         },
         {
           "text": "id",
-          "type": "suffix",
-          "meaning": "having the quality of"
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "clear and easy to understand (清晰的，易懂的)"
+      ]
     },
     {
-      "word": "illuminate",
+      "word": "elucidate",
+      "meaning": "阐明；解释清楚",
       "breakdown": [
         {
-          "text": "il",
-          "type": "prefix",
-          "meaning": "in/upon"
-        },
-        {
-          "text": "lumin",
-          "type": "root",
-          "meaning": "light"
-        },
-        {
-          "text": "ate",
-          "type": "suffix",
-          "meaning": "make"
-        }
-      ],
-      "meaning": "to light up (照亮，阐明)"
-    },
-    {
-      "word": "translucent",
-      "breakdown": [
-        {
-          "text": "trans",
-          "type": "prefix",
-          "meaning": "through"
+          "text": "e",
+          "meaning": "向外；使……出来",
+          "type": "prefix"
         },
         {
           "text": "luc",
-          "type": "root",
-          "meaning": "light"
+          "meaning": "光；明亮",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词成分，表示“具有……性质的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，使……",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "translucent",
+      "meaning": "半透明的；透光的",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "穿过；越过",
+          "type": "prefix"
+        },
+        {
+          "text": "luc",
+          "meaning": "光；发光",
+          "type": "root"
         },
         {
           "text": "ent",
-          "type": "suffix",
-          "meaning": "being"
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "allowing light to pass through (半透明的)"
+      ]
     },
     {
       "word": "luminous",
+      "meaning": "发光的；明亮的",
       "breakdown": [
         {
           "text": "lumin",
-          "type": "root",
-          "meaning": "light"
+          "meaning": "光；发光",
+          "type": "root"
         },
         {
           "text": "ous",
-          "type": "suffix",
-          "meaning": "full of"
+          "meaning": "形容词后缀，表示“充满……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "emitting or reflecting light (发光的，明亮的)"
+      ]
+    },
+    {
+      "word": "illuminate",
+      "meaning": "照亮；阐明；使明白",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入；使……",
+          "type": "prefix"
+        },
+        {
+          "text": "lumin",
+          "meaning": "光；发光",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，使……",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "illumination",
+      "meaning": "照明；启发；阐明",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入；使……",
+          "type": "prefix"
+        },
+        {
+          "text": "lumin",
+          "meaning": "光；发光",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、过程或结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminary",
+      "meaning": "杰出人物；发光体",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "meaning": "光；发光",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词或形容词后缀，表示“与……有关的人或物”",
+          "type": "suffix"
+        }
+      ]
     }
-  ],
-  "id": "luc",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'luc' 表示'光、明亮'。lucid 是清楚明亮的，translucent 是半透明的。看到 luc，就想象一束光让事物变得清楚。"
+  ]
 }

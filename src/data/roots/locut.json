@@ -1,97 +1,176 @@
 {
   "id": "locut",
   "root": "locut",
-  "meaning": [
-    "说"
+  "aliases": [
+    "loqu"
   ],
-  "level": "高中",
+  "meaning": [
+    "说",
+    "讲话",
+    "表达"
+  ],
+  "origin": "From Latin loqui meaning “to speak”; its past participle is locutus, and the stem locut- appears in words about speaking or expression.",
+  "level": "高中、四六级",
   "ageRange": "15-18岁",
-  "story": "词根 'locut' 和 'loqu' 是一对“兄弟”，同样源自拉丁语的讲话（loqui 的过去分词形式 locutus）。所以它也代表“说”，很多和讲话方式、沟通相关的正式词汇中都能看到它的身影。",
+  "story": "locut 来自拉丁语 loqui，意思是“说话”。你可以想象一个人在“lecture”前先开口说：loqu、locut，声音像从嘴里“流出来”。凡是看到 locut 或 loqu，就联想到“讲话、表达、用语言沟通”，很多与演讲、措辞、交谈有关的词都藏着它。",
   "derivatives": [
     {
-      "word": "elocution",
-      "meaning": "演说术，朗诵法",
+      "word": "locution",
+      "meaning": "说法；措辞；表达方式",
       "breakdown": [
         {
-          "text": "e",
-          "meaning": "出",
-          "type": "prefix"
-        },
-        {
           "text": "locut",
-          "meaning": "说",
+          "meaning": "说，讲话",
           "type": "root"
         },
         {
           "text": "ion",
-          "meaning": "名词后缀",
+          "meaning": "名词后缀，表示行为或结果",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "interlocutor",
-      "meaning": "对话者，交谈者",
+      "word": "elocution",
+      "meaning": "演讲术；朗诵技巧；清晰的发音表达",
       "breakdown": [
         {
-          "text": "inter",
-          "meaning": "在...之间，相互",
+          "text": "e",
+          "meaning": "向外，出来，是 ex- 的变体",
           "type": "prefix"
         },
         {
           "text": "locut",
-          "meaning": "说",
+          "meaning": "说，讲话",
           "type": "root"
         },
         {
-          "text": "or",
-          "meaning": "名词后缀，表示人",
+          "text": "ion",
+          "meaning": "名词后缀，表示行为或技能",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "circumlocution",
-      "meaning": "迂回的说法，婉转的措辞",
+      "meaning": "迂回说法；拐弯抹角的表达",
       "breakdown": [
         {
           "text": "circum",
-          "meaning": "周围，绕圈",
+          "meaning": "周围，绕着",
           "type": "prefix"
         },
         {
           "text": "locut",
-          "meaning": "说",
+          "meaning": "说，讲话",
           "type": "root"
         },
         {
           "text": "ion",
-          "meaning": "名词后缀",
+          "meaning": "名词后缀，表示行为或方式",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "allocution",
-      "meaning": "正式演讲，致辞",
+      "word": "interlocutor",
+      "meaning": "对话者；谈话对象",
       "breakdown": [
         {
-          "text": "al",
-          "meaning": "向（ad-的变体）",
+          "text": "inter",
+          "meaning": "在……之间，相互",
           "type": "prefix"
         },
         {
           "text": "locut",
-          "meaning": "说",
+          "meaning": "说，讲话",
           "type": "root"
         },
         {
-          "text": "ion",
-          "meaning": "名词后缀",
+          "text": "or",
+          "meaning": "表示人的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "eloquent",
+      "meaning": "雄辩的；有口才的；表达有力的",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外，出来，是 ex- 的变体",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说，讲话，是 locut 的变体",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀，表示具有……性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "loquacious",
+      "meaning": "健谈的；话多的",
+      "breakdown": [
+        {
+          "text": "loqu",
+          "meaning": "说，讲话，是 locut 的变体",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，表示有……特性的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "colloquial",
+      "meaning": "口语的；会话式的；通俗的",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，一起，是 com- 的变体",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说，讲话，是 locut 的变体",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀，表示与……有关的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "soliloquy",
+      "meaning": "独白；自言自语",
+      "breakdown": [
+        {
+          "text": "soli",
+          "meaning": "单独，独自",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说，讲话，是 locut 的变体",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示行为或状态",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

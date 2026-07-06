@@ -1,58 +1,136 @@
 {
   "id": "loco",
   "root": "loco",
+  "aliases": [
+    "loc"
+  ],
   "meaning": [
     "地方",
     "位置"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'loco' (也可以是 loc) 源自拉丁语 'locus'，意思是“地方”或“位置”。当我们使用 GPS 定位或者搬家到另一个地方时，都会用到表示“地方”的词汇，比如 'relocate'（重新安置）。",
+  "origin": "From Latin locus, meaning place, and locare, meaning to place or put; loco is the combining form used in motion words like locomotion.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "loco 来自拉丁语 locus，意思是“地方、位置”。你可以把它想成“落口”：东西要落到一个口子里，就必须有一个准确的位置。比如 local 是“本地的”，location 是“地点”，relocate 是“重新安置”。只要看到 loc 或 loco，就想一想：它是不是和“某个地方或位置”有关？",
   "derivatives": [
     {
       "word": "local",
-      "meaning": "当地的，地方的",
+      "meaning": "当地的；本地的",
       "breakdown": [
         {
           "text": "loc",
-          "meaning": "地方",
+          "meaning": "地方，位置",
           "type": "root"
         },
         {
           "text": "al",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "locate",
+      "meaning": "找出……的位置；位于",
+      "breakdown": [
+        {
+          "text": "loc",
+          "meaning": "地方，位置",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……；做……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "location",
+      "meaning": "地点；位置",
+      "breakdown": [
+        {
+          "text": "loc",
+          "meaning": "地方，位置",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、结果或状态”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "relocate",
-      "meaning": "重新安置，迁移",
+      "meaning": "重新安置；搬迁",
       "breakdown": [
         {
           "text": "re",
-          "meaning": "再次，重新",
+          "meaning": "重新，再",
           "type": "prefix"
         },
         {
           "text": "loc",
-          "meaning": "地方",
+          "meaning": "地方，位置",
           "type": "root"
         },
         {
           "text": "ate",
-          "meaning": "动词后缀",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allocate",
+      "meaning": "分配；拨出",
+      "breakdown": [
+        {
+          "text": "al",
+          "meaning": "向，给；由拉丁语 ad- 变化而来",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方，位置",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dislocate",
+      "meaning": "使脱臼；使错位",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开；离开",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方，位置",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "locomotive",
-      "meaning": "火车头，机车",
+      "meaning": "机车；火车头",
       "breakdown": [
         {
           "text": "loco",
-          "meaning": "地方",
+          "meaning": "地方，位置",
           "type": "root"
         },
         {
@@ -62,32 +140,31 @@
         },
         {
           "text": "ive",
-          "meaning": "名词后缀",
+          "meaning": "形容词或名词后缀，表示“有……性质的；……物”",
           "type": "suffix"
         }
       ]
     },
     {
-      "word": "allocate",
-      "meaning": "分配，拔出",
+      "word": "locomotion",
+      "meaning": "移动；运动；位置移动",
       "breakdown": [
         {
-          "text": "al",
-          "meaning": "前缀，加强语气（来自 ad-）",
-          "type": "prefix"
-        },
-        {
-          "text": "loc",
-          "meaning": "地方",
+          "text": "loco",
+          "meaning": "地方，位置",
           "type": "root"
         },
         {
-          "text": "ate",
-          "meaning": "动词后缀",
+          "text": "mot",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示“行为或状态”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

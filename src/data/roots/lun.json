@@ -1,10 +1,14 @@
 {
   "id": "lun",
   "root": "lun",
-  "meaning": [
-    "moon (月亮)"
+  "aliases": [
+    "luna",
+    "lune"
   ],
-  "origin": "Latin 'luna' (moon)",
+  "meaning": [
+    "月亮"
+  ],
+  "origin": "From Latin luna, meaning moon; French lune gives the English lune spelling in some moon-shaped words.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'lun' 和月亮有关。lunar 是月亮的，lunatic 原本和古人认为月亮影响情绪有关。看到 lun，就联想到夜空中的月亮。",
@@ -16,12 +20,12 @@
         {
           "text": "lun",
           "type": "root",
-          "meaning": "moon"
+          "meaning": "月亮"
         },
         {
           "text": "ar",
           "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "有关的"
         }
       ]
     },
@@ -32,12 +36,12 @@
         {
           "text": "lun",
           "type": "root",
-          "meaning": "moon"
+          "meaning": "月亮"
         },
         {
           "text": "atic",
           "type": "suffix",
-          "meaning": "adjective/noun suffix"
+          "meaning": "形容词或名词后缀"
         }
       ]
     },
@@ -48,17 +52,17 @@
         {
           "text": "sub",
           "type": "prefix",
-          "meaning": "under"
+          "meaning": "在下面"
         },
         {
           "text": "lun",
           "type": "root",
-          "meaning": "moon"
+          "meaning": "月亮"
         },
         {
           "text": "ary",
           "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "有关的"
         }
       ]
     },
@@ -69,12 +73,28 @@
         {
           "text": "demi",
           "type": "prefix",
-          "meaning": "half"
+          "meaning": "半"
         },
         {
           "text": "lune",
           "type": "root",
-          "meaning": "moon"
+          "meaning": "月亮，lun 的变体"
+        }
+      ]
+    },
+    {
+      "word": "lunette",
+      "meaning": "半月形物；弦月窗",
+      "breakdown": [
+        {
+          "text": "lun",
+          "type": "root",
+          "meaning": "月亮"
+        },
+        {
+          "text": "ette",
+          "type": "suffix",
+          "meaning": "小的事物"
         }
       ]
     }

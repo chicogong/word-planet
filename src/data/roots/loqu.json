@@ -1,6 +1,9 @@
 {
   "id": "loqu",
   "root": "loqu",
+  "aliases": [
+    "locut"
+  ],
   "meaning": [
     "说"
   ],
@@ -86,7 +89,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "eloquence",
+      "meaning": "雄辩，口才",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin loqui, meaning to speak, with locut- as the past participial stem used in locution words."
 }

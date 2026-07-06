@@ -1,48 +1,107 @@
 {
   "id": "lin",
   "root": "lin",
+  "aliases": [
+    "line",
+    "lign"
+  ],
   "meaning": [
     "线",
-    "绳"
+    "直线",
+    "排成一线"
   ],
-  "level": "小学",
-  "ageRange": "10-12岁",
-  "story": "词根 'lin' 源自拉丁语 'linea'，意思是“亚麻线”或“线”。我们可以把 'lin' 想象成一条延展的线条，它不仅可以画出形状，也可以连接事物。比如 'line'（线），或者是沿着线延伸的 'linear'（线性的）。",
+  "origin": "From Latin linum, meaning flax, and linea, meaning a linen thread, string, or line; through Old French ligne, it also appears in English as lign in words like align.",
+  "level": "高中",
+  "ageRange": "13-16岁",
+  "story": "lin 最早和拉丁语 linum 有关，意思是“亚麻”。古人常用亚麻线来量地、画边界，于是 linea 就有了“线、直线”的意思。你可以想象：一根亚麻线被拉直，变成纸上的 line；大家站到这根线上，就 align（排成一线）。记住“lin / line = 线”，很多单词就容易理解了。",
   "derivatives": [
     {
       "word": "line",
-      "meaning": "线，排",
+      "meaning": "线；直线；排；行",
       "breakdown": [
         {
           "text": "line",
-          "meaning": "线",
+          "meaning": "线；直线",
           "type": "root"
         }
       ]
     },
     {
       "word": "linear",
-      "meaning": "线的，直线的",
+      "meaning": "线的；直线的；线性的",
       "breakdown": [
         {
-          "text": "lin",
-          "meaning": "线",
+          "text": "line",
+          "meaning": "线；直线",
           "type": "root"
         },
         {
-          "text": "ear",
-          "meaning": "形容词后缀，表示...的",
+          "text": "ar",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "align",
+      "meaning": "使排成一线；使一致",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "朝向；使……",
+          "type": "prefix"
+        },
+        {
+          "text": "lign",
+          "meaning": "线；排成一线",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "alignment",
+      "meaning": "排列成一线；队列；一致",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "朝向；使……",
+          "type": "prefix"
+        },
+        {
+          "text": "lign",
+          "meaning": "线；排成一线",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示“行为、结果或状态”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "outline",
-      "meaning": "轮廓，大纲",
+      "meaning": "轮廓；提纲；概述",
       "breakdown": [
         {
           "text": "out",
-          "meaning": "外",
+          "meaning": "外面；外部",
+          "type": "prefix"
+        },
+        {
+          "text": "line",
+          "meaning": "线；边线",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "underline",
+      "meaning": "在……下面画线；强调",
+      "breakdown": [
+        {
+          "text": "under",
+          "meaning": "在……下面",
           "type": "prefix"
         },
         {
@@ -53,21 +112,41 @@
       ]
     },
     {
-      "word": "underline",
-      "meaning": "在...下划线，强调",
+      "word": "lineage",
+      "meaning": "血统；家系；世系",
       "breakdown": [
         {
-          "text": "under",
-          "meaning": "在...下面",
+          "text": "line",
+          "meaning": "线；延续的一条线",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀，表示“状态、集合或结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "delineate",
+      "meaning": "描绘；勾画轮廓；详细说明",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下；完全地",
           "type": "prefix"
         },
         {
           "text": "line",
-          "meaning": "线",
+          "meaning": "线；画线",
           "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }

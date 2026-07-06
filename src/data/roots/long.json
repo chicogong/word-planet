@@ -66,7 +66,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "elongate",
+      "meaning": "拉长，使延长",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "long",
+          "meaning": "长",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin longus, meaning long in space or time."
 }

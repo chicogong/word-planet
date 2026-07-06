@@ -1,25 +1,62 @@
 {
   "id": "lip",
   "root": "lip",
-  "meaning": [
-    "脂肪"
+  "aliases": [
+    "lipo"
   ],
-  "level": "高中",
+  "meaning": [
+    "脂肪",
+    "油脂"
+  ],
+  "origin": "From Ancient Greek lipos (λίπος), meaning fat or grease; later used in scientific Latin and modern English medical and biological terms.",
+  "level": "高中、四六级、托福雅思",
   "ageRange": "15-18岁",
-  "story": "词根 'lip' 源于希腊语 'lipos'，意思是“脂肪”或“油脂”。在生物学和医学中，含有 'lip' 的单词都与脂肪有关。比如 'lipid' 就是生物体内的脂类物质。",
+  "story": "lip 这个词根来自古希腊语 lipos，意思是“脂肪、油脂”。你可以把它想象成一滴油脂“啪嗒”落在纸上，留下一个亮亮的油印：lip 就藏在这滴油里。很多生物和医学词汇都用 lip 或 lipo 表示与脂肪有关，比如 lipid 是脂质，lipase 是分解脂肪的酶。记住：看到 lip，就先想到“脂肪”。",
   "derivatives": [
     {
       "word": "lipid",
-      "meaning": "脂质，类脂化合物",
+      "meaning": "脂质；脂肪类物质",
       "breakdown": [
         {
           "text": "lip",
-          "meaning": "脂肪",
+          "meaning": "脂肪，油脂",
           "type": "root"
         },
         {
           "text": "id",
-          "meaning": "名词后缀，表示化学物质",
+          "meaning": "名词后缀，表示某类化学物质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lipase",
+      "meaning": "脂肪酶；帮助分解脂肪的酶",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪，油脂",
+          "type": "root"
+        },
+        {
+          "text": "ase",
+          "meaning": "酶类名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lipoid",
+      "meaning": "类脂的；类似脂肪的物质",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪，油脂",
+          "type": "root"
+        },
+        {
+          "text": "oid",
+          "meaning": "像……的，类似……的",
           "type": "suffix"
         }
       ]
@@ -30,24 +67,29 @@
       "breakdown": [
         {
           "text": "lip",
-          "meaning": "脂肪",
+          "meaning": "脂肪，油脂",
           "type": "root"
         },
         {
           "text": "oma",
-          "meaning": "名词后缀，表示肿瘤",
+          "meaning": "肿瘤、肿块",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "liposuction",
-      "meaning": "吸脂术",
+      "meaning": "抽脂术；吸脂手术",
       "breakdown": [
         {
-          "text": "lipo",
-          "meaning": "脂肪",
+          "text": "lip",
+          "meaning": "脂肪，油脂",
           "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接两个词根或词素",
+          "type": "connector"
         },
         {
           "text": "suction",
@@ -57,21 +99,72 @@
       ]
     },
     {
-      "word": "lipoid",
-      "meaning": "类脂的，脂状的",
+      "word": "lipoprotein",
+      "meaning": "脂蛋白；由脂肪和蛋白质组成的物质",
       "breakdown": [
         {
           "text": "lip",
-          "meaning": "脂肪",
+          "meaning": "脂肪，油脂",
           "type": "root"
         },
         {
-          "text": "oid",
-          "meaning": "形容词后缀，表示“类似...的”",
+          "text": "o",
+          "meaning": "连接元音，用来连接两个词根或词素",
+          "type": "connector"
+        },
+        {
+          "text": "protein",
+          "meaning": "蛋白质",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lipolysis",
+      "meaning": "脂肪分解；脂解作用",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪，油脂",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接两个词根或词素",
+          "type": "connector"
+        },
+        {
+          "text": "lysis",
+          "meaning": "分解，溶解",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lipophilic",
+      "meaning": "亲脂的；容易与脂肪结合的",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪，油脂",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接两个词根或词素",
+          "type": "connector"
+        },
+        {
+          "text": "phil",
+          "meaning": "喜欢，爱",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  ]
 }

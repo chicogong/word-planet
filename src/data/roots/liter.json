@@ -1,83 +1,162 @@
 {
   "id": "liter",
   "root": "liter",
-  "meaning": [
-    "文字",
-    "字母"
+  "aliases": [
+    "letter",
+    "litter"
   ],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'liter' 来自拉丁语 'littera'，代表“字母”或“文字”。只要看到 'liter'，就说明这个词和读书、认字有关。例如，文学（literature）就是由无数个字母和文字写成的作品。",
+  "meaning": [
+    "字母",
+    "文字",
+    "书写"
+  ],
+  "origin": "From Latin littera/litera, meaning letter, written character, writing",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "liter 来自拉丁语 littera，意思是“字母、文字”。你可以想象古罗马学生拿着小木板，一笔一画写下字母：每一个 liter 都像一块文字积木。字母拼成单词，单词变成书本，于是 liter 也常和“读写、文学、文字”有关。看到 literature、literal、literate 这类词，就想起“字母和文字的世界”。",
   "derivatives": [
     {
       "word": "literal",
-      "meaning": "字面的，逐字的",
+      "meaning": "字面上的；按原文的",
       "breakdown": [
         {
           "text": "liter",
-          "meaning": "文字，字母",
+          "meaning": "字母；文字",
           "type": "root"
         },
         {
           "text": "al",
-          "meaning": "形容词后缀，表示...的",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "literary",
+      "meaning": "文学的；书面的",
+      "breakdown": [
+        {
+          "text": "liter",
+          "meaning": "字母；文字；书写",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀，表示“与……有关的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "literature",
-      "meaning": "文学",
+      "meaning": "文学；文献；文学作品",
       "breakdown": [
         {
           "text": "liter",
-          "meaning": "文字",
+          "meaning": "字母；文字；书写",
           "type": "root"
         },
         {
           "text": "ature",
-          "meaning": "名词后缀，表示事物状态或集合",
+          "meaning": "名词后缀，表示“相关事物或集合”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "literate",
-      "meaning": "有读写能力的",
+      "meaning": "有读写能力的；受过教育的",
       "breakdown": [
         {
           "text": "liter",
-          "meaning": "文字",
+          "meaning": "字母；文字",
           "type": "root"
         },
         {
           "text": "ate",
-          "meaning": "形容词后缀，表示具有某种特性",
+          "meaning": "形容词后缀，表示“具有……性质的”",
           "type": "suffix"
         }
       ]
     },
     {
       "word": "illiterate",
-      "meaning": "文盲的",
+      "meaning": "不识字的；缺乏文化知识的",
       "breakdown": [
         {
           "text": "il",
-          "meaning": "否定前缀，不",
+          "meaning": "否定前缀，表示“不、无”",
           "type": "prefix"
         },
         {
           "text": "liter",
-          "meaning": "文字",
+          "meaning": "字母；文字",
           "type": "root"
         },
         {
           "text": "ate",
-          "meaning": "形容词后缀",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "literacy",
+      "meaning": "读写能力；文化素养",
+      "breakdown": [
+        {
+          "text": "liter",
+          "meaning": "字母；文字；读写",
+          "type": "root"
+        },
+        {
+          "text": "acy",
+          "meaning": "名词后缀，表示“状态、能力”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alliteration",
+      "meaning": "头韵；连续单词开头使用相同音的修辞手法",
+      "breakdown": [
+        {
+          "text": "al",
+          "meaning": "前缀，来自 ad- 的变化，表示“朝向、加强”",
+          "type": "prefix"
+        },
+        {
+          "text": "liter",
+          "meaning": "字母；文字",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "transliterate",
+      "meaning": "音译；把一种文字按发音转写成另一种文字",
+      "breakdown": [
+        {
+          "text": "trans",
+          "meaning": "前缀，表示“跨越、转换”",
+          "type": "prefix"
+        },
+        {
+          "text": "liter",
+          "meaning": "字母；文字",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……、做……”",
           "type": "suffix"
         }
       ]
     }
-  ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  ]
 }
