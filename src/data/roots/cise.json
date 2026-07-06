@@ -72,7 +72,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "incision",
+      "meaning": "切口，切开",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "cis",
+          "meaning": "切，cise变体",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin caedere/caesus, meaning to cut; cise/cis are common English forms in precise, concise, and incision."
 }

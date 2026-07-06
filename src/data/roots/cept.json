@@ -73,7 +73,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "reception",
+      "meaning": "接待，接收",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回，向后",
+          "type": "prefix"
+        },
+        {
+          "text": "cept",
+          "meaning": "拿，接受",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin capere/captus, meaning to take or seize; cept is a common English variant in words such as accept and concept."
 }

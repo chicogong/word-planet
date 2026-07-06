@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cognoscente",
+      "meaning": "鉴赏家，内行",
+      "breakdown": [
+        {
+          "text": "cognosc",
+          "meaning": "知道，认识",
+          "type": "root"
+        },
+        {
+          "text": "ente",
+          "meaning": "表示人的后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin cognoscere, meaning to get to know, learn, or recognize; cogn/cognit are common English variants."
 }

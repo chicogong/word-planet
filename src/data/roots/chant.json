@@ -71,7 +71,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "enchanting",
+      "meaning": "迷人的，令人陶醉的",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "使……",
+          "type": "prefix"
+        },
+        {
+          "text": "chant",
+          "meaning": "唱，像咒语般吸引",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "French-derived root; verify exact source form before classroom citation."
+  "origin": "From Old French chanter, from Latin cantare, meaning to sing."
 }

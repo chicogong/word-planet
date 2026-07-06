@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cholecyst",
+      "meaning": "胆囊",
+      "breakdown": [
+        {
+          "text": "chol",
+          "meaning": "胆汁",
+          "type": "root"
+        },
+        {
+          "text": "ecyst",
+          "meaning": "囊，袋状器官",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek khole, meaning bile; ancient medicine connected bile with temperament and anger."
 }

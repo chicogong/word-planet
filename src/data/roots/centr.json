@@ -81,7 +81,28 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "concentric",
+      "meaning": "同中心的，同心的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek kentron and Latin centrum, meaning center or sharp point used for drawing a circle."
 }

@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "倾向，意愿 (a person's natural tendency or urge to act or feel in a particular way)"
+    },
+    {
+      "word": "clinical",
+      "breakdown": [
+        {
+          "text": "clin",
+          "type": "root",
+          "meaning": "床，斜靠"
+        },
+        {
+          "text": "ical",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "临床的，诊所的 (relating to the observation and treatment of patients)"
     }
   ]
 }

@@ -77,7 +77,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "ciliophora",
+      "meaning": "纤毛虫门",
+      "breakdown": [
+        {
+          "text": "cili",
+          "meaning": "纤毛，睫毛",
+          "type": "root"
+        },
+        {
+          "text": "ophora",
+          "meaning": "携带者，具有……的生物类群",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin cilium, meaning eyelid or eyelash; in biology it also refers to small hairlike structures."
 }

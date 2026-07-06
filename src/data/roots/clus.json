@@ -87,7 +87,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "seclusion",
+      "meaning": "隔离，隐居",
+      "breakdown": [
+        {
+          "text": "se",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "clus",
+          "meaning": "关闭，隔开",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "From Latin claudere/clausus, meaning to shut or close; clus is a common English variant in conclusion, include/exclude families."
 }

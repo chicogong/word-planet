@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "civility",
+      "meaning": "礼貌，文明举止",
+      "breakdown": [
+        {
+          "text": "civil",
+          "meaning": "文明的，公民的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin civis, meaning citizen, and civitas, meaning city or citizenship."
 }

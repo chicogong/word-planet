@@ -87,7 +87,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "discernment",
+      "meaning": "辨别力，洞察力",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cern",
+          "meaning": "区分，辨别",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，状态或能力",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin cernere, meaning to sift, separate, distinguish, or perceive."
 }

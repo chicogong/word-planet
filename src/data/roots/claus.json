@@ -7,7 +7,7 @@
   ],
   "level": "高中/大学",
   "ageRange": "15-20岁",
-  "story": "词根 'claus' 是 'claud' 的变体，意思也是 '关闭'。想想圣诞老人（Santa Claus），虽然这个词源不同，但可以联想到他在 '封闭的' 烟囱里爬上爬下！而且由于幽闭恐惧症（claustrophobia）就是害怕 '封闭' 的空间，这个词根让人印象深刻。",
+  "story": "词根 'claus' 是 'claud' 的变体，意思也是 '关闭'。claustrophobia（幽闭恐惧症）就是害怕封闭空间；clause（从句、条款）则像把一段意思关成一个完整小单元。记住 claus，就像记住一扇可以合上的门。",
   "derivatives": [
     {
       "word": "clause",
@@ -77,7 +77,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "claustral",
+      "meaning": "封闭处的，修道院的",
+      "breakdown": [
+        {
+          "text": "claustr",
+          "meaning": "封闭处，claus变体",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "From Latin claudere/clausus, meaning to shut or close; claus is the past-participle form seen in clause and claustrophobia."
 }

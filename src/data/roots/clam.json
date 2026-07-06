@@ -82,7 +82,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "declamation",
+      "meaning": "朗诵，慷慨陈词",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "clam",
+          "meaning": "呼喊，大声说",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin clamare, meaning to cry out, shout, or call."
 }

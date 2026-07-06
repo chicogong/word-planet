@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "claudicator",
+      "meaning": "跛行者，跛行动物",
+      "breakdown": [
+        {
+          "text": "claud",
+          "meaning": "受阻，跛行",
+          "type": "root"
+        },
+        {
+          "text": "icator",
+          "meaning": "表示人或执行者的后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin claudere/clausus, meaning to shut or close; claud appears in specialist forms such as claudication."
 }

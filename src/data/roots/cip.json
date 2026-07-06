@@ -93,7 +93,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "incipient",
+      "meaning": "初期的，刚开始的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入，开始",
+          "type": "prefix"
+        },
+        {
+          "text": "cip",
+          "meaning": "拿，开始采取",
+          "type": "root"
+        },
+        {
+          "text": "ient",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Variant of Latin capere/captus, meaning to take or seize; cip appears in words such as participate and recipient."
 }

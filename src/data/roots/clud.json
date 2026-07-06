@@ -92,6 +92,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "occlude",
+      "meaning": "堵塞，闭塞",
+      "breakdown": [
+        {
+          "text": "oc",
+          "meaning": "朝向，阻挡",
+          "type": "prefix"
+        },
+        {
+          "text": "clud",
+          "meaning": "关闭，堵住",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin claudere, meaning to close or shut."

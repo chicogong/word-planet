@@ -86,7 +86,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cinerary",
+      "meaning": "骨灰的，盛骨灰的",
+      "breakdown": [
+        {
+          "text": "cin",
+          "meaning": "灰烬",
+          "type": "root"
+        },
+        {
+          "text": "erary",
+          "meaning": "与……有关的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin cinis/cineris, meaning ashes."
 }

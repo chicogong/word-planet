@@ -83,6 +83,27 @@
         }
       ],
       "meaning": "认知的 (relating to cognition)"
+    },
+    {
+      "word": "recognition",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "再次"
+        },
+        {
+          "text": "cogn",
+          "type": "root",
+          "meaning": "认识"
+        },
+        {
+          "text": "ition",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "认出，承认 (the act of identifying or acknowledging something)"
     }
   ]
 }

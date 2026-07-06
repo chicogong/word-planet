@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "climatic",
+      "meaning": "气候的",
+      "breakdown": [
+        {
+          "text": "cli",
+          "meaning": "倾斜（太阳光线）",
+          "type": "root"
+        },
+        {
+          "text": "matic",
+          "meaning": "形容词后缀，与……有关的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin clinare, meaning to lean or bend; related forms include clin-, cline-, and inclin-."
 }

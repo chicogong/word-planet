@@ -82,6 +82,27 @@
         }
       ],
       "meaning": "多色的 (of two or more colors; multicolored)"
+    },
+    {
+      "word": "chromatography",
+      "breakdown": [
+        {
+          "text": "chrom",
+          "type": "root",
+          "meaning": "颜色"
+        },
+        {
+          "text": "ato",
+          "type": "connector",
+          "meaning": "连接部分"
+        },
+        {
+          "text": "graphy",
+          "type": "suffix",
+          "meaning": "记录，书写，分析法"
+        }
+      ],
+      "meaning": "色谱法，层析法 (a method of separating substances by color/adsorption patterns)"
     }
   ]
 }
