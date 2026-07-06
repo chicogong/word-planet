@@ -1,6 +1,10 @@
 {
   "id": "nomin",
   "root": "nomin",
+  "aliases": [
+    "nomen",
+    "nomina"
+  ],
   "meaning": [
     "名字",
     "命名"
@@ -46,12 +50,12 @@
       "meaning": "名义上的",
       "breakdown": [
         {
-          "text": "nomin",
+          "text": "nomina",
           "meaning": "名字",
           "type": "root"
         },
         {
-          "text": "al",
+          "text": "l",
           "meaning": "形容词后缀",
           "type": "suffix"
         }
@@ -77,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "nominative",
+      "meaning": "主格的，提名的",
+      "breakdown": [
+        {
+          "text": "nomin",
+          "meaning": "名字，命名",
+          "type": "root"
+        },
+        {
+          "text": "ative",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "From Latin nomen, nominis, meaning name; nomin- is the stem used before many suffixes."
 }

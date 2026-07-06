@@ -1,6 +1,9 @@
 {
   "id": "noster",
   "root": "noster",
+  "aliases": [
+    "nostr"
+  ],
   "meaning": [
     "我们的"
   ],
@@ -71,7 +74,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "nostrified",
+      "meaning": "被认证为本国同等学历的",
+      "breakdown": [
+        {
+          "text": "nostr",
+          "meaning": "我们的",
+          "type": "root"
+        },
+        {
+          "text": "ified",
+          "meaning": "形容词后缀，表示已被...的",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin noster, meaning our or ours; nostr- is the stem before suffixes."
 }

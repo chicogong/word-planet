@@ -73,7 +73,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "nonstop",
+      "meaning": "不停的，直达的",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "不，非",
+          "type": "prefix"
+        },
+        {
+          "text": "stop",
+          "meaning": "停止",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin non, meaning not."
 }

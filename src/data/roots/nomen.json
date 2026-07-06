@@ -1,6 +1,10 @@
 {
   "id": "nomen",
   "root": "nomen",
+  "aliases": [
+    "nomin",
+    "nomina"
+  ],
   "meaning": [
     "名字",
     "名称"
@@ -42,7 +46,7 @@
         {
           "text": "g",
           "meaning": "连接字母",
-          "type": "root"
+          "type": "connector"
         },
         {
           "text": "nomen",
@@ -82,7 +86,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "binomen",
+      "meaning": "二名法名称",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二，两个",
+          "type": "prefix"
+        },
+        {
+          "text": "nomen",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nomen, meaning name; nomin- is the stem used in many naming words."
 }

@@ -1,6 +1,10 @@
 {
   "id": "not",
   "root": "not",
+  "aliases": [
+    "note",
+    "notat"
+  ],
   "meaning": [
     "标记",
     "注意"
@@ -77,7 +81,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "notation",
+      "meaning": "记号，标记法",
+      "breakdown": [
+        {
+          "text": "not",
+          "meaning": "标记",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin nota, meaning mark or sign, and notare, meaning to mark or note."
 }

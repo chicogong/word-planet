@@ -87,7 +87,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "normalize",
+      "meaning": "使正常化，使标准化",
+      "breakdown": [
+        {
+          "text": "norm",
+          "meaning": "标准",
+          "type": "root"
+        },
+        {
+          "text": "alize",
+          "meaning": "动词后缀，表示使成为",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin norma, meaning carpenter's square, rule, or standard."
 }

@@ -1,6 +1,9 @@
 {
   "id": "nox",
   "root": "nox",
+  "aliases": [
+    "noc"
+  ],
   "meaning": [
     "伤害",
     "毒害"
@@ -87,7 +90,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "noxa",
+      "meaning": "有害因素，损害",
+      "breakdown": [
+        {
+          "text": "nox",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin noxa, meaning harm or injury, and noxius, meaning harmful; related to nocere, to harm."
 }

@@ -2,7 +2,7 @@
   "id": "neo",
   "root": "neo",
   "meaning": ["新"],
-  "origin": "希腊语",
+  "origin": "From Greek neos, meaning new or young.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'neo' 来自希腊语，意思是'新'。无论是在科学发现还是语言创造中，'neo' 总是代表着新鲜事物，比如新生儿（neonatal）或者刚刚发明出来的新词汇（neologism）。",
@@ -39,6 +39,14 @@
       "breakdown": [
         {"text": "neo", "meaning": "新", "type": "prefix"},
         {"text": "phyte", "meaning": "植物（引申为生长、入门者）", "type": "root"}
+      ]
+    },
+    {
+      "word": "neoclassical",
+      "meaning": "新古典主义的",
+      "breakdown": [
+        {"text": "neo", "meaning": "新", "type": "prefix"},
+        {"text": "classical", "meaning": "古典的", "type": "root"}
       ]
     }
   ]

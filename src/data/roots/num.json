@@ -1,8 +1,11 @@
 {
   "id": "num",
   "root": "num",
+  "aliases": [
+    "numer"
+  ],
   "meaning": ["数字"],
-  "origin": "拉丁语",
+  "origin": "From Latin numerus, meaning number.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'num' 或 'numer' 源自拉丁语，意思是'数字'。人类通过计数来管理世界，比如很多（numerous）星星，或者一个一个地列举（enumerate）清单上的物品。",
@@ -38,6 +41,14 @@
         {"text": "e", "meaning": "出", "type": "prefix"},
         {"text": "numer", "meaning": "数字", "type": "root"},
         {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "numerical",
+      "meaning": "数字的，数值的",
+      "breakdown": [
+        {"text": "numer", "meaning": "数字", "type": "root"},
+        {"text": "ical", "meaning": "形容词后缀", "type": "suffix"}
       ]
     }
   ]
