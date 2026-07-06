@@ -1,6 +1,10 @@
 {
   "id": "hepa",
   "root": "hepa",
+  "aliases": [
+    "hepat",
+    "hepato"
+  ],
   "meaning": [
     "肝脏"
   ],
@@ -71,7 +75,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "hepatocyte",
+      "meaning": "肝细胞",
+      "breakdown": [
+        {
+          "text": "hepato",
+          "meaning": "肝脏",
+          "type": "root"
+        },
+        {
+          "text": "cyte",
+          "meaning": "细胞",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hepar/hepatos, meaning liver."
 }

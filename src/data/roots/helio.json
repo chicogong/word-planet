@@ -76,7 +76,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "heliotrope",
+      "meaning": "向日性植物；转向太阳的植物",
+      "breakdown": [
+        {
+          "text": "helio",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "trope",
+          "meaning": "转向",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek helios, meaning sun."
 }

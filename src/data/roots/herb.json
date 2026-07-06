@@ -1,6 +1,9 @@
 {
   "id": "herb",
   "root": "herb",
+  "aliases": [
+    "herbi"
+  ],
   "meaning": [
     "草",
     "植物"
@@ -67,7 +70,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "herbivorous",
+      "meaning": "食草的",
+      "breakdown": [
+        {
+          "text": "herbi",
+          "meaning": "草，植物",
+          "type": "root"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin herba, meaning grass, herb, or plant."
 }

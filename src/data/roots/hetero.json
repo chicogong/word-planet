@@ -73,6 +73,22 @@
           "meaning": "name"
         }
       ]
+    },
+    {
+      "word": "heterogeneity",
+      "meaning": "异质性，多样性",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "root",
+          "meaning": "different"
+        },
+        {
+          "text": "geneity",
+          "type": "suffix",
+          "meaning": "kind or quality"
+        }
+      ]
     }
   ]
 }

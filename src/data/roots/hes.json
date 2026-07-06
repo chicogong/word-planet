@@ -87,7 +87,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cohesive",
+      "meaning": "有凝聚力的，连贯的",
+      "breakdown": [
+        {
+          "text": "co",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "hes",
+          "meaning": "粘附",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin haerere/haesus, meaning to stick, cling, or hesitate."
 }

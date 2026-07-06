@@ -1,6 +1,10 @@
 {
   "id": "her",
   "root": "her",
+  "aliases": [
+    "here",
+    "hes"
+  ],
   "meaning": [
     "stick (粘附)"
   ],
@@ -80,6 +84,27 @@
           "text": "ive",
           "type": "suffix",
           "meaning": "noun/adj suffix"
+        }
+      ]
+    },
+    {
+      "word": "adherent",
+      "meaning": "支持者；粘附的",
+      "breakdown": [
+        {
+          "text": "ad",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "her",
+          "type": "root",
+          "meaning": "stick"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "one who / adjective suffix"
         }
       ]
     }

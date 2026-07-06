@@ -76,7 +76,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "hemispheric",
+      "meaning": "半球的",
+      "breakdown": [
+        {
+          "text": "hemi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "spher",
+          "meaning": "球体",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hemi-, meaning half."
 }

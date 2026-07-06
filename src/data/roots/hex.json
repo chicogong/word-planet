@@ -1,6 +1,9 @@
 {
   "id": "hex",
   "root": "hex",
+  "aliases": [
+    "hexa"
+  ],
   "meaning": [
     "六"
   ],
@@ -71,7 +74,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "hexapod",
+      "meaning": "六足动物，六足的",
+      "breakdown": [
+        {
+          "text": "hexa",
+          "meaning": "六",
+          "type": "root"
+        },
+        {
+          "text": "pod",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek hex/hexa, meaning six."
 }
