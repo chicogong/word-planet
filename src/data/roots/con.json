@@ -72,7 +72,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "confirm",
+      "meaning": "确认，证实",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "firm",
+          "meaning": "稳固",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Assimilated form of Latin com-/cum before many consonants, meaning with or together."
 }

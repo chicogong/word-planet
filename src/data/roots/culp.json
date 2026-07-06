@@ -83,6 +83,22 @@
         }
       ],
       "meaning": "连累，控告 (accuse or blame)"
+    },
+    {
+      "word": "culpability",
+      "breakdown": [
+        {
+          "text": "culp",
+          "type": "root",
+          "meaning": "罪过，责任"
+        },
+        {
+          "text": "ability",
+          "type": "suffix",
+          "meaning": "性质，状态"
+        }
+      ],
+      "meaning": "有罪性，应受责备的程度 (responsibility for wrongdoing)"
     }
   ]
 }

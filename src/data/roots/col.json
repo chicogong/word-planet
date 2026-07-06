@@ -77,7 +77,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "collateral",
+      "meaning": "附带的，旁系的；抵押品",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "一起，旁边",
+          "type": "prefix"
+        },
+        {
+          "text": "lateral",
+          "meaning": "侧面的",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+  "origin": "Assimilated form of Latin com-/cum before l, meaning with or together."
 }

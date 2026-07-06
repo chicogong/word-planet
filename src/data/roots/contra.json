@@ -72,6 +72,22 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "contraception",
+      "meaning": "避孕",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "反对，阻止",
+          "type": "prefix"
+        },
+        {
+          "text": "ception",
+          "meaning": "受孕，接受",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Latin contra, meaning against or opposite."

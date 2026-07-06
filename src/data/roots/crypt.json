@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "密码学 (the art of writing or solving codes)"
+    },
+    {
+      "word": "cryptogram",
+      "breakdown": [
+        {
+          "text": "crypto",
+          "type": "root",
+          "meaning": "隐藏，密码"
+        },
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "写下的东西，信息"
+        }
+      ],
+      "meaning": "密码，密文 (a text written in code)"
     }
   ]
 }

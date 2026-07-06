@@ -87,6 +87,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "incubation",
+      "meaning": "孵化，潜伏期",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "在……里",
+          "type": "prefix"
+        },
+        {
+          "text": "cub",
+          "meaning": "躺下，孵化",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，过程",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin cubare, meaning to lie down."

@@ -82,6 +82,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "encumbrance",
+      "meaning": "负担，障碍",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "使进入",
+          "type": "prefix"
+        },
+        {
+          "text": "cumbr",
+          "meaning": "躺下，拖累，cumb变体",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin cumbere/cubare family, commonly taught as lie down or recline."

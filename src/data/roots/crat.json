@@ -72,6 +72,22 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "technocrat",
+      "meaning": "技术官僚，技术专家治国者",
+      "breakdown": [
+        {
+          "text": "techno",
+          "meaning": "技术",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治者，掌权者",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Greek kratos, meaning power or rule."

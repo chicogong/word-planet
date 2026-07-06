@@ -72,6 +72,22 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "counterfeit",
+      "meaning": "伪造的，仿冒品",
+      "breakdown": [
+        {
+          "text": "counter",
+          "meaning": "相反，对应",
+          "type": "prefix"
+        },
+        {
+          "text": "feit",
+          "meaning": "做成，制造",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Old French contre/counter-, from Latin contra, meaning against or opposite."

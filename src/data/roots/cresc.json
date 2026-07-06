@@ -82,7 +82,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "accrue",
+      "meaning": "逐渐增加，积累",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "朝向，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "cru",
+          "meaning": "生长，增加，cresc变体",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin crescere, meaning to grow or increase."
 }

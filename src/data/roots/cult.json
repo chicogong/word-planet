@@ -87,6 +87,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cultivator",
+      "meaning": "耕作者，耕耘机",
+      "breakdown": [
+        {
+          "text": "cult",
+          "meaning": "耕作，培养",
+          "type": "root"
+        },
+        {
+          "text": "ivator",
+          "meaning": "表示人或工具的后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin colere/cultus, meaning to cultivate, care for, or worship."

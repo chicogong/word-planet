@@ -72,6 +72,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "crusading",
+      "meaning": "改革运动的，十字军式的",
+      "breakdown": [
+        {
+          "text": "crusad",
+          "meaning": "十字军东征，改革运动",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Medieval Latin/French crois/crux family, commonly taught with cross or crusade."

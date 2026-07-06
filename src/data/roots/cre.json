@@ -77,6 +77,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "creation",
+      "meaning": "创造，创作物",
+      "breakdown": [
+        {
+          "text": "cre",
+          "meaning": "制造，创造",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，过程或结果",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin crescere/creare by context, commonly taught as grow, arise, or create."

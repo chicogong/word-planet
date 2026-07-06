@@ -79,6 +79,22 @@
         }
       ],
       "meaning": "极度痛苦的 (intensely painful)"
+    },
+    {
+      "word": "crucible",
+      "breakdown": [
+        {
+          "text": "cruc",
+          "type": "root",
+          "meaning": "十字，考验"
+        },
+        {
+          "text": "ible",
+          "type": "suffix",
+          "meaning": "名词后缀，器物或场所"
+        }
+      ],
+      "meaning": "坩埚；严峻考验 (a severe test or container for melting substances)"
     }
   ]
 }

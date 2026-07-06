@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "curate",
+      "meaning": "策展，管理；助理牧师",
+      "breakdown": [
+        {
+          "text": "cur",
+          "meaning": "关心，照管",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词或名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin cura, meaning care, concern, or attention."
 }

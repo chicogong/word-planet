@@ -87,6 +87,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "secretion",
+      "meaning": "分泌，分泌物",
+      "breakdown": [
+        {
+          "text": "se",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cret",
+          "meaning": "分离",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Latin cernere/cretus by context, commonly taught as separate, sift, or grow together."

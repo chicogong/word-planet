@@ -5,10 +5,10 @@
     "统治",
     "权力"
   ],
-  "origin": "Greek kratos",
+  "origin": "From Greek kratos, meaning power or rule; English often shows this idea as -cracy.",
   "level": "高中",
   "ageRange": "12-18岁",
-  "story": "古希腊城邦的公民们聚集在广场上，讨论着如何分配权力（crac）。无论是人民统治的民主，还是少数人的寡头，都与这个词根息息相关。",
+  "story": "古希腊城邦的公民们聚集在广场上，讨论着如何分配权力。英语里的 -cracy 表示某种统治制度：人民统治是 democracy，少数人统治是 aristocracy。",
   "derivatives": [
     {
       "word": "democracy",
@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "独裁政治 (a system of government by one person with absolute power)"
+    },
+    {
+      "word": "theocracy",
+      "breakdown": [
+        {
+          "text": "theo",
+          "type": "root",
+          "meaning": "神"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "神权政治 (government by priests or divine authority)"
     }
   ]
 }

@@ -82,7 +82,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "cosmology",
+      "meaning": "宇宙论，宇宙学",
+      "breakdown": [
+        {
+          "text": "cosm",
+          "meaning": "宇宙，世界",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek kosmos, meaning order, world, or universe."
 }

@@ -77,6 +77,22 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "complete",
+      "meaning": "完成的，完整的",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "plete",
+          "meaning": "填满",
+          "type": "root"
+        }
+      ]
     }
   ],
   "origin": "Latin com-/cum, meaning with or together."
