@@ -1,11 +1,14 @@
 {
   "id": "fem",
   "root": "fem",
+  "aliases": [
+    "femin"
+  ],
   "meaning": [
     "女人",
     "雌性"
   ],
-  "origin": "Latin",
+  "origin": "From Latin femina, meaning woman or female.",
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'fem' 来源于拉丁语 'femina'，意思是 '女人'。最基础的词汇 female (女性的) 就来源于此。feminism (女权主义) 旨在追求性别平等，而 feminine 则用来形容那些具有‘女性特征’的事物！",
@@ -75,6 +78,22 @@
         {
           "text": "ate",
           "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "feminist",
+      "meaning": "女权主义者",
+      "breakdown": [
+        {
+          "text": "femin",
+          "meaning": "女性",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "……的人，主义者",
           "type": "suffix"
         }
       ]

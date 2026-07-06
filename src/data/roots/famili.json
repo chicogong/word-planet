@@ -1,11 +1,15 @@
 {
   "id": "famili",
   "root": "famili",
+  "aliases": [
+    "famil",
+    "familiar"
+  ],
   "meaning": [
     "家庭",
     "亲密"
   ],
-  "origin": "Latin",
+  "origin": "From Latin familia, meaning household, family, or household servants.",
   "level": "小学",
   "ageRange": "8-12岁",
   "story": "词根 'famili' 源于拉丁语，指代 '家庭'。家人是我们最亲密的人，因此凡是与家庭相关的，都会让人感到 familiar（熟悉的，亲切的）。只要和家人在一起，哪里都是避风港！",
@@ -70,6 +74,22 @@
         {
           "text": "ity",
           "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "familial",
+      "meaning": "家庭的，家族的",
+      "breakdown": [
+        {
+          "text": "famili",
+          "meaning": "家庭，家族",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
           "type": "suffix"
         }
       ]

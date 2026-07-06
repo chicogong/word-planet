@@ -1,11 +1,15 @@
 {
   "id": "felic",
   "root": "felic",
+  "aliases": [
+    "felicity",
+    "felicitous"
+  ],
   "meaning": [
     "幸福",
     "幸运"
   ],
-  "origin": "Latin",
+  "origin": "From Latin felix/felicis, meaning happy, fruitful, or lucky.",
   "level": "大学",
   "ageRange": "18+岁",
   "story": "词根 'felic' 来源于拉丁语 'felix'，意思是 '幸福的' 或 '幸运的'。在西方，Felix 也是一个常见的名字，寓意好运。拥有 felicity（幸福）是每个人追求的目标。希望你每一天都过得 felicitous（令人愉快的）！",
@@ -71,6 +75,22 @@
           "text": "felicitous",
           "meaning": "令人愉悦的",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "felicitate",
+      "meaning": "祝贺，庆贺",
+      "breakdown": [
+        {
+          "text": "felic",
+          "meaning": "幸福，幸运",
+          "type": "root"
+        },
+        {
+          "text": "itate",
+          "meaning": "动词后缀，使……幸福或祝贺",
+          "type": "suffix"
         }
       ]
     }

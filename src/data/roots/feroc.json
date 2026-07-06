@@ -77,7 +77,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "ferociousness",
+      "meaning": "凶猛，残暴",
+      "breakdown": [
+        {
+          "text": "feroc",
+          "meaning": "凶猛，野蛮",
+          "type": "root"
+        },
+        {
+          "text": "iousness",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin ferox/ferocis, meaning fierce, wild, or spirited."
 }

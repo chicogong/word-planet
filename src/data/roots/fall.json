@@ -5,7 +5,7 @@
     "欺骗",
     "出错"
   ],
-  "origin": "Latin",
+  "origin": "From Latin fallere, meaning to deceive or disappoint.",
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'fall' 来源于拉丁语 'fallere'，意思是 '欺骗'。它和英语单词 fall（掉落）长得一样，你可以联想：别人欺骗了你，让你掉进（fall）了一个陷阱，这就产生了 fallacy（谬误）！",
@@ -75,6 +75,22 @@
         {
           "text": "acious",
           "meaning": "形容词后缀，表示 '多...的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fallibility",
+      "meaning": "易错性，可能出错",
+      "breakdown": [
+        {
+          "text": "fall",
+          "meaning": "出错，欺骗",
+          "type": "root"
+        },
+        {
+          "text": "ibility",
+          "meaning": "性质，状态",
           "type": "suffix"
         }
       ]

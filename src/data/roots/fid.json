@@ -94,6 +94,22 @@
         }
       ],
       "meaning": "背信弃义，不忠 (deceitfulness; untrustworthiness)"
+    },
+    {
+      "word": "fiduciary",
+      "breakdown": [
+        {
+          "text": "fid",
+          "type": "root",
+          "meaning": "信任，忠诚"
+        },
+        {
+          "text": "uciary",
+          "type": "suffix",
+          "meaning": "受托关系相关后缀"
+        }
+      ],
+      "meaning": "受托的，信托的 (involving trust, especially with money or property)"
     }
   ]
 }

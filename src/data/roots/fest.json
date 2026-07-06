@@ -72,7 +72,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "festal",
+      "meaning": "节日的，喜庆的",
+      "breakdown": [
+        {
+          "text": "fest",
+          "meaning": "节日，欢乐",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin-derived root; verify exact source form before classroom citation."
+  "origin": "From Latin festus, meaning festive, joyful, or of a feast."
 }
