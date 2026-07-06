@@ -1,6 +1,9 @@
 {
   "id": "gastr",
   "root": "gastr",
+  "aliases": [
+    "gastro"
+  ],
   "meaning": [
     "胃"
   ],
@@ -69,6 +72,27 @@
           "text": "pod",
           "meaning": "脚",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "gastroenteritis",
+      "meaning": "胃肠炎",
+      "breakdown": [
+        {
+          "text": "gastro",
+          "meaning": "胃，gastr变体",
+          "type": "root"
+        },
+        {
+          "text": "enter",
+          "meaning": "肠",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
         }
       ]
     }

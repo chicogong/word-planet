@@ -1,6 +1,11 @@
 {
   "id": "glot",
   "root": "glot",
+  "aliases": [
+    "glott",
+    "glottis",
+    "gloss"
+  ],
   "meaning": [
     "舌头",
     "语言"
@@ -74,6 +79,22 @@
         {
           "text": "tis",
           "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glottal",
+      "meaning": "声门的",
+      "breakdown": [
+        {
+          "text": "glot",
+          "meaning": "舌头，声门",
+          "type": "root"
+        },
+        {
+          "text": "tal",
+          "meaning": "形容词后缀",
           "type": "suffix"
         }
       ]

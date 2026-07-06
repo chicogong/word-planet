@@ -1,6 +1,10 @@
 {
   "id": "ger",
   "root": "ger",
+  "aliases": [
+    "geri",
+    "geront"
+  ],
   "meaning": [
     "老",
     "带来"
@@ -87,7 +91,23 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "gerontocracy",
+      "meaning": "老人统治，长老政治",
+      "breakdown": [
+        {
+          "text": "geront",
+          "meaning": "老人，ger变体",
+          "type": "root"
+        },
+        {
+          "text": "ocracy",
+          "meaning": "统治，政体",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Latin gerere, meaning to carry, bear, or manage."
+  "origin": "Mixed teaching root: Greek geron/geront- means old person, while Latin gerere means to carry, bear, or conduct."
 }

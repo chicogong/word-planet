@@ -91,6 +91,27 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "endogamy",
+      "meaning": "族内婚，内婚制",
+      "breakdown": [
+        {
+          "text": "endo",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "gam",
+          "meaning": "婚姻",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
     }
   ],
   "origin": "Greek gamos, meaning marriage."

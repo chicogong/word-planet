@@ -1,6 +1,9 @@
 {
   "id": "gnosi",
   "root": "gnosi",
+  "aliases": [
+    "gnos"
+  ],
   "meaning": [
     "知道",
     "知识"
@@ -87,7 +90,28 @@
           "type": "suffix"
         }
       ]
+    },
+    {
+      "word": "agnosia",
+      "meaning": "失认症",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "否定，无",
+          "type": "prefix"
+        },
+        {
+          "text": "gnosi",
+          "meaning": "知道，认知",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "疾病或状态后缀",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek gnosis/gignoskein, meaning knowledge or to know."
 }

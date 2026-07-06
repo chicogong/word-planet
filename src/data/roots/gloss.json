@@ -1,6 +1,12 @@
 {
   "id": "gloss",
   "root": "gloss",
+  "aliases": [
+    "glosso",
+    "glot",
+    "glott",
+    "glottis"
+  ],
   "meaning": [
     "舌头",
     "语言"
@@ -72,7 +78,23 @@
           "type": "root"
         }
       ]
+    },
+    {
+      "word": "glossolalia",
+      "meaning": "说方言；说灵语",
+      "breakdown": [
+        {
+          "text": "glosso",
+          "meaning": "舌头，语言，gloss变体",
+          "type": "root"
+        },
+        {
+          "text": "lalia",
+          "meaning": "说话",
+          "type": "suffix"
+        }
+      ]
     }
   ],
-  "origin": "Greek-derived root; verify exact source form before classroom citation."
+  "origin": "From Greek glossa/glotta, meaning tongue or language."
 }

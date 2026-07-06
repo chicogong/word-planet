@@ -3,7 +3,7 @@
   "meaning": [
     "earth (地球，土地)"
   ],
-  "origin": "Greek 'gē'",
+  "origin": "From Greek ge/gaia, meaning earth or land.",
   "derivatives": [
     {
       "word": "geography",
@@ -73,6 +73,22 @@
         }
       ],
       "meaning": "Having the earth as the center (以地球为中心的)"
+    },
+    {
+      "word": "geothermal",
+      "breakdown": [
+        {
+          "text": "geo",
+          "type": "root",
+          "meaning": "earth"
+        },
+        {
+          "text": "thermal",
+          "type": "suffix",
+          "meaning": "heat-related"
+        }
+      ],
+      "meaning": "Relating to heat from the earth (地热的)"
     }
   ],
   "id": "geo",

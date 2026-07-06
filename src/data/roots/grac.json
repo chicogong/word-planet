@@ -1,6 +1,9 @@
 {
   "id": "grac",
   "root": "grac",
+  "aliases": [
+    "grace"
+  ],
   "meaning": [
     "令人愉快的",
     "优美"
@@ -70,6 +73,22 @@
           "text": "grace",
           "meaning": "优美，体面",
           "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "gracefulness",
+      "meaning": "优雅，优美",
+      "breakdown": [
+        {
+          "text": "grace",
+          "meaning": "优美，恩典",
+          "type": "root"
+        },
+        {
+          "text": "fulness",
+          "meaning": "性质，状态",
+          "type": "suffix"
         }
       ]
     }
