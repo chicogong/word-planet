@@ -1,0 +1,78 @@
+{
+  "id": "err",
+  "root": "err",
+  "meaning": [
+    "漫游",
+    "犯错"
+  ],
+  "origin": "Latin",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'err' 来源于拉丁语 'errare'，意思是 '漫游' 或 '迷失'，引申为 '犯错'。漫无目的地到处走就容易走错路，产生 error（错误）。人非圣贤，孰能无过（To err is human）！",
+  "derivatives": [
+    {
+      "word": "error",
+      "meaning": "错误，过失",
+      "breakdown": [
+        {
+          "text": "err",
+          "meaning": "犯错",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "erratic",
+      "meaning": "不稳定的，古怪的",
+      "breakdown": [
+        {
+          "text": "err",
+          "meaning": "漫游，偏离",
+          "type": "root"
+        },
+        {
+          "text": "atic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "erroneous",
+      "meaning": "错误的，不正确的",
+      "breakdown": [
+        {
+          "text": "err",
+          "meaning": "犯错",
+          "type": "root"
+        },
+        {
+          "text": "oneous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "errant",
+      "meaning": "迷途的，犯错误的",
+      "breakdown": [
+        {
+          "text": "err",
+          "meaning": "漫游",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

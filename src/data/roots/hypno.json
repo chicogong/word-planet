@@ -1,0 +1,77 @@
+{
+  "id": "hypno",
+  "root": "hypno",
+  "meaning": [
+    "睡眠"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hypno' 源自希腊神话中的睡眠之神修普诺斯（Hypnos）。凡是被他触碰过的人，都会陷入深深的沉睡。今天，我们用 'hypno' 来表示与睡眠或催眠相关的科学和现象。当你想打瞌睡时，可能是 Hypnos 正在靠近你哦！",
+  "derivatives": [
+    {
+      "word": "hypnosis",
+      "meaning": "催眠状态",
+      "breakdown": [
+        {
+          "text": "hypno",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypnotic",
+      "meaning": "催眠的",
+      "breakdown": [
+        {
+          "text": "hypno",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypnotize",
+      "meaning": "对...施催眠术",
+      "breakdown": [
+        {
+          "text": "hypno",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "tize",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypnotherapy",
+      "meaning": "催眠疗法",
+      "breakdown": [
+        {
+          "text": "hypno",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "therapy",
+          "meaning": "疗法",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

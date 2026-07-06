@@ -1,0 +1,83 @@
+{
+  "id": "not",
+  "root": "not",
+  "meaning": [
+    "标记",
+    "注意"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'not' 源自拉丁语 'notare'，意为 '标记' 或 '注意'。做笔记（note）就是把重要的东西标记下来。让人注意到的事物就是值得注意的（notable）。",
+  "derivatives": [
+    {
+      "word": "note",
+      "meaning": "笔记，注意",
+      "breakdown": [
+        {
+          "text": "not",
+          "meaning": "标记",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "notice",
+      "meaning": "注意，通知",
+      "breakdown": [
+        {
+          "text": "not",
+          "meaning": "标记，注意",
+          "type": "root"
+        },
+        {
+          "text": "ice",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "notable",
+      "meaning": "显著的，著名的",
+      "breakdown": [
+        {
+          "text": "not",
+          "meaning": "注意",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，可以...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "denote",
+      "meaning": "表示，指示",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "not",
+          "meaning": "标记",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

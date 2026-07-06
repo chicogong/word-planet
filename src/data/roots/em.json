@@ -1,0 +1,97 @@
+{
+  "id": "em",
+  "root": "em",
+  "meaning": [
+    "血"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'em' 是 'hem' 的变体，同样意为'血'。它通常出现在词尾（如 -emia），构成表示某种血液状况的医学术语。",
+  "derivatives": [
+    {
+      "word": "anemia",
+      "meaning": "贫血症",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "前缀，表示无或缺乏",
+          "type": "prefix"
+        },
+        {
+          "text": "em",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示疾病状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukemia",
+      "meaning": "白血病",
+      "breakdown": [
+        {
+          "text": "leuk",
+          "meaning": "前缀，表示白",
+          "type": "prefix"
+        },
+        {
+          "text": "em",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，疾病",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hyperemia",
+      "meaning": "充血",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "前缀，表示过多或超过",
+          "type": "prefix"
+        },
+        {
+          "text": "em",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "toxemia",
+      "meaning": "毒血症",
+      "breakdown": [
+        {
+          "text": "tox",
+          "meaning": "前缀，毒",
+          "type": "prefix"
+        },
+        {
+          "text": "em",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，疾病",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

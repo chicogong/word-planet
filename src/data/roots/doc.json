@@ -1,0 +1,77 @@
+{
+  "id": "doc",
+  "root": "doc",
+  "meaning": [
+    "教"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'doc' 来自拉丁语 'docere'，意思是 '教'。当一个人可以被教导（docile），就是他很温顺；教导别人需要材料，这些材料就是文件或文献（document）。",
+  "derivatives": [
+    {
+      "word": "docile",
+      "meaning": "温顺的，易教导的",
+      "breakdown": [
+        {
+          "text": "doc",
+          "meaning": "教",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，表示容易被...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "document",
+      "meaning": "文件，公文",
+      "breakdown": [
+        {
+          "text": "docu",
+          "meaning": "教，展示",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "documentary",
+      "meaning": "纪录片",
+      "breakdown": [
+        {
+          "text": "document",
+          "meaning": "文件，记录",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词或形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "docent",
+      "meaning": "讲解员，讲师",
+      "breakdown": [
+        {
+          "text": "doc",
+          "meaning": "教",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

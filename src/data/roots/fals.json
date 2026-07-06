@@ -1,0 +1,78 @@
+{
+  "id": "fals",
+  "root": "fals",
+  "meaning": [
+    "假的",
+    "欺骗"
+  ],
+  "origin": "Latin",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fals' 与 'fall' 同源，意为 '假的'。我们最熟悉的词就是 false（假的）。如果某人故意弄虚作假，他就是在 falsify（伪造）。记住，真实才是最宝贵的，fals（假）的东西终究会被识破！",
+  "derivatives": [
+    {
+      "word": "false",
+      "meaning": "假的，不正确的",
+      "breakdown": [
+        {
+          "text": "fals",
+          "meaning": "假",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "falsify",
+      "meaning": "伪造，篡改",
+      "breakdown": [
+        {
+          "text": "fals",
+          "meaning": "假",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示 '使变成...'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "falsehood",
+      "meaning": "谎言，虚假",
+      "breakdown": [
+        {
+          "text": "false",
+          "meaning": "假的",
+          "type": "root"
+        },
+        {
+          "text": "hood",
+          "meaning": "名词后缀，表示状态或时期",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "falsification",
+      "meaning": "伪造，歪曲",
+      "breakdown": [
+        {
+          "text": "fals",
+          "meaning": "假",
+          "type": "root"
+        },
+        {
+          "text": "ification",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

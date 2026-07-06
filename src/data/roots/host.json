@@ -1,0 +1,74 @@
+{
+  "id": "host",
+  "root": "host",
+  "meaning": [
+    "主人",
+    "客人",
+    "敌人"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'host' 源自拉丁语 'hostis'，最初意为 '陌生人' 或 '客人'，后来演变为 '敌人'。同时它也源于 'hospes'（主人）。这是一个充满戏剧性的词根，既能表示热情招待客人的 '主人'，也能表示充满敌意的 '敌人'。所以 'host' 系列词汇总是在朋友和敌人之间游走！",
+  "derivatives": [
+    {
+      "word": "host",
+      "meaning": "主人，东道主",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "主人",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hostile",
+      "meaning": "敌对的，充满敌意的",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "敌人",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，表示...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hostage",
+      "meaning": "人质",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "客人/陌生人",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hostel",
+      "meaning": "青年旅舍",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "主人/客栈",
+          "type": "root"
+        },
+        {
+          "text": "el",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

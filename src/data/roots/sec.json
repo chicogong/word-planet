@@ -2,44 +2,77 @@
   "id": "sec",
   "root": "sec",
   "meaning": [
-    "cut (切)"
+    "切",
+    "割"
   ],
-  "origin": "Latin 'secare' (to cut)",
-  "level": "四六级",
-  "ageRange": "18+岁",
-  "story": "Picture a sharp knife slicing a pie into parts. 'Sec' means to cut. A 'section' is a part of something that has been cut off. 'Intersecting' roads cut across each other.",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'sec' (或 sect) 源自拉丁语，意为 '切' 或 '割'。一个圆被切开的一部分叫部分或扇形（section）。昆虫（insect）的身体看起来就像被切成一节一节的！",
   "derivatives": [
     {
       "word": "section",
+      "meaning": "部分，部门",
       "breakdown": [
         {
-          "text": "sec",
-          "type": "root",
-          "meaning": "cut"
+          "text": "sect",
+          "meaning": "切",
+          "type": "root"
         },
         {
-          "text": "tion",
-          "type": "suffix",
-          "meaning": "noun suffix"
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "部分，部门 (a piece cut off)"
+      ]
     },
     {
-      "word": "intersect",
+      "word": "insect",
+      "meaning": "昆虫",
       "breakdown": [
         {
-          "text": "inter",
-          "type": "prefix",
-          "meaning": "between"
+          "text": "in",
+          "meaning": "进入，里面",
+          "type": "prefix"
         },
         {
           "text": "sect",
-          "type": "root",
-          "meaning": "cut"
+          "meaning": "切",
+          "type": "root"
         }
-      ],
-      "meaning": "相交，交叉 (cut between)"
+      ]
+    },
+    {
+      "word": "intersect",
+      "meaning": "相交，交叉",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "在...之间",
+          "type": "prefix"
+        },
+        {
+          "text": "sect",
+          "meaning": "切",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "segment",
+      "meaning": "部分，段落",
+      "breakdown": [
+        {
+          "text": "seg",
+          "meaning": "切（sec的变体）",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

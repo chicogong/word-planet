@@ -1,0 +1,115 @@
+{
+  "id": "hemo",
+  "root": "hemo",
+  "meaning": [
+    "血",
+    "血液"
+  ],
+  "origin": "From Greek haima, haimatos, meaning blood; the combining form hemo- means blood.",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "hemo 来自古希腊语 haima，意思是“血”。你可以把 hemo 想象成医院里一袋红色的血液，标签上写着 hemo。很多医学英语单词一看到 hemo，就和“血液”有关，比如血红蛋白、血液透析、止血等。记住：hemo 出现，往往就是“血”在提醒你！",
+  "derivatives": [
+    {
+      "word": "hemoglobin",
+      "meaning": "血红蛋白",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "globin",
+          "meaning": "球蛋白，一种蛋白质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemophilia",
+      "meaning": "血友病，一种血液不易凝固的疾病",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "philia",
+          "meaning": "倾向，偏好；在医学中表示某种异常倾向",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemolysis",
+      "meaning": "溶血，红细胞破裂",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "lysis",
+          "meaning": "分解，溶解，破裂",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemostasis",
+      "meaning": "止血，血液停止流出",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "stasis",
+          "meaning": "停止，停滞",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemodialysis",
+      "meaning": "血液透析，常用于肾病治疗",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "dia",
+          "meaning": "穿过，通过",
+          "type": "prefix"
+        },
+        {
+          "text": "lysis",
+          "meaning": "分离，溶解",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemodynamic",
+      "meaning": "血流动力的，与血液流动有关的",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血，血液",
+          "type": "root"
+        },
+        {
+          "text": "dynamic",
+          "meaning": "动力的，动态的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

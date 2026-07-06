@@ -1,0 +1,93 @@
+{
+  "id": "nox",
+  "root": "nox",
+  "meaning": [
+    "伤害",
+    "毒害"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nox' 是 'noc' 的变体，同样源自拉丁语，意为 '伤害'。带有这个词根的单词通常与有毒、有害、令人讨厌的事物有关，比如 'obnoxious'（令人讨厌的）。",
+  "derivatives": [
+    {
+      "word": "noxious",
+      "meaning": "有害的，有毒的",
+      "breakdown": [
+        {
+          "text": "nox",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obnoxious",
+      "meaning": "令人讨厌的，可憎的",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "nox",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "noxiousness",
+      "meaning": "有害，毒性",
+      "breakdown": [
+        {
+          "text": "nox",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ness",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obnoxiously",
+      "meaning": "令人讨厌地",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "nox",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "iously",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

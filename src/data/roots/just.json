@@ -1,0 +1,90 @@
+{
+  "id": "just",
+  "root": "just",
+  "meaning": [
+    "正义",
+    "合法",
+    "公正"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'just' 源自拉丁语 'justus'，意思是 '合法的' 或 '公平的'。法官（justice）是正义的化身，负责做出公正的裁决。",
+  "derivatives": [
+    {
+      "word": "just",
+      "meaning": "公正的，恰好的",
+      "breakdown": [
+        {
+          "text": "just",
+          "meaning": "公正",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "justice",
+      "meaning": "正义，司法，法官",
+      "breakdown": [
+        {
+          "text": "just",
+          "meaning": "正义",
+          "type": "root"
+        },
+        {
+          "text": "ice",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "justify",
+      "meaning": "证明...是正当的，为...辩护",
+      "breakdown": [
+        {
+          "text": "just",
+          "meaning": "合法，正当",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示 '使...'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unjust",
+      "meaning": "不公平的，非正义的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "前缀，表示 '否定'",
+          "type": "prefix"
+        },
+        {
+          "text": "just",
+          "meaning": "公正",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "justly",
+      "meaning": "公正地，正当地",
+      "breakdown": [
+        {
+          "text": "just",
+          "meaning": "公正",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

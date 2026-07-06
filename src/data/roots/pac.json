@@ -1,0 +1,43 @@
+{
+  "id": "pac",
+  "root": "pac",
+  "meaning": ["和平"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'pac' 来源于拉丁语 'pax'，意思是'和平'。太平洋（Pacific Ocean）的名字就是因为航海家麦哲伦觉得这片海域非常平静而得名的。所以 'pac' 总是和安静、和平有关。",
+  "derivatives": [
+    {
+      "word": "pacific",
+      "meaning": "和平的，太平洋的",
+      "breakdown": [
+        {"text": "pac", "meaning": "和平", "type": "root"},
+        {"text": "ific", "meaning": "形容词后缀，使...的", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "pacify",
+      "meaning": "使平静，安抚",
+      "breakdown": [
+        {"text": "pac", "meaning": "和平", "type": "root"},
+        {"text": "ify", "meaning": "动词后缀，使...", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "pacifist",
+      "meaning": "和平主义者",
+      "breakdown": [
+        {"text": "pac", "meaning": "和平", "type": "root"},
+        {"text": "ifist", "meaning": "名词后缀，主义者", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "pact",
+      "meaning": "条约，协定",
+      "breakdown": [
+        {"text": "pac", "meaning": "和平（引申为和平协议）", "type": "root"},
+        {"text": "t", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

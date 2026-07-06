@@ -1,0 +1,87 @@
+{
+  "id": "dub",
+  "root": "dub",
+  "meaning": [
+    "怀疑"
+  ],
+  "origin": "Latin",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dub' 来源于拉丁语 'dubitare'，意思是 '怀疑' 或 '犹豫'。当你对某事感到 dubious（可疑的），你的心里就充满了 dub（怀疑）。记住，没有疑问（doubt）就没有真理的发现！",
+  "derivatives": [
+    {
+      "word": "doubt",
+      "meaning": "怀疑，不确定",
+      "breakdown": [
+        {
+          "text": "doubt",
+          "meaning": "怀疑 (dub的变体)",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dubious",
+      "meaning": "可疑的，充满疑问的",
+      "breakdown": [
+        {
+          "text": "dub",
+          "meaning": "怀疑",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "indubitable",
+      "meaning": "不容置疑的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示 '不，无'",
+          "type": "prefix"
+        },
+        {
+          "text": "dub",
+          "meaning": "怀疑",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，表示 '能够'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "redoubtable",
+      "meaning": "令人敬畏的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '强调'",
+          "type": "prefix"
+        },
+        {
+          "text": "doubt",
+          "meaning": "怀疑，敬畏",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，表示 '能够'",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

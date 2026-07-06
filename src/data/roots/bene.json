@@ -1,92 +1,109 @@
 {
+  "id": "bene",
   "root": "bene",
   "meaning": [
-    "good (好)"
+    "好",
+    "善"
   ],
-  "origin": "Latin bene",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'bene' 意思是'好'或'善'。当你做一些'好'的事情（fit），你就创造了利益（benefit）。遇到包含 bene 的词，通常都带有积极和美好的色彩！",
   "derivatives": [
     {
       "word": "benefit",
+      "meaning": "利益，好处",
       "breakdown": [
         {
           "text": "bene",
-          "type": "root",
-          "meaning": "good"
+          "meaning": "好",
+          "type": "root"
         },
         {
           "text": "fit",
-          "type": "root",
-          "meaning": "do or make"
+          "meaning": "做",
+          "type": "root"
         }
-      ],
-      "meaning": "advantage or profit (益处)"
+      ]
     },
     {
       "word": "beneficial",
+      "meaning": "有益的",
       "breakdown": [
         {
           "text": "bene",
-          "type": "root",
-          "meaning": "good"
+          "meaning": "好",
+          "type": "root"
         },
         {
           "text": "fic",
-          "type": "root",
-          "meaning": "do or make"
+          "meaning": "做",
+          "type": "root"
         },
         {
           "text": "ial",
-          "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "形容词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "favorable or advantageous (有益的)"
+      ]
+    },
+    {
+      "word": "benevolent",
+      "meaning": "仁慈的，慈善的",
+      "breakdown": [
+        {
+          "text": "bene",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "benefactor",
+      "meaning": "恩人，捐助者",
       "breakdown": [
         {
           "text": "bene",
-          "type": "root",
-          "meaning": "good"
+          "meaning": "好",
+          "type": "root"
         },
         {
           "text": "fact",
-          "type": "root",
-          "meaning": "do or make"
+          "meaning": "做",
+          "type": "root"
         },
         {
           "text": "or",
-          "type": "suffix",
-          "meaning": "person who"
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
         }
-      ],
-      "meaning": "a person who gives money or help (恩人/捐助者)"
+      ]
     },
     {
       "word": "benediction",
+      "meaning": "祝福，祝祷",
       "breakdown": [
         {
           "text": "bene",
-          "type": "root",
-          "meaning": "good"
+          "meaning": "好，善",
+          "type": "root"
         },
         {
-          "text": "dict",
-          "type": "root",
-          "meaning": "speak"
-        },
-        {
-          "text": "ion",
-          "type": "suffix",
-          "meaning": "act or state"
+          "text": "diction",
+          "meaning": "说话，言辞",
+          "type": "suffix"
         }
-      ],
-      "meaning": "a blessing (祝福)"
+      ]
     }
   ],
-  "id": "bene",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin bene"
+  "origin": "Latin bene, meaning well or good."
 }

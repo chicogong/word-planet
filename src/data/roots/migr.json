@@ -1,0 +1,45 @@
+{
+  "id": "migr",
+  "root": "migr",
+  "meaning": ["迁移", "移动"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'migr' 意思是'迁移，搬家'。就像候鸟每年都要迁徙（migrate）一样，人类也会为了更好的生活环境而搬迁。向里搬就是移民入境（immigrate），向外搬就是移居国外（emigrate）。",
+  "derivatives": [
+    {
+      "word": "migrate",
+      "meaning": "迁徙，移居",
+      "breakdown": [
+        {"text": "migr", "meaning": "迁移", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "immigrant",
+      "meaning": "移民（入境者）",
+      "breakdown": [
+        {"text": "im", "meaning": "入，向内", "type": "prefix"},
+        {"text": "migr", "meaning": "迁移", "type": "root"},
+        {"text": "ant", "meaning": "名词后缀，表示人", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "emigrate",
+      "meaning": "移居国外",
+      "breakdown": [
+        {"text": "e", "meaning": "出，向外", "type": "prefix"},
+        {"text": "migr", "meaning": "迁移", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "migration",
+      "meaning": "迁移，移居",
+      "breakdown": [
+        {"text": "migr", "meaning": "迁移", "type": "root"},
+        {"text": "ation", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

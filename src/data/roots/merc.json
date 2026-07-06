@@ -1,0 +1,83 @@
+{
+  "id": "merc",
+  "root": "merc",
+  "meaning": [
+    "贸易",
+    "商品"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'merc' 来自拉丁语 'merx'，意思是商品、货物。古罗马的商业之神墨丘利（Mercury）的名字也来源于此。",
+  "derivatives": [
+    {
+      "word": "merchant",
+      "meaning": "商人",
+      "breakdown": [
+        {
+          "text": "merc",
+          "meaning": "贸易",
+          "type": "root"
+        },
+        {
+          "text": "hant",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "commerce",
+      "meaning": "商业，贸易",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "merce",
+          "meaning": "贸易",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "commercial",
+      "meaning": "商业的",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "merc",
+          "meaning": "贸易",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mercenary",
+      "meaning": "雇佣兵，唯利是图的",
+      "breakdown": [
+        {
+          "text": "merc",
+          "meaning": "金钱",
+          "type": "root"
+        },
+        {
+          "text": "enary",
+          "meaning": "名词或形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

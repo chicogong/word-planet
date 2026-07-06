@@ -1,0 +1,99 @@
+{
+  "id": "poli",
+  "root": "poli",
+  "meaning": [
+    "城市",
+    "国家"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'poli'（或 'polis'）源自希腊语，意为 '城市'。在古希腊，城邦（polis）是人们生活的中心。今天，城市的管理变成了政治（politics），而警察（police）则是维护城市治安的人！",
+  "derivatives": [
+    {
+      "word": "police",
+      "meaning": "警察",
+      "breakdown": [
+        {
+          "text": "poli",
+          "meaning": "城市",
+          "type": "root"
+        },
+        {
+          "text": "ce",
+          "meaning": "名词后缀，表示管理或机构",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "politics",
+      "meaning": "政治",
+      "breakdown": [
+        {
+          "text": "poli",
+          "meaning": "城市，国家",
+          "type": "root"
+        },
+        {
+          "text": "tics",
+          "meaning": "名词后缀，表示学说或活动",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "policy",
+      "meaning": "政策，方针",
+      "breakdown": [
+        {
+          "text": "poli",
+          "meaning": "城市，国家",
+          "type": "root"
+        },
+        {
+          "text": "cy",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "metropolis",
+      "meaning": "大都市，首府",
+      "breakdown": [
+        {
+          "text": "metro",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "polis",
+          "meaning": "城市",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "cosmopolitan",
+      "meaning": "世界性的，四海为家的",
+      "breakdown": [
+        {
+          "text": "cosmo",
+          "meaning": "世界，宇宙",
+          "type": "root"
+        },
+        {
+          "text": "polit",
+          "meaning": "城市，市民",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

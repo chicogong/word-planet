@@ -1,0 +1,73 @@
+{
+  "id": "malign",
+  "root": "malign",
+  "meaning": [
+    "坏",
+    "恶"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'malign' 源于拉丁语 'malignus'，表示“恶意的”或“有害的”。它其实由 mal（坏）加后缀构成。当肿瘤是恶性的时候，医生会使用 'malignant' 这个词来形容它的破坏力。",
+  "derivatives": [
+    {
+      "word": "malign",
+      "meaning": "恶意的，诽谤",
+      "breakdown": [
+        {
+          "text": "malign",
+          "meaning": "坏，恶意",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "malignant",
+      "meaning": "恶性的，致命的",
+      "breakdown": [
+        {
+          "text": "malign",
+          "meaning": "恶，坏",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "malignancy",
+      "meaning": "恶性，恶性肿瘤",
+      "breakdown": [
+        {
+          "text": "malign",
+          "meaning": "恶，坏",
+          "type": "root"
+        },
+        {
+          "text": "ancy",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "malignity",
+      "meaning": "极度的恶意，恶毒",
+      "breakdown": [
+        {
+          "text": "malign",
+          "meaning": "恶",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

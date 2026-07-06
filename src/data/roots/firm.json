@@ -1,0 +1,94 @@
+{
+  "id": "firm",
+  "root": "firm",
+  "meaning": [
+    "坚固",
+    "坚定"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'firm' 源自拉丁语 'firmus'，意为 '坚固的' 或 '确定的'。就像一块坚固的地基，代表着不可动摇的力量、决心或稳固的组织（公司）。",
+  "derivatives": [
+    {
+      "word": "firm",
+      "meaning": "坚固的，公司",
+      "breakdown": [
+        {
+          "text": "firm",
+          "meaning": "坚固，确定",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "confirm",
+      "meaning": "确认，证实",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "firm",
+          "meaning": "坚定",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "affirm",
+      "meaning": "断言，肯定",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "firm",
+          "meaning": "坚定",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "infirm",
+      "meaning": "虚弱的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "firm",
+          "meaning": "坚固",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "confirmation",
+      "meaning": "确认，证实",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "firm",
+          "meaning": "坚定",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

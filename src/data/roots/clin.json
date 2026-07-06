@@ -1,0 +1,78 @@
+{
+  "id": "clin",
+  "root": "clin",
+  "meaning": [
+    "倾斜",
+    "弯曲"
+  ],
+  "origin": "Latin clinare",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "比萨斜塔之所以闻名，正是因为它的“倾斜”（clin）。当我们心中有所偏向时，也就是思维向某个方向发生了弯曲或倾斜。",
+  "derivatives": [
+    {
+      "word": "incline",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "向内"
+        },
+        {
+          "text": "cline",
+          "type": "root",
+          "meaning": "倾斜"
+        }
+      ],
+      "meaning": "倾斜，倾向 (feel willing or favorably disposed toward)"
+    },
+    {
+      "word": "decline",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "向下"
+        },
+        {
+          "text": "cline",
+          "type": "root",
+          "meaning": "倾斜"
+        }
+      ],
+      "meaning": "下降，衰退，婉拒 (become smaller, fewer, or less; decrease)"
+    },
+    {
+      "word": "recline",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "向后"
+        },
+        {
+          "text": "cline",
+          "type": "root",
+          "meaning": "倾斜"
+        }
+      ],
+      "meaning": "向后靠，斜倚 (lean or lie back in a relaxed position with the back supported)"
+    },
+    {
+      "word": "inclination",
+      "breakdown": [
+        {
+          "text": "inclin",
+          "type": "root",
+          "meaning": "倾斜"
+        },
+        {
+          "text": "ation",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "倾向，意愿 (a person's natural tendency or urge to act or feel in a particular way)"
+    }
+  ]
+}

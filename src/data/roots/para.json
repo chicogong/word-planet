@@ -1,0 +1,129 @@
+{
+  "id": "para",
+  "root": "para",
+  "meaning": [
+    "在旁边",
+    "并列",
+    "超出",
+    "异常",
+    "相反"
+  ],
+  "origin": "Greek para, meaning beside, alongside, beyond, contrary",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "para 来自希腊语，意思像“站在旁边”。一个人站在正常队伍旁边，可能是“并列”，也可能是“偏离正常、超出常规”，甚至有点“相反”。记住 para 时，可以想象一条正常道路旁边还有一条小路：走在旁边就是 para！",
+  "derivatives": [
+    {
+      "word": "paragraph",
+      "meaning": "段落；文章中的一段",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "在旁边；并列",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；画；记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paraphrase",
+      "meaning": "释义；改述；用自己的话表达",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "在旁边；并列",
+          "type": "root"
+        },
+        {
+          "text": "phrase",
+          "meaning": "表达；短语",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paradox",
+      "meaning": "悖论；看似矛盾却可能正确的话",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "相反；超出常规",
+          "type": "root"
+        },
+        {
+          "text": "dox",
+          "meaning": "观点；看法",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paranormal",
+      "meaning": "超自然的；异常的",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "超出；异常",
+          "type": "root"
+        },
+        {
+          "text": "normal",
+          "meaning": "正常的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paramedic",
+      "meaning": "护理人员；急救医护人员",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "在旁边；辅助",
+          "type": "root"
+        },
+        {
+          "text": "medic",
+          "meaning": "医疗；医护人员",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "parasite",
+      "meaning": "寄生虫；寄生生物；依附他人生活的人",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "在旁边；依附",
+          "type": "root"
+        },
+        {
+          "text": "site",
+          "meaning": "食物，来自希腊语 sitos 的变体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paralysis",
+      "meaning": "瘫痪；麻痹；停顿无力的状态",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "异常；偏离正常",
+          "type": "root"
+        },
+        {
+          "text": "lysis",
+          "meaning": "松开；分解",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

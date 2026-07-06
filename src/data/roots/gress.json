@@ -1,0 +1,94 @@
+{
+  "id": "gress",
+  "root": "gress",
+  "meaning": [
+    "step (步)",
+    "go (走)"
+  ],
+  "origin": "Latin 'gradi' (to step)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'gress' 表示'走、前进'。progress 是向前走，regress 是往回走，aggressive 原本也有向前推进的感觉。看到 gress，就想到脚步和方向。",
+  "derivatives": [
+    {
+      "word": "progress",
+      "meaning": "进步，前进",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "forward"
+        },
+        {
+          "text": "gress",
+          "type": "root",
+          "meaning": "step/go"
+        }
+      ]
+    },
+    {
+      "word": "congress",
+      "meaning": "国会，代表大会 (走在一起)",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "gress",
+          "type": "root",
+          "meaning": "step/go"
+        }
+      ]
+    },
+    {
+      "word": "aggress",
+      "meaning": "攻击",
+      "breakdown": [
+        {
+          "text": "ag",
+          "type": "prefix",
+          "meaning": "toward"
+        },
+        {
+          "text": "gress",
+          "type": "root",
+          "meaning": "step/go"
+        }
+      ]
+    },
+    {
+      "word": "digress",
+      "meaning": "离题",
+      "breakdown": [
+        {
+          "text": "di",
+          "type": "prefix",
+          "meaning": "apart"
+        },
+        {
+          "text": "gress",
+          "type": "root",
+          "meaning": "step/go"
+        }
+      ]
+    },
+    {
+      "word": "regress",
+      "meaning": "倒退",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "back"
+        },
+        {
+          "text": "gress",
+          "type": "root",
+          "meaning": "step/go"
+        }
+      ]
+    }
+  ]
+}

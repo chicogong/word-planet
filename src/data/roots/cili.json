@@ -1,0 +1,83 @@
+{
+  "id": "cili",
+  "root": "cili",
+  "meaning": [
+    "睫毛",
+    "毛"
+  ],
+  "level": "大学/托福",
+  "ageRange": "18-22岁",
+  "story": "词根 'cili' 源于拉丁语 'cilium'（眼睑、睫毛）。由于扬起眉毛或眼睑常表示傲慢或轻视，所以 'supercilious'（在眉毛之上的）就有了 '傲慢的' 之意。",
+  "derivatives": [
+    {
+      "word": "cilia",
+      "meaning": "纤毛，睫毛",
+      "breakdown": [
+        {
+          "text": "cili",
+          "meaning": "毛",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "复数后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ciliate",
+      "meaning": "有纤毛的",
+      "breakdown": [
+        {
+          "text": "cili",
+          "meaning": "毛",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "supercilious",
+      "meaning": "傲慢的，高傲的",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "cili",
+          "meaning": "睫毛（引申为眉毛）",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ciliary",
+      "meaning": "睫毛的，纤毛的",
+      "breakdown": [
+        {
+          "text": "cili",
+          "meaning": "睫毛",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀，表示与...有关",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

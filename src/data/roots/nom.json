@@ -1,0 +1,99 @@
+{
+  "id": "nom",
+  "root": "nom",
+  "meaning": [
+    "规则",
+    "法则",
+    "管理"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'nom' 源自希腊语 'nomos'，意为 '规则、法则或管理'。比如 'astronomy'（天文学）就是研究星星（astro）运行规律（nom）的学科。",
+  "derivatives": [
+    {
+      "word": "astronomy",
+      "meaning": "天文学",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "星星",
+          "type": "root"
+        },
+        {
+          "text": "nom",
+          "meaning": "规则",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "economy",
+      "meaning": "经济，节约",
+      "breakdown": [
+        {
+          "text": "eco",
+          "meaning": "家，环境",
+          "type": "root"
+        },
+        {
+          "text": "nom",
+          "meaning": "管理",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自治，自主权",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己",
+          "type": "prefix"
+        },
+        {
+          "text": "nom",
+          "meaning": "规则，管理",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "agronomy",
+      "meaning": "农学",
+      "breakdown": [
+        {
+          "text": "agro",
+          "meaning": "田地",
+          "type": "root"
+        },
+        {
+          "text": "nom",
+          "meaning": "规则，管理",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "soph",
+  "root": "soph",
+  "meaning": [
+    "智慧"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'soph' 源自希腊语 'sophia'，意为 '智慧'。哲学 (philosophy) 就是一门 '爱智慧' 的学问。",
+  "derivatives": [
+    {
+      "word": "philosophy",
+      "meaning": "哲学",
+      "breakdown": [
+        {
+          "text": "philo",
+          "meaning": "爱",
+          "type": "prefix"
+        },
+        {
+          "text": "soph",
+          "meaning": "智慧",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sophomore",
+      "meaning": "大二学生",
+      "breakdown": [
+        {
+          "text": "soph",
+          "meaning": "智慧",
+          "type": "root"
+        },
+        {
+          "text": "omore",
+          "meaning": "愚蠢",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sophisticated",
+      "meaning": "老练的，复杂的",
+      "breakdown": [
+        {
+          "text": "soph",
+          "meaning": "智慧",
+          "type": "root"
+        },
+        {
+          "text": "isticated",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sophist",
+      "meaning": "诡辩家，学者",
+      "breakdown": [
+        {
+          "text": "soph",
+          "meaning": "智慧",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

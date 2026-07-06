@@ -1,0 +1,88 @@
+{
+  "id": "meta",
+  "root": "meta",
+  "meaning": [
+    "超越",
+    "改变"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'meta' 源自希腊语，意思是“在...之后”、“超越”或“改变”。现代常用在诸如“元数据（metadata）”这样的词汇中。",
+  "derivatives": [
+    {
+      "word": "metabolism",
+      "meaning": "新陈代谢",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "bol",
+          "meaning": "抛",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "metaphor",
+      "meaning": "隐喻",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "超越",
+          "type": "root"
+        },
+        {
+          "text": "phor",
+          "meaning": "带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "metadata",
+      "meaning": "元数据",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "超越，元",
+          "type": "prefix"
+        },
+        {
+          "text": "data",
+          "meaning": "数据",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "metamorphosis",
+      "meaning": "变形",
+      "breakdown": [
+        {
+          "text": "meta",
+          "meaning": "改变",
+          "type": "prefix"
+        },
+        {
+          "text": "morph",
+          "meaning": "形状",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "名词后缀，表示过程",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

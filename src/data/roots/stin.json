@@ -1,7 +1,10 @@
 {
   "id": "stin",
   "root": "stin",
-  "meaning": ["站立", "使坚固"],
+  "meaning": [
+    "站立",
+    "使坚固"
+  ],
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'stin' 来源于拉丁语 'destinare'，意为站立或使之坚固。它通常与坚定不移、命中注定等含义相关联，比如 destine (注定)。",
@@ -10,36 +13,81 @@
       "word": "destine",
       "meaning": "注定，命定",
       "breakdown": [
-        {"text": "de", "meaning": "向下，完全", "type": "prefix"},
-        {"text": "stin", "meaning": "站立，确立", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "de",
+          "meaning": "向下，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "stin",
+          "meaning": "站立，确立",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "destination",
       "meaning": "目的地，终点",
       "breakdown": [
-        {"text": "destine", "meaning": "注定，指定", "type": "root"},
-        {"text": "ation", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "destin",
+          "meaning": "注定，指定",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "obstinate",
       "meaning": "顽固的，倔强的",
       "breakdown": [
-        {"text": "ob", "meaning": "逆着，对抗", "type": "prefix"},
-        {"text": "stin", "meaning": "站立", "type": "root"},
-        {"text": "ate", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "ob",
+          "meaning": "逆着，对抗",
+          "type": "prefix"
+        },
+        {
+          "text": "stin",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "obstinacy",
       "meaning": "固执，顽固",
       "breakdown": [
-        {"text": "ob", "meaning": "对抗", "type": "prefix"},
-        {"text": "stin", "meaning": "站立", "type": "root"},
-        {"text": "acy", "meaning": "名词后缀，表示性质或状态", "type": "suffix"}
+        {
+          "text": "ob",
+          "meaning": "对抗",
+          "type": "prefix"
+        },
+        {
+          "text": "stin",
+          "meaning": "站立",
+          "type": "root"
+        },
+        {
+          "text": "acy",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

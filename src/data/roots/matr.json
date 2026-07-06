@@ -1,0 +1,77 @@
+{
+  "id": "matr",
+  "root": "matr",
+  "meaning": [
+    "母亲"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'matr' 源自拉丁语 'mater'，意思是“母亲”。就像母亲孕育生命一样，含有这个词根的词往往和母亲、女性或者起源有关。",
+  "derivatives": [
+    {
+      "word": "maternal",
+      "meaning": "母亲的，母性的",
+      "breakdown": [
+        {
+          "text": "mater",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "nal",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "matrimony",
+      "meaning": "婚姻",
+      "breakdown": [
+        {
+          "text": "matr",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "imony",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "matrix",
+      "meaning": "矩阵，母体",
+      "breakdown": [
+        {
+          "text": "matr",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "ix",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "matriarch",
+      "meaning": "女族长",
+      "breakdown": [
+        {
+          "text": "matr",
+          "meaning": "母亲",
+          "type": "root"
+        },
+        {
+          "text": "iarch",
+          "meaning": "统治者",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

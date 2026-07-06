@@ -1,0 +1,83 @@
+{
+  "id": "cre",
+  "root": "cre",
+  "meaning": [
+    "制造",
+    "生长"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cre' 意为 '制造' 或 '生长'。艺术家喜欢 '创造'（create）出新的作品，而自然界中被 '制造' 出来的生命就是各种 '生物'（creature）。",
+  "derivatives": [
+    {
+      "word": "create",
+      "meaning": "创造，产生",
+      "breakdown": [
+        {
+          "text": "cre",
+          "meaning": "制造",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "creature",
+      "meaning": "生物，动物",
+      "breakdown": [
+        {
+          "text": "cre",
+          "meaning": "制造",
+          "type": "root"
+        },
+        {
+          "text": "ature",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "recreate",
+      "meaning": "消遣，再创造",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "cre",
+          "meaning": "制造",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "creative",
+      "meaning": "有创造力的",
+      "breakdown": [
+        {
+          "text": "cre",
+          "meaning": "制造",
+          "type": "root"
+        },
+        {
+          "text": "ative",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin crescere/creare by context, commonly taught as grow, arise, or create."
+}

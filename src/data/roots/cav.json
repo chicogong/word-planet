@@ -1,0 +1,104 @@
+{
+  "id": "cav",
+  "root": "cav",
+  "meaning": [
+    "空",
+    "洞"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cav' 来自拉丁语 'cavus'，意思是 '空的' 或 '洞'。想象一个黑暗的洞穴（cave），里面空空如也。所以带有 'cav' 的词通常和 '空'、'挖空' 或者 '洞' 有关，比如 'cavity'（蛀牙上的空洞）就是牙齿被挖空了！",
+  "derivatives": [
+    {
+      "word": "cave",
+      "meaning": "洞穴",
+      "breakdown": [
+        {
+          "text": "cav",
+          "meaning": "空，洞",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cavity",
+      "meaning": "空洞，腔，蛀牙",
+      "breakdown": [
+        {
+          "text": "cav",
+          "meaning": "空，洞",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "excavate",
+      "meaning": "挖掘，发掘",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cav",
+          "meaning": "空，挖空",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "excavation",
+      "meaning": "挖掘，发掘",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cav",
+          "meaning": "空，挖空",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示动作或过程",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cavern",
+      "meaning": "大山洞，大洞穴",
+      "breakdown": [
+        {
+          "text": "cav",
+          "meaning": "洞",
+          "type": "root"
+        },
+        {
+          "text": "ern",
+          "meaning": "名词后缀，表示地点",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

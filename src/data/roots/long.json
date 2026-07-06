@@ -1,0 +1,72 @@
+{
+  "id": "long",
+  "root": "long",
+  "meaning": [
+    "长"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'long' 来自拉丁语 'longus'，意思非常直接，就是“长”。除了长度上的“长”（比如 longitude 经度），它也可以表示时间上的“长”（比如 longevity 长寿）。",
+  "derivatives": [
+    {
+      "word": "long",
+      "meaning": "长的，很久的",
+      "breakdown": [
+        {
+          "text": "long",
+          "meaning": "长",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prolong",
+      "meaning": "延长，拖延",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "long",
+          "meaning": "长",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "longevity",
+      "meaning": "长寿",
+      "breakdown": [
+        {
+          "text": "long",
+          "meaning": "长",
+          "type": "root"
+        },
+        {
+          "text": "evity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "longitude",
+      "meaning": "经度",
+      "breakdown": [
+        {
+          "text": "long",
+          "meaning": "长",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示度量或状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

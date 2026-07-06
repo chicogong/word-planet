@@ -1,0 +1,94 @@
+{
+  "id": "haur",
+  "root": "haur",
+  "meaning": [
+    "抽",
+    "拉",
+    "汲取"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'haur' 是拉丁语中的'抽取'或'汲取'。它经常以变体 'haust' 的形式出现，如 'exhaust'（耗尽），意指把能量完全抽干。",
+  "derivatives": [
+    {
+      "word": "exhaust",
+      "meaning": "耗尽，使精疲力尽",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，表示出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取（haur的变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exhaustion",
+      "meaning": "耗尽，精疲力竭",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inexhaustible",
+      "meaning": "取之不尽的，用不完的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "ex",
+          "meaning": "前缀，出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，可以...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "haurient",
+      "meaning": "吸入的",
+      "breakdown": [
+        {
+          "text": "haur",
+          "meaning": "抽取，吸入",
+          "type": "root"
+        },
+        {
+          "text": "ient",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "found",
+  "root": "found",
+  "meaning": [
+    "建立",
+    "基础"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'found' 来源于 'fund'，意思是 '底部'，引申为从底部'建立'或'奠基'。当我们说建立一个公司时（found），就是在打地基，而做这件事的人就是创始人（founder）。",
+  "derivatives": [
+    {
+      "word": "found",
+      "meaning": "建立，创办",
+      "breakdown": [
+        {
+          "text": "found",
+          "meaning": "建立，基础",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "founder",
+      "meaning": "创始人，建立者",
+      "breakdown": [
+        {
+          "text": "found",
+          "meaning": "建立",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "foundation",
+      "meaning": "基础，基金会",
+      "breakdown": [
+        {
+          "text": "found",
+          "meaning": "建立，基础",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "confound",
+      "meaning": "使困惑，使混淆",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "found",
+          "meaning": "倒，混乱",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fundare/fundus by context, commonly taught as bottom, base, or establish."
+}

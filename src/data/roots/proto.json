@@ -1,0 +1,159 @@
+{
+  "id": "proto",
+  "root": "proto",
+  "meaning": [
+    "第一",
+    "最初",
+    "原始",
+    "原型"
+  ],
+  "origin": "Ancient Greek prōtos (πρῶτος), meaning first, earliest, original; later used in English as the combining form proto-",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "proto 来自古希腊语 prōtos，意思是“第一的、最早的”。你可以想象一位科学家拿着“第一版”发明图纸，说：这是 proto！所以看到 proto，就联想到“最早出现的版本”“原始形态”或“原型”。",
+  "derivatives": [
+    {
+      "word": "prototype",
+      "meaning": "原型；样品；最初的模型",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "第一，最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "type",
+          "meaning": "类型，模型",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prototypical",
+      "meaning": "典型的；具有原型特征的",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "第一，最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "typ",
+          "meaning": "类型，模型",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "protocol",
+      "meaning": "协议；礼仪；规定程序",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "第一，最初",
+          "type": "root"
+        },
+        {
+          "text": "col",
+          "meaning": "粘贴，胶合（来自希腊语 kolla 的相关形式）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "proton",
+      "meaning": "质子",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "第一，最初",
+          "type": "root"
+        },
+        {
+          "text": "n",
+          "meaning": "名词后缀，用于构成粒子名称",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "protozoan",
+      "meaning": "原生动物",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "zo",
+          "meaning": "动物，生命",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "名词或形容词后缀，表示“……的东西/……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "protoplasm",
+      "meaning": "原生质；细胞中的生命物质",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "plasm",
+          "meaning": "形成的物质，生命物质",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "protocell",
+      "meaning": "原始细胞；早期细胞模型",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "cell",
+          "meaning": "细胞",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "protolanguage",
+      "meaning": "原始语言；共同祖语",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "最初，原始",
+          "type": "root"
+        },
+        {
+          "text": "language",
+          "meaning": "语言",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

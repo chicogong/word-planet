@@ -78,7 +78,7 @@
       "meaning": "足部护理",
       "breakdown": [
         {
-          "text": "ped",
+          "text": "pedi",
           "meaning": "脚",
           "type": "root"
         },
@@ -94,7 +94,7 @@
       "meaning": "计步器",
       "breakdown": [
         {
-          "text": "ped",
+          "text": "pedo",
           "meaning": "脚",
           "type": "root"
         },
@@ -147,5 +147,6 @@
         }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

@@ -1,82 +1,177 @@
 {
+  "id": "bio",
   "root": "bio",
   "meaning": [
-    "life (生命)"
+    "生命",
+    "生物"
   ],
-  "origin": "Greek bios",
+  "origin": "Greek bios, meaning life",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "bio 来自古希腊语 bios，意思是“生命”。你可以把 bio 想象成一个小小的生命种子：它长成植物、动物，也长成研究生命的科学。看到单词里有 bio，就先想到“生命、生物”，比如 biology 是研究生命的学科，biography 是记录一个人生命故事的文字。",
   "derivatives": [
     {
       "word": "biology",
+      "meaning": "生物学",
       "breakdown": [
         {
           "text": "bio",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命，生物",
+          "type": "root"
         },
         {
           "text": "logy",
-          "type": "suffix",
-          "meaning": "study of"
+          "meaning": "学科，研究",
+          "type": "suffix"
         }
-      ],
-      "meaning": "the study of living organisms (生物学)"
+      ]
     },
     {
       "word": "biography",
+      "meaning": "传记，人生故事",
       "breakdown": [
         {
           "text": "bio",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命，人生",
+          "type": "root"
         },
         {
           "text": "graphy",
-          "type": "suffix",
-          "meaning": "writing"
+          "meaning": "写，记录",
+          "type": "suffix"
         }
-      ],
-      "meaning": "an account of someone's life (传记)"
+      ]
+    },
+    {
+      "word": "biologist",
+      "meaning": "生物学家",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "研究，学问",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "从事某职业的人，专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biological",
+      "meaning": "生物的，生物学的",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "研究，学问",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "biosphere",
+      "meaning": "生物圈",
       "breakdown": [
         {
           "text": "bio",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命，生物",
+          "type": "root"
         },
         {
           "text": "sphere",
-          "type": "root",
-          "meaning": "globe or layer"
+          "meaning": "球，范围，圈层",
+          "type": "root"
         }
-      ],
-      "meaning": "the regions of the surface, atmosphere, and hydrosphere of the earth occupied by living organisms (生物圈)"
+      ]
+    },
+    {
+      "word": "biodiversity",
+      "meaning": "生物多样性",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "divers",
+          "meaning": "不同的，多样的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biotechnology",
+      "meaning": "生物技术",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "techn",
+          "meaning": "技术，技能",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接音，帮助发音和连接词根",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，技术体系",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "antibiotic",
+      "meaning": "抗生素；抗菌的",
       "breakdown": [
         {
           "text": "anti",
-          "type": "prefix",
-          "meaning": "against"
+          "meaning": "反对，抵抗",
+          "type": "prefix"
         },
         {
           "text": "bio",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命，生物",
+          "type": "root"
         },
         {
           "text": "tic",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "形容词或名词后缀，表示“与……有关的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "medicine that inhibits the growth of or destroys microorganisms (抗生素)"
+      ]
     }
-  ],
-  "id": "bio",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek bios"
+  ]
 }

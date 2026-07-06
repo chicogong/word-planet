@@ -1,0 +1,83 @@
+{
+  "id": "cas",
+  "root": "cas",
+  "meaning": [
+    "落下",
+    "发生"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cas' 是 'cad' 的变体，意为'落下'或引申为'发生'（事情降临）。每一件'发生'的事情都是一个案例（case），而偶然'发生'的就是随意的（casual）。",
+  "derivatives": [
+    {
+      "word": "case",
+      "meaning": "案例，情况",
+      "breakdown": [
+        {
+          "text": "cas",
+          "meaning": "发生",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "casual",
+      "meaning": "偶然的，随便的",
+      "breakdown": [
+        {
+          "text": "cas",
+          "meaning": "发生/偶然",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "casualty",
+      "meaning": "伤亡人员",
+      "breakdown": [
+        {
+          "text": "cas",
+          "meaning": "落下/发生",
+          "type": "root"
+        },
+        {
+          "text": "ualty",
+          "meaning": "名词后缀，表示结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "occasion",
+      "meaning": "场合，时机",
+      "breakdown": [
+        {
+          "text": "oc",
+          "meaning": "前缀，表示朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "cas",
+          "meaning": "发生",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

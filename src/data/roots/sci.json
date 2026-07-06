@@ -1,0 +1,88 @@
+{
+  "id": "sci",
+  "root": "sci",
+  "meaning": [
+    "知道",
+    "认知"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'sci' 源自拉丁语，意为 '知道'。科学（science）就是我们认识和知道世界运行规律的方法。那些凭良心（conscience）做事的人，是因为他们心里清楚地知道什么是对错！",
+  "derivatives": [
+    {
+      "word": "science",
+      "meaning": "科学",
+      "breakdown": [
+        {
+          "text": "sci",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "scientific",
+      "meaning": "科学的",
+      "breakdown": [
+        {
+          "text": "sci",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "entific",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "conscience",
+      "meaning": "良心，道德心",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "sci",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "conscious",
+      "meaning": "有意识的，神志清醒的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "sci",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

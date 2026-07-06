@@ -1,0 +1,109 @@
+{
+  "id": "fess",
+  "root": "fess",
+  "meaning": [
+    "说",
+    "承认"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fess' 源自拉丁语，意为 '说出' 或 '承认'。把隐藏在心里的想法坦白地说出来，或者大声公开声明，这就是 'fess' 的核心。",
+  "derivatives": [
+    {
+      "word": "confess",
+      "meaning": "承认，坦白",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，表示强调",
+          "type": "prefix"
+        },
+        {
+          "text": "fess",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "profess",
+      "meaning": "宣称，公开表明",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，表示向前、公开",
+          "type": "prefix"
+        },
+        {
+          "text": "fess",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "profession",
+      "meaning": "职业，声明",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，向前",
+          "type": "prefix"
+        },
+        {
+          "text": "fess",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "confession",
+      "meaning": "承认，供认",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "fess",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "professor",
+      "meaning": "教授",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，公开",
+          "type": "prefix"
+        },
+        {
+          "text": "fess",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

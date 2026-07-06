@@ -1,0 +1,93 @@
+{
+  "id": "lig",
+  "root": "lig",
+  "meaning": [
+    "绑",
+    "约束"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lig' 源自拉丁语 'ligare'，意思是 '绑' 或 '连接'。宗教（religion）就像是一条无形的纽带，把人们的心灵紧紧联系在一起。",
+  "derivatives": [
+    {
+      "word": "ligament",
+      "meaning": "韧带，纽带",
+      "breakdown": [
+        {
+          "text": "lig",
+          "meaning": "绑",
+          "type": "root"
+        },
+        {
+          "text": "ament",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oblige",
+      "meaning": "迫使，施恩于",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "前缀，表示 '朝向' 或 '对着'",
+          "type": "prefix"
+        },
+        {
+          "text": "lig",
+          "meaning": "绑，约束",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "religion",
+      "meaning": "宗教，信仰",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '重新' 或 '向后'",
+          "type": "prefix"
+        },
+        {
+          "text": "lig",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obligation",
+      "meaning": "义务，责任",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "前缀，表示 '朝向'",
+          "type": "prefix"
+        },
+        {
+          "text": "lig",
+          "meaning": "约束",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,153 @@
+{
+  "id": "pneumo",
+  "root": "pneumo / pneumon",
+  "meaning": [
+    "空气",
+    "呼吸",
+    "肺"
+  ],
+  "origin": "From Greek pneuma, pneumatos (breath, air) and pneumon (lung). English medical words use pneumo- and pneumon- for air, breathing, and lungs.",
+  "level": "高中、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "pneumo 来自希腊语 pneuma，原意是“气、风、呼吸”。你可以想象一个气球被吹得鼓起来，里面充满 air；再想象人吸气时，空气进入 lungs（肺）。所以看到 pneumo，就像看到一口“呼吸的空气”，常常和肺部、空气有关。很多医学英语里，它都在提示我们：这个词和肺、呼吸或气体有关。",
+  "derivatives": [
+    {
+      "word": "pneumonia",
+      "meaning": "肺炎",
+      "breakdown": [
+        {
+          "text": "pneumon",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "疾病或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumonic",
+      "meaning": "肺的；肺炎的",
+      "breakdown": [
+        {
+          "text": "pneumon",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的，形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumonitis",
+      "meaning": "肺炎；肺部炎症",
+      "breakdown": [
+        {
+          "text": "pneumon",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumothorax",
+      "meaning": "气胸，胸腔内进气导致肺受压",
+      "breakdown": [
+        {
+          "text": "pneumo",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "thorax",
+          "meaning": "胸腔，胸部",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pneumococcus",
+      "meaning": "肺炎球菌",
+      "breakdown": [
+        {
+          "text": "pneumo",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "coccus",
+          "meaning": "球菌",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pneumococcal",
+      "meaning": "肺炎球菌的",
+      "breakdown": [
+        {
+          "text": "pneumo",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "cocc",
+          "meaning": "球菌",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "……的，形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumology",
+      "meaning": "肺病学；呼吸系统医学",
+      "breakdown": [
+        {
+          "text": "pneumo",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumologist",
+      "meaning": "肺病学家；呼吸科医生",
+      "breakdown": [
+        {
+          "text": "pneumo",
+          "meaning": "空气、呼吸、肺",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "研究，学问",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "从事某职业的人，专家",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

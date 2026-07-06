@@ -1,0 +1,94 @@
+{
+  "id": "reg",
+  "root": "reg",
+  "meaning": [
+    "统治",
+    "指引"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'reg' 源自拉丁语，意为 '统治' 或 '指引'。在古代，国王就是统治者。如今，我们要服从规则（regulation），因为它们指引着我们，让社会有条不紊地运行，就像常规的（regular）生活一样。",
+  "derivatives": [
+    {
+      "word": "regular",
+      "meaning": "规律的，常规的",
+      "breakdown": [
+        {
+          "text": "reg",
+          "meaning": "规则，指引",
+          "type": "root"
+        },
+        {
+          "text": "ular",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "regulate",
+      "meaning": "调节，规定",
+      "breakdown": [
+        {
+          "text": "reg",
+          "meaning": "规则",
+          "type": "root"
+        },
+        {
+          "text": "ulate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "regulation",
+      "meaning": "规则，规章",
+      "breakdown": [
+        {
+          "text": "reg",
+          "meaning": "规则",
+          "type": "root"
+        },
+        {
+          "text": "ulation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "regime",
+      "meaning": "政权，体制",
+      "breakdown": [
+        {
+          "text": "reg",
+          "meaning": "统治",
+          "type": "root"
+        },
+        {
+          "text": "ime",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "region",
+      "meaning": "地区，区域",
+      "breakdown": [
+        {
+          "text": "reg",
+          "meaning": "统治，管辖",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

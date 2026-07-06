@@ -1,0 +1,44 @@
+{
+  "id": "nym",
+  "root": "nym",
+  "meaning": ["名字", "词语"],
+  "origin": "希腊语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nym'（或 onym）来自希腊语，意思是'名字'或'词'。比如意思相同的词叫同义词（synonym），意思相反的词叫反义词（antonym），而没有留下名字的作者就是匿名的（anonymous）。",
+  "derivatives": [
+    {
+      "word": "synonym",
+      "meaning": "同义词",
+      "breakdown": [
+        {"text": "syn", "meaning": "相同，共同", "type": "prefix"},
+        {"text": "onym", "meaning": "名字，词", "type": "root"}
+      ]
+    },
+    {
+      "word": "antonym",
+      "meaning": "反义词",
+      "breakdown": [
+        {"text": "ant", "meaning": "相反", "type": "prefix"},
+        {"text": "onym", "meaning": "词", "type": "root"}
+      ]
+    },
+    {
+      "word": "anonymous",
+      "meaning": "匿名的",
+      "breakdown": [
+        {"text": "an", "meaning": "无，没有", "type": "prefix"},
+        {"text": "onym", "meaning": "名字", "type": "root"},
+        {"text": "ous", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "pseudonym",
+      "meaning": "假名，笔名",
+      "breakdown": [
+        {"text": "pseud", "meaning": "假的", "type": "prefix"},
+        {"text": "onym", "meaning": "名字", "type": "root"}
+      ]
+    }
+  ]
+}

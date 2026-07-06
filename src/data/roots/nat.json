@@ -1,0 +1,44 @@
+{
+  "id": "nat",
+  "root": "nat",
+  "meaning": ["出生", "诞生"],
+  "origin": "拉丁语",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'nat' 源于拉丁语 'natus'，意为'出生'。我们一出生就拥有的东西，比如大自然（nature），或者我们天生的才能（innate）。同一个出生地的人们聚集在一起，就形成了国家（nation）。",
+  "derivatives": [
+    {
+      "word": "native",
+      "meaning": "本地的，本国的",
+      "breakdown": [
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "ive", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "nature",
+      "meaning": "自然，本性",
+      "breakdown": [
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "ure", "meaning": "名词后缀，表示状态", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "innate",
+      "meaning": "天生的，固有的",
+      "breakdown": [
+        {"text": "in", "meaning": "在...里面", "type": "prefix"},
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "e", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "nation",
+      "meaning": "国家，民族",
+      "breakdown": [
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "ion", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

@@ -2,54 +2,97 @@
   "id": "volv",
   "root": "volv",
   "meaning": [
-    "roll (滚动，卷)"
+    "滚动",
+    "卷"
   ],
-  "origin": "Latin 'volvere' (to roll)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Picture a wheel rolling down a hill. 'Volv' means to roll. To 'involve' someone is to roll them into a situation. As time 'evolves', things roll out and develop gradually.",
+  "story": "词根 'volv' 就像一个不停转动的轮子，来自拉丁语，意思是'滚动'。比如地球在宇宙中旋转（revolve），或者事情慢慢发展演变（evolve）。看到 'volv'，就想象一个正在滚动的球！",
   "derivatives": [
     {
+      "word": "revolve",
+      "meaning": "旋转，环绕",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，反复，回",
+          "type": "prefix"
+        },
+        {
+          "text": "volv",
+          "meaning": "滚动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
       "word": "involve",
+      "meaning": "卷入，涉及",
       "breakdown": [
         {
           "text": "in",
-          "type": "prefix",
-          "meaning": "into"
+          "meaning": "前缀，向内",
+          "type": "prefix"
         },
         {
           "text": "volv",
-          "type": "root",
-          "meaning": "roll"
+          "meaning": "卷，滚动",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "卷入，包含 (roll into)"
+      ]
     },
     {
       "word": "evolve",
+      "meaning": "进化，发展",
       "breakdown": [
         {
           "text": "e",
-          "type": "prefix",
-          "meaning": "out"
+          "meaning": "前缀，向外",
+          "type": "prefix"
         },
         {
           "text": "volv",
-          "type": "root",
-          "meaning": "roll"
+          "meaning": "滚动，展开",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "进化，发展 (roll out)"
+      ]
+    },
+    {
+      "word": "devolve",
+      "meaning": "移交，衰退",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，向下",
+          "type": "prefix"
+        },
+        {
+          "text": "volv",
+          "meaning": "滚动",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

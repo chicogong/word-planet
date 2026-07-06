@@ -1,82 +1,174 @@
 {
-  "root": "log, logue",
+  "id": "log",
+  "root": "log",
   "meaning": [
-    "word, thought, speech (词语，思想，说话)"
+    "话语",
+    "思想",
+    "理性",
+    "学科"
   ],
-  "origin": "Greek 'logos'",
+  "origin": "Ancient Greek logos, meaning word, speech, reason, or account; related to Greek legein, meaning to speak or to gather words",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "log 来自古希腊语 logos，意思是“话语、道理、理性”。古希腊人很重视用语言把事情讲清楚，所以 logos 既表示“说出来的话”，也表示“说话背后的逻辑”。你可以想象一个小侦探拿着放大镜说：“Let’s log the clues!”——把线索一条条说清、理顺。后来 log 还常出现在表示“某某学科”的单词里，如 biology 生物学。",
   "derivatives": [
     {
       "word": "logic",
+      "meaning": "逻辑；推理方法",
       "breakdown": [
         {
           "text": "log",
-          "type": "root",
-          "meaning": "thought, reason"
+          "meaning": "话语；理性；道理",
+          "type": "root"
         },
         {
           "text": "ic",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "名词或形容词后缀，表示“与……有关的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "Reasoning conducted or assessed according to strict principles (逻辑)"
+      ]
     },
     {
-      "word": "dialogue",
+      "word": "logical",
+      "meaning": "合乎逻辑的；合理的",
       "breakdown": [
         {
-          "text": "dia",
-          "type": "prefix",
-          "meaning": "across, between"
+          "text": "log",
+          "meaning": "理性；道理",
+          "type": "root"
         },
         {
-          "text": "logue",
-          "type": "root",
-          "meaning": "speech, word"
+          "text": "ic",
+          "meaning": "与……有关的",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "Conversation between two or more people (对话)"
+      ]
     },
     {
-      "word": "apology",
+      "word": "logician",
+      "meaning": "逻辑学家；善于推理的人",
       "breakdown": [
         {
-          "text": "apo",
-          "type": "prefix",
-          "meaning": "away"
+          "text": "log",
+          "meaning": "理性；逻辑",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "与……有关的",
+          "type": "suffix"
+        },
+        {
+          "text": "ian",
+          "meaning": "表示“从事某事的人；专家”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biology",
+      "meaning": "生物学",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "root"
         },
         {
           "text": "log",
-          "type": "root",
-          "meaning": "speech"
+          "meaning": "学科；研究",
+          "type": "root"
         },
         {
           "text": "y",
-          "type": "suffix",
-          "meaning": "act or state"
+          "meaning": "名词后缀，表示“学科；状态”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "A regretful acknowledgment of an offense or failure (道歉)"
+      ]
     },
     {
-      "word": "monologue",
+      "word": "geology",
+      "meaning": "地质学",
       "breakdown": [
         {
-          "text": "mono",
-          "type": "prefix",
-          "meaning": "one, single"
+          "text": "geo",
+          "meaning": "地球；土地",
+          "type": "root"
         },
         {
-          "text": "logue",
-          "type": "root",
-          "meaning": "speech"
+          "text": "log",
+          "meaning": "学科；研究",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示“学科”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "A long speech by one actor in a play or movie (独白)"
+      ]
+    },
+    {
+      "word": "technology",
+      "meaning": "技术；科技；工艺学",
+      "breakdown": [
+        {
+          "text": "techno",
+          "meaning": "技术；工艺",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "学科；研究",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示“学科；领域”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychology",
+      "meaning": "心理学",
+      "breakdown": [
+        {
+          "text": "psycho",
+          "meaning": "心理；精神",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "学科；研究",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示“学科”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "catalog",
+      "meaning": "目录；清单",
+      "breakdown": [
+        {
+          "text": "cata",
+          "meaning": "向下；完全；逐项",
+          "type": "prefix"
+        },
+        {
+          "text": "log",
+          "meaning": "话语；记录；列举",
+          "type": "root"
+        }
+      ]
     }
-  ],
-  "id": "log",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek 'logos'"
+  ]
 }

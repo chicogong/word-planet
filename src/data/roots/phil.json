@@ -1,92 +1,88 @@
 {
+  "id": "phil",
   "root": "phil",
   "meaning": [
-    "love (爱)"
+    "爱",
+    "喜欢"
   ],
-  "origin": "Greek philos",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'phil' 源自希腊语，意为 '爱' 或 '喜欢'。如果你爱智慧（sophia），你就是一个哲学家（philosopher）。这个词根就像一颗爱心，把对各种事物的喜爱连接在一起！",
   "derivatives": [
     {
-      "word": "philanthropy",
-      "breakdown": [
-        {
-          "text": "phil",
-          "type": "root",
-          "meaning": "love"
-        },
-        {
-          "text": "anthrop",
-          "type": "root",
-          "meaning": "human"
-        },
-        {
-          "text": "y",
-          "type": "suffix",
-          "meaning": "state or condition"
-        }
-      ],
-      "meaning": "love of humanity (慈善)"
-    },
-    {
       "word": "philosophy",
+      "meaning": "哲学",
       "breakdown": [
         {
-          "text": "phil",
-          "type": "root",
-          "meaning": "love"
-        },
-        {
-          "text": "o",
-          "type": "suffix",
-          "meaning": "connective"
+          "text": "philo",
+          "meaning": "爱",
+          "type": "root"
         },
         {
           "text": "sophy",
-          "type": "root",
-          "meaning": "wisdom"
+          "meaning": "智慧",
+          "type": "root"
         }
-      ],
-      "meaning": "love of wisdom (哲学)"
+      ]
     },
     {
-      "word": "philharmonic",
+      "word": "philanthropy",
+      "meaning": "慈善",
       "breakdown": [
         {
           "text": "phil",
-          "type": "root",
-          "meaning": "love"
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "anthrop",
+          "meaning": "人类",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "philharmonic",
+      "meaning": "交响乐团的，爱好音乐的",
+      "breakdown": [
+        {
+          "text": "phil",
+          "meaning": "爱",
+          "type": "root"
         },
         {
           "text": "harmon",
-          "type": "root",
-          "meaning": "harmony"
+          "meaning": "和谐，音乐",
+          "type": "root"
         },
         {
           "text": "ic",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "形容词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "loving harmony or music (交响乐的)"
+      ]
     },
     {
       "word": "bibliophile",
+      "meaning": "藏书家，爱书的人",
       "breakdown": [
         {
           "text": "biblio",
-          "type": "prefix",
-          "meaning": "book"
+          "meaning": "书",
+          "type": "root"
         },
         {
           "text": "phile",
-          "type": "root",
-          "meaning": "love"
+          "meaning": "爱...的人",
+          "type": "suffix"
         }
-      ],
-      "meaning": "a person who loves books (爱书者)"
+      ]
     }
   ],
-  "id": "phil",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek philos"
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
 }

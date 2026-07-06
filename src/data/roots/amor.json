@@ -1,0 +1,103 @@
+{
+  "id": "amor",
+  "root": "amor",
+  "meaning": [
+    "爱"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'amor' 就像是爱神丘比特射出的箭！它在拉丁语中就是'爱'的意思。它常常出现在表达浪漫和爱情的词汇中，比如迷恋（enamored）。看到 'amor'，就会感受到浓浓的浪漫气息！",
+  "derivatives": [
+    {
+      "word": "amorous",
+      "meaning": "多情的，恋爱的",
+      "breakdown": [
+        {
+          "text": "amor",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "enamored",
+      "meaning": "倾心的，被迷住的",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，进入状态",
+          "type": "prefix"
+        },
+        {
+          "text": "amor",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paramour",
+      "meaning": "情人",
+      "breakdown": [
+        {
+          "text": "par",
+          "meaning": "前缀，通过",
+          "type": "prefix"
+        },
+        {
+          "text": "amour",
+          "meaning": "爱，amor变体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "polyamory",
+      "meaning": "多重恋爱",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "前缀，多",
+          "type": "prefix"
+        },
+        {
+          "text": "amor",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amorist",
+      "meaning": "爱情作家，谈情说爱的人",
+      "breakdown": [
+        {
+          "text": "amor",
+          "meaning": "爱，爱情",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "……的人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

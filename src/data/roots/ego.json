@@ -1,0 +1,73 @@
+{
+  "id": "ego",
+  "root": "ego",
+  "meaning": [
+    "自我",
+    "自己"
+  ],
+  "origin": "Latin ego",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "在心理学中，“自我”（ego）是性格的核心。当我们过度关注自我时，就会变成自私或自大，这是一个有关人类内心世界的深刻词根。",
+  "derivatives": [
+    {
+      "word": "ego",
+      "breakdown": [
+        {
+          "text": "ego",
+          "type": "root",
+          "meaning": "自我"
+        }
+      ],
+      "meaning": "自我，自负 (a person's sense of self-esteem or self-importance)"
+    },
+    {
+      "word": "egocentric",
+      "breakdown": [
+        {
+          "text": "ego",
+          "type": "root",
+          "meaning": "自我"
+        },
+        {
+          "text": "centric",
+          "type": "root",
+          "meaning": "中心的"
+        }
+      ],
+      "meaning": "以自我为中心的 (thinking only of oneself, without regard for the feelings or desires of others)"
+    },
+    {
+      "word": "egoism",
+      "breakdown": [
+        {
+          "text": "ego",
+          "type": "root",
+          "meaning": "自我"
+        },
+        {
+          "text": "ism",
+          "type": "suffix",
+          "meaning": "主义，状态"
+        }
+      ],
+      "meaning": "利己主义，自私自利 (an ethical theory that treats self-interest as the foundation of morality)"
+    },
+    {
+      "word": "alter ego",
+      "breakdown": [
+        {
+          "text": "alter",
+          "type": "prefix",
+          "meaning": "另一个"
+        },
+        {
+          "text": "ego",
+          "type": "root",
+          "meaning": "自我"
+        }
+      ],
+      "meaning": "另一个自我，知己 (a person's secondary or alternative personality)"
+    }
+  ]
+}

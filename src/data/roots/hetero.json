@@ -1,0 +1,78 @@
+{
+  "id": "hetero",
+  "root": "hetero",
+  "meaning": [
+    "different (不同的)",
+    "other (另一个)"
+  ],
+  "origin": "Greek 'heteros' (other, different)",
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'hetero' 来自希腊语，意思是'不同、其他'。heterogeneous 表示由不同成分组成。看到 hetero，就想到差异和多样性。",
+  "derivatives": [
+    {
+      "word": "heterogeneous",
+      "meaning": "异类的，由不同成分组成的",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "root",
+          "meaning": "different"
+        },
+        {
+          "text": "geneous",
+          "type": "suffix",
+          "meaning": "kind"
+        }
+      ]
+    },
+    {
+      "word": "heterosexual",
+      "meaning": "异性恋的",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "root",
+          "meaning": "different"
+        },
+        {
+          "text": "sexual",
+          "type": "suffix",
+          "meaning": "sex"
+        }
+      ]
+    },
+    {
+      "word": "heterodox",
+      "meaning": "异端的",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "root",
+          "meaning": "different"
+        },
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "opinion"
+        }
+      ]
+    },
+    {
+      "word": "heteronym",
+      "meaning": "同形异音异义词",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "root",
+          "meaning": "different"
+        },
+        {
+          "text": "nym",
+          "type": "root",
+          "meaning": "name"
+        }
+      ]
+    }
+  ]
+}

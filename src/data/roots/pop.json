@@ -1,0 +1,78 @@
+{
+  "id": "pop",
+  "root": "pop/popul",
+  "meaning": [
+    "人民",
+    "民众"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'pop' 或 'popul' 源自拉丁语，意为 '人民' 或 '大众'。一个受大众欢迎的人就是流行的（popular）。我们所生活的地方，有许许多多的人口（population）组成了我们的社会！",
+  "derivatives": [
+    {
+      "word": "popular",
+      "meaning": "受欢迎的，流行的",
+      "breakdown": [
+        {
+          "text": "popul",
+          "meaning": "人民",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀，表示...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "population",
+      "meaning": "人口，全体居民",
+      "breakdown": [
+        {
+          "text": "popul",
+          "meaning": "人民",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态或集合",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "populate",
+      "meaning": "居住于，构成...的人口",
+      "breakdown": [
+        {
+          "text": "popul",
+          "meaning": "人民",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "populace",
+      "meaning": "平民，大众",
+      "breakdown": [
+        {
+          "text": "popul",
+          "meaning": "人民",
+          "type": "root"
+        },
+        {
+          "text": "ace",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

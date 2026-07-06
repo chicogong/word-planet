@@ -1,0 +1,77 @@
+{
+  "id": "dorm",
+  "root": "dorm",
+  "meaning": [
+    "睡"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dorm' 来源于拉丁语 'dormire'，意思是 '睡觉'。学校里大家睡觉的地方就是宿舍（dormitory）。动物冬眠时身体就像睡着了一样，被称为休眠（dormant）。",
+  "derivatives": [
+    {
+      "word": "dormitory",
+      "meaning": "宿舍",
+      "breakdown": [
+        {
+          "text": "dorm",
+          "meaning": "睡",
+          "type": "root"
+        },
+        {
+          "text": "itory",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dormant",
+      "meaning": "休眠的，静止的",
+      "breakdown": [
+        {
+          "text": "dorm",
+          "meaning": "睡",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dormancy",
+      "meaning": "休眠状态",
+      "breakdown": [
+        {
+          "text": "dorm",
+          "meaning": "睡",
+          "type": "root"
+        },
+        {
+          "text": "ancy",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dormer",
+      "meaning": "老虎窗（卧室里的窗户）",
+      "breakdown": [
+        {
+          "text": "dorm",
+          "meaning": "睡",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

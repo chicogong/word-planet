@@ -1,0 +1,137 @@
+{
+  "id": "exo",
+  "root": "exo",
+  "meaning": [
+    "外面",
+    "向外",
+    "外部的"
+  ],
+  "origin": "Greek exō (ἔξω), meaning outside or outward; used in English as the combining form exo-, meaning outer or outside",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "exo 来自古希腊语 exō，意思是“在外面、向外”。你可以把它想象成一个小人站在房子外面喊：“I am exo!” 只要看到 exo-，就联想到“外部、向外”。比如 exoplanet 是太阳系外的行星，exoskeleton 是长在身体外面的骨骼。记住：exo 就像一扇门外的世界！",
+  "derivatives": [
+    {
+      "word": "exoskeleton",
+      "meaning": "外骨骼；昆虫、螃蟹等动物身体外部的硬壳",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "外面，外部的",
+          "type": "root"
+        },
+        {
+          "text": "skeleton",
+          "meaning": "骨骼，骨架",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exoplanet",
+      "meaning": "系外行星；太阳系以外的行星",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "外面，外部的",
+          "type": "root"
+        },
+        {
+          "text": "planet",
+          "meaning": "行星",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exosphere",
+      "meaning": "外逸层；大气层最外层",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "外面，外部的",
+          "type": "root"
+        },
+        {
+          "text": "sphere",
+          "meaning": "球体；范围；大气层",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exothermic",
+      "meaning": "放热的；向外释放热量的",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "向外，外部的",
+          "type": "root"
+        },
+        {
+          "text": "therm",
+          "meaning": "热，热量",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exotic",
+      "meaning": "异国的；外来的；奇异的",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "外面，外来的",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exocrine",
+      "meaning": "外分泌的；通过导管向外分泌的",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "向外，外部的",
+          "type": "root"
+        },
+        {
+          "text": "crine",
+          "meaning": "分泌，分离",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exobiology",
+      "meaning": "外星生物学；研究地球以外生命的科学",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "外面，地球以外的",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

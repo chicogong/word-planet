@@ -1,0 +1,77 @@
+{
+  "id": "dors",
+  "root": "dors",
+  "meaning": [
+    "背"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dors' 来自拉丁语 'dorsum'，意思是 '背部'。海豚背上的鳍叫背鳍（dorsal fin）。在支票背面签字表示同意，引申出 endorse（赞同、背书）的含义。",
+  "derivatives": [
+    {
+      "word": "dorsal",
+      "meaning": "背部的",
+      "breakdown": [
+        {
+          "text": "dors",
+          "meaning": "背",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "endorse",
+      "meaning": "背书，赞同",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "在...上",
+          "type": "prefix"
+        },
+        {
+          "text": "dorse",
+          "meaning": "背（支票背面）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "endorsement",
+      "meaning": "赞同，认可，代言",
+      "breakdown": [
+        {
+          "text": "endorse",
+          "meaning": "背书，赞同",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dorsum",
+      "meaning": "背部，脊背",
+      "breakdown": [
+        {
+          "text": "dors",
+          "meaning": "背",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

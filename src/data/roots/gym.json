@@ -1,0 +1,73 @@
+{
+  "id": "gym",
+  "root": "gym",
+  "meaning": [
+    "裸体的",
+    "运动"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'gym' 源自希腊语 'gymnos'，意为'裸体的'。在古希腊，运动员在训练和比赛时通常不穿衣服，所以 'gym' 逐渐演变为'运动'和'体育馆'的代名词。",
+  "derivatives": [
+    {
+      "word": "gym",
+      "meaning": "体育馆，健身房",
+      "breakdown": [
+        {
+          "text": "gym",
+          "meaning": "运动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "gymnastics",
+      "meaning": "体操",
+      "breakdown": [
+        {
+          "text": "gym",
+          "meaning": "运动",
+          "type": "root"
+        },
+        {
+          "text": "nastics",
+          "meaning": "名词后缀，表示技巧或运动",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gymnast",
+      "meaning": "体操运动员",
+      "breakdown": [
+        {
+          "text": "gym",
+          "meaning": "运动",
+          "type": "root"
+        },
+        {
+          "text": "nast",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gymnasium",
+      "meaning": "体育馆",
+      "breakdown": [
+        {
+          "text": "gym",
+          "meaning": "运动",
+          "type": "root"
+        },
+        {
+          "text": "nasium",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

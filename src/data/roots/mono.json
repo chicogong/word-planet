@@ -1,0 +1,99 @@
+{
+  "id": "mono",
+  "root": "mono",
+  "meaning": [
+    "单一",
+    "一个"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mono' 源自希腊语，意为“一”或“单一”。想象世界上独一无二的事物，或者只有一种颜色的画。记住：'mono' 就是那个孤独却又专注的“1”！",
+  "derivatives": [
+    {
+      "word": "monologue",
+      "meaning": "独白",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "root"
+        },
+        {
+          "text": "logue",
+          "meaning": "说话",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "monopoly",
+      "meaning": "垄断",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "root"
+        },
+        {
+          "text": "poly",
+          "meaning": "卖",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "monotonous",
+      "meaning": "单调的",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "root"
+        },
+        {
+          "text": "ton",
+          "meaning": "声音，音调",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monorail",
+      "meaning": "单轨铁路",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "root"
+        },
+        {
+          "text": "rail",
+          "meaning": "轨道",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "monochrome",
+      "meaning": "单色的",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "root"
+        },
+        {
+          "text": "chrome",
+          "meaning": "颜色",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

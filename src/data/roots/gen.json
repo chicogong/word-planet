@@ -1,82 +1,178 @@
 {
+  "id": "gen",
   "root": "gen",
   "meaning": [
-    "birth, produce, kind (出生，产生，种类)"
+    "出生",
+    "产生",
+    "种类"
   ],
-  "origin": "Greek 'genos', Latin 'genus'",
+  "origin": "From Greek genos meaning birth, race, kind, and Latin genus, gignere meaning birth, kind, to beget or produce",
+  "level": "高中、四六级",
+  "ageRange": "14-18岁",
+  "story": "词根 gen 来自古希腊语和拉丁语，核心意思是“出生、产生、种类”。你可以把 gen 想象成一个“生命生成器”：它能生成 gene（基因），产生 generate（产生），还能形成 generation（一代人）。只要看到 gen，就可以先联想到“某物从哪里来、怎样产生、属于哪一类”。",
   "derivatives": [
     {
-      "word": "generate",
-      "breakdown": [
-        {
-          "text": "gener",
-          "type": "root",
-          "meaning": "produce"
-        },
-        {
-          "text": "ate",
-          "type": "suffix",
-          "meaning": "make or do"
-        }
-      ],
-      "meaning": "To produce or create (产生，创造)"
-    },
-    {
-      "word": "generation",
-      "breakdown": [
-        {
-          "text": "gener",
-          "type": "root",
-          "meaning": "birth, produce"
-        },
-        {
-          "text": "ation",
-          "type": "suffix",
-          "meaning": "action or process"
-        }
-      ],
-      "meaning": "All people born at about the same time (一代人，产生)"
-    },
-    {
-      "word": "genetics",
+      "word": "gene",
+      "meaning": "基因",
       "breakdown": [
         {
           "text": "gen",
-          "type": "root",
-          "meaning": "birth, origin"
+          "meaning": "出生，产生",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genetic",
+      "meaning": "遗传的；基因的",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "出生，产生",
+          "type": "root"
         },
         {
           "text": "et",
-          "type": "suffix",
-          "meaning": "little"
+          "meaning": "连接成分",
+          "type": "connector"
         },
         {
-          "text": "ics",
-          "type": "suffix",
-          "meaning": "study of"
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "The study of heredity and inherited characteristics (遗传学)"
+      ]
     },
     {
-      "word": "genuine",
+      "word": "generate",
+      "meaning": "产生；生成；引起",
       "breakdown": [
         {
-          "text": "genu",
-          "type": "root",
-          "meaning": "natural, birth"
+          "text": "gen",
+          "meaning": "产生",
+          "type": "root"
         },
         {
-          "text": "ine",
-          "type": "suffix",
-          "meaning": "nature of"
+          "text": "er",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "Truly what something is said to be; authentic (真正的，真实的)"
+      ]
+    },
+    {
+      "word": "generation",
+      "meaning": "一代人；产生；生成",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "出生，产生",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "at",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示“行为、结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "general",
+      "meaning": "普遍的；总体的；将军",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "种类，类别",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "generous",
+      "meaning": "慷慨的；大方的",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "出生，种类",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“充满……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genius",
+      "meaning": "天才；天赋",
+      "breakdown": [
+        {
+          "text": "gen",
+          "meaning": "出生，天生",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oxygen",
+      "meaning": "氧气",
+      "breakdown": [
+        {
+          "text": "oxy",
+          "meaning": "酸的；尖锐的",
+          "type": "prefix"
+        },
+        {
+          "text": "gen",
+          "meaning": "产生",
+          "type": "root"
+        }
+      ]
     }
-  ],
-  "id": "gen",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek 'genos', Latin 'genus'"
+  ]
 }

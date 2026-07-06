@@ -1,0 +1,78 @@
+{
+  "id": "crus",
+  "root": "crus",
+  "meaning": [
+    "十字架",
+    "交叉"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'crus'（同 cruc）意为 '十字架' 或 '交叉'。中世纪的 '十字军'（crusade）在胸前画着十字架，而船只在海上 '交叉' 航行就是 '巡航'（cruise）。",
+  "derivatives": [
+    {
+      "word": "crusade",
+      "meaning": "十字军东征，改革运动",
+      "breakdown": [
+        {
+          "text": "crus",
+          "meaning": "十字架",
+          "type": "root"
+        },
+        {
+          "text": "ade",
+          "meaning": "名词后缀，表示行动",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "crusader",
+      "meaning": "十字军战士，改革者",
+      "breakdown": [
+        {
+          "text": "crusad",
+          "meaning": "十字军东征，改革运动",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cruise",
+      "meaning": "巡航，漫游",
+      "breakdown": [
+        {
+          "text": "cru",
+          "meaning": "交叉，十字",
+          "type": "root"
+        },
+        {
+          "text": "ise",
+          "meaning": "动词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cruiser",
+      "meaning": "巡洋舰，游艇",
+      "breakdown": [
+        {
+          "text": "cru",
+          "meaning": "交叉",
+          "type": "root"
+        },
+        {
+          "text": "iser",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Medieval Latin/French crois/crux family, commonly taught with cross or crusade."
+}

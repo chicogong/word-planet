@@ -1,0 +1,88 @@
+{
+  "id": "claud",
+  "root": "claud",
+  "meaning": [
+    "关闭",
+    "封闭"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'claud' 及其变体 claus, clud, clus 都源于拉丁语 'claudere'（关闭）。在英语中，'claud' 这一变体虽然较少见，但在某些古语和特殊词汇中仍有保留，通常引申为 '闭合' 或 '妨碍' 的意思。",
+  "derivatives": [
+    {
+      "word": "claudent",
+      "meaning": "关闭的，闭合的",
+      "breakdown": [
+        {
+          "text": "claud",
+          "meaning": "关闭",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claudicant",
+      "meaning": "跛行的（原意为受阻、闭塞导致的不畅）",
+      "breakdown": [
+        {
+          "text": "claud",
+          "meaning": "关闭，受阻",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "连接后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claudicate",
+      "meaning": "跛行",
+      "breakdown": [
+        {
+          "text": "claud",
+          "meaning": "关闭，受阻",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "连接后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claudication",
+      "meaning": "跛行，血管闭塞性疼痛",
+      "breakdown": [
+        {
+          "text": "claud",
+          "meaning": "关闭，受阻",
+          "type": "root"
+        },
+        {
+          "text": "ication",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

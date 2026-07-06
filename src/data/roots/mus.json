@@ -1,0 +1,95 @@
+{
+  "id": "mus",
+  "root": "mus",
+  "meaning": [
+    "缪斯",
+    "艺术",
+    "沉思"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mus' 与希腊神话中的缪斯（Muse）有关，她们是掌管艺术、音乐和诗歌的女神。想象你在一个安静的博物馆里欣赏优美的艺术品。记住：'mus' 代表着灵感、沉思和美的享受！",
+  "derivatives": [
+    {
+      "word": "music",
+      "meaning": "音乐",
+      "breakdown": [
+        {
+          "text": "mus",
+          "meaning": "缪斯，艺术",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "名词/形容词后缀，表示...的艺术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "museum",
+      "meaning": "博物馆",
+      "breakdown": [
+        {
+          "text": "mus",
+          "meaning": "缪斯",
+          "type": "root"
+        },
+        {
+          "text": "eum",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amuse",
+      "meaning": "逗乐，娱乐",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "使...",
+          "type": "prefix"
+        },
+        {
+          "text": "muse",
+          "meaning": "沉思，灵感（引申为消遣）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "amusement",
+      "meaning": "娱乐，消遣",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "使...",
+          "type": "prefix"
+        },
+        {
+          "text": "muse",
+          "meaning": "消遣",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "muse",
+      "meaning": "沉思，灵感",
+      "breakdown": [
+        {
+          "text": "muse",
+          "meaning": "缪斯，沉思",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "gust",
+  "root": "gust",
+  "meaning": [
+    "尝",
+    "品尝",
+    "味觉"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'gust' 来源于拉丁语 'gustare'，意思是'品尝'或'味觉'。当你感到恶心（disgust）时，就像是尝到了不好的味道。",
+  "derivatives": [
+    {
+      "word": "disgust",
+      "meaning": "厌恶，恶心",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，表示否定或不好",
+          "type": "prefix"
+        },
+        {
+          "text": "gust",
+          "meaning": "品尝",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "disgusting",
+      "meaning": "令人厌恶的",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，表示否定",
+          "type": "prefix"
+        },
+        {
+          "text": "gust",
+          "meaning": "品尝",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词后缀，令人...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gusto",
+      "meaning": "热情，趣味",
+      "breakdown": [
+        {
+          "text": "gust",
+          "meaning": "品尝，兴致",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gustatory",
+      "meaning": "味觉的",
+      "breakdown": [
+        {
+          "text": "gust",
+          "meaning": "品尝",
+          "type": "root"
+        },
+        {
+          "text": "atory",
+          "meaning": "形容词后缀，与...相关的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

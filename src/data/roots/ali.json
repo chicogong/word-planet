@@ -1,0 +1,104 @@
+{
+  "id": "ali",
+  "root": "ali",
+  "meaning": [
+    "其他",
+    "另一个"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ali' 仿佛带你进入了另一个世界，它的意思是'其他'或'另一个'。外星人（alien）就是来自'其他'星球的生物；而当嫌疑人说自己有不在场证明（alibi）时，意思是案发时他在'另一个'地方。'ali' 总是让人联想到别处！",
+  "derivatives": [
+    {
+      "word": "alien",
+      "meaning": "外星人，外国的",
+      "breakdown": [
+        {
+          "text": "ali",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "en",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alienate",
+      "meaning": "使疏远",
+      "breakdown": [
+        {
+          "text": "ali",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "en",
+          "meaning": "连接部分",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alibi",
+      "meaning": "不在场证明",
+      "breakdown": [
+        {
+          "text": "ali",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "bi",
+          "meaning": "地方",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alias",
+      "meaning": "别名，化名",
+      "breakdown": [
+        {
+          "text": "ali",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "as",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inalienable",
+      "meaning": "不可剥夺的，不可让与的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "not，不",
+          "type": "prefix"
+        },
+        {
+          "text": "ali",
+          "meaning": "其他，别的",
+          "type": "root"
+        },
+        {
+          "text": "enable",
+          "meaning": "能够……的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin alius/alienus, commonly taught as other or another."
+}

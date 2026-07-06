@@ -1,0 +1,110 @@
+{
+  "id": "trib",
+  "root": "trib",
+  "meaning": [
+    "给予",
+    "分配",
+    "部落"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'trib' 源自拉丁语，意思是 '给予，分配'，也与 'tribus' (部落) 有关。纳贡就是把东西分配给统治者。",
+  "derivatives": [
+    {
+      "word": "tribute",
+      "meaning": "贡物，敬意",
+      "breakdown": [
+        {
+          "text": "trib",
+          "meaning": "给予",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "contribute",
+      "meaning": "贡献，捐献",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "trib",
+          "meaning": "给予",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "distribute",
+      "meaning": "分配，散布",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "trib",
+          "meaning": "给予",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "attribute",
+      "meaning": "归于，属性",
+      "breakdown": [
+        {
+          "text": "at",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "trib",
+          "meaning": "给予",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tribe",
+      "meaning": "部落，族群",
+      "breakdown": [
+        {
+          "text": "trib",
+          "meaning": "部落",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

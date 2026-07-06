@@ -1,0 +1,92 @@
+{
+  "id": "hal",
+  "root": "hal",
+  "meaning": [
+    "呼吸"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hal' 意为'呼吸'。最常见的例子是 'inhale'（吸气）和 'exhale'（呼气），它们就像是一进一出的生命节奏。",
+  "derivatives": [
+    {
+      "word": "inhale",
+      "meaning": "吸气",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示进入",
+          "type": "prefix"
+        },
+        {
+          "text": "hal",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exhale",
+      "meaning": "呼气",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，表示出",
+          "type": "prefix"
+        },
+        {
+          "text": "hal",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inhaler",
+      "meaning": "吸入器",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，进入",
+          "type": "prefix"
+        },
+        {
+          "text": "hal",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，器具",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "halitosis",
+      "meaning": "口臭",
+      "breakdown": [
+        {
+          "text": "hal",
+          "meaning": "呼吸，气息",
+          "type": "root"
+        },
+        {
+          "text": "itosis",
+          "meaning": "名词后缀，疾病状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek hals/halos, meaning salt or sea."
+}

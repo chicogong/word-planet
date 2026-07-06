@@ -1,0 +1,88 @@
+{
+  "id": "intra",
+  "root": "intra",
+  "meaning": [
+    "在...之内",
+    "内部"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀词根 'intra' 与 'inter' 看起来很像，但意义截然不同。'inter' 是指两者之间，而 'intra' 是指某一个事物 '内部'。比如学校内部的比赛（intramural），静脉内部的注射（intravenous）。'intra' 是一个专门向内看的词根！",
+  "derivatives": [
+    {
+      "word": "intravenous",
+      "meaning": "静脉内的",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "ven",
+          "meaning": "静脉",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intramural",
+      "meaning": "校内的，内部的",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "mur",
+          "meaning": "墙",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intranet",
+      "meaning": "内部网，局域网",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "net",
+          "meaning": "网络",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "intrastate",
+      "meaning": "州内的",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "内部",
+          "type": "prefix"
+        },
+        {
+          "text": "state",
+          "meaning": "州，邦",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin intra, meaning within or inside."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "jud",
+  "root": "jud",
+  "meaning": [
+    "judge (判断，法官)"
+  ],
+  "origin": "Latin 'judex' (judge)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'jud' 表示'判断、法律'。judge 是法官或判断，judicial 和司法有关。看到 jud，就想到法庭上做出判断。",
+  "derivatives": [
+    {
+      "word": "judge",
+      "meaning": "法官，判断",
+      "breakdown": [
+        {
+          "text": "jud",
+          "type": "root",
+          "meaning": "judge"
+        },
+        {
+          "text": "ge",
+          "type": "suffix",
+          "meaning": "noun/verb suffix"
+        }
+      ]
+    },
+    {
+      "word": "judgment",
+      "meaning": "判断，判决",
+      "breakdown": [
+        {
+          "text": "judg",
+          "type": "root",
+          "meaning": "judge"
+        },
+        {
+          "text": "ment",
+          "type": "suffix",
+          "meaning": "result of"
+        }
+      ]
+    },
+    {
+      "word": "judicial",
+      "meaning": "司法的",
+      "breakdown": [
+        {
+          "text": "judic",
+          "type": "root",
+          "meaning": "judge"
+        },
+        {
+          "text": "ial",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ]
+    },
+    {
+      "word": "prejudice",
+      "meaning": "偏见 (提前判断)",
+      "breakdown": [
+        {
+          "text": "pre",
+          "type": "prefix",
+          "meaning": "before"
+        },
+        {
+          "text": "judic",
+          "type": "root",
+          "meaning": "judge"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "noun suffix"
+        }
+      ]
+    }
+  ]
+}

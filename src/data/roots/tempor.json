@@ -1,0 +1,87 @@
+{
+  "id": "tempor",
+  "root": "tempor",
+  "meaning": [
+    "时间"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'tempor' 源自拉丁语 'tempus'，表示 '时间'。'temporary' 就是只存在一小段时间的，也就是暂时的。",
+  "derivatives": [
+    {
+      "word": "temporary",
+      "meaning": "暂时的，临时的",
+      "breakdown": [
+        {
+          "text": "tempor",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "contemporary",
+      "meaning": "同时代的，当代的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "tempor",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "temporal",
+      "meaning": "时间的，世俗的",
+      "breakdown": [
+        {
+          "text": "tempor",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extempore",
+      "meaning": "即席的，毫无准备的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "tempor",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

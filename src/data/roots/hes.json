@@ -1,0 +1,93 @@
+{
+  "id": "hes",
+  "root": "hes",
+  "meaning": [
+    "粘附",
+    "黏贴"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hes' 源自拉丁语 'haerere' 的过去分词，意为'粘附'。它通常表示事物之间的紧密结合或连贯性。如 'hesitate' 停滞不前即为犹豫。",
+  "derivatives": [
+    {
+      "word": "hesitate",
+      "meaning": "犹豫",
+      "breakdown": [
+        {
+          "text": "hes",
+          "meaning": "粘附，停滞",
+          "type": "root"
+        },
+        {
+          "text": "itate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cohesion",
+      "meaning": "凝聚力，团结",
+      "breakdown": [
+        {
+          "text": "co",
+          "meaning": "前缀，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "hes",
+          "meaning": "粘附",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adhesion",
+      "meaning": "附着，粘连",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，去或向",
+          "type": "prefix"
+        },
+        {
+          "text": "hes",
+          "meaning": "粘附",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adhesive",
+      "meaning": "粘合剂，粘性的",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，向",
+          "type": "prefix"
+        },
+        {
+          "text": "hes",
+          "meaning": "粘附",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

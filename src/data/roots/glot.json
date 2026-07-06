@@ -1,0 +1,83 @@
+{
+  "id": "glot",
+  "root": "glot",
+  "meaning": [
+    "舌头",
+    "语言"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'glot' 和 'gloss' 是同源的，都意为 '舌头'，引申为说话和语言。舌头上的声音门就是声门（glottis），而能够流利说多种语言（poly）的人则是 polyglot。",
+  "derivatives": [
+    {
+      "word": "polyglot",
+      "meaning": "通晓多种语言的人",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "前缀，多",
+          "type": "prefix"
+        },
+        {
+          "text": "glot",
+          "meaning": "语言",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "glottis",
+      "meaning": "声门",
+      "breakdown": [
+        {
+          "text": "glot",
+          "meaning": "舌头",
+          "type": "root"
+        },
+        {
+          "text": "tis",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monoglot",
+      "meaning": "只懂一种语言的人",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "前缀，单一",
+          "type": "prefix"
+        },
+        {
+          "text": "glot",
+          "meaning": "语言",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "epiglottis",
+      "meaning": "会厌",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "前缀，在上",
+          "type": "prefix"
+        },
+        {
+          "text": "glot",
+          "meaning": "舌头",
+          "type": "root"
+        },
+        {
+          "text": "tis",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek glotta/glossa, meaning tongue or language."
+}

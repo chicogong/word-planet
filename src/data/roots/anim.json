@@ -1,0 +1,100 @@
+{
+  "id": "anim",
+  "root": "anim",
+  "meaning": [
+    "生命",
+    "精神",
+    "呼吸"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'anim' 就像是赋予万物生机的魔法呼吸！它来自拉丁语，意为'生命'或'精神'。动物（animal）是有生命的；动画（animation）就是让静止的图画'活'起来，有了生命。'anim' 就是灵魂的火花！",
+  "derivatives": [
+    {
+      "word": "animal",
+      "meaning": "动物",
+      "breakdown": [
+        {
+          "text": "anim",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "animate",
+      "meaning": "赋予生命，使有生气",
+      "breakdown": [
+        {
+          "text": "anim",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unanimous",
+      "meaning": "意见一致的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "前缀，单一",
+          "type": "prefix"
+        },
+        {
+          "text": "anim",
+          "meaning": "精神，意见",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "animosity",
+      "meaning": "敌意，仇恨",
+      "breakdown": [
+        {
+          "text": "anim",
+          "meaning": "精神，情绪",
+          "type": "root"
+        },
+        {
+          "text": "osity",
+          "meaning": "名词后缀，表示强烈状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "animation",
+      "meaning": "动画，活力",
+      "breakdown": [
+        {
+          "text": "anim",
+          "meaning": "生命，使有生气",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "过程或结果",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

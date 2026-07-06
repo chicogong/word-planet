@@ -1,0 +1,114 @@
+{
+  "id": "celer",
+  "root": "celer",
+  "meaning": [
+    "快",
+    "速"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'celer' 来自拉丁语 'celer'，意思是 '快的'。汽车上的油门踏板叫 'accelerator'，就是因为它能 '加速'（accelerate）。下次你想要快点做某事时，就可以想到这个充满速度感的词根！",
+  "derivatives": [
+    {
+      "word": "accelerate",
+      "meaning": "加速，加快",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "朝向，去",
+          "type": "prefix"
+        },
+        {
+          "text": "celer",
+          "meaning": "快",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acceleration",
+      "meaning": "加速，加速度",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "朝向，去",
+          "type": "prefix"
+        },
+        {
+          "text": "celer",
+          "meaning": "快",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示动作或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "accelerator",
+      "meaning": "加速器，油门",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "celer",
+          "meaning": "快",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示机器或人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decelerate",
+      "meaning": "减速",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，减少",
+          "type": "prefix"
+        },
+        {
+          "text": "celer",
+          "meaning": "快",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "celerity",
+      "meaning": "迅速，敏捷",
+      "breakdown": [
+        {
+          "text": "celer",
+          "meaning": "快",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

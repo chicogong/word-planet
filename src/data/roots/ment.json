@@ -1,0 +1,44 @@
+{
+  "id": "ment",
+  "root": "ment",
+  "meaning": ["心智", "思考"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ment' 来源于拉丁语 'mens' 或 'mentis'，意思是'头脑'或'心智'。当你集中精神（mental）思考时，你的大脑就像一台精密的计算机。注意区分作为词根的 'ment' 和作为名词后缀的 '-ment'！",
+  "derivatives": [
+    {
+      "word": "mental",
+      "meaning": "精神的，大脑的",
+      "breakdown": [
+        {"text": "ment", "meaning": "心智", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mentality",
+      "meaning": "心态，思想方法",
+      "breakdown": [
+        {"text": "ment", "meaning": "心智", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"},
+        {"text": "ity", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mention",
+      "meaning": "提及，说到",
+      "breakdown": [
+        {"text": "ment", "meaning": "思考，记忆", "type": "root"},
+        {"text": "ion", "meaning": "名词/动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mentor",
+      "meaning": "导师，顾问",
+      "breakdown": [
+        {"text": "ment", "meaning": "心智，建议", "type": "root"},
+        {"text": "or", "meaning": "名词后缀，表示人", "type": "suffix"}
+      ]
+    }
+  ]
+}

@@ -2,154 +2,92 @@
   "id": "dic",
   "root": "dic",
   "meaning": [
-    "说"
+    "speak (说)",
+    "declare (宣布)"
   ],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'dic' 源自拉丁语 'dicere'，意思是 '说'。想象一下，古罗马的演说家站在广场上，大声 'dictate'（口述）法律，或者法官 'predict'（预言）案件的结局。下次看到 'dic'，就想到有人在说话！",
+  "origin": "Latin 'dicere' (to say, speak)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'dic' 来自拉丁语 dicere，意思是'说、宣布'。dictate 是口述或命令，predict 是提前说出结果，contradict 是反着说。看到 dic，就想到用语言表达判断。",
   "derivatives": [
     {
       "word": "dictate",
-      "meaning": "口述，命令",
       "breakdown": [
         {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "text": "dic",
+          "type": "root",
+          "meaning": "speak"
         },
         {
-          "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "text": "tate",
+          "type": "suffix",
+          "meaning": "act of"
         }
-      ]
-    },
-    {
-      "word": "predict",
-      "meaning": "预言",
-      "breakdown": [
-        {
-          "text": "pre",
-          "meaning": "提前",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "contradict",
-      "meaning": "反驳",
-      "breakdown": [
-        {
-          "text": "contra",
-          "meaning": "反对",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        }
-      ]
+      ],
+      "meaning": "口述，命令 (say aloud for another to record)"
     },
     {
       "word": "dictionary",
-      "meaning": "字典",
       "breakdown": [
         {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "text": "dic",
+          "type": "root",
+          "meaning": "speak"
         },
         {
-          "text": "ion",
-          "meaning": "名词后缀",
-          "type": "suffix"
+          "text": "tion",
+          "type": "suffix",
+          "meaning": "act of"
         },
         {
           "text": "ary",
-          "meaning": "与...相关",
-          "type": "suffix"
+          "type": "suffix",
+          "meaning": "place for"
         }
-      ]
+      ],
+      "meaning": "字典 (a book containing spoken words)"
     },
     {
-      "word": "indicate",
-      "meaning": "指示",
+      "word": "predict",
       "breakdown": [
         {
-          "text": "in",
-          "meaning": "向里",
-          "type": "prefix"
+          "text": "pre",
+          "type": "prefix",
+          "meaning": "before"
         },
         {
           "text": "dic",
-          "meaning": "说",
-          "type": "root"
+          "type": "root",
+          "meaning": "speak"
         },
         {
-          "text": "ate",
-          "meaning": "动词后缀",
-          "type": "suffix"
+          "text": "t",
+          "type": "suffix",
+          "meaning": "拼写补足"
         }
-      ]
+      ],
+      "meaning": "预测 (say before it happens)"
     },
     {
-      "word": "verdict",
-      "meaning": "裁决",
+      "word": "contradict",
       "breakdown": [
         {
-          "text": "ver",
-          "meaning": "真实",
-          "type": "prefix"
+          "text": "contra",
+          "type": "prefix",
+          "meaning": "against"
         },
         {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
+          "text": "dic",
+          "type": "root",
+          "meaning": "speak"
+        },
+        {
+          "text": "t",
+          "type": "suffix",
+          "meaning": "拼写补足"
         }
-      ]
-    },
-    {
-      "word": "addict",
-      "meaning": "上瘾",
-      "breakdown": [
-        {
-          "text": "ad",
-          "meaning": "向",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        }
-      ]
-    },
-    {
-      "word": "benediction",
-      "meaning": "祝福",
-      "breakdown": [
-        {
-          "text": "bene",
-          "meaning": "好",
-          "type": "prefix"
-        },
-        {
-          "text": "dict",
-          "meaning": "说",
-          "type": "root"
-        },
-        {
-          "text": "ion",
-          "meaning": "名词后缀",
-          "type": "suffix"
-        }
-      ]
+      ],
+      "meaning": "反驳 (speak against)"
     }
   ]
 }

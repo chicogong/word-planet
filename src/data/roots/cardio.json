@@ -1,0 +1,131 @@
+{
+  "id": "cardio",
+  "root": "cardio",
+  "meaning": [
+    "心脏",
+    "与心脏有关"
+  ],
+  "origin": "From Greek kardia, meaning heart; cardio- is the Greek combining form used in English medical and scientific words.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "cardio 来自希腊语 kardia，意思是“心脏”。你可以把它想象成一个会“咚咚跳”的小心脏，在医学单词里不断提醒我们：看到 cardio，就先想到 heart（心脏）。比如 cardiology 就是研究心脏的学科。",
+  "derivatives": [
+    {
+      "word": "cardiology",
+      "meaning": "心脏病学；心脏学",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科；研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiologist",
+      "meaning": "心脏病医生；心脏科专家",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "logist",
+          "meaning": "某领域的专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiogram",
+      "meaning": "心电图；心脏活动记录图",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "gram",
+          "meaning": "记录；图表",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiograph",
+      "meaning": "心动描记器；心脏记录仪",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "记录的仪器；写画",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiovascular",
+      "meaning": "心血管的",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "vascular",
+          "meaning": "血管的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiopulmonary",
+      "meaning": "心肺的；与心脏和肺有关的",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "pulmonary",
+          "meaning": "肺的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cardiomyopathy",
+      "meaning": "心肌病",
+      "breakdown": [
+        {
+          "text": "cardio",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "myo",
+          "meaning": "肌肉",
+          "type": "root"
+        },
+        {
+          "text": "pathy",
+          "meaning": "疾病",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

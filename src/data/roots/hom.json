@@ -1,0 +1,83 @@
+{
+  "id": "hom",
+  "root": "hom",
+  "meaning": [
+    "相同",
+    "同类"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hom' 主要来自希腊语 'homos'（相同的）。它可以用来构成许多表达'同类'或'相同'概念的单词。",
+  "derivatives": [
+    {
+      "word": "homophone",
+      "meaning": "同音词",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同",
+          "type": "root"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "homosexual",
+      "meaning": "同性恋的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同",
+          "type": "root"
+        },
+        {
+          "text": "sexual",
+          "meaning": "性别的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "homogeneous",
+      "meaning": "同质的，同类的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同",
+          "type": "root"
+        },
+        {
+          "text": "gen",
+          "meaning": "种类",
+          "type": "root"
+        },
+        {
+          "text": "eous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "homonym",
+      "meaning": "同音同形异义词",
+      "breakdown": [
+        {
+          "text": "homo",
+          "meaning": "相同",
+          "type": "root"
+        },
+        {
+          "text": "nym",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

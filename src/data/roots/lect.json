@@ -1,0 +1,79 @@
+{
+  "id": "lect",
+  "root": "lect",
+  "meaning": [
+    "选择",
+    "收集",
+    "读"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'lect' 源自拉丁语，有 '选择'、'收集' 或 '读' 的意思。我们在阅读或听讲座（lecture）时，就是在脑海中'收集'信息。",
+  "derivatives": [
+    {
+      "word": "collect",
+      "meaning": "收集，募捐",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "前缀，表示 '共同'",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "收集，选择",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "select",
+      "meaning": "选择，挑选",
+      "breakdown": [
+        {
+          "text": "se",
+          "meaning": "前缀，表示 '分开'",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "选择",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "elect",
+      "meaning": "选举，推选",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "选择",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lecture",
+      "meaning": "讲座，演讲",
+      "breakdown": [
+        {
+          "text": "lect",
+          "meaning": "读，讲述",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

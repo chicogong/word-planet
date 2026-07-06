@@ -1,0 +1,83 @@
+{
+  "id": "capit",
+  "root": "capit",
+  "meaning": [
+    "头",
+    "首要"
+  ],
+  "origin": "Latin caput",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'capit' 来自拉丁语 caput，意思是“头、首要”。在古罗马帝国，罗马像世界的“头”，所以 capital 可以表示首都、资本或大写字母。",
+  "derivatives": [
+    {
+      "word": "capital",
+      "breakdown": [
+        {
+          "text": "capit",
+          "type": "root",
+          "meaning": "头"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "形容词/名词后缀"
+        }
+      ],
+      "meaning": "首都，资本，大写的 (the most important city or town of a country or region)"
+    },
+    {
+      "word": "captain",
+      "breakdown": [
+        {
+          "text": "capt",
+          "type": "root",
+          "meaning": "头"
+        },
+        {
+          "text": "ain",
+          "type": "suffix",
+          "meaning": "名词后缀，人"
+        }
+      ],
+      "meaning": "队长，船长 (the person in command of a ship or team)"
+    },
+    {
+      "word": "decapitate",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "去掉，向下"
+        },
+        {
+          "text": "capit",
+          "type": "root",
+          "meaning": "头"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "斩首，杀头 (cut off the head of a person or animal)"
+    },
+    {
+      "word": "per capita",
+      "breakdown": [
+        {
+          "text": "per",
+          "type": "prefix",
+          "meaning": "每一"
+        },
+        {
+          "text": "capita",
+          "type": "root",
+          "meaning": "头，人"
+        }
+      ],
+      "meaning": "人均的 (for each person)"
+    }
+  ]
+}

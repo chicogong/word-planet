@@ -1,0 +1,88 @@
+{
+  "id": "cresc",
+  "root": "cresc",
+  "meaning": [
+    "生长",
+    "增加"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cresc' 来源于拉丁语，是 'cre' (生长) 的延伸形式，表示 '生长，增加'。月亮在月初渐渐 '生长' 变大，这就是新月（crescent），音乐声越来越大就是渐强（crescendo）。",
+  "derivatives": [
+    {
+      "word": "crescent",
+      "meaning": "新月，月牙",
+      "breakdown": [
+        {
+          "text": "cresc",
+          "meaning": "生长",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "crescendo",
+      "meaning": "渐强，顶点",
+      "breakdown": [
+        {
+          "text": "cresc",
+          "meaning": "生长，增加",
+          "type": "root"
+        },
+        {
+          "text": "endo",
+          "meaning": "名词后缀（来自意大利语）",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decrescendo",
+      "meaning": "渐弱",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，减少",
+          "type": "prefix"
+        },
+        {
+          "text": "cresc",
+          "meaning": "生长",
+          "type": "root"
+        },
+        {
+          "text": "endo",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "excrescent",
+      "meaning": "多余的，异常生长的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cresc",
+          "meaning": "生长",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

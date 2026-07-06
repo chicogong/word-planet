@@ -1,0 +1,93 @@
+{
+  "id": "caut",
+  "root": "caut",
+  "meaning": [
+    "烧",
+    "烙"
+  ],
+  "level": "大学/医学",
+  "ageRange": "18-22岁",
+  "story": "词根 'caut' 与 'caust' 同源，都与 '烧' 有关。在古代医学中，医生会用烧红的铁器来烫伤口以止血，这个过程就叫 'cauterize'（烧灼）。所以 'caut' 常常出现在与医疗烧灼或烙印相关的词汇中。",
+  "derivatives": [
+    {
+      "word": "cauterize",
+      "meaning": "烧灼，烙",
+      "breakdown": [
+        {
+          "text": "caut",
+          "meaning": "烧",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接词素",
+          "type": "suffix"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cautery",
+      "meaning": "烧灼术，烙铁",
+      "breakdown": [
+        {
+          "text": "caut",
+          "meaning": "烧",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀，表示技术或物品",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "electrocautery",
+      "meaning": "电烙术",
+      "breakdown": [
+        {
+          "text": "electro",
+          "meaning": "电",
+          "type": "prefix"
+        },
+        {
+          "text": "caut",
+          "meaning": "烧",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀，表示技术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cauterization",
+      "meaning": "烧灼（过程或状态）",
+      "breakdown": [
+        {
+          "text": "caut",
+          "meaning": "烧",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接词素",
+          "type": "suffix"
+        },
+        {
+          "text": "ization",
+          "meaning": "名词后缀，表示过程",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cautus/cavere, commonly taught as careful, guarded, or beware."
+}

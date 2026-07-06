@@ -1,0 +1,108 @@
+{
+  "id": "belli",
+  "root": "belli",
+  "meaning": [
+    "战争"
+  ],
+  "origin": "Latin bellum",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'belli' 来自拉丁语 bellum，意思是“战争”。古罗马战神玛尔斯见证了无数征战，所以带有 belli 的词常有好战、反抗或冲突的火药味。",
+  "derivatives": [
+    {
+      "word": "rebellion",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "反，回"
+        },
+        {
+          "text": "belli",
+          "type": "root",
+          "meaning": "战争"
+        },
+        {
+          "text": "on",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "叛乱，反抗 (an act of violent or open resistance to an established government)"
+    },
+    {
+      "word": "belligerent",
+      "breakdown": [
+        {
+          "text": "belli",
+          "type": "root",
+          "meaning": "战争"
+        },
+        {
+          "text": "ger",
+          "type": "root",
+          "meaning": "带来"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "好战的，交战的 (hostile and aggressive)"
+    },
+    {
+      "word": "bellicose",
+      "breakdown": [
+        {
+          "text": "belli",
+          "type": "root",
+          "meaning": "战争"
+        },
+        {
+          "text": "cose",
+          "type": "suffix",
+          "meaning": "形容词后缀，充满...的"
+        }
+      ],
+      "meaning": "好战的，好斗的 (demonstrating aggression and willingness to fight)"
+    },
+    {
+      "word": "antebellum",
+      "breakdown": [
+        {
+          "text": "ante",
+          "type": "prefix",
+          "meaning": "在...之前"
+        },
+        {
+          "text": "bell",
+          "type": "root",
+          "meaning": "战争"
+        },
+        {
+          "text": "um",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "战前的（特指美国南北战争前） (occurring or existing before a particular war)"
+    },
+    {
+      "word": "belligerency",
+      "breakdown": [
+        {
+          "text": "belli",
+          "type": "root",
+          "meaning": "战争"
+        },
+        {
+          "text": "gerency",
+          "type": "suffix",
+          "meaning": "状态，性质"
+        }
+      ],
+      "meaning": "交战状态，好战性 (state of being at war or hostile)"
+    }
+  ]
+}

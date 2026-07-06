@@ -1,0 +1,93 @@
+{
+  "id": "photo",
+  "root": "photo",
+  "meaning": [
+    "光"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'photo' 源自希腊语，意为 '光'。每次你用相机拍照（photograph）时，其实是用光在画画！植物的光合作用（photosynthesis）也是利用光来制作食物的魔法！",
+  "derivatives": [
+    {
+      "word": "photograph",
+      "meaning": "照片",
+      "breakdown": [
+        {
+          "text": "photo",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，画",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "photon",
+      "meaning": "光子",
+      "breakdown": [
+        {
+          "text": "phot",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀，表示基本粒子",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "photosynthesis",
+      "meaning": "光合作用",
+      "breakdown": [
+        {
+          "text": "photo",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "synthesis",
+          "meaning": "合成",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "photocopy",
+      "meaning": "复印件，影印",
+      "breakdown": [
+        {
+          "text": "photo",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "copy",
+          "meaning": "复制",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "photogenic",
+      "meaning": "上镜的",
+      "breakdown": [
+        {
+          "text": "photo",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "genic",
+          "meaning": "产生...的，适合...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

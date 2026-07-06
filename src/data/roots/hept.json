@@ -1,0 +1,77 @@
+{
+  "id": "hept",
+  "root": "hept",
+  "meaning": [
+    "七"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'hept' 来自希腊语，表示数字'七'。相比于拉丁语的 'sept'，'hept' 多见于科学、几何学和数学名词中。",
+  "derivatives": [
+    {
+      "word": "heptagon",
+      "meaning": "七边形",
+      "breakdown": [
+        {
+          "text": "hepta",
+          "meaning": "七",
+          "type": "root"
+        },
+        {
+          "text": "gon",
+          "meaning": "角，边形",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "heptathlon",
+      "meaning": "七项全能",
+      "breakdown": [
+        {
+          "text": "hept",
+          "meaning": "七",
+          "type": "root"
+        },
+        {
+          "text": "athlon",
+          "meaning": "比赛项目",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "heptameter",
+      "meaning": "七步格（诗歌韵律）",
+      "breakdown": [
+        {
+          "text": "hepta",
+          "meaning": "七",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量，节拍",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "heptahedron",
+      "meaning": "七面体",
+      "breakdown": [
+        {
+          "text": "hepta",
+          "meaning": "七",
+          "type": "root"
+        },
+        {
+          "text": "hedron",
+          "meaning": "面",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

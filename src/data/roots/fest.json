@@ -1,0 +1,78 @@
+{
+  "id": "fest",
+  "root": "fest",
+  "meaning": [
+    "节日",
+    "欢乐"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fest' 源自拉丁语 'festus'，意为 '节日' 或 '欢乐的'。提到节日，我们就会想到庆典、聚会和开心的时刻。",
+  "derivatives": [
+    {
+      "word": "festival",
+      "meaning": "节日，庆典",
+      "breakdown": [
+        {
+          "text": "fest",
+          "meaning": "节日",
+          "type": "root"
+        },
+        {
+          "text": "ival",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "festive",
+      "meaning": "节日的，欢乐的",
+      "breakdown": [
+        {
+          "text": "fest",
+          "meaning": "节日",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀，表示具有...属性的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "festivity",
+      "meaning": "庆典，欢庆",
+      "breakdown": [
+        {
+          "text": "fest",
+          "meaning": "节日",
+          "type": "root"
+        },
+        {
+          "text": "ivity",
+          "meaning": "名词后缀，表示状态或活动",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "festoon",
+      "meaning": "花彩，装饰物",
+      "breakdown": [
+        {
+          "text": "fest",
+          "meaning": "节日",
+          "type": "root"
+        },
+        {
+          "text": "oon",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

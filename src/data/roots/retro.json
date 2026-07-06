@@ -1,0 +1,159 @@
+{
+  "id": "retro",
+  "root": "retro",
+  "meaning": [
+    "向后",
+    "往回",
+    "追溯",
+    "反向"
+  ],
+  "origin": "Latin retro, meaning backward, back, behind, or back in time",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "retro 来自拉丁语，意思是“向后、往回”。你可以想象自己坐上了一台时光机器，按下写着 retro 的按钮，机器立刻倒退到过去：旧照片、老电影、复古音乐都出现了。所以看到 retro，就联想到“往回走、追溯过去、反方向”。",
+  "derivatives": [
+    {
+      "word": "retroactive",
+      "meaning": "追溯生效的；有追溯力的",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，追溯",
+          "type": "root"
+        },
+        {
+          "text": "act",
+          "meaning": "做，行动",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "retrospect",
+      "meaning": "回顾；追忆",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，往回",
+          "type": "root"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retrospective",
+      "meaning": "回顾的；追溯的；作品回顾展",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，往回",
+          "type": "root"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "retrograde",
+      "meaning": "倒退的；退步的；逆行的",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，反向",
+          "type": "root"
+        },
+        {
+          "text": "grade",
+          "meaning": "走，步伐；阶段",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retrogress",
+      "meaning": "倒退；退步",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，往回",
+          "type": "root"
+        },
+        {
+          "text": "gress",
+          "meaning": "走，前进",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retrogression",
+      "meaning": "倒退；退化；退步",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，往回",
+          "type": "root"
+        },
+        {
+          "text": "gress",
+          "meaning": "走，前进",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示“行为、状态或结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "retrovirus",
+      "meaning": "逆转录病毒",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "反向，逆向",
+          "type": "root"
+        },
+        {
+          "text": "virus",
+          "meaning": "病毒",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retrofit",
+      "meaning": "改装；翻新；给旧设备加装新部件",
+      "breakdown": [
+        {
+          "text": "retro",
+          "meaning": "向后，针对过去已有的东西",
+          "type": "root"
+        },
+        {
+          "text": "fit",
+          "meaning": "安装；适合",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

@@ -1,42 +1,93 @@
 {
   "id": "hab",
   "root": "hab",
-  "meaning": ["拥有", "持有", "居住"],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'hab' 来源于拉丁语，表示'拥有'或'持续处于某种状态'。拥有某种经常性的行为就是 habit（习惯），长期居住的地方就是 habitat（栖息地）。",
+  "meaning": [
+    "have (有)",
+    "hold (握，持)"
+  ],
+  "origin": "Latin 'habere' (to have, hold)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hab' 表示'拥有、居住、保持'。habit 是长期拥有的习惯，habitat 是生物居住的地方。看到 hab，就想到某种状态被长期保持。",
   "derivatives": [
     {
       "word": "habit",
       "meaning": "习惯",
       "breakdown": [
-        {"text": "hab", "meaning": "拥有，持有", "type": "root"},
-        {"text": "it", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "hab",
+          "type": "root",
+          "meaning": "have/hold"
+        },
+        {
+          "text": "it",
+          "type": "suffix",
+          "meaning": "noun suffix"
+        }
       ]
     },
     {
       "word": "habitat",
       "meaning": "栖息地",
       "breakdown": [
-        {"text": "habit", "meaning": "居住", "type": "root"},
-        {"text": "at", "meaning": "名词后缀，表示地点", "type": "suffix"}
+        {
+          "text": "habit",
+          "type": "root",
+          "meaning": "dwell"
+        },
+        {
+          "text": "at",
+          "type": "suffix",
+          "meaning": "place"
+        }
       ]
     },
     {
       "word": "inhabit",
-      "meaning": "居住于，栖息于",
+      "meaning": "居住于",
       "breakdown": [
-        {"text": "in", "meaning": "在里面", "type": "prefix"},
-        {"text": "hab", "meaning": "居住", "type": "root"},
-        {"text": "it", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "in"
+        },
+        {
+          "text": "habit",
+          "type": "root",
+          "meaning": "dwell"
+        }
       ]
     },
     {
-      "word": "habitable",
-      "meaning": "适于居住的",
+      "word": "exhibit",
+      "meaning": "展览",
       "breakdown": [
-        {"text": "habit", "meaning": "居住", "type": "root"},
-        {"text": "able", "meaning": "形容词后缀，能...的", "type": "suffix"}
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "hibit",
+          "type": "root",
+          "meaning": "hold"
+        }
+      ]
+    },
+    {
+      "word": "prohibit",
+      "meaning": "禁止",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "before"
+        },
+        {
+          "text": "hibit",
+          "type": "root",
+          "meaning": "hold"
+        }
       ]
     }
   ]

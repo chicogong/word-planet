@@ -1,0 +1,154 @@
+{
+  "id": "super",
+  "root": "super",
+  "meaning": [
+    "在……之上",
+    "超过",
+    "超级",
+    "优于"
+  ],
+  "origin": "Latin super, meaning above, over, beyond",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "super 来自拉丁语，意思是“在上面、超过”。你可以想象一个超级英雄飞在城市上空，比普通人更高、更强，所以 super 就有了“超级、超出、在……之上”的感觉。看到 supermarket，可以想成“超大的市场”；看到 supervise，可以想成“站在上面看着”，也就是“监督”。",
+  "derivatives": [
+    {
+      "word": "supermarket",
+      "meaning": "超市，超级市场",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超级，超过",
+          "type": "root"
+        },
+        {
+          "text": "market",
+          "meaning": "市场",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "superhero",
+      "meaning": "超级英雄",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超级，超出普通的",
+          "type": "root"
+        },
+        {
+          "text": "hero",
+          "meaning": "英雄",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "superstar",
+      "meaning": "超级明星",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超级，非常出色的",
+          "type": "root"
+        },
+        {
+          "text": "star",
+          "meaning": "明星",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "superpower",
+      "meaning": "超级大国；超能力",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超级，超过普通的",
+          "type": "root"
+        },
+        {
+          "text": "power",
+          "meaning": "力量，权力",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "supervise",
+      "meaning": "监督，管理",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "在……之上",
+          "type": "root"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词结尾",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "supervisor",
+      "meaning": "监督者，主管",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "在……之上",
+          "type": "root"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "表示人，……者",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "superior",
+      "meaning": "更好的；上级的；上级",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "在……之上，超过",
+          "type": "root"
+        },
+        {
+          "text": "ior",
+          "meaning": "比较级后缀，表示更……的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "supersonic",
+      "meaning": "超音速的",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "超过，超出",
+          "type": "root"
+        },
+        {
+          "text": "sonic",
+          "meaning": "声音的",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

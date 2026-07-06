@@ -1,0 +1,82 @@
+{
+  "id": "lic",
+  "root": "lic",
+  "meaning": [
+    "允许"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'lic' 源自拉丁语 'licere'，意思是 '允许'。比如开车需要驾照（license），这就是官方允许你驾驶的证明。",
+  "derivatives": [
+    {
+      "word": "license",
+      "meaning": "执照，许可，许可证",
+      "breakdown": [
+        {
+          "text": "lic",
+          "meaning": "允许",
+          "type": "root"
+        },
+        {
+          "text": "ense",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "licensed",
+      "meaning": "得到许可的，有执照的",
+      "breakdown": [
+        {
+          "text": "lic",
+          "meaning": "允许",
+          "type": "root"
+        },
+        {
+          "text": "ense",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "d",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "licensee",
+      "meaning": "被许可人，持照人",
+      "breakdown": [
+        {
+          "text": "lic",
+          "meaning": "允许",
+          "type": "root"
+        },
+        {
+          "text": "ensee",
+          "meaning": "名词后缀，表示接受者",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "licensor",
+      "meaning": "发证者，许可人",
+      "breakdown": [
+        {
+          "text": "lic",
+          "meaning": "允许",
+          "type": "root"
+        },
+        {
+          "text": "ensor",
+          "meaning": "名词后缀，表示执行者",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

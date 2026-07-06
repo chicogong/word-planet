@@ -2,44 +2,137 @@
   "id": "form",
   "root": "form",
   "meaning": [
-    "shape (形状，形成)"
+    "形状",
+    "形式",
+    "形成"
   ],
-  "origin": "Latin 'forma' (shape)",
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "Think of clay being molded into a shape. The root 'form' gives shape to words. When something has no shape, it's 'informal'. When you shape something anew, you 'reform' it.",
+  "origin": "Latin forma, meaning shape, form, appearance",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "form 来自拉丁语 forma，意思是“形状、样子、形式”。你可以想象一个魔法师拿着黏土，把它捏成各种 form：圆形、方形、动物形。凡是带有 form 的单词，常常都和“形状”“形式”或“形成某种样子”有关。记住：form 就像一双会塑形的手！",
   "derivatives": [
     {
+      "word": "form",
+      "meaning": "形式；形状；表格；形成",
+      "breakdown": [
+        {
+          "text": "form",
+          "meaning": "形状；形式；形成",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "formal",
+      "meaning": "正式的；正规的",
+      "breakdown": [
+        {
+          "text": "form",
+          "meaning": "形式",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "formation",
+      "meaning": "形成；构成；队形",
+      "breakdown": [
+        {
+          "text": "form",
+          "meaning": "形成；形状",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、过程或结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inform",
+      "meaning": "通知；告知",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入；使……",
+          "type": "prefix"
+        },
+        {
+          "text": "form",
+          "meaning": "形成",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reform",
+      "meaning": "改革；改良",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再次",
+          "type": "prefix"
+        },
+        {
+          "text": "form",
+          "meaning": "形成；形式",
+          "type": "root"
+        }
+      ]
+    },
+    {
       "word": "transform",
+      "meaning": "改变；转变；使变形",
       "breakdown": [
         {
           "text": "trans",
-          "type": "prefix",
-          "meaning": "across, beyond"
+          "meaning": "越过；转变",
+          "type": "prefix"
         },
         {
           "text": "form",
-          "type": "root",
-          "meaning": "shape"
+          "meaning": "形状；形式",
+          "type": "root"
         }
-      ],
-      "meaning": "改变，转换 (change shape)"
+      ]
     },
     {
       "word": "uniform",
+      "meaning": "制服；统一的；一致的",
       "breakdown": [
         {
           "text": "uni",
-          "type": "prefix",
-          "meaning": "one"
+          "meaning": "一；单一",
+          "type": "prefix"
         },
         {
           "text": "form",
-          "type": "root",
-          "meaning": "shape"
+          "meaning": "形式；形状",
+          "type": "root"
         }
-      ],
-      "meaning": "制服，统一的 (one shape)"
+      ]
+    },
+    {
+      "word": "deform",
+      "meaning": "使变形；损坏……的形状",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下；变坏；去掉",
+          "type": "prefix"
+        },
+        {
+          "text": "form",
+          "meaning": "形状",
+          "type": "root"
+        }
+      ]
     }
   ]
 }

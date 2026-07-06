@@ -1,0 +1,98 @@
+{
+  "id": "mers",
+  "root": "mers",
+  "meaning": [
+    "沉入",
+    "浸入"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mers' 是 'merg' 的另一种形式，表示“沉入，浸水”。想象一个人完全 immerse 在水中或知识里，就像整个人沉进去一样。",
+  "derivatives": [
+    {
+      "word": "immerse",
+      "meaning": "沉浸",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "immersion",
+      "meaning": "沉浸",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "submersible",
+      "meaning": "可潜水的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "emersion",
+      "meaning": "浮出水面",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "mers",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

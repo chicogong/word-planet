@@ -1,0 +1,78 @@
+{
+  "id": "fum",
+  "root": "fum",
+  "meaning": [
+    "烟",
+    "气味"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fum' 意为 '烟' 或 '气味'。想象完全（per）散发出好闻的气味（fume），这就是香水（perfume）。而用烟去熏除病菌，就是熏蒸（fumigate）。",
+  "derivatives": [
+    {
+      "word": "fume",
+      "meaning": "烟，愤怒",
+      "breakdown": [
+        {
+          "text": "fum",
+          "meaning": "烟",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "perfume",
+      "meaning": "香水，香味",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "前缀，完全，穿透",
+          "type": "prefix"
+        },
+        {
+          "text": "fume",
+          "meaning": "烟，气味(fum变体)",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "fumigate",
+      "meaning": "熏蒸，消毒",
+      "breakdown": [
+        {
+          "text": "fum",
+          "meaning": "烟",
+          "type": "root"
+        },
+        {
+          "text": "igate",
+          "meaning": "动词后缀，表示动作",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fumigation",
+      "meaning": "熏蒸",
+      "breakdown": [
+        {
+          "text": "fumigat",
+          "meaning": "熏蒸",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fumus, meaning smoke or vapor."
+}

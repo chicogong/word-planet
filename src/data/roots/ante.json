@@ -1,0 +1,147 @@
+{
+  "id": "ante",
+  "root": "ante",
+  "meaning": [
+    "在……之前",
+    "先于",
+    "前面"
+  ],
+  "origin": "Latin ante, meaning before or in front of",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "ante 来自拉丁语，意思是“在……之前、前面”。你可以把它想象成排队时站在最前面的同学：他在大家之前到达，所以就是 ante。看到单词里有 ante，就先联想到“时间上更早”或“位置上在前”。比如 antedate 是“日期在前”，antenatal 是“出生前的”。这样记忆，很多长单词都会变得更容易理解。",
+  "derivatives": [
+    {
+      "word": "antedate",
+      "meaning": "早于；把日期提前",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "date",
+          "meaning": "日期",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antenatal",
+      "meaning": "出生前的，产前的",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "nat",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antecedent",
+      "meaning": "先行词；前事；先前的",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "ced",
+          "meaning": "走，行进",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词或名词后缀，表示“……的”或“人、物”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "anterior",
+      "meaning": "前面的；较早的",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前，前面",
+          "type": "root"
+        },
+        {
+          "text": "rior",
+          "meaning": "比较级后缀，表示“更……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antebellum",
+      "meaning": "战前的，尤指美国南北战争前的",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "bell",
+          "meaning": "战争",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词或形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antechamber",
+      "meaning": "前厅，接待室",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前，前面",
+          "type": "root"
+        },
+        {
+          "text": "chamber",
+          "meaning": "房间，室",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antepenultimate",
+      "meaning": "倒数第三的",
+      "breakdown": [
+        {
+          "text": "ante",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "pen",
+          "meaning": "几乎，接近",
+          "type": "root"
+        },
+        {
+          "text": "ultimate",
+          "meaning": "最后的",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

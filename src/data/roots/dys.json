@@ -1,0 +1,79 @@
+{
+  "id": "dys",
+  "root": "dys",
+  "meaning": [
+    "坏",
+    "困难",
+    "异常"
+  ],
+  "origin": "Greek",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dys' 来源于希腊语，意思是 '坏的' 或 '异常的'，经常出现在医学词汇中。如果一个系统的功能（function）出现问题，那就是 dysfunction（功能失调）。遇到 'dys'，就要警惕有不好的事情发生！",
+  "derivatives": [
+    {
+      "word": "dysfunction",
+      "meaning": "功能失调，机能障碍",
+      "breakdown": [
+        {
+          "text": "dys",
+          "meaning": "坏，异常",
+          "type": "root"
+        },
+        {
+          "text": "function",
+          "meaning": "功能",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dyslexia",
+      "meaning": "阅读障碍",
+      "breakdown": [
+        {
+          "text": "dys",
+          "meaning": "坏，困难",
+          "type": "root"
+        },
+        {
+          "text": "lexia",
+          "meaning": "阅读，词汇",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dystopia",
+      "meaning": "反乌托邦",
+      "breakdown": [
+        {
+          "text": "dys",
+          "meaning": "坏",
+          "type": "root"
+        },
+        {
+          "text": "topia",
+          "meaning": "地方（源于 utopia）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dyspepsia",
+      "meaning": "消化不良",
+      "breakdown": [
+        {
+          "text": "dys",
+          "meaning": "困难，异常",
+          "type": "root"
+        },
+        {
+          "text": "pepsia",
+          "meaning": "消化",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

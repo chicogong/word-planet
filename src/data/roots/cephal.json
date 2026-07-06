@@ -1,0 +1,166 @@
+{
+  "id": "cephal",
+  "root": "cephal",
+  "meaning": [
+    "头",
+    "头部"
+  ],
+  "origin": "From Ancient Greek kephalē, meaning head; used in English mainly through the combining form cephal/o-.",
+  "level": "高中、托福雅思、生物医学词汇",
+  "ageRange": "15-18岁",
+  "story": "cephal 来自古希腊语 kephalē，意思是“头”。你可以把 cephal 想象成一个戴着头盔的“头部司令官”，管理身体的方向和思考。看到 cephal，就联想到 head：头、脑袋，很多医学和生物词都和头或脑有关。",
+  "derivatives": [
+    {
+      "word": "cephalic",
+      "meaning": "头的；头部的",
+      "breakdown": [
+        {
+          "text": "cephal",
+          "meaning": "头，头部",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cephalopod",
+      "meaning": "头足类动物，如章鱼、鱿鱼",
+      "breakdown": [
+        {
+          "text": "cephal",
+          "meaning": "头，头部",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，帮助发音",
+          "type": "connector"
+        },
+        {
+          "text": "pod",
+          "meaning": "脚，足",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "encephalitis",
+      "meaning": "脑炎",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "在里面，内部",
+          "type": "prefix"
+        },
+        {
+          "text": "cephal",
+          "meaning": "头；这里指脑",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "encephalopathy",
+      "meaning": "脑病；脑部疾病",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "在里面，内部",
+          "type": "prefix"
+        },
+        {
+          "text": "cephal",
+          "meaning": "头；这里指脑",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，帮助发音",
+          "type": "connector"
+        },
+        {
+          "text": "path",
+          "meaning": "疾病，病痛",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示状态或疾病",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydrocephalus",
+      "meaning": "脑积水",
+      "breakdown": [
+        {
+          "text": "hydro",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "cephal",
+          "meaning": "头；这里指脑",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microcephaly",
+      "meaning": "小头畸形；头部异常偏小",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "小，微小",
+          "type": "prefix"
+        },
+        {
+          "text": "cephal",
+          "meaning": "头，头部",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "macrocephaly",
+      "meaning": "巨头畸形；头部异常偏大",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大，巨大",
+          "type": "prefix"
+        },
+        {
+          "text": "cephal",
+          "meaning": "头，头部",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

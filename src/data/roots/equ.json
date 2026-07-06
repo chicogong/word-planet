@@ -1,0 +1,83 @@
+{
+  "id": "equ",
+  "root": "equ",
+  "meaning": [
+    "相等",
+    "公平"
+  ],
+  "origin": "Latin aequus",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "天平的两端保持平衡（equal）象征着公平。无论是数学方程式，还是社会追求的平等，equ 都扮演着至关重要的角色。",
+  "derivatives": [
+    {
+      "word": "equal",
+      "breakdown": [
+        {
+          "text": "equ",
+          "type": "root",
+          "meaning": "相等"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "平等的，相等的 (being the same in quantity, size, degree, or value)"
+    },
+    {
+      "word": "equation",
+      "breakdown": [
+        {
+          "text": "equat",
+          "type": "root",
+          "meaning": "使相等"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "方程式，等式，平衡 (a statement that the values of two mathematical expressions are equal)"
+    },
+    {
+      "word": "equity",
+      "breakdown": [
+        {
+          "text": "equ",
+          "type": "root",
+          "meaning": "公平"
+        },
+        {
+          "text": "ity",
+          "type": "suffix",
+          "meaning": "名词后缀，状态"
+        }
+      ],
+      "meaning": "公平，公正，资产净值 (the quality of being fair and impartial)"
+    },
+    {
+      "word": "equivalent",
+      "breakdown": [
+        {
+          "text": "equi",
+          "type": "root",
+          "meaning": "相等"
+        },
+        {
+          "text": "val",
+          "type": "root",
+          "meaning": "价值"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "等价的，相等的 (equal in value, amount, function, meaning, etc.)"
+    }
+  ]
+}

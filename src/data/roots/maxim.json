@@ -1,0 +1,73 @@
+{
+  "id": "maxim",
+  "root": "maxim",
+  "meaning": [
+    "最大",
+    "最高"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'maxim' 源自拉丁语 'maximus'，意为“最大的”。当我们想要表达把事情做到最好、最大的程度时，就会用到这个词根。",
+  "derivatives": [
+    {
+      "word": "maximum",
+      "meaning": "最大量，最大值",
+      "breakdown": [
+        {
+          "text": "maxim",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maximize",
+      "meaning": "最大化",
+      "breakdown": [
+        {
+          "text": "maxim",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maximal",
+      "meaning": "最大的",
+      "breakdown": [
+        {
+          "text": "maxim",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maxim",
+      "meaning": "格言，箴言",
+      "breakdown": [
+        {
+          "text": "maxim",
+          "meaning": "最高原则",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

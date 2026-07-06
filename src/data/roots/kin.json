@@ -1,0 +1,73 @@
+{
+  "id": "kin",
+  "root": "kin",
+  "meaning": [
+    "亲属",
+    "种族"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'kin' 源自古英语，意为 '家族' 或 '亲属'。我们和家人（kin）之间有着最深厚的血脉联系。",
+  "derivatives": [
+    {
+      "word": "kin",
+      "meaning": "亲属，家属",
+      "breakdown": [
+        {
+          "text": "kin",
+          "meaning": "亲属",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "kinship",
+      "meaning": "亲属关系，亲密关系",
+      "breakdown": [
+        {
+          "text": "kin",
+          "meaning": "亲属",
+          "type": "root"
+        },
+        {
+          "text": "ship",
+          "meaning": "名词后缀，表示状态或关系",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "akin",
+      "meaning": "同族的，类似的",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "前缀，表示 '处于...状态'",
+          "type": "prefix"
+        },
+        {
+          "text": "kin",
+          "meaning": "种族",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "kindred",
+      "meaning": "家族的，同类的",
+      "breakdown": [
+        {
+          "text": "kin",
+          "meaning": "亲属",
+          "type": "root"
+        },
+        {
+          "text": "dred",
+          "meaning": "后缀，表示状态或群体",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Old English-derived root; verify exact source form before classroom citation."
+}

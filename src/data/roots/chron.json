@@ -1,87 +1,186 @@
 {
+  "id": "chron",
   "root": "chron",
   "meaning": [
-    "time (时间)"
+    "时间"
   ],
-  "origin": "Greek khronos",
+  "origin": "From Greek khronos, meaning time; later used in English through Latin and Greek combining forms such as chrono-.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "chron 来自古希腊语 khronos，意思是“时间”。你可以把 chron 想象成一个不停转动的时钟，记录过去、现在和未来。凡是带有 chron 的单词，通常都和时间、顺序、同步或年代有关。看到 chron，就先想到“时间轴”，很多单词就容易理解了。",
   "derivatives": [
     {
       "word": "chronic",
+      "meaning": "慢性的；长期的",
       "breakdown": [
         {
           "text": "chron",
-          "type": "root",
-          "meaning": "time"
+          "meaning": "时间",
+          "type": "root"
         },
         {
           "text": "ic",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "persisting for a long time (慢性的)"
+      ]
     },
     {
       "word": "chronicle",
+      "meaning": "编年史；按时间顺序记录的事件",
       "breakdown": [
         {
           "text": "chron",
-          "type": "root",
-          "meaning": "time"
+          "meaning": "时间",
+          "type": "root"
         },
         {
           "text": "icle",
-          "type": "suffix",
-          "meaning": "small or pertaining to"
+          "meaning": "名词后缀，表示事物或记录",
+          "type": "suffix"
         }
-      ],
-      "meaning": "a factual written account of important or historical events in the order of their occurrence (编年史)"
+      ]
     },
     {
       "word": "chronology",
+      "meaning": "年代学；按时间顺序排列",
       "breakdown": [
         {
           "text": "chron",
-          "type": "root",
-          "meaning": "time"
+          "meaning": "时间",
+          "type": "root"
         },
         {
           "text": "o",
-          "type": "suffix",
-          "meaning": "connecting vowel"
+          "meaning": "连接字母",
+          "type": "connector"
         },
         {
           "text": "logy",
-          "type": "suffix",
-          "meaning": "study of"
+          "meaning": "学科；研究",
+          "type": "suffix"
         }
-      ],
-      "meaning": "the arrangement of events or dates in the order of their occurrence (年代学)"
+      ]
     },
     {
-      "word": "synchronize",
+      "word": "chronological",
+      "meaning": "按时间顺序的",
+      "breakdown": [
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "log",
+          "meaning": "研究；记录",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synchronous",
+      "meaning": "同步的；同时发生的",
       "breakdown": [
         {
           "text": "syn",
-          "type": "prefix",
-          "meaning": "together"
+          "meaning": "一起；共同",
+          "type": "prefix"
         },
         {
           "text": "chron",
-          "type": "root",
-          "meaning": "time"
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synchronize",
+      "meaning": "使同步；使同时发生",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起；共同",
+          "type": "prefix"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
         },
         {
           "text": "ize",
-          "type": "suffix",
-          "meaning": "to make or cause"
+          "meaning": "动词后缀，表示“使成为；使……”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "cause to occur or operate at the same time or rate (同步)"
+      ]
+    },
+    {
+      "word": "asynchronous",
+      "meaning": "不同步的；非同时发生的",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "不；无",
+          "type": "prefix"
+        },
+        {
+          "text": "syn",
+          "meaning": "一起；共同",
+          "type": "prefix"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "anachronism",
+      "meaning": "时代错误；不合时代的人或物",
+      "breakdown": [
+        {
+          "text": "ana",
+          "meaning": "向后；错误地",
+          "type": "prefix"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示现象、行为或状态",
+          "type": "suffix"
+        }
+      ]
     }
-  ],
-  "id": "chron",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek khronos"
+  ]
 }

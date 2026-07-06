@@ -1,0 +1,45 @@
+{
+  "id": "neo",
+  "root": "neo",
+  "meaning": ["新"],
+  "origin": "希腊语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'neo' 来自希腊语，意思是'新'。无论是在科学发现还是语言创造中，'neo' 总是代表着新鲜事物，比如新生儿（neonatal）或者刚刚发明出来的新词汇（neologism）。",
+  "derivatives": [
+    {
+      "word": "neon",
+      "meaning": "氖气，霓虹灯",
+      "breakdown": [
+        {"text": "neo", "meaning": "新", "type": "root"},
+        {"text": "n", "meaning": "元素后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "neonatal",
+      "meaning": "新生的，初生的",
+      "breakdown": [
+        {"text": "neo", "meaning": "新", "type": "prefix"},
+        {"text": "nat", "meaning": "出生", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "neologism",
+      "meaning": "新词，新义",
+      "breakdown": [
+        {"text": "neo", "meaning": "新", "type": "prefix"},
+        {"text": "log", "meaning": "词语", "type": "root"},
+        {"text": "ism", "meaning": "名词后缀，表示现象或主义", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "neophyte",
+      "meaning": "新手，初学者",
+      "breakdown": [
+        {"text": "neo", "meaning": "新", "type": "prefix"},
+        {"text": "phyte", "meaning": "植物（引申为生长、入门者）", "type": "root"}
+      ]
+    }
+  ]
+}

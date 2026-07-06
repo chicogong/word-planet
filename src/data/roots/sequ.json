@@ -1,0 +1,87 @@
+{
+  "id": "sequ",
+  "root": "sequ",
+  "meaning": [
+    "跟随"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'sequ' 源自拉丁语，意为 '跟随'。一件事情跟着另一件事情发生，就是一系列的顺序或序列（sequence）。不好的行为往往会伴随不好的后果（consequence）。",
+  "derivatives": [
+    {
+      "word": "sequence",
+      "meaning": "顺序，序列",
+      "breakdown": [
+        {
+          "text": "sequ",
+          "meaning": "跟随",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "consequence",
+      "meaning": "结果，后果",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "sequ",
+          "meaning": "跟随",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subsequent",
+      "meaning": "随后的，后来的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在...之后",
+          "type": "prefix"
+        },
+        {
+          "text": "sequ",
+          "meaning": "跟随",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sequel",
+      "meaning": "续集，续篇",
+      "breakdown": [
+        {
+          "text": "sequ",
+          "meaning": "跟随",
+          "type": "root"
+        },
+        {
+          "text": "el",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

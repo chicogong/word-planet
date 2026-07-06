@@ -1,0 +1,154 @@
+{
+  "id": "sub",
+  "root": "sub",
+  "meaning": [
+    "在……下面",
+    "低于",
+    "次一等",
+    "接近"
+  ],
+  "origin": "Latin sub, meaning under, below, beneath, near, or secretly",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "sub 来自拉丁语，意思是“在下面、低于”。你可以想象一艘潜水艇 submarine 藏在海面下面，或者地铁 subway 在城市地下穿行。看到 sub，就像看到一个小箭头往下指：在下面、低一层、次级。这样记住它，很多带 sub 的单词就容易理解了。",
+  "derivatives": [
+    {
+      "word": "subway",
+      "meaning": "地铁；地下通道",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面；地下",
+          "type": "root"
+        },
+        {
+          "text": "way",
+          "meaning": "路；道路",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "submarine",
+      "meaning": "潜水艇；海底的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面",
+          "type": "root"
+        },
+        {
+          "text": "marine",
+          "meaning": "海洋的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "subtitle",
+      "meaning": "字幕；副标题",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面；次要的",
+          "type": "root"
+        },
+        {
+          "text": "title",
+          "meaning": "标题",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "subheading",
+      "meaning": "小标题；副标题",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "次一级的；在下面",
+          "type": "root"
+        },
+        {
+          "text": "head",
+          "meaning": "标题；开头",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subconscious",
+      "meaning": "潜意识的；下意识的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面；隐藏在下层",
+          "type": "root"
+        },
+        {
+          "text": "conscious",
+          "meaning": "有意识的；清醒的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "subtract",
+      "meaning": "减去；扣除",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "从下面；向下；减少",
+          "type": "root"
+        },
+        {
+          "text": "tract",
+          "meaning": "拉；拖",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "suburb",
+      "meaning": "郊区；城郊",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "接近；在……附近",
+          "type": "root"
+        },
+        {
+          "text": "urb",
+          "meaning": "城市",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "substitute",
+      "meaning": "代替者；替代；代用品",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面；代替位置",
+          "type": "root"
+        },
+        {
+          "text": "stit",
+          "meaning": "站立；放置",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "动词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

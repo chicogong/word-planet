@@ -1,0 +1,88 @@
+{
+  "id": "myc",
+  "root": "myc",
+  "meaning": [
+    "真菌",
+    "蘑菇"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'myc' 源自希腊语 'mykes'，意思是“真菌”或“蘑菇”。想象在一片潮湿的森林里，长出了许多小蘑菇。记住：'myc' 是生物学中研究那些神奇真菌的专属词根！",
+  "derivatives": [
+    {
+      "word": "mycology",
+      "meaning": "真菌学",
+      "breakdown": [
+        {
+          "text": "myc",
+          "meaning": "真菌",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mycologist",
+      "meaning": "真菌学家",
+      "breakdown": [
+        {
+          "text": "myc",
+          "meaning": "真菌",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "logist",
+          "meaning": "学家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mycosis",
+      "meaning": "真菌病",
+      "breakdown": [
+        {
+          "text": "myc",
+          "meaning": "真菌",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "名词后缀，表示疾病或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mycelium",
+      "meaning": "菌丝体",
+      "breakdown": [
+        {
+          "text": "myc",
+          "meaning": "真菌",
+          "type": "root"
+        },
+        {
+          "text": "elium",
+          "meaning": "名词后缀，表示组织",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

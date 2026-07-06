@@ -1,0 +1,99 @@
+{
+  "id": "dom",
+  "root": "dom",
+  "meaning": [
+    "家",
+    "统治"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dom' 来源于拉丁语，有两层相关含义：'家' (domus) 和 '统治/主人' (dominus)。在古代，一家的主人（master）就统治着整个家。所以 domestic 是 '家庭的'，而 dominate 则是 '统治'。",
+  "derivatives": [
+    {
+      "word": "domain",
+      "meaning": "领域，领土",
+      "breakdown": [
+        {
+          "text": "dom",
+          "meaning": "统治，领地",
+          "type": "root"
+        },
+        {
+          "text": "ain",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dominate",
+      "meaning": "控制，支配",
+      "breakdown": [
+        {
+          "text": "domin",
+          "meaning": "统治",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "domestic",
+      "meaning": "国内的，家庭的",
+      "breakdown": [
+        {
+          "text": "dom",
+          "meaning": "家",
+          "type": "root"
+        },
+        {
+          "text": "estic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "domicile",
+      "meaning": "住所，定居",
+      "breakdown": [
+        {
+          "text": "dom",
+          "meaning": "家",
+          "type": "root"
+        },
+        {
+          "text": "icile",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "predominant",
+      "meaning": "占主导地位的，显著的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在前面",
+          "type": "prefix"
+        },
+        {
+          "text": "domin",
+          "meaning": "统治",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

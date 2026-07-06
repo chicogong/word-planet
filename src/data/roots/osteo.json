@@ -1,0 +1,162 @@
+{
+  "id": "osteo",
+  "root": "osteo",
+  "meaning": [
+    "骨",
+    "骨头"
+  ],
+  "origin": "Greek osteon, meaning bone; the combining form osteo- means bone",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "osteo 来自希腊语 osteon，意思是“骨头”。你可以把 osteo 想象成一根白白的骨头，医生拿着它研究人体结构。以后看到 osteo 开头的词，就先想到“骨”，比如骨质疏松、骨关节炎、骨科相关的词，理解起来就容易多了。",
+  "derivatives": [
+    {
+      "word": "osteoporosis",
+      "meaning": "骨质疏松症",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "por",
+          "meaning": "孔，通道；表示多孔的",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "疾病或异常状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteoarthritis",
+      "meaning": "骨关节炎",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "arthr",
+          "meaning": "关节",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteology",
+      "meaning": "骨学，研究骨骼的学科",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteopath",
+      "meaning": "整骨医生，骨疗医生",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "path",
+          "meaning": "从事某种疗法的人；治疗者",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteopathy",
+      "meaning": "整骨疗法，骨疗法",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "path",
+          "meaning": "治疗，疗法相关",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示学科或方法",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteocyte",
+      "meaning": "骨细胞",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "cyte",
+          "meaning": "细胞",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteoblast",
+      "meaning": "成骨细胞",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "blast",
+          "meaning": "胚芽细胞；形成细胞",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "osteomyelitis",
+      "meaning": "骨髓炎",
+      "breakdown": [
+        {
+          "text": "osteo",
+          "meaning": "骨，骨头",
+          "type": "root"
+        },
+        {
+          "text": "myel",
+          "meaning": "骨髓",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

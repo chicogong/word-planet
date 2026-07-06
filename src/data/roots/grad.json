@@ -2,31 +2,33 @@
   "id": "grad",
   "root": "grad",
   "meaning": [
-    "step (步，级)"
+    "step (步)",
+    "degree (程度)"
   ],
   "origin": "Latin 'gradi' (to step, walk)",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "Think of a staircase. Each 'grad' is a step you take. When you 'graduate', you take a step up in your education. Something that happens 'gradually' happens step by step.",
+  "story": "词根 'grad' 表示'步、级、走'。grade 是等级，graduate 是一步步完成学业，gradual 是逐步发生的。看到 grad，就想象自己一级一级向上走。",
   "derivatives": [
     {
       "word": "grade",
+      "meaning": "等级，年级",
       "breakdown": [
         {
           "text": "grad",
           "type": "root",
-          "meaning": "step"
+          "meaning": "step/degree"
         },
         {
           "text": "e",
           "type": "suffix",
-          "meaning": ""
+          "meaning": "noun suffix"
         }
-      ],
-      "meaning": "等级，年级 (a step)"
+      ]
     },
     {
       "word": "gradual",
+      "meaning": "逐渐的",
       "breakdown": [
         {
           "text": "grad",
@@ -38,8 +40,55 @@
           "type": "suffix",
           "meaning": "relating to"
         }
-      ],
-      "meaning": "逐渐的 (step by step)"
+      ]
+    },
+    {
+      "word": "graduate",
+      "meaning": "毕业，毕业生",
+      "breakdown": [
+        {
+          "text": "grad",
+          "type": "root",
+          "meaning": "step"
+        },
+        {
+          "text": "uate",
+          "type": "suffix",
+          "meaning": "verb/noun suffix"
+        }
+      ]
+    },
+    {
+      "word": "upgrade",
+      "meaning": "升级",
+      "breakdown": [
+        {
+          "text": "up",
+          "type": "prefix",
+          "meaning": "upward"
+        },
+        {
+          "text": "grade",
+          "type": "root",
+          "meaning": "step/degree"
+        }
+      ]
+    },
+    {
+      "word": "downgrade",
+      "meaning": "降级",
+      "breakdown": [
+        {
+          "text": "down",
+          "type": "prefix",
+          "meaning": "downward"
+        },
+        {
+          "text": "grade",
+          "type": "root",
+          "meaning": "step/degree"
+        }
+      ]
     }
   ]
 }

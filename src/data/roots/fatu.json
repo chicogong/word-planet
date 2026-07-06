@@ -1,0 +1,83 @@
+{
+  "id": "fatu",
+  "root": "fatu",
+  "meaning": [
+    "愚蠢",
+    "糊涂"
+  ],
+  "origin": "Latin",
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'fatu' 来源于拉丁语 'fatuus'，意思是 '愚笨的'。如果你对某人迷恋到失去了理智，那就是 infatuation（痴迷，糊涂的爱）。别做 fatuous（愚蠢的）决定哦，保持清醒的头脑很重要！",
+  "derivatives": [
+    {
+      "word": "fatuous",
+      "meaning": "愚笨的，发呆的",
+      "breakdown": [
+        {
+          "text": "fatu",
+          "meaning": "愚蠢",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infatuate",
+      "meaning": "使迷恋，使糊涂",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示 '使...'",
+          "type": "prefix"
+        },
+        {
+          "text": "fatu",
+          "meaning": "愚蠢",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infatuation",
+      "meaning": "迷恋，痴迷",
+      "breakdown": [
+        {
+          "text": "infatuat",
+          "meaning": "迷恋",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fatuity",
+      "meaning": "愚蠢，糊涂事",
+      "breakdown": [
+        {
+          "text": "fatu",
+          "meaning": "愚蠢",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

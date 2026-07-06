@@ -1,0 +1,83 @@
+{
+  "id": "plac",
+  "root": "plac",
+  "meaning": [
+    "使满意",
+    "平静"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'plac' 源自拉丁语，意为 '使满意' 或 '平静'。一个平静的地方总是让人感到安宁（placid）。当我们去安抚（placate）别人，或者吃下安慰剂（placebo）时，都是为了获得一份平静和满意。",
+  "derivatives": [
+    {
+      "word": "placid",
+      "meaning": "平静的，温和的",
+      "breakdown": [
+        {
+          "text": "plac",
+          "meaning": "平静",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "placate",
+      "meaning": "安抚，平息",
+      "breakdown": [
+        {
+          "text": "plac",
+          "meaning": "使满意",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "placebo",
+      "meaning": "安慰剂",
+      "breakdown": [
+        {
+          "text": "plac",
+          "meaning": "使满意",
+          "type": "root"
+        },
+        {
+          "text": "ebo",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "complacent",
+      "meaning": "自满的，得意的",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "plac",
+          "meaning": "使满意",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

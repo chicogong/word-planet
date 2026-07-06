@@ -1,0 +1,94 @@
+{
+  "id": "allo",
+  "root": "allo",
+  "meaning": [
+    "其他",
+    "不同"
+  ],
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'allo' 源于希腊语，和 'ali' 一样，也表示'其他'或'不同'。它在科学词汇中很常见，比如同素异形体（allotrope），就是同一种元素在'不同'形态下的样子。'allo' 是个喜欢变化的科学小达人！",
+  "derivatives": [
+    {
+      "word": "allotrope",
+      "meaning": "同素异形体",
+      "breakdown": [
+        {
+          "text": "allo",
+          "meaning": "不同",
+          "type": "root"
+        },
+        {
+          "text": "trope",
+          "meaning": "形态，转向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "allophone",
+      "meaning": "音位变体",
+      "breakdown": [
+        {
+          "text": "allo",
+          "meaning": "不同",
+          "type": "root"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "allopathy",
+      "meaning": "对抗疗法",
+      "breakdown": [
+        {
+          "text": "allo",
+          "meaning": "不同",
+          "type": "root"
+        },
+        {
+          "text": "pathy",
+          "meaning": "疗法，疾病",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "allomorph",
+      "meaning": "词素变体",
+      "breakdown": [
+        {
+          "text": "allo",
+          "meaning": "不同",
+          "type": "root"
+        },
+        {
+          "text": "morph",
+          "meaning": "形态",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "allograft",
+      "meaning": "异体移植物",
+      "breakdown": [
+        {
+          "text": "allo",
+          "meaning": "其他，不同",
+          "type": "root"
+        },
+        {
+          "text": "graft",
+          "meaning": "移植组织，嫁接物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

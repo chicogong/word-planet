@@ -1,0 +1,83 @@
+{
+  "id": "mir",
+  "root": "mir",
+  "meaning": [
+    "惊奇",
+    "看"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mir' 来自拉丁语 'mirari'，意思是“惊叹”或“看着”。看到令人惊叹的事物（奇迹 miracle）时，我们总会忍不住多看几眼。",
+  "derivatives": [
+    {
+      "word": "miracle",
+      "meaning": "奇迹",
+      "breakdown": [
+        {
+          "text": "mir",
+          "meaning": "惊奇",
+          "type": "root"
+        },
+        {
+          "text": "acle",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mirror",
+      "meaning": "镜子",
+      "breakdown": [
+        {
+          "text": "mir",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ror",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "admire",
+      "meaning": "钦佩，赞赏",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "去",
+          "type": "prefix"
+        },
+        {
+          "text": "mir",
+          "meaning": "惊奇，看",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mirage",
+      "meaning": "海市蜃楼",
+      "breakdown": [
+        {
+          "text": "mir",
+          "meaning": "惊奇，看",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

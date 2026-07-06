@@ -1,0 +1,156 @@
+{
+  "id": "crani",
+  "root": "crani",
+  "meaning": [
+    "头骨",
+    "颅骨"
+  ],
+  "origin": "From Greek kranion, meaning skull; later used in Latin/New Latin cranium, meaning the skull or braincase.",
+  "level": "高中拓展 / 医学英语入门",
+  "ageRange": "15-18岁",
+  "story": "crani 来自希腊语 kranion，意思是“头骨、颅骨”。你可以把 crani 想象成一个戴着头盔的骷髅头：头盔保护的正是 crani——头骨。很多医学词汇里，只要看到 crani，就要想到“头部骨头”或“颅内”的意思，比如 cranial 是“颅骨的”，intracranial 是“颅内的”。",
+  "derivatives": [
+    {
+      "word": "cranium",
+      "meaning": "颅骨；头盖骨",
+      "breakdown": [
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cranial",
+      "meaning": "颅骨的；头颅的",
+      "breakdown": [
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intracranial",
+      "meaning": "颅内的，在头骨内部的",
+      "breakdown": [
+        {
+          "text": "intra",
+          "meaning": "在……内部",
+          "type": "prefix"
+        },
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extracranial",
+      "meaning": "颅外的，在头骨外部的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "在……之外；额外的",
+          "type": "prefix"
+        },
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "craniotomy",
+      "meaning": "开颅术；颅骨切开术",
+      "breakdown": [
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "tomy",
+          "meaning": "切开；切割手术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cranioplasty",
+      "meaning": "颅骨成形术；颅骨修补术",
+      "breakdown": [
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接词根",
+          "type": "connector"
+        },
+        {
+          "text": "plasty",
+          "meaning": "修复；成形手术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "craniofacial",
+      "meaning": "颅面部的，与头颅和面部有关的",
+      "breakdown": [
+        {
+          "text": "crani",
+          "meaning": "头骨，颅骨",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接词根",
+          "type": "connector"
+        },
+        {
+          "text": "faci",
+          "meaning": "脸，面部",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

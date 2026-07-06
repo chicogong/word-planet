@@ -1,0 +1,104 @@
+{
+  "id": "myst",
+  "root": "myst",
+  "meaning": [
+    "秘密",
+    "隐藏"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'myst' 源自希腊语，表示“秘密”或“神秘事物”。想象一个戴着面具的人，或者一个藏着无数谜团的古老洞穴。记住：'myst' 就像一层面纱，蒙在那些未知而迷人的事物上！",
+  "derivatives": [
+    {
+      "word": "mystery",
+      "meaning": "神秘，谜",
+      "breakdown": [
+        {
+          "text": "myst",
+          "meaning": "秘密",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀，表示状态或事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mysterious",
+      "meaning": "神秘的",
+      "breakdown": [
+        {
+          "text": "myst",
+          "meaning": "秘密",
+          "type": "root"
+        },
+        {
+          "text": "eri",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mystic",
+      "meaning": "神秘主义者，神秘的",
+      "breakdown": [
+        {
+          "text": "myst",
+          "meaning": "秘密",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mysticism",
+      "meaning": "神秘主义",
+      "breakdown": [
+        {
+          "text": "myst",
+          "meaning": "秘密",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示主义或学说",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mystify",
+      "meaning": "使神秘化，使困惑",
+      "breakdown": [
+        {
+          "text": "myst",
+          "meaning": "秘密",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

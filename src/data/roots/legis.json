@@ -1,0 +1,108 @@
+{
+  "id": "legis",
+  "root": "legis",
+  "meaning": [
+    "法律"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'legis' (或简化为 'leg') 源自拉丁语 'lex' / 'legis'，意思是 '法律'。它是维护社会秩序的基石，合法的（legal）行为就是符合法律规定的行为。",
+  "derivatives": [
+    {
+      "word": "legal",
+      "meaning": "合法的，法律的",
+      "breakdown": [
+        {
+          "text": "leg",
+          "meaning": "法律",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "legislate",
+      "meaning": "立法，制定法律",
+      "breakdown": [
+        {
+          "text": "legis",
+          "meaning": "法律",
+          "type": "root"
+        },
+        {
+          "text": "lat",
+          "meaning": "带来",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "legislator",
+      "meaning": "立法者，议员",
+      "breakdown": [
+        {
+          "text": "legis",
+          "meaning": "法律",
+          "type": "root"
+        },
+        {
+          "text": "lat",
+          "meaning": "带来",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "legitimate",
+      "meaning": "合法的，正当的",
+      "breakdown": [
+        {
+          "text": "legiti",
+          "meaning": "法律（legis变体）",
+          "type": "root"
+        },
+        {
+          "text": "mate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "privilege",
+      "meaning": "特权，优待",
+      "breakdown": [
+        {
+          "text": "privi",
+          "meaning": "前缀，表示 '私人的'",
+          "type": "prefix"
+        },
+        {
+          "text": "leg",
+          "meaning": "法律",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

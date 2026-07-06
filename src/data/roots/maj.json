@@ -1,0 +1,83 @@
+{
+  "id": "maj",
+  "root": "maj",
+  "meaning": [
+    "大",
+    "伟大"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'maj' 源自拉丁语，是表示“大”的比较级形式，意为“较大”或“伟大”。我们在很多重要的事情上都会看到它，比如大学里的主修专业（major）就是学生花费最大精力去学习的领域。",
+  "derivatives": [
+    {
+      "word": "major",
+      "meaning": "主要的，主修",
+      "breakdown": [
+        {
+          "text": "maj",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "形容词后缀，表示比较",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "majority",
+      "meaning": "多数，大多数",
+      "breakdown": [
+        {
+          "text": "major",
+          "meaning": "较大的，多数",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "majesty",
+      "meaning": "威严，雄伟，陛下",
+      "breakdown": [
+        {
+          "text": "maj",
+          "meaning": "大，伟大",
+          "type": "root"
+        },
+        {
+          "text": "esty",
+          "meaning": "名词后缀，表示抽象概念",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "majestic",
+      "meaning": "宏伟的，庄严的",
+      "breakdown": [
+        {
+          "text": "maj",
+          "meaning": "伟大",
+          "type": "root"
+        },
+        {
+          "text": "est",
+          "meaning": "最高级特征",
+          "type": "suffix"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

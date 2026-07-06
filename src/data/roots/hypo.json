@@ -1,0 +1,88 @@
+{
+  "id": "hypo",
+  "root": "hypo",
+  "meaning": [
+    "在...下面",
+    "低于正常"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀词根 'hypo' 源自希腊语，与 'hyper' 恰好相反，它的意思是 '在...之下' 或 '低于'。当体温过低时就是 hypothermia，打针在皮下就是 hypodermic。'hypo' 就像是一个总是躲在下面、保持低调的小写字母！",
+  "derivatives": [
+    {
+      "word": "hypothesis",
+      "meaning": "假设，假说",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "thesis",
+          "meaning": "放置，论点",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hypodermic",
+      "meaning": "皮下的",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "derm",
+          "meaning": "皮肤",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypothermia",
+      "meaning": "体温过低",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "低于正常",
+          "type": "prefix"
+        },
+        {
+          "text": "therm",
+          "meaning": "热量，温度",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，疾病",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypocrite",
+      "meaning": "伪君子",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "在下面，掩饰",
+          "type": "prefix"
+        },
+        {
+          "text": "crite",
+          "meaning": "判断，表演",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "labor",
+  "root": "labor",
+  "meaning": [
+    "work (工作)"
+  ],
+  "origin": "Latin 'labor' (work)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'labor' 表示'劳动、工作'。laboratory 原本是工作的地方，collaborate 是共同工作。看到 labor，就想到投入力气完成任务。",
+  "derivatives": [
+    {
+      "word": "labor",
+      "meaning": "劳动，劳工",
+      "breakdown": [
+        {
+          "text": "labor",
+          "type": "root",
+          "meaning": "work"
+        }
+      ]
+    },
+    {
+      "word": "laboratory",
+      "meaning": "实验室",
+      "breakdown": [
+        {
+          "text": "labor",
+          "type": "root",
+          "meaning": "work"
+        },
+        {
+          "text": "atory",
+          "type": "suffix",
+          "meaning": "place where"
+        }
+      ]
+    },
+    {
+      "word": "elaborate",
+      "meaning": "精心制作的，详细阐述 (做很多工作)",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "labor",
+          "type": "root",
+          "meaning": "work"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "verb/adj suffix"
+        }
+      ]
+    },
+    {
+      "word": "collaborate",
+      "meaning": "合作",
+      "breakdown": [
+        {
+          "text": "col",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "labor",
+          "type": "root",
+          "meaning": "work"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make/do"
+        }
+      ]
+    }
+  ]
+}

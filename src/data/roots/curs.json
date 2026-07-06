@@ -1,0 +1,109 @@
+{
+  "id": "curs",
+  "root": "curs",
+  "meaning": [
+    "跑",
+    "发生"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'curs' 来源于拉丁语 'currere'，意思是 '跑'。想象鼠标的光标（cursor）在屏幕上跑来跑去，或者一次短途旅行（excursion）就是跑出去玩。记住，含有 'curs' 的词往往和 '跑' 或动作有关！",
+  "derivatives": [
+    {
+      "word": "cursor",
+      "meaning": "光标，指针",
+      "breakdown": [
+        {
+          "text": "curs",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "excursion",
+      "meaning": "远足，短途旅行",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "curs",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "precursor",
+      "meaning": "先驱，前兆",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在...之前",
+          "type": "prefix"
+        },
+        {
+          "text": "curs",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人或物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cursive",
+      "meaning": "草书的",
+      "breakdown": [
+        {
+          "text": "curs",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incursion",
+      "meaning": "入侵，侵入",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "curs",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,148 @@
+{
+  "id": "paleo",
+  "root": "paleo / pale",
+  "meaning": [
+    "古老的",
+    "远古的",
+    "史前的"
+  ],
+  "origin": "From Greek palaios, meaning old or ancient; used in scientific words to mean ancient or prehistoric.",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "paleo 来自希腊语 palaios，意思是“古老的、远古的”。你可以想象自己坐上时光机，飞回恐龙生活的史前世界：看到古老的岩石、化石、气候和动植物。凡是单词里出现 paleo，常常就像贴上了“远古标签”，提示它和古代地球、史前生命或古老时期有关。",
+  "derivatives": [
+    {
+      "word": "paleolithic",
+      "meaning": "旧石器时代的",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "lithic",
+          "meaning": "石头的，石器的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleozoic",
+      "meaning": "古生代的",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "zoic",
+          "meaning": "生命的，动物的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleontology",
+      "meaning": "古生物学",
+      "breakdown": [
+        {
+          "text": "paleont",
+          "meaning": "古生物；其中 ont- 表示存在的东西、生物",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleontologist",
+      "meaning": "古生物学家",
+      "breakdown": [
+        {
+          "text": "paleont",
+          "meaning": "古生物；其中 ont- 表示存在的东西、生物",
+          "type": "root"
+        },
+        {
+          "text": "olog",
+          "meaning": "研究，学科相关",
+          "type": "suffix"
+        },
+        {
+          "text": "ist",
+          "meaning": "……的人，专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleoclimate",
+      "meaning": "古气候，远古时期的气候",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "climate",
+          "meaning": "气候",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleobotany",
+      "meaning": "古植物学",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "botany",
+          "meaning": "植物学",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleoecology",
+      "meaning": "古生态学",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "ecology",
+          "meaning": "生态学",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paleogeography",
+      "meaning": "古地理学",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的，远古的",
+          "type": "root"
+        },
+        {
+          "text": "geography",
+          "meaning": "地理学",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

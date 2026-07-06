@@ -45,7 +45,7 @@
       "meaning": "引水渠",
       "breakdown": [
         {
-          "text": "aqua",
+          "text": "aque",
           "meaning": "水",
           "type": "root"
         },
@@ -66,12 +66,12 @@
           "type": "prefix"
         },
         {
-          "text": "aqua",
+          "text": "aque",
           "meaning": "水",
           "type": "root"
         },
         {
-          "text": "eous",
+          "text": "ous",
           "meaning": "形容词后缀",
           "type": "suffix"
         }
@@ -114,7 +114,7 @@
       "meaning": "蓄水层",
       "breakdown": [
         {
-          "text": "aqua",
+          "text": "aqui",
           "meaning": "水",
           "type": "root"
         },
@@ -125,5 +125,6 @@
         }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

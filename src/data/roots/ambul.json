@@ -1,0 +1,103 @@
+{
+  "id": "ambul",
+  "root": "ambul",
+  "meaning": [
+    "行走"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ambul' 是个喜欢散步的旅行家！它源于拉丁语，意思是'走'。救护车（ambulance）在古代是指可以在战场上'走动'的野战医院；而梦游症（somnambulism）就是睡着了还在'走'。'ambul' 总是步履不停！",
+  "derivatives": [
+    {
+      "word": "ambulance",
+      "meaning": "救护车",
+      "breakdown": [
+        {
+          "text": "ambul",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amble",
+      "meaning": "漫步，缓行",
+      "breakdown": [
+        {
+          "text": "ambl",
+          "meaning": "走，ambul变体",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "somnambulism",
+      "meaning": "梦游症",
+      "breakdown": [
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "ambul",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，疾病或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "perambulate",
+      "meaning": "漫步，巡视",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "前缀，穿过，到处",
+          "type": "prefix"
+        },
+        {
+          "text": "ambul",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ambulatory",
+      "meaning": "能走动的，门诊的",
+      "breakdown": [
+        {
+          "text": "ambul",
+          "meaning": "走，行走",
+          "type": "root"
+        },
+        {
+          "text": "atory",
+          "meaning": "与……有关的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

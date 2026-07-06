@@ -1,0 +1,98 @@
+{
+  "id": "lus",
+  "root": "lus",
+  "meaning": [
+    "玩耍",
+    "欺骗"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lus'（以及 'lud'）源自拉丁语 'ludere'，本意是“玩耍”或者“游戏”。有时候把某人当成游戏对象，也就衍生出了“欺骗、戏弄”的意思。比如魔术师的幻觉（illusion）就是在欺骗我们的眼睛！",
+  "derivatives": [
+    {
+      "word": "illusion",
+      "meaning": "幻觉，错觉",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "向内，进入",
+          "type": "prefix"
+        },
+        {
+          "text": "lus",
+          "meaning": "玩弄，欺骗",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allusion",
+      "meaning": "暗指，典故",
+      "breakdown": [
+        {
+          "text": "al",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "lus",
+          "meaning": "玩耍（文字游戏）",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "delusion",
+      "meaning": "妄想，错觉",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，彻底",
+          "type": "prefix"
+        },
+        {
+          "text": "lus",
+          "meaning": "欺骗",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elusive",
+      "meaning": "难懂的，难以捉摸的",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出，逃避",
+          "type": "prefix"
+        },
+        {
+          "text": "lus",
+          "meaning": "玩耍",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

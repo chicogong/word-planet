@@ -1,0 +1,89 @@
+{
+  "id": "dyn",
+  "root": "dyn",
+  "meaning": [
+    "力量",
+    "能力",
+    "权力"
+  ],
+  "origin": "Greek dunamis",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "宇宙中充满了各种力量（dyn）。从统治一个国家的王朝，到爆破岩石的炸药，这种力量改变着世界的形态和历史的进程。",
+  "derivatives": [
+    {
+      "word": "dynamic",
+      "breakdown": [
+        {
+          "text": "dyn",
+          "type": "root",
+          "meaning": "力量"
+        },
+        {
+          "text": "am",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "动态的，充满活力的 (characterized by constant change, activity, or progress)"
+    },
+    {
+      "word": "dynasty",
+      "breakdown": [
+        {
+          "text": "dyn",
+          "type": "root",
+          "meaning": "权力"
+        },
+        {
+          "text": "asty",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "王朝，朝代 (a line of hereditary rulers of a country)"
+    },
+    {
+      "word": "dynamite",
+      "breakdown": [
+        {
+          "text": "dynam",
+          "type": "root",
+          "meaning": "力量"
+        },
+        {
+          "text": "ite",
+          "type": "suffix",
+          "meaning": "名词后缀，化学物质"
+        }
+      ],
+      "meaning": "炸药，极具影响力的人或物 (a high explosive consisting of nitroglycerine)"
+    },
+    {
+      "word": "aerodynamics",
+      "breakdown": [
+        {
+          "text": "aero",
+          "type": "prefix",
+          "meaning": "空气"
+        },
+        {
+          "text": "dynam",
+          "type": "root",
+          "meaning": "力量"
+        },
+        {
+          "text": "ics",
+          "type": "suffix",
+          "meaning": "学科"
+        }
+      ],
+      "meaning": "空气动力学 (the study of the properties of moving air and the interaction between the air and solid bodies)"
+    }
+  ]
+}

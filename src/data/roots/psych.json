@@ -1,0 +1,172 @@
+{
+  "id": "psych",
+  "root": "psych",
+  "meaning": [
+    "心灵",
+    "精神",
+    "心理"
+  ],
+  "origin": "Greek psykhē, meaning soul, mind, or spirit; later used in Latin and English as psych- to refer to the mind or mental processes",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "psych 来自希腊语 psykhē，原意是“灵魂、心灵”。古希腊人觉得人的思想、情绪和性格都像住在身体里的“小精灵”。记忆时可以想象：一个小人坐在大脑里，控制你的开心、紧张和思考。只要看到 psych，就想到“大脑里的心灵世界”，它常和心理、精神有关。",
+  "derivatives": [
+    {
+      "word": "psychology",
+      "meaning": "心理学",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，心理",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychologist",
+      "meaning": "心理学家",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，心理",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "log",
+          "meaning": "研究，学问",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "从事某种职业的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychological",
+      "meaning": "心理的；心理学的",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，心理",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "log",
+          "meaning": "研究，学问",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychiatry",
+      "meaning": "精神病学；精神医学",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，精神",
+          "type": "root"
+        },
+        {
+          "text": "iatry",
+          "meaning": "医学治疗",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychiatric",
+      "meaning": "精神病学的；精神医学的",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，精神",
+          "type": "root"
+        },
+        {
+          "text": "iatric",
+          "meaning": "医学治疗的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychotherapy",
+      "meaning": "心理治疗",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，心理",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "therapy",
+          "meaning": "治疗，疗法",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "psychosomatic",
+      "meaning": "身心的；由心理影响身体的",
+      "breakdown": [
+        {
+          "text": "psych",
+          "meaning": "心灵，心理",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "somat",
+          "meaning": "身体",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

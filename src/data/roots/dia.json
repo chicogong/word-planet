@@ -1,0 +1,99 @@
+{
+  "id": "dia",
+  "root": "dia",
+  "meaning": [
+    "穿过",
+    "二者之间"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀 'dia' 源自希腊语，表示 '穿过' 或 '在...之间'。两个人之间（dia）的话语（logue）就是对话（dialogue）；穿过（dia）圆心的测量（meter）就是直径（diameter）。",
+  "derivatives": [
+    {
+      "word": "diameter",
+      "meaning": "直径",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dialogue",
+      "meaning": "对话",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "之间",
+          "type": "prefix"
+        },
+        {
+          "text": "logue",
+          "meaning": "说话，词语",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "diagonal",
+      "meaning": "对角线的",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过",
+          "type": "prefix"
+        },
+        {
+          "text": "gon",
+          "meaning": "角",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "diagram",
+      "meaning": "图表",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过，全面",
+          "type": "prefix"
+        },
+        {
+          "text": "gram",
+          "meaning": "写，画",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dialect",
+      "meaning": "方言",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "之间，穿越",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,156 @@
+{
+  "id": "rhin",
+  "root": "rhin",
+  "meaning": [
+    "鼻",
+    "鼻子"
+  ],
+  "origin": "Ancient Greek rhis, genitive rhinos, meaning nose; the combining form rhino- is used in English medical and scientific words",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "rhin 来自古希腊语 rhis，变形 rhinos，意思是“鼻子”。你可以把 rhin 想象成一个人感冒时不停揉鼻子：“rhin-rhin”地吸鼻涕。很多医学和科学单词里，只要看到 rhin 或 rhino，通常就和鼻子有关，比如鼻炎、鼻病毒、鼻整形等。记住：rhin 就是鼻子的小信号！",
+  "derivatives": [
+    {
+      "word": "rhinitis",
+      "meaning": "鼻炎",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rhinovirus",
+      "meaning": "鼻病毒；常引起普通感冒的病毒",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音，用来连接两个词根或成分",
+          "type": "connector"
+        },
+        {
+          "text": "virus",
+          "meaning": "病毒",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rhinoceros",
+      "meaning": "犀牛",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "ceros",
+          "meaning": "角；像角一样的东西",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rhinoplasty",
+      "meaning": "鼻整形术；隆鼻手术",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "plasty",
+          "meaning": "整形术；修复手术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rhinology",
+      "meaning": "鼻科学；研究鼻部疾病的医学分支",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科；研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rhinorrhea",
+      "meaning": "流鼻涕；鼻漏",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "rrhea",
+          "meaning": "流出；流动",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rhinoscopy",
+      "meaning": "鼻镜检查；鼻腔检查",
+      "breakdown": [
+        {
+          "text": "rhin",
+          "meaning": "鼻子",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "scopy",
+          "meaning": "观察；检查",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

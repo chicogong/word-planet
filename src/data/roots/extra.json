@@ -1,0 +1,83 @@
+{
+  "id": "extra",
+  "root": "extra",
+  "meaning": [
+    "在...之外",
+    "超越"
+  ],
+  "origin": "Latin",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀 'extra' 来源于拉丁语，意思是 '外面' 或 '超越'。如果某物不仅好，而且超越了普通（ordinary），它就是 extraordinary（非凡的）。它就像是给词汇加了一点额外的‘魔法’！",
+  "derivatives": [
+    {
+      "word": "extraordinary",
+      "meaning": "非凡的，特别的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "超越，外面",
+          "type": "prefix"
+        },
+        {
+          "text": "ordinary",
+          "meaning": "普通的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extraterrestrial",
+      "meaning": "地球外的，外星人",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "外面",
+          "type": "prefix"
+        },
+        {
+          "text": "terrestr",
+          "meaning": "地球的",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extracurricular",
+      "meaning": "课外的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "外面",
+          "type": "prefix"
+        },
+        {
+          "text": "curricular",
+          "meaning": "课程的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extravagant",
+      "meaning": "奢侈的，挥霍的",
+      "breakdown": [
+        {
+          "text": "extra",
+          "meaning": "超越",
+          "type": "prefix"
+        },
+        {
+          "text": "vagant",
+          "meaning": "漫游（原意：超出常规的游荡）",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

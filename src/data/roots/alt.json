@@ -1,0 +1,98 @@
+{
+  "id": "alt",
+  "root": "alt",
+  "meaning": [
+    "高"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'alt' 就像是在努力向上攀登！它来自拉丁语，意思是'高'。飞机飞行的高度（altitude），或者是祭祀用的高高的祭坛（altar），里面都藏着 'alt'。每看到它，就抬头看看高处吧！",
+  "derivatives": [
+    {
+      "word": "altitude",
+      "meaning": "高度，海拔",
+      "breakdown": [
+        {
+          "text": "alt",
+          "meaning": "高",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "altar",
+      "meaning": "祭坛",
+      "breakdown": [
+        {
+          "text": "alt",
+          "meaning": "高",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exalt",
+      "meaning": "赞扬，提升",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，向上出",
+          "type": "prefix"
+        },
+        {
+          "text": "alt",
+          "meaning": "高",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "alto",
+      "meaning": "女低音，男高音",
+      "breakdown": [
+        {
+          "text": "alt",
+          "meaning": "高",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "altimeter",
+      "meaning": "高度计",
+      "breakdown": [
+        {
+          "text": "alt",
+          "meaning": "高",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量器",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

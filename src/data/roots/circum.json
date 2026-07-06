@@ -1,0 +1,137 @@
+{
+  "id": "circum",
+  "root": "circum",
+  "meaning": [
+    "在……周围",
+    "环绕",
+    "绕着"
+  ],
+  "origin": "Latin circum, meaning around, round about",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "circum 来自拉丁语，意思是“在周围、绕着”。你可以想象自己站在操场中央，同学们围着你跑圈：他们的路线就是 circum！很多含有 circum 的单词都和“绕一圈、在四周、从旁边绕过”有关。记住一个圆圈的画面，就能轻松联想到这个词根的核心意思。",
+  "derivatives": [
+    {
+      "word": "circumference",
+      "meaning": "圆周；周长",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "fer",
+          "meaning": "带来；携带",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀，表示状态或事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "circumnavigate",
+      "meaning": "环航；绕……航行",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "navigate",
+          "meaning": "航行；导航",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "circumspect",
+      "meaning": "谨慎的；小心周到的",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "circumvent",
+      "meaning": "绕过；规避；设法避开",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "vent",
+          "meaning": "来；走",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "circumstance",
+      "meaning": "情况；环境；境况",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "stance",
+          "meaning": "站立；状态",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "circumflex",
+      "meaning": "抑扬符号；曲折音调符号",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "flex",
+          "meaning": "弯曲",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "circumlocution",
+      "meaning": "迂回说法；拐弯抹角的话",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "在……周围；环绕",
+          "type": "root"
+        },
+        {
+          "text": "locut",
+          "meaning": "说话",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

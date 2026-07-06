@@ -1,0 +1,78 @@
+{
+  "id": "contra",
+  "root": "contra",
+  "meaning": [
+    "反对",
+    "相反"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'contra' 表示 '反对，相反'。比如别人说一件事，你偏偏说出 '相反' 的话，这就是 '反驳'（contradict）。",
+  "derivatives": [
+    {
+      "word": "contradict",
+      "meaning": "反驳，与...矛盾",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "反对，相反",
+          "type": "prefix"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "contrary",
+      "meaning": "相反的，对立的",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "相反",
+          "type": "root"
+        },
+        {
+          "text": "ry",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "contrast",
+      "meaning": "对比，差异",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "相反",
+          "type": "prefix"
+        },
+        {
+          "text": "st",
+          "meaning": "站立",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "contraband",
+      "meaning": "违禁品，走私品",
+      "breakdown": [
+        {
+          "text": "contra",
+          "meaning": "反对",
+          "type": "prefix"
+        },
+        {
+          "text": "band",
+          "meaning": "禁令",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin contra, meaning against or opposite."
+}

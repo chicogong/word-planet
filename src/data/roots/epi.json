@@ -1,0 +1,94 @@
+{
+  "id": "epi",
+  "root": "epi",
+  "meaning": [
+    "在...之上",
+    "周围"
+  ],
+  "origin": "Greek",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'epi' 是一个希腊语前缀，意思是 '在...之上'、'周围' 或 '附加'。例如，epidermis 就在我们的真皮（dermis）之上，也就是表皮；而 epicenter 就是地震发生的中心之上的那个点（震中）。",
+  "derivatives": [
+    {
+      "word": "epicenter",
+      "meaning": "震中，中心",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "center",
+          "meaning": "中心",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "epidermis",
+      "meaning": "表皮，外皮",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "dermis",
+          "meaning": "皮肤",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "epilogue",
+      "meaning": "结语，尾声",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "附加，在...之后",
+          "type": "prefix"
+        },
+        {
+          "text": "logue",
+          "meaning": "说话，词汇",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "episode",
+      "meaning": "插曲，一集",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "附加，在...之中",
+          "type": "prefix"
+        },
+        {
+          "text": "sode",
+          "meaning": "进入",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "epitaph",
+      "meaning": "墓志铭",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "taph",
+          "meaning": "坟墓",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

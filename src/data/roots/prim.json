@@ -1,0 +1,78 @@
+{
+  "id": "prim",
+  "root": "prim",
+  "meaning": [
+    "第一",
+    "首要"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'prim' 源自拉丁语，意为 '第一' 或 '首要'。就像小学（primary school）是你教育的第一步，而首相（prime minister）是一个国家最重要的首长。任何有 'prim' 的词，都带着冠军般的 '第一' 光环！",
+  "derivatives": [
+    {
+      "word": "primary",
+      "meaning": "主要的，初级的",
+      "breakdown": [
+        {
+          "text": "prim",
+          "meaning": "第一，首要",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prime",
+      "meaning": "首要的，最好的",
+      "breakdown": [
+        {
+          "text": "prim",
+          "meaning": "第一",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "primitive",
+      "meaning": "原始的，远古的",
+      "breakdown": [
+        {
+          "text": "prim",
+          "meaning": "最早，第一",
+          "type": "root"
+        },
+        {
+          "text": "itive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "primate",
+      "meaning": "灵长类动物",
+      "breakdown": [
+        {
+          "text": "prim",
+          "meaning": "首要，第一",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

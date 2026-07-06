@@ -1,0 +1,162 @@
+{
+  "id": "hist",
+  "root": "hist / histor",
+  "meaning": [
+    "知道",
+    "探究",
+    "历史"
+  ],
+  "origin": "From Greek histōr, meaning a learned or wise person who knows, and Greek historia, meaning inquiry, investigation, or knowledge gained by asking; later it developed into the meaning of history.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "hist / histor 来自古希腊语，最早和“知道的人、会探究的人”有关。古希腊人记录过去，不只是背故事，而是像侦探一样询问、调查、求证，于是 historia 就有了“探究”和“历史”的意思。注意：科学里的 histo- 还可指“组织”，这里主要讲 history 这一组。",
+  "derivatives": [
+    {
+      "word": "history",
+      "meaning": "历史；历史学",
+      "breakdown": [
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或领域",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "historic",
+      "meaning": "有历史意义的；历史上重要的",
+      "breakdown": [
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "historical",
+      "meaning": "历史的；有关历史的",
+      "breakdown": [
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“与……有关的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "historian",
+      "meaning": "历史学家；研究历史的人",
+      "breakdown": [
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母，帮助发音和构词",
+          "type": "connector"
+        },
+        {
+          "text": "an",
+          "meaning": "名词后缀，表示“……的人”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prehistory",
+      "meaning": "史前史；有文字记载以前的历史",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在……之前",
+          "type": "prefix"
+        },
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或领域",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prehistoric",
+      "meaning": "史前的；非常古老的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在……之前",
+          "type": "prefix"
+        },
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "historiography",
+      "meaning": "历史编纂学；历史写作方法",
+      "breakdown": [
+        {
+          "text": "histor",
+          "meaning": "知道、探究；历史",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母，帮助发音和构词",
+          "type": "connector"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，帮助连接两个词根",
+          "type": "connector"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示学科或活动",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

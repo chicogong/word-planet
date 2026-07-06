@@ -1,82 +1,92 @@
 {
-  "root": "vit, viv",
+  "id": "vit",
+  "root": "vit",
   "meaning": [
-    "life (生命)"
+    "生命"
   ],
-  "origin": "Latin 'vita' / 'vivere'",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vit' 来自拉丁语 'vita'，意为'生命'。像维生素（vitamin）一样，它是维持生命（vital）的重要元素。记住，'vit' 总是和生机勃勃的事物相关！",
   "derivatives": [
     {
       "word": "vital",
+      "meaning": "至关重要的，生命的",
       "breakdown": [
         {
           "text": "vit",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命",
+          "type": "root"
         },
         {
           "text": "al",
-          "type": "suffix",
-          "meaning": "relating to"
+          "meaning": "形容词后缀，...的",
+          "type": "suffix"
         }
-      ],
-      "meaning": "essential to life (至关重要的)"
+      ]
     },
     {
       "word": "vitamin",
+      "meaning": "维生素",
       "breakdown": [
         {
           "text": "vit",
-          "type": "root",
-          "meaning": "life"
+          "meaning": "生命",
+          "type": "root"
         },
         {
           "text": "amin",
-          "type": "suffix",
-          "meaning": "amine (chemical compound)"
+          "meaning": "名词后缀，胺类",
+          "type": "suffix"
         }
-      ],
-      "meaning": "organic compound essential for life (维生素)"
+      ]
     },
     {
-      "word": "survive",
+      "word": "vitality",
+      "meaning": "活力，生命力",
       "breakdown": [
         {
-          "text": "sur",
-          "type": "prefix",
-          "meaning": "over, beyond"
+          "text": "vit",
+          "meaning": "生命",
+          "type": "root"
         },
         {
-          "text": "viv",
-          "type": "root",
-          "meaning": "life"
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
         },
         {
-          "text": "e",
-          "type": "suffix",
-          "meaning": "verb ending"
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
         }
-      ],
-      "meaning": "continue to live (幸存)"
+      ]
     },
     {
-      "word": "vivid",
+      "word": "revitalize",
+      "meaning": "使恢复生机",
       "breakdown": [
         {
-          "text": "viv",
-          "type": "root",
-          "meaning": "life"
+          "text": "re",
+          "meaning": "前缀，重新",
+          "type": "prefix"
         },
         {
-          "text": "id",
-          "type": "suffix",
-          "meaning": "state of"
+          "text": "vit",
+          "meaning": "生命",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
         }
-      ],
-      "meaning": "full of life, bright (生动的)"
+      ]
     }
   ],
-  "id": "vit",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'vita' / 'vivere'"
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

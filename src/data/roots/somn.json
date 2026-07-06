@@ -1,0 +1,92 @@
+{
+  "id": "somn",
+  "root": "somn",
+  "meaning": [
+    "睡眠"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'somn' 源自拉丁语 'somnus'，意思是 '睡眠'。经常失眠的人可能会得 'insomnia' (失眠症)。",
+  "derivatives": [
+    {
+      "word": "insomnia",
+      "meaning": "失眠症",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定",
+          "type": "prefix"
+        },
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，疾病",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "somnolent",
+      "meaning": "昏昏欲睡的",
+      "breakdown": [
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "olent",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "somnambulism",
+      "meaning": "梦游症",
+      "breakdown": [
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "ambul",
+          "meaning": "行走",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，行为",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypersomnia",
+      "meaning": "嗜睡症",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "前缀，过度",
+          "type": "prefix"
+        },
+        {
+          "text": "somn",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，疾病",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "col",
+  "root": "col",
+  "meaning": [
+    "共同",
+    "一起"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀和词根 'col' 是 'com' 的变体，用在字母 l 开头的词根前，意思是 '共同，一起'。大家 '一起' 劳动就是 '合作'（collaborate），把东西 '一起' 选出来就是 '收集'（collect）。",
+  "derivatives": [
+    {
+      "word": "collaborate",
+      "meaning": "合作",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "labor",
+          "meaning": "劳动",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "collect",
+      "meaning": "收集",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "lect",
+          "meaning": "挑选，收集",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "collide",
+      "meaning": "碰撞",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "lide",
+          "meaning": "打击",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "collapse",
+      "meaning": "倒塌，崩溃",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "lapse",
+          "meaning": "滑落",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

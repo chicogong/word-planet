@@ -1,0 +1,146 @@
+{
+  "id": "biblio",
+  "root": "biblio",
+  "meaning": [
+    "书",
+    "书籍"
+  ],
+  "origin": "From Greek biblion, meaning book, from biblos/byblos, meaning papyrus or book",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "biblio 来自希腊语 biblion，意思是“书”。古代人把纸莎草做成书卷，而 Byblos 是一个以纸莎草贸易闻名的地方，所以 biblio 就和“书”联系在一起。你可以想象一个图书馆里，每本书的封面都写着 biblio：看到它，就想到“书籍的世界”。",
+  "derivatives": [
+    {
+      "word": "bibliography",
+      "meaning": "参考书目；文献目录",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bibliographic",
+      "meaning": "书目的；文献目录的",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bibliographer",
+      "meaning": "书目编写者；文献目录学家",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "表示“人”的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bibliophile",
+      "meaning": "爱书的人；藏书爱好者",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "phil",
+          "meaning": "爱，喜爱",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bibliomania",
+      "meaning": "藏书狂；过度爱书的癖好",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热，癖好",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bibliotherapy",
+      "meaning": "读书疗法；阅读疗法",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "therapy",
+          "meaning": "治疗，疗法",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bibliology",
+      "meaning": "书籍学；文献学；圣经学",
+      "breakdown": [
+        {
+          "text": "biblio",
+          "meaning": "书，书籍",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科，研究",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

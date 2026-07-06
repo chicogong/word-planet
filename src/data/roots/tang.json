@@ -1,0 +1,83 @@
+{
+  "id": "tang",
+  "root": "tang",
+  "meaning": [
+    "接触",
+    "触碰"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'tang' 与 'tact' 同源，意为 '接触'。探戈 (tango) 也是一种需要两人密切接触的舞蹈哦！",
+  "derivatives": [
+    {
+      "word": "tangible",
+      "meaning": "有形的，可触摸的",
+      "breakdown": [
+        {
+          "text": "tang",
+          "meaning": "接触",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tangle",
+      "meaning": "纠缠，乱团",
+      "breakdown": [
+        {
+          "text": "tang",
+          "meaning": "接触",
+          "type": "root"
+        },
+        {
+          "text": "le",
+          "meaning": "名词/动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intangible",
+      "meaning": "无形的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "tang",
+          "meaning": "接触",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tangent",
+      "meaning": "切线，接触的",
+      "breakdown": [
+        {
+          "text": "tang",
+          "meaning": "接触",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin tangere/tactus, meaning to touch."
+}

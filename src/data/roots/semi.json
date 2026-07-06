@@ -1,0 +1,82 @@
+{
+  "id": "semi",
+  "root": "semi",
+  "meaning": [
+    "半"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀 'semi' 来自拉丁语，表示 '一半'。比如画了一半的圆就是 semicircle（半圆），举行一半的决赛就是 semifinal（半决赛）。",
+  "derivatives": [
+    {
+      "word": "semicircle",
+      "meaning": "半圆",
+      "breakdown": [
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "circle",
+          "meaning": "圆",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "semifinal",
+      "meaning": "半决赛",
+      "breakdown": [
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "final",
+          "meaning": "决赛",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "semicolon",
+      "meaning": "分号",
+      "breakdown": [
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "colon",
+          "meaning": "冒号",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "semiannual",
+      "meaning": "半年一次的",
+      "breakdown": [
+        {
+          "text": "semi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "ann",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

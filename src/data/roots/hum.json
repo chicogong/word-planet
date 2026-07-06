@@ -1,0 +1,105 @@
+{
+  "id": "hum",
+  "root": "hum",
+  "meaning": [
+    "土",
+    "地",
+    "人"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hum' 源自拉丁语 'humus'，意思是 '泥土' 或 '大地'。古人认为人类（human）是用泥土捏成的，所以 'hum' 也指代 '人'。'谦虚'（humble）的人就是愿意把自己放低到泥土里的人。记住 'hum'，就记住了大地与人类的深厚渊源！",
+  "derivatives": [
+    {
+      "word": "human",
+      "meaning": "人类（的）",
+      "breakdown": [
+        {
+          "text": "hum",
+          "meaning": "人/泥土",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "形容词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "humble",
+      "meaning": "谦逊的，卑微的",
+      "breakdown": [
+        {
+          "text": "hum",
+          "meaning": "泥土/大地",
+          "type": "root"
+        },
+        {
+          "text": "ble",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exhume",
+      "meaning": "掘出，发掘",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "hum",
+          "meaning": "泥土",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "posthumous",
+      "meaning": "死后的",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在...之后",
+          "type": "prefix"
+        },
+        {
+          "text": "hum",
+          "meaning": "泥土（入土）",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "humility",
+      "meaning": "谦逊，谦卑",
+      "breakdown": [
+        {
+          "text": "hum",
+          "meaning": "泥土",
+          "type": "root"
+        },
+        {
+          "text": "ility",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

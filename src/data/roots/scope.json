@@ -1,0 +1,127 @@
+{
+  "id": "scope",
+  "root": "scope",
+  "meaning": [
+    "看",
+    "观察",
+    "用于观察的仪器"
+  ],
+  "origin": "From Greek skopein, meaning to look at, watch, examine; related to Greek skopos, meaning watcher, target.",
+  "level": "初中-高中",
+  "ageRange": "12-17岁",
+  "story": "scope 来自希腊语 skopein，意思是“看、观察”。你可以把 scope 想象成一副神奇的观察镜：tele-scope 能看远处的星星，micro-scope 能看微小的细胞，peri-scope 能从潜水艇里偷偷看海面。只要看到单词里有 scope，就可以联想到“看”或“观察的工具”。",
+  "derivatives": [
+    {
+      "word": "telescope",
+      "meaning": "望远镜",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远的，远距离的",
+          "type": "prefix"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察的仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "microscope",
+      "meaning": "显微镜",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小的",
+          "type": "prefix"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察的仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "periscope",
+      "meaning": "潜望镜",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "prefix"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察的仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "stethoscope",
+      "meaning": "听诊器",
+      "breakdown": [
+        {
+          "text": "stetho",
+          "meaning": "胸部",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "观察、检查的仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "endoscope",
+      "meaning": "内窥镜",
+      "breakdown": [
+        {
+          "text": "endo",
+          "meaning": "内部，里面",
+          "type": "prefix"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察的仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "horoscope",
+      "meaning": "星座运势，占星预测",
+      "breakdown": [
+        {
+          "text": "horo",
+          "meaning": "时间，时辰",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "kaleidoscope",
+      "meaning": "万花筒；千变万化的景象",
+      "breakdown": [
+        {
+          "text": "kaleido",
+          "meaning": "美丽的形状或图案",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察的仪器",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

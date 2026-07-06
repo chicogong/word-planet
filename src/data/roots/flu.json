@@ -1,0 +1,104 @@
+{
+  "id": "flu",
+  "root": "flu",
+  "meaning": [
+    "流",
+    "流动"
+  ],
+  "origin": "Latin fluere",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "水流（flu）不息，象征着不断的变化和充沛的能量。语言可以说得很“流利”，财富也可以像水一样源源不断地“流”入。",
+  "derivatives": [
+    {
+      "word": "fluent",
+      "breakdown": [
+        {
+          "text": "flu",
+          "type": "root",
+          "meaning": "流动"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "流利的，流畅的 (able to express oneself easily and articulately)"
+    },
+    {
+      "word": "fluid",
+      "breakdown": [
+        {
+          "text": "flu",
+          "type": "root",
+          "meaning": "流动"
+        },
+        {
+          "text": "id",
+          "type": "suffix",
+          "meaning": "形容词/名词后缀"
+        }
+      ],
+      "meaning": "流体，流动的，易变的 (a substance that has no fixed shape and yields easily to external pressure; a gas or a liquid)"
+    },
+    {
+      "word": "influence",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "进入"
+        },
+        {
+          "text": "flu",
+          "type": "root",
+          "meaning": "流动"
+        },
+        {
+          "text": "ence",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "影响，影响力 (the capacity to have an effect on the character, development, or behavior of someone or something)"
+    },
+    {
+      "word": "fluctuate",
+      "breakdown": [
+        {
+          "text": "fluctu",
+          "type": "root",
+          "meaning": "波浪，流动"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "波动，起伏 (rise and fall irregularly in number or amount)"
+    },
+    {
+      "word": "affluent",
+      "breakdown": [
+        {
+          "text": "af",
+          "type": "prefix",
+          "meaning": "向，朝"
+        },
+        {
+          "text": "flu",
+          "type": "root",
+          "meaning": "流动"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "富裕的 (having a great deal of money; wealthy)"
+    }
+  ]
+}

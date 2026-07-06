@@ -7,7 +7,7 @@
   "origin": "Latin 'jacere' (to throw)",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "Imagine a catapult throwing a heavy rock forward. The root 'ject' is just like that catapult, throwing things in different directions. For example, if you 'reject' something, you throw it back. If you 'inject' medicine, you throw it into the body.",
+  "story": "词根 'ject' 表示'投、扔'。project 是向前投出，reject 是扔回去，inject 是注入。看到 ject，就想象一个东西被用力抛向某个方向。",
   "derivatives": [
     {
       "word": "project",
@@ -56,6 +56,38 @@
         }
       ],
       "meaning": "注射 (throw into)"
+    },
+    {
+      "word": "eject",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "ject",
+          "type": "root",
+          "meaning": "throw"
+        }
+      ],
+      "meaning": "喷出，弹出 (throw out)"
+    },
+    {
+      "word": "object",
+      "breakdown": [
+        {
+          "text": "ob",
+          "type": "prefix",
+          "meaning": "against"
+        },
+        {
+          "text": "ject",
+          "type": "root",
+          "meaning": "throw"
+        }
+      ],
+      "meaning": "反对；物体 (throw against)"
     }
   ]
 }

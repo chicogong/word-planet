@@ -1,0 +1,88 @@
+{
+  "id": "nasc",
+  "root": "nasc",
+  "meaning": [
+    "出生",
+    "产生"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nasc' 源自拉丁语 'nasci'，意为“出生”或“开始存在”。想象一颗种子破土而出，或者一个新生命的降临。记住：'nasc' 象征着事物的起源和新生！",
+  "derivatives": [
+    {
+      "word": "nascent",
+      "meaning": "新生的，初期的",
+      "breakdown": [
+        {
+          "text": "nasc",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "renascent",
+      "meaning": "复兴的，再生的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "nasc",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "renascence",
+      "meaning": "复兴，新生",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再",
+          "type": "prefix"
+        },
+        {
+          "text": "nasc",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nascency",
+      "meaning": "起源，发生",
+      "breakdown": [
+        {
+          "text": "nasc",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

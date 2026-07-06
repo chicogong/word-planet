@@ -1,0 +1,89 @@
+{
+  "id": "alter",
+  "root": "alter",
+  "meaning": [
+    "改变",
+    "其他"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'alter' 意味着'改变'或'另一个'。当你买了一条裤子觉得太长，裁缝帮你修改（alter）时，裤子就变成了'另一个'样子。做选择时，我们总是寻找其他的替代方案（alternative）。'alter' 充满了变化的可能性！",
+  "derivatives": [
+    {
+      "word": "alter",
+      "meaning": "改变，修改",
+      "breakdown": [
+        {
+          "text": "alter",
+          "meaning": "改变",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "alternate",
+      "meaning": "交替，轮流",
+      "breakdown": [
+        {
+          "text": "alter",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "nate",
+          "meaning": "动词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alternative",
+      "meaning": "可替代的，选择",
+      "breakdown": [
+        {
+          "text": "alternat",
+          "meaning": "交替，alter变体",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "altercation",
+      "meaning": "争吵，争辩",
+      "breakdown": [
+        {
+          "text": "alter",
+          "meaning": "其他",
+          "type": "root"
+        },
+        {
+          "text": "cation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "alterable",
+      "meaning": "可改变的",
+      "breakdown": [
+        {
+          "text": "alter",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "能够……的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin alter, meaning other or the other of two."
+}

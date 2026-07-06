@@ -2,45 +2,78 @@
   "id": "pend",
   "root": "pend",
   "meaning": [
-    "hang (悬挂)",
-    "weigh (称量)"
+    "悬挂",
+    "称量",
+    "支付"
   ],
-  "origin": "Latin 'pendere' (to hang, to weigh)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Picture a pendulum swinging back and forth, or an old scale weighing gold. 'Pend' means to hang or weigh. When you 'depend' on someone, you hang down from them for support. When a decision is 'pending', it's left hanging in the air.",
+  "story": "词根 'pend' 源自拉丁语，意为 '悬挂' 或 '称量'。古时候人们用天平悬挂着称量金银来支付。所以，无论是悬挂的吊坠（pendant），还是依赖别人（depend，像挂在别人身上），都和悬挂有关！",
   "derivatives": [
     {
       "word": "depend",
+      "meaning": "依赖",
       "breakdown": [
         {
           "text": "de",
-          "type": "prefix",
-          "meaning": "down"
+          "meaning": "向下",
+          "type": "prefix"
         },
         {
           "text": "pend",
-          "type": "root",
-          "meaning": "hang"
+          "meaning": "悬挂",
+          "type": "root"
         }
-      ],
-      "meaning": "依赖 (hang down)"
+      ]
+    },
+    {
+      "word": "pendant",
+      "meaning": "吊坠",
+      "breakdown": [
+        {
+          "text": "pend",
+          "meaning": "悬挂",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "suspend",
+      "meaning": "悬挂，暂停",
       "breakdown": [
         {
           "text": "sus",
-          "type": "prefix",
-          "meaning": "under, up"
+          "meaning": "在下面",
+          "type": "prefix"
         },
         {
           "text": "pend",
-          "type": "root",
-          "meaning": "hang"
+          "meaning": "悬挂",
+          "type": "root"
         }
-      ],
-      "meaning": "悬挂，暂停 (hang up)"
+      ]
+    },
+    {
+      "word": "expend",
+      "meaning": "花费",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "pend",
+          "meaning": "称量，支付",
+          "type": "root"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

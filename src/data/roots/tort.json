@@ -2,44 +2,92 @@
   "id": "tort",
   "root": "tort",
   "meaning": [
-    "twist (扭曲)"
+    "扭曲"
   ],
-  "origin": "Latin 'torquere' (to twist)",
-  "level": "四六级",
-  "ageRange": "18+岁",
-  "story": "Imagine wringing out a wet towel. 'Tort' is the action of twisting. If you 'distort' the truth, you twist it into something false. 'Torture' historically involved twisting the body to cause pain.",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'tort' 源自拉丁语 'torquere'，意为 '扭曲'。当你被 'torture' (折磨) 时，你的身体和心灵就像被扭曲了一样痛苦。",
   "derivatives": [
     {
+      "word": "torture",
+      "meaning": "折磨，拷问",
+      "breakdown": [
+        {
+          "text": "tort",
+          "meaning": "扭曲",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
       "word": "distort",
+      "meaning": "歪曲，扭曲",
       "breakdown": [
         {
           "text": "dis",
-          "type": "prefix",
-          "meaning": "apart"
+          "meaning": "强调",
+          "type": "prefix"
         },
         {
           "text": "tort",
-          "type": "root",
-          "meaning": "twist"
+          "meaning": "扭曲",
+          "type": "root"
         }
-      ],
-      "meaning": "扭曲，曲解 (twist apart)"
+      ]
     },
     {
       "word": "extort",
+      "meaning": "敲诈，勒索",
       "breakdown": [
         {
           "text": "ex",
-          "type": "prefix",
-          "meaning": "out"
+          "meaning": "出",
+          "type": "prefix"
         },
         {
           "text": "tort",
-          "type": "root",
-          "meaning": "twist"
+          "meaning": "扭曲，强迫",
+          "type": "root"
         }
-      ],
-      "meaning": "勒索，敲诈 (twist out)"
+      ]
+    },
+    {
+      "word": "contort",
+      "meaning": "扭曲，弄弯",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "tort",
+          "meaning": "扭曲",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "retort",
+      "meaning": "反驳，回嘴",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回",
+          "type": "prefix"
+        },
+        {
+          "text": "tort",
+          "meaning": "扭曲",
+          "type": "root"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

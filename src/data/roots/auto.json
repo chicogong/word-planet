@@ -1,0 +1,158 @@
+{
+  "id": "auto",
+  "root": "auto",
+  "meaning": [
+    "自己",
+    "自动",
+    "自身"
+  ],
+  "origin": "Ancient Greek autós (αὐτός), meaning “self” or “same”; later entered English through Greek and Latin word formation.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "auto 来自古希腊语 autós，意思是“自己”。你可以想象一个小机器人对主人说：“I can do it myself!”——我能自己做！所以看到 auto，就想到“自己动起来、不用别人帮忙”。比如 automobile 是“自己能移动的车”，autograph 是“自己写下的名字”，autopilot 是“飞机自己驾驶”。这样记住 auto，就像记住一个会自动行动的小助手。",
+  "derivatives": [
+    {
+      "word": "autograph",
+      "meaning": "亲笔签名",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己，亲自",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，画",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autobiography",
+      "meaning": "自传",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命，生活",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或作品",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "automobile",
+      "meaning": "汽车",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己，自动",
+          "type": "root"
+        },
+        {
+          "text": "mobile",
+          "meaning": "可移动的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autopilot",
+      "meaning": "自动驾驶仪；自动驾驶状态",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自动，自己",
+          "type": "root"
+        },
+        {
+          "text": "pilot",
+          "meaning": "驾驶员；驾驶",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autofocus",
+      "meaning": "自动对焦",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自动",
+          "type": "root"
+        },
+        {
+          "text": "focus",
+          "meaning": "焦点；聚焦",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自治；自主权",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己",
+          "type": "root"
+        },
+        {
+          "text": "nom",
+          "meaning": "规则，管理",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示状态或性质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "autocrat",
+      "meaning": "独裁者；专制统治者",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己，独自",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治者，掌权者",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autocorrect",
+      "meaning": "自动更正；自动纠错",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自动",
+          "type": "root"
+        },
+        {
+          "text": "correct",
+          "meaning": "改正，纠正",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

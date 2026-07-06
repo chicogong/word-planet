@@ -1,0 +1,83 @@
+{
+  "id": "feroc",
+  "root": "feroc",
+  "meaning": [
+    "野蛮",
+    "凶猛"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'feroc' 源自拉丁语 'ferox'，意为 '野蛮' 或 '凶猛'。就像野外的猛兽一样，充满了狂野和不可驯服的力量。",
+  "derivatives": [
+    {
+      "word": "ferocious",
+      "meaning": "凶猛的，残忍的",
+      "breakdown": [
+        {
+          "text": "feroc",
+          "meaning": "凶猛",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀，表示具有...特性的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ferocity",
+      "meaning": "凶猛，残暴",
+      "breakdown": [
+        {
+          "text": "feroc",
+          "meaning": "凶猛",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ferociously",
+      "meaning": "凶猛地",
+      "breakdown": [
+        {
+          "text": "feroc",
+          "meaning": "凶猛",
+          "type": "root"
+        },
+        {
+          "text": "iously",
+          "meaning": "副词后缀，表示...地",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unferocious",
+      "meaning": "不凶猛的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "前缀，表示否定",
+          "type": "prefix"
+        },
+        {
+          "text": "feroc",
+          "meaning": "凶猛",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

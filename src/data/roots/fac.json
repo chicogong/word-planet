@@ -1,82 +1,188 @@
 {
-  "root": "fac, fic",
+  "id": "fac",
+  "root": "fac",
   "meaning": [
-    "make, do (做，制作)"
+    "做",
+    "制造",
+    "使成为"
   ],
-  "origin": "Latin 'facere'",
+  "origin": "From Latin facere, factus, meaning to do or to make",
+  "level": "高中、四六级",
+  "ageRange": "14-18岁",
+  "story": "fac 来自拉丁语 facere，意思是“做、制造”。你可以想象一个小工匠在工厂里不停地“做东西”：他做出一个 fact（已经做出的事实），再用工具制造 factor（起作用的因素），最后建成 factory（工厂）。看到 fac，就想起“动手做、制造出来”，很多单词的意思就容易猜了。",
   "derivatives": [
     {
-      "word": "factor",
+      "word": "fact",
+      "meaning": "事实；实际发生或做出来的事情",
       "breakdown": [
         {
-          "text": "fact",
-          "type": "root",
-          "meaning": "make, do"
+          "text": "fac",
+          "meaning": "做，制造",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "表示结果或完成的成分",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "factor",
+      "meaning": "因素；要素；起作用的东西",
+      "breakdown": [
+        {
+          "text": "fac",
+          "meaning": "做，产生作用",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "表示完成或结果的成分",
+          "type": "suffix"
         },
         {
           "text": "or",
-          "type": "suffix",
-          "meaning": "person or thing that does"
+          "meaning": "表示人或事物的名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "A circumstance, fact, or influence that contributes to a result (因素)"
+      ]
     },
     {
       "word": "factory",
+      "meaning": "工厂；制造东西的地方",
       "breakdown": [
         {
-          "text": "fact",
-          "type": "root",
-          "meaning": "make"
+          "text": "fac",
+          "meaning": "做，制造",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "表示完成或结果的成分",
+          "type": "suffix"
         },
         {
           "text": "ory",
-          "type": "suffix",
-          "meaning": "place for"
+          "meaning": "表示场所的名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "A place where goods are made (工厂)"
+      ]
     },
     {
-      "word": "fiction",
+      "word": "factual",
+      "meaning": "事实的；真实的",
       "breakdown": [
         {
-          "text": "fict",
-          "type": "root",
-          "meaning": "make, invent"
+          "text": "fac",
+          "meaning": "做，发生",
+          "type": "root"
         },
         {
-          "text": "ion",
-          "type": "suffix",
-          "meaning": "act or state"
+          "text": "t",
+          "meaning": "表示结果或完成的成分",
+          "type": "suffix"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
         }
-      ],
-      "meaning": "Something invented or made up (小说，虚构)"
+      ]
     },
     {
-      "word": "efficient",
+      "word": "manufacture",
+      "meaning": "制造；生产",
       "breakdown": [
         {
-          "text": "ef",
-          "type": "prefix",
-          "meaning": "out"
+          "text": "manu",
+          "meaning": "手，手工",
+          "type": "prefix"
         },
         {
-          "text": "fic",
-          "type": "root",
-          "meaning": "do"
+          "text": "fac",
+          "meaning": "做，制造",
+          "type": "root"
         },
         {
-          "text": "ient",
-          "type": "suffix",
-          "meaning": "performing an action"
+          "text": "ture",
+          "meaning": "名词或动词后缀，表示行为或结果",
+          "type": "suffix"
         }
-      ],
-      "meaning": "Doing something effectively (高效的)"
+      ]
+    },
+    {
+      "word": "benefactor",
+      "meaning": "捐助者；行善的人",
+      "breakdown": [
+        {
+          "text": "bene",
+          "meaning": "好，善",
+          "type": "prefix"
+        },
+        {
+          "text": "fac",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "表示完成或结果的成分",
+          "type": "suffix"
+        },
+        {
+          "text": "or",
+          "meaning": "表示人的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "facilitate",
+      "meaning": "促进；使更容易",
+      "breakdown": [
+        {
+          "text": "fac",
+          "meaning": "做，使成为",
+          "type": "root"
+        },
+        {
+          "text": "il",
+          "meaning": "连接成分，帮助构成单词",
+          "type": "connector"
+        },
+        {
+          "text": "it",
+          "meaning": "连接成分，帮助构成动词",
+          "type": "connector"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "faculty",
+      "meaning": "能力；大学院系；全体教师",
+      "breakdown": [
+        {
+          "text": "fac",
+          "meaning": "做，能够做",
+          "type": "root"
+        },
+        {
+          "text": "ult",
+          "meaning": "连接成分，帮助构成名词",
+          "type": "connector"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示性质或集合",
+          "type": "suffix"
+        }
+      ]
     }
-  ],
-  "id": "fac",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'facere'"
+  ]
 }

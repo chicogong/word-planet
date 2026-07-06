@@ -1,0 +1,98 @@
+{
+  "id": "auc",
+  "root": "auc",
+  "meaning": [
+    "增加"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'auc' 是 'aug' 的变体，同样表示'增加'。想一想拍卖（auction）的过程，不就是出价不断'增加'的过程吗？而且，创造和增加事物的人就是作者（author）！",
+  "derivatives": [
+    {
+      "word": "auction",
+      "meaning": "拍卖",
+      "breakdown": [
+        {
+          "text": "auc",
+          "meaning": "增加",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "auctioneer",
+      "meaning": "拍卖商",
+      "breakdown": [
+        {
+          "text": "auc",
+          "meaning": "增加",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "eer",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "author",
+      "meaning": "作者",
+      "breakdown": [
+        {
+          "text": "au",
+          "meaning": "增加/创造",
+          "type": "root"
+        },
+        {
+          "text": "thor",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "authority",
+      "meaning": "权威，权力",
+      "breakdown": [
+        {
+          "text": "au",
+          "meaning": "增加/创造",
+          "type": "root"
+        },
+        {
+          "text": "thority",
+          "meaning": "名词后缀，表示状态或权力",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "authorize",
+      "meaning": "授权，批准",
+      "breakdown": [
+        {
+          "text": "au",
+          "meaning": "增加，创造，权威来源",
+          "type": "root"
+        },
+        {
+          "text": "thorize",
+          "meaning": "使具有权力",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

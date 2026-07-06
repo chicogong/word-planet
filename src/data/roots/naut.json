@@ -1,0 +1,94 @@
+{
+  "id": "naut",
+  "root": "naut",
+  "meaning": [
+    "水手",
+    "船"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'naut' 源自希腊语 'nautes'，意思是“水手”或“船”。想象勇敢的航海家在大海上航行，或者宇航员在宇宙的星海中探索。记住：'naut' 代表着乘风破浪的探险者！",
+  "derivatives": [
+    {
+      "word": "nautical",
+      "meaning": "航海的，海员的",
+      "breakdown": [
+        {
+          "text": "naut",
+          "meaning": "水手，船",
+          "type": "root"
+        },
+        {
+          "text": "ical",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "astronaut",
+      "meaning": "宇航员",
+      "breakdown": [
+        {
+          "text": "astro",
+          "meaning": "星星",
+          "type": "root"
+        },
+        {
+          "text": "naut",
+          "meaning": "水手",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "cosmonaut",
+      "meaning": "（俄罗斯的）宇航员",
+      "breakdown": [
+        {
+          "text": "cosmo",
+          "meaning": "宇宙",
+          "type": "root"
+        },
+        {
+          "text": "naut",
+          "meaning": "水手",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "nautilus",
+      "meaning": "鹦鹉螺",
+      "breakdown": [
+        {
+          "text": "naut",
+          "meaning": "水手",
+          "type": "root"
+        },
+        {
+          "text": "ilus",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "argonaut",
+      "meaning": "乘阿尔戈号的英雄，探险家",
+      "breakdown": [
+        {
+          "text": "argo",
+          "meaning": "阿尔戈号（神话中的船）",
+          "type": "root"
+        },
+        {
+          "text": "naut",
+          "meaning": "水手",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "hyper",
+  "root": "hyper",
+  "meaning": [
+    "超过",
+    "过多",
+    "在...之上"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀词根 'hyper' 源自希腊语，意思是 '超过' 或 '极度'。如果你看到一个词带有 'hyper'，说明它的状态已经爆表了！比如非常活跃就是 hyperactive。记住，'hyper' 总是喜欢超越极限，带有一种过头或过度的感觉！",
+  "derivatives": [
+    {
+      "word": "hyperactive",
+      "meaning": "极度活跃的，多动症的",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "过度",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "行动",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypersensitive",
+      "meaning": "过度敏感的",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "过度",
+          "type": "prefix"
+        },
+        {
+          "text": "sens",
+          "meaning": "感觉",
+          "type": "root"
+        },
+        {
+          "text": "itive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypertension",
+      "meaning": "高血压",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "过度，高",
+          "type": "prefix"
+        },
+        {
+          "text": "tens",
+          "meaning": "拉紧，压力",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypermarket",
+      "meaning": "大型超级市场",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "超级，极大",
+          "type": "prefix"
+        },
+        {
+          "text": "market",
+          "meaning": "市场",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

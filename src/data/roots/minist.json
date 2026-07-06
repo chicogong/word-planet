@@ -1,0 +1,88 @@
+{
+  "id": "minist",
+  "root": "minist",
+  "meaning": [
+    "服务",
+    "协助"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'minist' 源自拉丁语 'minister'，意思是“仆人”或“助手”。如今它常被用来指代那些为公众服务的高级官员或部长。",
+  "derivatives": [
+    {
+      "word": "minister",
+      "meaning": "部长，大臣",
+      "breakdown": [
+        {
+          "text": "minist",
+          "meaning": "服务",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administer",
+      "meaning": "管理，执行",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "去",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "administration",
+      "meaning": "行政，管理",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "去",
+          "type": "prefix"
+        },
+        {
+          "text": "minist",
+          "meaning": "服务",
+          "type": "root"
+        },
+        {
+          "text": "ration",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ministry",
+      "meaning": "内阁，部",
+      "breakdown": [
+        {
+          "text": "minist",
+          "meaning": "服务",
+          "type": "root"
+        },
+        {
+          "text": "ry",
+          "meaning": "名词后缀，表示机构",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

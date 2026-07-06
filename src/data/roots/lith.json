@@ -1,0 +1,87 @@
+{
+  "id": "lith",
+  "root": "lith",
+  "meaning": [
+    "石头"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lith' 源自希腊语 'lithos'，意为“石头”。在考古学或地质学中经常出现。比如“旧石器时代”和“新石器时代”都会用到它。你可以把它想象成一块沉甸甸的古代岩石。",
+  "derivatives": [
+    {
+      "word": "monolith",
+      "meaning": "独块巨石",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一的",
+          "type": "prefix"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lithograph",
+      "meaning": "石版画",
+      "breakdown": [
+        {
+          "text": "litho",
+          "meaning": "石头",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，画",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paleolithic",
+      "meaning": "旧石器时代的",
+      "breakdown": [
+        {
+          "text": "paleo",
+          "meaning": "古老的",
+          "type": "prefix"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neolithic",
+      "meaning": "新石器时代的",
+      "breakdown": [
+        {
+          "text": "neo",
+          "meaning": "新的",
+          "type": "prefix"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

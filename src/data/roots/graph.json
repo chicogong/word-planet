@@ -1,77 +1,148 @@
 {
-  "root": "graph, gram",
+  "id": "graph",
+  "root": "graph",
   "meaning": [
-    "write, draw (写，画，记录)"
+    "写",
+    "画",
+    "记录"
   ],
-  "origin": "Greek 'graphein'",
+  "origin": "From Greek graphein (γράφειν), meaning to write, scratch, or draw; related to graphē, meaning writing or a written record.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "graph 来自古希腊语 graphein，意思是“写、刻、画”。古人没有电脑和打印机，常把文字刻在石头或木板上，就像用笔“画出”信息。你可以想象 graph 是一支神奇的笔：它能写自传 autograph，能画地图 geography，也能记录光影 photograph。看到 graph，就想到“写写画画做记录”。",
   "derivatives": [
     {
+      "word": "graph",
+      "meaning": "图表；曲线图；用图表表示",
+      "breakdown": [
+        {
+          "text": "graph",
+          "meaning": "写；画；记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "graphic",
+      "meaning": "图画的；图像的；生动的",
+      "breakdown": [
+        {
+          "text": "graph",
+          "meaning": "写；画；记录",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "photograph",
+      "meaning": "照片；拍照",
+      "breakdown": [
+        {
+          "text": "photo",
+          "meaning": "光",
+          "type": "prefix"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；画；记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
       "word": "autograph",
+      "meaning": "亲笔签名",
       "breakdown": [
         {
           "text": "auto",
-          "type": "prefix",
-          "meaning": "self"
+          "meaning": "自己",
+          "type": "prefix"
         },
         {
           "text": "graph",
-          "type": "root",
-          "meaning": "write"
+          "meaning": "写；画；记录",
+          "type": "root"
         }
-      ],
-      "meaning": "A signature, especially that of a celebrity (亲笔签名)"
+      ]
+    },
+    {
+      "word": "biography",
+      "meaning": "传记",
+      "breakdown": [
+        {
+          "text": "bio",
+          "meaning": "生命；人生",
+          "type": "prefix"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "geography",
+      "meaning": "地理；地理学",
+      "breakdown": [
+        {
+          "text": "geo",
+          "meaning": "地球；土地",
+          "type": "prefix"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；画；记录",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示学科",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "paragraph",
+      "meaning": "段落",
       "breakdown": [
         {
           "text": "para",
-          "type": "prefix",
-          "meaning": "beside"
+          "meaning": "在旁边；辅助",
+          "type": "prefix"
         },
         {
           "text": "graph",
-          "type": "root",
-          "meaning": "write"
+          "meaning": "写；记录",
+          "type": "root"
         }
-      ],
-      "meaning": "A distinct section of a piece of writing (段落)"
+      ]
     },
     {
-      "word": "telegram",
+      "word": "telegraph",
+      "meaning": "电报；用电报发送",
       "breakdown": [
         {
           "text": "tele",
-          "type": "prefix",
-          "meaning": "distant"
+          "meaning": "远的；远距离",
+          "type": "prefix"
         },
         {
-          "text": "gram",
-          "type": "root",
-          "meaning": "written"
+          "text": "graph",
+          "meaning": "写；记录",
+          "type": "root"
         }
-      ],
-      "meaning": "A message sent by telegraph (电报)"
-    },
-    {
-      "word": "grammar",
-      "breakdown": [
-        {
-          "text": "gram",
-          "type": "root",
-          "meaning": "written"
-        },
-        {
-          "text": "mar",
-          "type": "suffix",
-          "meaning": "pertaining to"
-        }
-      ],
-      "meaning": "The whole system and structure of a language (语法)"
+      ]
     }
-  ],
-  "id": "graph",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Greek 'graphein'"
+  ]
 }

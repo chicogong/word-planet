@@ -1,0 +1,77 @@
+{
+  "id": "liber",
+  "root": "liber",
+  "meaning": [
+    "free (自由)"
+  ],
+  "origin": "Latin 'liber' (free)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'liber' 表示'自由'，也可和'书'相关。liberty 是自由，liberate 是解放。看到 liber，就想到摆脱束缚或打开知识之书。",
+  "derivatives": [
+    {
+      "word": "liberty",
+      "meaning": "自由",
+      "breakdown": [
+        {
+          "text": "liber",
+          "type": "root",
+          "meaning": "free"
+        },
+        {
+          "text": "ty",
+          "type": "suffix",
+          "meaning": "state of"
+        }
+      ]
+    },
+    {
+      "word": "liberal",
+      "meaning": "慷慨的，自由主义的",
+      "breakdown": [
+        {
+          "text": "liber",
+          "type": "root",
+          "meaning": "free"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ]
+    },
+    {
+      "word": "liberate",
+      "meaning": "解放",
+      "breakdown": [
+        {
+          "text": "liber",
+          "type": "root",
+          "meaning": "free"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make/do"
+        }
+      ]
+    },
+    {
+      "word": "deliver",
+      "meaning": "投递，拯救 (释放)",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "completely"
+        },
+        {
+          "text": "liver",
+          "type": "root",
+          "meaning": "free"
+        }
+      ]
+    }
+  ]
+}

@@ -1,82 +1,44 @@
 {
+  "id": "omni",
   "root": "omni",
-  "meaning": [
-    "all (全部)"
-  ],
-  "origin": "Latin 'omnis'",
+  "meaning": ["全部", "一切"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'omni' 来源于拉丁语，意思是'所有，全部'。在科幻小说或神话中，拥有神力的人往往是无所不知的（omniscient）和无所不能的（omnipotent）。",
   "derivatives": [
     {
-      "word": "omnipotent",
+      "word": "omnipresent",
+      "meaning": "无所不在的",
       "breakdown": [
-        {
-          "text": "omni",
-          "type": "root",
-          "meaning": "all"
-        },
-        {
-          "text": "potent",
-          "type": "root",
-          "meaning": "powerful"
-        }
-      ],
-      "meaning": "having unlimited power (全能的)"
+        {"text": "omni", "meaning": "全部，到处", "type": "prefix"},
+        {"text": "present", "meaning": "存在的，出席的", "type": "root"}
+      ]
     },
     {
-      "word": "omnipresent",
+      "word": "omnipotent",
+      "meaning": "无所不能的",
       "breakdown": [
-        {
-          "text": "omni",
-          "type": "root",
-          "meaning": "all"
-        },
-        {
-          "text": "present",
-          "type": "root",
-          "meaning": "being there"
-        }
-      ],
-      "meaning": "widely or constantly encountered (无所不在的)"
+        {"text": "omni", "meaning": "全部", "type": "prefix"},
+        {"text": "potent", "meaning": "有能力的", "type": "root"}
+      ]
     },
     {
       "word": "omniscient",
+      "meaning": "无所不知的",
       "breakdown": [
-        {
-          "text": "omni",
-          "type": "root",
-          "meaning": "all"
-        },
-        {
-          "text": "sci",
-          "type": "root",
-          "meaning": "know"
-        },
-        {
-          "text": "ent",
-          "type": "suffix",
-          "meaning": "state of"
-        }
-      ],
-      "meaning": "knowing everything (无所不知的)"
+        {"text": "omni", "meaning": "全部", "type": "prefix"},
+        {"text": "sci", "meaning": "知道，知识", "type": "root"},
+        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+      ]
     },
     {
       "word": "omnivore",
+      "meaning": "杂食动物",
       "breakdown": [
-        {
-          "text": "omni",
-          "type": "root",
-          "meaning": "all"
-        },
-        {
-          "text": "vore",
-          "type": "root",
-          "meaning": "eat/swallow"
-        }
-      ],
-      "meaning": "an animal or person that eats food of both plant and animal origin (杂食动物)"
+        {"text": "omni", "meaning": "全部", "type": "prefix"},
+        {"text": "vore", "meaning": "吃...", "type": "root"}
+      ]
     }
-  ],
-  "id": "omni",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'omnis'"
+  ]
 }

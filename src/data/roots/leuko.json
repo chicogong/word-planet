@@ -1,0 +1,141 @@
+{
+  "id": "leuko",
+  "root": "leuko",
+  "meaning": [
+    "白",
+    "白色的"
+  ],
+  "origin": "Greek leukos, meaning white or bright",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "leuko 来自希腊语 leukos，意思是“白色的、明亮的”。你可以想象医生在显微镜下观察血液时，看到一群“白色小卫士”——白细胞，它们保护身体对抗病菌。很多带 leuko 的词都和“白色”或“白细胞”有关。记住 leuko，就像记住身体里的白色守卫队！",
+  "derivatives": [
+    {
+      "word": "leukocyte",
+      "meaning": "白细胞",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的",
+          "type": "root"
+        },
+        {
+          "text": "cyte",
+          "meaning": "细胞",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukocytes",
+      "meaning": "白细胞，leukocyte 的复数形式",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的",
+          "type": "root"
+        },
+        {
+          "text": "cyte",
+          "meaning": "细胞",
+          "type": "suffix"
+        },
+        {
+          "text": "s",
+          "meaning": "复数后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukopenia",
+      "meaning": "白细胞减少症",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的，指白细胞",
+          "type": "root"
+        },
+        {
+          "text": "penia",
+          "meaning": "缺乏、减少",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukoderma",
+      "meaning": "白斑病，皮肤出现白色斑块的病症",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的",
+          "type": "root"
+        },
+        {
+          "text": "derma",
+          "meaning": "皮肤",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "leukoplakia",
+      "meaning": "黏膜白斑，常指出现在口腔等部位的白色斑块",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的",
+          "type": "root"
+        },
+        {
+          "text": "plak",
+          "meaning": "斑块、片状物",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "疾病或状态名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukorrhea",
+      "meaning": "白带，阴道白色分泌物",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的",
+          "type": "root"
+        },
+        {
+          "text": "rrhea",
+          "meaning": "流出、分泌",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "leukocytosis",
+      "meaning": "白细胞增多症",
+      "breakdown": [
+        {
+          "text": "leuko",
+          "meaning": "白色的，指白细胞",
+          "type": "root"
+        },
+        {
+          "text": "cyt",
+          "meaning": "细胞",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "异常状态或疾病",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

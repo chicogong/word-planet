@@ -1,0 +1,78 @@
+{
+  "id": "narco",
+  "root": "narco",
+  "meaning": [
+    "睡眠",
+    "麻木"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'narco' 源自希腊语，意为“麻木”或“睡眠”。想象一种神奇的药水，喝下去就会让人昏昏欲睡。记住：'narco' 就像一张催眠的网，让人失去知觉！",
+  "derivatives": [
+    {
+      "word": "narcotic",
+      "meaning": "麻醉剂，致幻的",
+      "breakdown": [
+        {
+          "text": "narco",
+          "meaning": "麻木",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "narcolepsy",
+      "meaning": "嗜睡症",
+      "breakdown": [
+        {
+          "text": "narco",
+          "meaning": "睡眠",
+          "type": "root"
+        },
+        {
+          "text": "lepsy",
+          "meaning": "发作，疾病",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "narcosis",
+      "meaning": "麻醉状态，昏迷",
+      "breakdown": [
+        {
+          "text": "narco",
+          "meaning": "麻木，睡眠",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "narcotize",
+      "meaning": "使麻醉",
+      "breakdown": [
+        {
+          "text": "narco",
+          "meaning": "麻木",
+          "type": "root"
+        },
+        {
+          "text": "tize",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

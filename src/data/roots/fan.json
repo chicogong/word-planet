@@ -1,0 +1,89 @@
+{
+  "id": "fan",
+  "root": "fan",
+  "meaning": [
+    "神庙",
+    "狂热"
+  ],
+  "origin": "Latin",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fan' 来源于拉丁语 'fanum'，意思是 '神庙'。在神庙中人们会表现出无比的虔诚和热情，这就演变成了 fanatic（狂热者）的词义，而今天我们常说的 fan（粉丝）就是由此缩写而来的！",
+  "derivatives": [
+    {
+      "word": "fanatic",
+      "meaning": "狂热者，盲信者",
+      "breakdown": [
+        {
+          "text": "fan",
+          "meaning": "神庙（引申为狂热）",
+          "type": "root"
+        },
+        {
+          "text": "atic",
+          "meaning": "形容词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "profane",
+      "meaning": "亵渎的，世俗的",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，表示 '在...前面（神庙外）'",
+          "type": "prefix"
+        },
+        {
+          "text": "fane",
+          "meaning": "神庙",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "profanation",
+      "meaning": "亵渎，玷污",
+      "breakdown": [
+        {
+          "text": "profan",
+          "meaning": "世俗",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fanaticism",
+      "meaning": "狂热，盲从",
+      "breakdown": [
+        {
+          "text": "fanatic",
+          "meaning": "狂热者",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示主义或行为",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fan",
+      "meaning": "狂热爱好者，粉丝",
+      "breakdown": [
+        {
+          "text": "fan",
+          "meaning": "缩写自 fanatic",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

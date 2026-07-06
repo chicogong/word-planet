@@ -1,0 +1,141 @@
+{
+  "id": "ophthalm",
+  "root": "ophthalm",
+  "meaning": [
+    "眼睛",
+    "眼科"
+  ],
+  "origin": "Ancient Greek ophthalmos (ὀφθαλμός), meaning eye; later used in Latin and Modern Latin medical terms as ophthalm-",
+  "level": "托福雅思/医学英语入门",
+  "ageRange": "15-18岁",
+  "story": "ophthalm 来自古希腊语 ophthalmos，意思是“眼睛”。你可以想象一个医生拿着小灯照进眼睛，说：“哦！看眼睛要用 ophthalm！”所以看到 ophthalm，就联想到眼睛、眼科和视力检查。",
+  "derivatives": [
+    {
+      "word": "ophthalmology",
+      "meaning": "眼科学",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "……学，学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmologist",
+      "meaning": "眼科医生",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "ologist",
+          "meaning": "某学科的专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmic",
+      "meaning": "眼睛的；眼科的",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "……的，形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmoscope",
+      "meaning": "检眼镜，眼底镜",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "scope",
+          "meaning": "观察仪器，镜",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmoscopy",
+      "meaning": "检眼镜检查；眼底检查",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "scopy",
+          "meaning": "用仪器观察或检查",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmologic",
+      "meaning": "眼科学的；与眼科有关的",
+      "breakdown": [
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "ologic",
+          "meaning": "与某学科有关的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exophthalmos",
+      "meaning": "突眼症，眼球突出",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外，出来",
+          "type": "prefix"
+        },
+        {
+          "text": "ophthalm",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "os",
+          "meaning": "医学名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

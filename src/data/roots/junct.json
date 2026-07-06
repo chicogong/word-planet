@@ -1,0 +1,83 @@
+{
+  "id": "junct",
+  "root": "junct",
+  "meaning": [
+    "连接",
+    "结合"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'junct' 是 'join' 的变体，源自拉丁语 'junctus'。它强调事物之间的连接关系，比如两条铁路的交汇处（junction）。",
+  "derivatives": [
+    {
+      "word": "junction",
+      "meaning": "连接处，交叉路口",
+      "breakdown": [
+        {
+          "text": "junct",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示状态或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "conjunction",
+      "meaning": "结合，连词",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，表示 '共同'",
+          "type": "prefix"
+        },
+        {
+          "text": "junct",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adjunct",
+      "meaning": "附属物，助手",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，表示 '靠近' 或 '朝向'",
+          "type": "prefix"
+        },
+        {
+          "text": "junct",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "disjunct",
+      "meaning": "分离的，断开的",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，表示 '分开' 或 '否定'",
+          "type": "prefix"
+        },
+        {
+          "text": "junct",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

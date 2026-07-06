@@ -1,0 +1,88 @@
+{
+  "id": "hosp",
+  "root": "hosp",
+  "meaning": [
+    "客人"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'hosp' 源自拉丁语 'hospes'，既指'客人'也指'主人'。在这个基础上发展出了许多与招待、医疗和关怀相关的词汇。",
+  "derivatives": [
+    {
+      "word": "hospital",
+      "meaning": "医院",
+      "breakdown": [
+        {
+          "text": "hospit",
+          "meaning": "客人",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hospitality",
+      "meaning": "好客，殷勤",
+      "breakdown": [
+        {
+          "text": "hospital",
+          "meaning": "好客的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hospitable",
+      "meaning": "好客的",
+      "breakdown": [
+        {
+          "text": "hospit",
+          "meaning": "客人",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hostel",
+      "meaning": "青年旅舍",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "客人",
+          "type": "root"
+        },
+        {
+          "text": "el",
+          "meaning": "名词后缀，场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "host",
+      "meaning": "主人，主持人",
+      "breakdown": [
+        {
+          "text": "host",
+          "meaning": "客人（现引申为主人）",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

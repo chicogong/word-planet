@@ -1,0 +1,88 @@
+{
+  "id": "ept",
+  "root": "ept",
+  "meaning": [
+    "适应",
+    "能力"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ept' 是 'apt' 的变体，同样表示'能力'或'适应'。例如 adept（内行的，熟练的）就是形容一个人能力很强，而 inept 则是指缺乏能力的、笨拙的。",
+  "derivatives": [
+    {
+      "word": "adept",
+      "meaning": "熟练的，内行的",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，表示去，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "ept",
+          "meaning": "能力",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "inept",
+      "meaning": "笨拙的，无能的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示不",
+          "type": "prefix"
+        },
+        {
+          "text": "ept",
+          "meaning": "能力",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "ineptitude",
+      "meaning": "笨拙，无能",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示不",
+          "type": "prefix"
+        },
+        {
+          "text": "ept",
+          "meaning": "能力",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ineptly",
+      "meaning": "无能地",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示不",
+          "type": "prefix"
+        },
+        {
+          "text": "ept",
+          "meaning": "能力",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

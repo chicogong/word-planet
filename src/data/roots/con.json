@@ -1,0 +1,78 @@
+{
+  "id": "con",
+  "root": "con",
+  "meaning": [
+    "共同",
+    "一起"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "'con' 是 'com' 的变体，意思也是 '共同，一起'。把事物 '一起' 连起来就是 '连接'（connect），把材料 '一起' 堆砌就是 '建造'（construct）。",
+  "derivatives": [
+    {
+      "word": "connect",
+      "meaning": "连接",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "绑，连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "construct",
+      "meaning": "建造，构造",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "struct",
+          "meaning": "建造",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "conclude",
+      "meaning": "得出结论，结束",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "clude",
+          "meaning": "关闭",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "contain",
+      "meaning": "包含，容纳",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "握住，保持",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,99 @@
+{
+  "id": "cide",
+  "root": "cide",
+  "meaning": [
+    "杀",
+    "切"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'cide' 来源于拉丁语 'caedere'，意思是 '杀' 或 '切开'。我们常见的很多词都带有它：比如自杀（suicide）、杀虫剂（pesticide）。同时，由于 '切' 有一刀两断、做出决断的意思，所以 'decide' 就是 '决定'。",
+  "derivatives": [
+    {
+      "word": "suicide",
+      "meaning": "自杀",
+      "breakdown": [
+        {
+          "text": "sui",
+          "meaning": "自己",
+          "type": "prefix"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "homicide",
+      "meaning": "杀人，谋杀",
+      "breakdown": [
+        {
+          "text": "homi",
+          "meaning": "人",
+          "type": "prefix"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pesticide",
+      "meaning": "杀虫剂，农药",
+      "breakdown": [
+        {
+          "text": "pest",
+          "meaning": "害虫",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词素",
+          "type": "suffix"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "decide",
+      "meaning": "决定，判断",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "cide",
+          "meaning": "切断（引申为做决定）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "genocide",
+      "meaning": "种族灭绝",
+      "breakdown": [
+        {
+          "text": "geno",
+          "meaning": "种族，基因",
+          "type": "root"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

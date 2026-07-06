@@ -1,0 +1,109 @@
+{
+  "id": "nihil",
+  "root": "nihil",
+  "meaning": [
+    "无",
+    "没有什么"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nihil' 源自拉丁语，意思是“什么都没有”或“虚无”。想象一个空空如也的盒子，或者一阵把所有东西都吹散的风。记住：'nihil' 代表着从有到无，或者彻头彻尾的“零”！",
+  "derivatives": [
+    {
+      "word": "annihilate",
+      "meaning": "消灭，毁灭",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "使...",
+          "type": "prefix"
+        },
+        {
+          "text": "nihil",
+          "meaning": "无",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "annihilation",
+      "meaning": "毁灭，溃灭",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "使...",
+          "type": "prefix"
+        },
+        {
+          "text": "nihil",
+          "meaning": "无",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nihilism",
+      "meaning": "虚无主义",
+      "breakdown": [
+        {
+          "text": "nihil",
+          "meaning": "无",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示主义",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nihilist",
+      "meaning": "虚无主义者",
+      "breakdown": [
+        {
+          "text": "nihil",
+          "meaning": "无",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "annihilator",
+      "meaning": "破坏者，歼灭者",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "使...",
+          "type": "prefix"
+        },
+        {
+          "text": "nihil",
+          "meaning": "无",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示人或物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

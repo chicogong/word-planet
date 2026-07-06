@@ -1,0 +1,93 @@
+{
+  "id": "vor",
+  "root": "vor",
+  "meaning": [
+    "吃",
+    "吞噬"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vor' 简直就是一个大胃王！它来源于拉丁语，意思是'吃'或'吞噬'。食肉动物（carnivore）爱吃肉，食草动物（herbivore）爱吃草。只要有 'vor'，就跟吃脱不了干系！",
+  "derivatives": [
+    {
+      "word": "devour",
+      "meaning": "狼吞虎咽地吃，吞食",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，完全，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "vour",
+          "meaning": "吃，vor的变体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "carnivore",
+      "meaning": "食肉动物",
+      "breakdown": [
+        {
+          "text": "carni",
+          "meaning": "肉",
+          "type": "root"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "herbivore",
+      "meaning": "食草动物",
+      "breakdown": [
+        {
+          "text": "herbi",
+          "meaning": "草",
+          "type": "root"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "omnivore",
+      "meaning": "杂食动物",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全，都",
+          "type": "prefix"
+        },
+        {
+          "text": "vor",
+          "meaning": "吃",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

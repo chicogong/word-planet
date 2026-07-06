@@ -1,0 +1,93 @@
+{
+  "id": "cub",
+  "root": "cub",
+  "meaning": [
+    "躺下",
+    "孵化"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cub' 和 'cumb' 同源，意为 '躺下'。鸟儿 '躺' 在蛋上就是 '孵化'（incubate），而在办公室里用来 '坐躺休息' 的小房间就演变成了如今的 '小隔间'（cubicle）。",
+  "derivatives": [
+    {
+      "word": "incubate",
+      "meaning": "孵化，潜伏",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "在...里",
+          "type": "prefix"
+        },
+        {
+          "text": "cub",
+          "meaning": "躺下",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incubator",
+      "meaning": "孵化器，早产儿保育箱",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "在...里",
+          "type": "prefix"
+        },
+        {
+          "text": "cub",
+          "meaning": "躺下",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示机器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "concubine",
+      "meaning": "妾，情妇",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "cub",
+          "meaning": "躺下",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cubicle",
+      "meaning": "小隔间，工作位",
+      "breakdown": [
+        {
+          "text": "cub",
+          "meaning": "躺下，休息",
+          "type": "root"
+        },
+        {
+          "text": "icle",
+          "meaning": "名词后缀，表示小",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cubare, meaning to lie down."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "iso",
+  "root": "iso",
+  "meaning": [
+    "相等",
+    "相同"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀词根 'iso' 源自希腊语 'isos'，意为 '相等的' 或 '相同的'。在科学词汇中它非常常见。比如 'isotope'（同位素）指的是在元素周期表中处于相同位置的原子，'isosceles'（等腰三角形）则是有两条相等的边。'iso' 永远追求平衡与对等！",
+  "derivatives": [
+    {
+      "word": "isotope",
+      "meaning": "同位素",
+      "breakdown": [
+        {
+          "text": "iso",
+          "meaning": "相同，相等",
+          "type": "prefix"
+        },
+        {
+          "text": "tope",
+          "meaning": "位置",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "isosceles",
+      "meaning": "等腰的",
+      "breakdown": [
+        {
+          "text": "iso",
+          "meaning": "相等",
+          "type": "prefix"
+        },
+        {
+          "text": "sceles",
+          "meaning": "腿，边",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "isotherm",
+      "meaning": "等温线",
+      "breakdown": [
+        {
+          "text": "iso",
+          "meaning": "相等",
+          "type": "prefix"
+        },
+        {
+          "text": "therm",
+          "meaning": "温度，热",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "isobar",
+      "meaning": "等压线",
+      "breakdown": [
+        {
+          "text": "iso",
+          "meaning": "相等",
+          "type": "prefix"
+        },
+        {
+          "text": "bar",
+          "meaning": "重量，压力",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -94,7 +94,7 @@
           "type": "prefix"
         },
         {
-          "text": "term",
+          "text": "termin",
           "meaning": "边界",
           "type": "root"
         },
@@ -147,5 +147,6 @@
         }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

@@ -1,0 +1,137 @@
+{
+  "id": "gluco",
+  "root": "gluco",
+  "meaning": [
+    "甜",
+    "葡萄糖",
+    "糖"
+  ],
+  "origin": "From Greek glykys/glukus, meaning sweet. In scientific English, gluc-/gluco-/glucos- are related forms used for glucose and sugar chemistry.",
+  "level": "高中、四六级、医学/生物拓展",
+  "ageRange": "15-18岁",
+  "story": "gluco 来自希腊语 glykys，意思是“甜的”。你可以把它想象成一颗闪闪发光的葡萄糖糖果：看到 gluco，就想到“甜甜的糖”。在生物和医学英语中，gluco 常常和血糖、葡萄糖、糖代谢有关，比如 glucometer 就是测血糖的仪器。记住：gluco 出现，糖分多半也出现！",
+  "derivatives": [
+    {
+      "word": "glucose",
+      "meaning": "葡萄糖；血糖中的主要糖类",
+      "breakdown": [
+        {
+          "text": "gluc",
+          "meaning": "甜；葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "ose",
+          "meaning": "糖类名词后缀，表示一种糖",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glucometer",
+      "meaning": "血糖仪；葡萄糖测量仪",
+      "breakdown": [
+        {
+          "text": "gluco",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量工具；计量器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glucosamine",
+      "meaning": "葡萄糖胺；一种常见的关节保健成分",
+      "breakdown": [
+        {
+          "text": "glucos",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "amine",
+          "meaning": "胺，一类含氮化合物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glucocorticoid",
+      "meaning": "糖皮质激素；与糖代谢和抗炎有关的激素",
+      "breakdown": [
+        {
+          "text": "gluco",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "cortic",
+          "meaning": "皮质的，指肾上腺皮质",
+          "type": "root"
+        },
+        {
+          "text": "oid",
+          "meaning": "像……的；具有……性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glucokinase",
+      "meaning": "葡萄糖激酶；帮助葡萄糖代谢的一种酶",
+      "breakdown": [
+        {
+          "text": "gluco",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "kinase",
+          "meaning": "激酶，一类酶",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glucoside",
+      "meaning": "葡萄糖苷；含有葡萄糖成分的化合物",
+      "breakdown": [
+        {
+          "text": "glucos",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "ide",
+          "meaning": "化学名词后缀，表示某类化合物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gluconeogenesis",
+      "meaning": "糖异生；身体制造新葡萄糖的过程",
+      "breakdown": [
+        {
+          "text": "gluco",
+          "meaning": "葡萄糖；糖",
+          "type": "root"
+        },
+        {
+          "text": "neo",
+          "meaning": "新的",
+          "type": "prefix"
+        },
+        {
+          "text": "genesis",
+          "meaning": "产生；形成",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

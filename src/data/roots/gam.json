@@ -1,0 +1,97 @@
+{
+  "id": "gam",
+  "root": "gam",
+  "meaning": [
+    "婚姻"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'gam' 意为 '婚姻'。加上不同的数字前缀，就能表达不同的婚姻制度。比如 mono（一）加上 gam 就是一夫一妻制，poly（多）加上 gam 就是多婚制。",
+  "derivatives": [
+    {
+      "word": "monogamy",
+      "meaning": "一夫一妻制",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "前缀，单一",
+          "type": "prefix"
+        },
+        {
+          "text": "gam",
+          "meaning": "婚姻",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polygamy",
+      "meaning": "一夫多妻制，多婚",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "前缀，多",
+          "type": "prefix"
+        },
+        {
+          "text": "gam",
+          "meaning": "婚姻",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bigamy",
+      "meaning": "重婚罪",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "前缀，两个",
+          "type": "prefix"
+        },
+        {
+          "text": "gam",
+          "meaning": "婚姻",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exogamy",
+      "meaning": "异族通婚",
+      "breakdown": [
+        {
+          "text": "exo",
+          "meaning": "前缀，外部",
+          "type": "prefix"
+        },
+        {
+          "text": "gam",
+          "meaning": "婚姻",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek gamos, meaning marriage."
+}

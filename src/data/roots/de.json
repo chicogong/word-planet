@@ -1,0 +1,95 @@
+{
+  "id": "de",
+  "root": "de",
+  "meaning": [
+    "向下",
+    "离开",
+    "去除"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀 'de' 来自拉丁语，表示 '向下'、'离开' 或 '相反'。比如森林被砍伐（deforest）就是去除了森林；心情低落（depress）就是情绪被压下去。'de' 总是带有一种向下的、减少的意味。",
+  "derivatives": [
+    {
+      "word": "descend",
+      "meaning": "下降，下来",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "depress",
+      "meaning": "使沮丧，压下",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "press",
+          "meaning": "压",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "deduct",
+      "meaning": "扣除，减去",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去除，向下",
+          "type": "prefix"
+        },
+        {
+          "text": "duct",
+          "meaning": "引导",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "detach",
+      "meaning": "分离，拆开",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "离开，去除",
+          "type": "prefix"
+        },
+        {
+          "text": "tach",
+          "meaning": "钉子，附着",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "deforest",
+      "meaning": "采伐森林，清除树木",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去除",
+          "type": "prefix"
+        },
+        {
+          "text": "forest",
+          "meaning": "森林",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

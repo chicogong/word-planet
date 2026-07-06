@@ -7,7 +7,7 @@
   "origin": "Latin 'struere' (to build)",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "Imagine a construction site with cranes and hard hats. The root 'struct' is the builder of words. You 'construct' a building by putting pieces together, and you 'instruct' someone by building knowledge in their mind.",
+  "story": "词根 'struct' 表示'建造、结构'。construct 是建造，structure 是结构，destroy 则是拆毁结构。看到 struct，就想到积木一块块搭起来。",
   "derivatives": [
     {
       "word": "construct",
@@ -40,6 +40,59 @@
         }
       ],
       "meaning": "破坏 (tear down a building)"
+    },
+    {
+      "word": "structure",
+      "breakdown": [
+        {
+          "text": "struct",
+          "type": "root",
+          "meaning": "build"
+        },
+        {
+          "text": "ure",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "结构，构造 (built arrangement)"
+    },
+    {
+      "word": "instruction",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "into"
+        },
+        {
+          "text": "struct",
+          "type": "root",
+          "meaning": "build"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "指导，说明 (building knowledge in someone)"
+    },
+    {
+      "word": "obstruct",
+      "breakdown": [
+        {
+          "text": "ob",
+          "type": "prefix",
+          "meaning": "against"
+        },
+        {
+          "text": "struct",
+          "type": "root",
+          "meaning": "build"
+        }
+      ],
+      "meaning": "阻塞，妨碍 (build against)"
     }
   ]
 }

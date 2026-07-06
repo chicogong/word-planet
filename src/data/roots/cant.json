@@ -1,0 +1,82 @@
+{
+  "id": "cant",
+  "root": "cant",
+  "meaning": [
+    "唱"
+  ],
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'cant' 意思是'唱'。在古代，许多仪式、咒语都是由祭司'唱'出来的，所以咒语（incantation）就包含这个词根。音乐作品中的清唱剧（cantata）也离不开'唱'。",
+  "derivatives": [
+    {
+      "word": "cantata",
+      "meaning": "清唱剧",
+      "breakdown": [
+        {
+          "text": "cant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "ata",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "canto",
+      "meaning": "篇，章（长诗的一部分）",
+      "breakdown": [
+        {
+          "text": "cant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "canticle",
+      "meaning": "颂歌",
+      "breakdown": [
+        {
+          "text": "cant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "icle",
+          "meaning": "小词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incantation",
+      "meaning": "咒语",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示进入",
+          "type": "prefix"
+        },
+        {
+          "text": "cant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cantare, meaning to sing."
+}

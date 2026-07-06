@@ -1,0 +1,78 @@
+{
+  "id": "famili",
+  "root": "famili",
+  "meaning": [
+    "家庭",
+    "亲密"
+  ],
+  "origin": "Latin",
+  "level": "小学",
+  "ageRange": "8-12岁",
+  "story": "词根 'famili' 源于拉丁语，指代 '家庭'。家人是我们最亲密的人，因此凡是与家庭相关的，都会让人感到 familiar（熟悉的，亲切的）。只要和家人在一起，哪里都是避风港！",
+  "derivatives": [
+    {
+      "word": "family",
+      "meaning": "家庭，家族",
+      "breakdown": [
+        {
+          "text": "famil",
+          "meaning": "家庭",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "familiar",
+      "meaning": "熟悉的，亲近的",
+      "breakdown": [
+        {
+          "text": "famili",
+          "meaning": "家庭",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "familiarize",
+      "meaning": "使熟悉",
+      "breakdown": [
+        {
+          "text": "familiar",
+          "meaning": "熟悉的",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示 '使...'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "familiarity",
+      "meaning": "熟悉，亲密",
+      "breakdown": [
+        {
+          "text": "familiar",
+          "meaning": "熟悉的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

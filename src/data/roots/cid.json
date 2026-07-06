@@ -9,7 +9,7 @@
   "origin": "Latin 'cadere' (to fall) or 'caedere' (to cut, kill)",
   "level": "四六级",
   "ageRange": "18+岁",
-  "story": "The root 'cid' is quite dark, meaning to fall, cut, or kill. An 'accident' is something unexpected that falls upon you. 'Suicide' means to kill oneself, and a 'pesticide' kills pests.",
+  "story": "词根 'cid' 有'落下、切、杀'等含义，来源和 cadere、caedere 有关。accident 像意外'落到'身上，pesticide 是杀虫剂。这个词根常出现在带有突然、切断或消灭意味的词里。",
   "derivatives": [
     {
       "word": "accident",
@@ -53,10 +53,73 @@
         {
           "text": "e",
           "type": "suffix",
-          "meaning": ""
+          "meaning": "名词后缀"
         }
       ],
       "meaning": "杀虫剂 (pest killer)"
+    },
+    {
+      "word": "decide",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "off, away"
+        },
+        {
+          "text": "cid",
+          "type": "root",
+          "meaning": "cut"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "拼写补足"
+        }
+      ],
+      "meaning": "决定 (cut off other choices)"
+    },
+    {
+      "word": "homicide",
+      "breakdown": [
+        {
+          "text": "homi",
+          "type": "root",
+          "meaning": "person"
+        },
+        {
+          "text": "cid",
+          "type": "root",
+          "meaning": "kill"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "杀人，杀人罪 (person killing)"
+    },
+    {
+      "word": "suicide",
+      "breakdown": [
+        {
+          "text": "sui",
+          "type": "root",
+          "meaning": "self"
+        },
+        {
+          "text": "cid",
+          "type": "root",
+          "meaning": "kill"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "自杀 (self killing)"
     }
   ]
 }

@@ -1,0 +1,79 @@
+{
+  "id": "gubern",
+  "root": "gubern",
+  "meaning": [
+    "统治",
+    "管理",
+    "掌舵"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'gubern' 源于拉丁语，最初指代'在船上掌舵'。后来引申为'管理'或'统治'一个国家或组织，就像掌舵一艘大船一样。",
+  "derivatives": [
+    {
+      "word": "govern",
+      "meaning": "统治，管理",
+      "breakdown": [
+        {
+          "text": "govern",
+          "meaning": "管理（gubern的变体）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "governor",
+      "meaning": "统治者，州长",
+      "breakdown": [
+        {
+          "text": "govern",
+          "meaning": "管理",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "government",
+      "meaning": "政府",
+      "breakdown": [
+        {
+          "text": "govern",
+          "meaning": "统治，管理",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示机构或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gubernatorial",
+      "meaning": "州长的",
+      "breakdown": [
+        {
+          "text": "gubern",
+          "meaning": "统治，管理",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

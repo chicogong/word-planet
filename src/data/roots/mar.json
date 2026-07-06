@@ -1,0 +1,45 @@
+{
+  "id": "mar",
+  "root": "mar",
+  "meaning": ["海"],
+  "origin": "拉丁语",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mar' 源自拉丁语 'mare'，意为'海洋'。人类自古就对广阔的大海充满向往。带有 'mar' 的单词都和海洋有关，比如潜水艇（submarine）就是在海面下航行的，而水手（mariner）则是在海上工作的人。",
+  "derivatives": [
+    {
+      "word": "marine",
+      "meaning": "海洋的，海产的",
+      "breakdown": [
+        {"text": "mar", "meaning": "海", "type": "root"},
+        {"text": "ine", "meaning": "形容词后缀，属于...的", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "submarine",
+      "meaning": "潜水艇，海下的",
+      "breakdown": [
+        {"text": "sub", "meaning": "在...下面", "type": "prefix"},
+        {"text": "mar", "meaning": "海", "type": "root"},
+        {"text": "ine", "meaning": "名词/形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mariner",
+      "meaning": "水手，海员",
+      "breakdown": [
+        {"text": "mar", "meaning": "海", "type": "root"},
+        {"text": "in", "meaning": "连接成分", "type": "suffix"},
+        {"text": "er", "meaning": "名词后缀，表示人", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "maritime",
+      "meaning": "海事的，海运的",
+      "breakdown": [
+        {"text": "mari", "meaning": "海", "type": "root"},
+        {"text": "time", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

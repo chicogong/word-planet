@@ -1,0 +1,83 @@
+{
+  "id": "scend",
+  "root": "scend",
+  "meaning": [
+    "爬",
+    "攀登"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'scend' 源自拉丁语，意为 '爬' 或 '攀登'。当我们向上走时，就是上升（ascend）；而下楼梯或者太阳落山，就是下降（descend）。人生就像爬山，有时 ascend，有时 descend，甚至超越（transcend）自我！",
+  "derivatives": [
+    {
+      "word": "ascend",
+      "meaning": "上升，攀登",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "向上，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "descend",
+      "meaning": "下降",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "transcend",
+      "meaning": "超越，胜过",
+      "breakdown": [
+        {
+          "text": "tran",
+          "meaning": "跨越，超过",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "descendant",
+      "meaning": "后代，子孙",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "scend",
+          "meaning": "爬",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

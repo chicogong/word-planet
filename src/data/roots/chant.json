@@ -1,0 +1,77 @@
+{
+  "id": "chant",
+  "root": "chant",
+  "meaning": [
+    "唱"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'chant' 是 'cant' 的法语变体，同样表示'唱'。迷人的歌声往往仿佛带有魔力，所以 enchant（施魔法，使着迷）就是用美妙的歌声把人深深吸引住！",
+  "derivatives": [
+    {
+      "word": "chant",
+      "meaning": "圣歌，吟唱",
+      "breakdown": [
+        {
+          "text": "chant",
+          "meaning": "唱",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "enchant",
+      "meaning": "施魔法，使着迷",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，表示使...",
+          "type": "prefix"
+        },
+        {
+          "text": "chant",
+          "meaning": "唱",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "enchantment",
+      "meaning": "魔法，魅力",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "chant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chanter",
+      "meaning": "歌唱者",
+      "breakdown": [
+        {
+          "text": "chant",
+          "meaning": "唱",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "French-derived root; verify exact source form before classroom citation."
+}

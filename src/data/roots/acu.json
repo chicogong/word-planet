@@ -1,0 +1,94 @@
+{
+  "id": "acu",
+  "root": "acu",
+  "meaning": [
+    "尖锐",
+    "敏锐"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'acu' 也表示'尖'！它和针（needle）有关。比如中医的针灸（acupuncture）就是用尖尖的针来治病；而如果你的思维很敏锐（acute），说明你的大脑像针尖一样锐利。'acu' 就是让你保持敏锐的小秘密！",
+  "derivatives": [
+    {
+      "word": "acute",
+      "meaning": "敏锐的，急性的，尖的",
+      "breakdown": [
+        {
+          "text": "acu",
+          "meaning": "尖锐",
+          "type": "root"
+        },
+        {
+          "text": "te",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acupuncture",
+      "meaning": "针灸",
+      "breakdown": [
+        {
+          "text": "acu",
+          "meaning": "尖",
+          "type": "root"
+        },
+        {
+          "text": "puncture",
+          "meaning": "刺穿",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "acumen",
+      "meaning": "敏锐，聪明",
+      "breakdown": [
+        {
+          "text": "acu",
+          "meaning": "尖锐",
+          "type": "root"
+        },
+        {
+          "text": "men",
+          "meaning": "名词后缀，表示结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acuminate",
+      "meaning": "使尖锐",
+      "breakdown": [
+        {
+          "text": "acumin",
+          "meaning": "尖锐，acu变体",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acuity",
+      "meaning": "敏锐，尖锐度",
+      "breakdown": [
+        {
+          "text": "acu",
+          "meaning": "尖锐，敏锐",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin acus/acuere, commonly taught as needle, sharp, or sharpen."
+}

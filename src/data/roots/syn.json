@@ -1,0 +1,142 @@
+{
+  "id": "syn",
+  "root": "syn",
+  "meaning": [
+    "一起",
+    "共同",
+    "同时"
+  ],
+  "origin": "Greek syn, meaning with, together",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "syn 来自希腊语，意思是“一起、共同”。你可以把它想象成一群学生喊着“syn！syn！”一起做事：一起记单词就是 synonym 近义词，一起按时间走就是 synchronize 同步，一起把想法放在一起就是 synthesis 综合。看到 syn，就先想到“大家在一起”。",
+  "derivatives": [
+    {
+      "word": "synonym",
+      "meaning": "同义词，近义词",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，相同",
+          "type": "root"
+        },
+        {
+          "text": "onym",
+          "meaning": "名字，词语",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "syntax",
+      "meaning": "句法，语法结构",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，共同",
+          "type": "root"
+        },
+        {
+          "text": "tax",
+          "meaning": "安排，排列",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "synthesis",
+      "meaning": "综合，合成",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，共同",
+          "type": "root"
+        },
+        {
+          "text": "thesis",
+          "meaning": "放置，提出的观点",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "synthetic",
+      "meaning": "合成的，人造的",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，共同",
+          "type": "root"
+        },
+        {
+          "text": "thet",
+          "meaning": "放置",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synchronize",
+      "meaning": "使同步，使同时发生",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，同时",
+          "type": "root"
+        },
+        {
+          "text": "chron",
+          "meaning": "时间",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示“使成为”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synergy",
+      "meaning": "协同作用，合作产生的更好效果",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，共同",
+          "type": "root"
+        },
+        {
+          "text": "erg",
+          "meaning": "工作",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "syndrome",
+      "meaning": "综合征，一组同时出现的症状",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "一起，同时",
+          "type": "root"
+        },
+        {
+          "text": "drome",
+          "meaning": "跑，过程",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

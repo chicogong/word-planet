@@ -1,0 +1,114 @@
+{
+  "id": "nect",
+  "root": "nect",
+  "meaning": [
+    "连接",
+    "绑"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'nect' 源自拉丁语 'nectere'，意为“绑”或“连接”。想象两根绳子被打上一个结，或者两座城市之间建起了一座桥梁。记住：'nect' 就像一个万能胶水，把不同的事物紧紧联系在一起！",
+  "derivatives": [
+    {
+      "word": "connect",
+      "meaning": "连接，联系",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "connection",
+      "meaning": "连接，关系",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "disconnect",
+      "meaning": "断开，切断",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reconnect",
+      "meaning": "重新连接",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新",
+          "type": "prefix"
+        },
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "connector",
+      "meaning": "连接器，接头",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nect",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

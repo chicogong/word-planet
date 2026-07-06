@@ -1,0 +1,78 @@
+{
+  "id": "lux",
+  "root": "lux",
+  "meaning": [
+    "奢华",
+    "过量"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lux' 来源于拉丁语 'luxus'，意思是“过剩”或者“奢华”。想象一桌堆满山珍海味的豪华晚宴，这种丰富的状态就是 'luxury'（奢侈）！",
+  "derivatives": [
+    {
+      "word": "luxury",
+      "meaning": "奢侈，奢华",
+      "breakdown": [
+        {
+          "text": "lux",
+          "meaning": "奢华，过剩",
+          "type": "root"
+        },
+        {
+          "text": "ury",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luxurious",
+      "meaning": "奢侈的，豪华的",
+      "breakdown": [
+        {
+          "text": "luxur",
+          "meaning": "奢华",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luxuriant",
+      "meaning": "繁茂的，丰富的",
+      "breakdown": [
+        {
+          "text": "luxur",
+          "meaning": "丰富，过剩",
+          "type": "root"
+        },
+        {
+          "text": "iant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luxuriate",
+      "meaning": "尽情享受，繁茂生长",
+      "breakdown": [
+        {
+          "text": "luxur",
+          "meaning": "奢华",
+          "type": "root"
+        },
+        {
+          "text": "iate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

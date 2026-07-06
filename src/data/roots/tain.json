@@ -1,7 +1,10 @@
 {
   "id": "tain",
   "root": "tain",
-  "meaning": ["拿住", "保持"],
+  "meaning": [
+    "拿住",
+    "保持"
+  ],
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'tain' 源自拉丁语 'tenere'，意思是'拿住'或'保持'。就像用手紧紧握住一样。比如 contain 就是把东西'拿住'在里面，即'包含'。",
@@ -10,33 +13,66 @@
       "word": "contain",
       "meaning": "包含，容纳",
       "breakdown": [
-        {"text": "con", "meaning": "共同，一起", "type": "prefix"},
-        {"text": "tain", "meaning": "拿住", "type": "root"}
+        {
+          "text": "con",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "拿住",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "maintain",
       "meaning": "维持，保养",
       "breakdown": [
-        {"text": "main", "meaning": "手", "type": "prefix"},
-        {"text": "tain", "meaning": "拿住，保持", "type": "root"}
+        {
+          "text": "main",
+          "meaning": "手",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "拿住，保持",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "retain",
       "meaning": "保留，保持",
       "breakdown": [
-        {"text": "re", "meaning": "向后，往回", "type": "prefix"},
-        {"text": "tain", "meaning": "拿住", "type": "root"}
+        {
+          "text": "re",
+          "meaning": "向后，往回",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "拿住",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "obtain",
       "meaning": "获得",
       "breakdown": [
-        {"text": "ob", "meaning": "朝向，去", "type": "prefix"},
-        {"text": "tain", "meaning": "拿住", "type": "root"}
+        {
+          "text": "ob",
+          "meaning": "朝向，去",
+          "type": "prefix"
+        },
+        {
+          "text": "tain",
+          "meaning": "拿住",
+          "type": "root"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

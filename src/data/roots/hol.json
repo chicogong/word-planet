@@ -1,0 +1,83 @@
+{
+  "id": "hol",
+  "root": "hol",
+  "meaning": [
+    "全部",
+    "整体"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hol' 源自希腊语 'holos'，意为'整个'或'全部'。它提醒我们看问题要关注事物的整体性，而不仅仅是部分。",
+  "derivatives": [
+    {
+      "word": "whole",
+      "meaning": "全部的，整体",
+      "breakdown": [
+        {
+          "text": "w",
+          "meaning": "拼写变体",
+          "type": "prefix"
+        },
+        {
+          "text": "hol",
+          "meaning": "全部",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "holistic",
+      "meaning": "整体的，全面的",
+      "breakdown": [
+        {
+          "text": "hol",
+          "meaning": "全部",
+          "type": "root"
+        },
+        {
+          "text": "istic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hologram",
+      "meaning": "全息图",
+      "breakdown": [
+        {
+          "text": "holo",
+          "meaning": "全部",
+          "type": "root"
+        },
+        {
+          "text": "gram",
+          "meaning": "画，写",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "holocaust",
+      "meaning": "大屠杀，浩劫",
+      "breakdown": [
+        {
+          "text": "holo",
+          "meaning": "全部",
+          "type": "root"
+        },
+        {
+          "text": "caust",
+          "meaning": "烧（全被烧毁）",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

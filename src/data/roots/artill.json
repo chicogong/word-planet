@@ -1,0 +1,104 @@
+{
+  "id": "artill",
+  "root": "artill",
+  "meaning": [
+    "装备",
+    "武器"
+  ],
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'artill' 源于古法语，意指'装备'或'武装'。它最早和'art'（技巧）有关联，指制造武器的技艺。现代英语中主要用于指代大炮（artillery）。",
+  "derivatives": [
+    {
+      "word": "artillery",
+      "meaning": "火炮，炮兵",
+      "breakdown": [
+        {
+          "text": "artill",
+          "meaning": "武器",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀，表示集合名词或地点",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "artilleryman",
+      "meaning": "炮兵",
+      "breakdown": [
+        {
+          "text": "artill",
+          "meaning": "武器",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "man",
+          "meaning": "人",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "artillerist",
+      "meaning": "炮兵专家",
+      "breakdown": [
+        {
+          "text": "artill",
+          "meaning": "武器",
+          "type": "root"
+        },
+        {
+          "text": "erist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subartillery",
+      "meaning": "辅助炮兵",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "前缀，表示次要，下属",
+          "type": "prefix"
+        },
+        {
+          "text": "artill",
+          "meaning": "武器",
+          "type": "root"
+        },
+        {
+          "text": "ery",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "artilleries",
+      "meaning": "火炮部队，火炮集合",
+      "breakdown": [
+        {
+          "text": "artill",
+          "meaning": "武器，火炮",
+          "type": "root"
+        },
+        {
+          "text": "eries",
+          "meaning": "复数或集合后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "French-derived root; verify exact source form before classroom citation."
+}

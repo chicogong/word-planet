@@ -1,0 +1,98 @@
+{
+  "id": "bell",
+  "root": "bell",
+  "meaning": [
+    "战争"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'bell' 意为'战争'。想象在古代战争中，号角和钟声（bell）往往是战斗开始的信号。像叛乱（rebellion）和好战的（bellicose）这样的词汇，都充满了火药味。",
+  "derivatives": [
+    {
+      "word": "rebel",
+      "meaning": "反叛，造反",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示反向，对抗",
+          "type": "prefix"
+        },
+        {
+          "text": "bel",
+          "meaning": "战争",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rebellion",
+      "meaning": "叛乱，反抗",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示反向",
+          "type": "prefix"
+        },
+        {
+          "text": "bell",
+          "meaning": "战争",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bellicose",
+      "meaning": "好战的",
+      "breakdown": [
+        {
+          "text": "bell",
+          "meaning": "战争",
+          "type": "root"
+        },
+        {
+          "text": "icose",
+          "meaning": "形容词后缀，表示好...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "belligerent",
+      "meaning": "交战的，好战的",
+      "breakdown": [
+        {
+          "text": "bell",
+          "meaning": "战争",
+          "type": "root"
+        },
+        {
+          "text": "igerent",
+          "meaning": "形容词后缀，表示带来...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "belligerence",
+      "meaning": "好战性，交战状态",
+      "breakdown": [
+        {
+          "text": "bell",
+          "meaning": "战争",
+          "type": "root"
+        },
+        {
+          "text": "igerence",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin bellum, meaning war; also compare belle/beautiful in some English words by context."
+}

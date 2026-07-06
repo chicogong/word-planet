@@ -1,0 +1,83 @@
+{
+  "id": "fug",
+  "root": "fug",
+  "meaning": [
+    "逃跑",
+    "躲避"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fug' 源自拉丁语 'fugere'，意为 '逃跑'。那些往回（re）逃跑（fug）去寻求保护的地方就是避难所（refuge），而逃跑的人被称为难民（refugee）。",
+  "derivatives": [
+    {
+      "word": "fugitive",
+      "meaning": "逃犯，逃亡的",
+      "breakdown": [
+        {
+          "text": "fug",
+          "meaning": "逃跑",
+          "type": "root"
+        },
+        {
+          "text": "itive",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refuge",
+      "meaning": "避难所",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回",
+          "type": "prefix"
+        },
+        {
+          "text": "fuge",
+          "meaning": "逃跑(fug变体)",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "refugee",
+      "meaning": "难民",
+      "breakdown": [
+        {
+          "text": "refuge",
+          "meaning": "避难",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀，表示承受者或人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "centrifugal",
+      "meaning": "离心的",
+      "breakdown": [
+        {
+          "text": "centri",
+          "meaning": "前缀，中心",
+          "type": "prefix"
+        },
+        {
+          "text": "fug",
+          "meaning": "逃跑，避开",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

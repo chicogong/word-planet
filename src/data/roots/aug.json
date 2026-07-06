@@ -1,0 +1,104 @@
+{
+  "id": "aug",
+  "root": "aug",
+  "meaning": [
+    "增加",
+    "增大"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'aug' 意为'增加'或'增大'。在古罗马，占卜师（augur）通过预言来'增加'好运。同时，罗马的开国皇帝被尊称为'奥古斯都'（Augustus），意为'伟大的、高贵的'，八月（August）就是以他的名字命名的！",
+  "derivatives": [
+    {
+      "word": "augment",
+      "meaning": "增加，增大",
+      "breakdown": [
+        {
+          "text": "aug",
+          "meaning": "增加",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词/动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "augur",
+      "meaning": "占卜师，预言",
+      "breakdown": [
+        {
+          "text": "aug",
+          "meaning": "增加/预言",
+          "type": "root"
+        },
+        {
+          "text": "ur",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "august",
+      "meaning": "威严的；八月",
+      "breakdown": [
+        {
+          "text": "aug",
+          "meaning": "增大/伟大",
+          "type": "root"
+        },
+        {
+          "text": "ust",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "augmentation",
+      "meaning": "增加，扩大",
+      "breakdown": [
+        {
+          "text": "aug",
+          "meaning": "增加",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "augmented",
+      "meaning": "增加了的，增强的",
+      "breakdown": [
+        {
+          "text": "aug",
+          "meaning": "增加",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "形成动词或名词的部分",
+          "type": "suffix"
+        },
+        {
+          "text": "ed",
+          "meaning": "过去分词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin augere, meaning to increase or make greater."
+}

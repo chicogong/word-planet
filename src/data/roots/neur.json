@@ -1,0 +1,103 @@
+{
+  "id": "neur",
+  "root": "neur",
+  "meaning": [
+    "神经"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'neur' 源自希腊语 'neuron'，意思是“神经”。想象人体内有一张巨大的电网，时刻传递着感觉和指令。记住：'neur' 就是我们身体里那个负责传递信息的神奇网络！",
+  "derivatives": [
+    {
+      "word": "neuron",
+      "meaning": "神经元",
+      "breakdown": [
+        {
+          "text": "neur",
+          "meaning": "神经",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀，表示基本单位",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neurology",
+      "meaning": "神经病学",
+      "breakdown": [
+        {
+          "text": "neur",
+          "meaning": "神经",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "logy",
+          "meaning": "学说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "neurosis",
+      "meaning": "神经官能症",
+      "breakdown": [
+        {
+          "text": "neur",
+          "meaning": "神经",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "名词后缀，表示疾病",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neural",
+      "meaning": "神经的",
+      "breakdown": [
+        {
+          "text": "neur",
+          "meaning": "神经",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neurologist",
+      "meaning": "神经学家",
+      "breakdown": [
+        {
+          "text": "neur",
+          "meaning": "神经",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "logist",
+          "meaning": "学家",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

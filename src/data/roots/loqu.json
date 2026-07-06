@@ -1,0 +1,92 @@
+{
+  "id": "loqu",
+  "root": "loqu",
+  "meaning": [
+    "说"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'loqu' 源自拉丁语 'loqui'，意为“说”或“讲话”。它经常出现在与演讲、谈话或者表达相关的单词里。比如一个很会说话的人可以说是 'eloquent'（口才好的）。",
+  "derivatives": [
+    {
+      "word": "eloquent",
+      "meaning": "雄辩的，口才流利的",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "colloquial",
+      "meaning": "口语的，白话的",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "soliloquy",
+      "meaning": "独白",
+      "breakdown": [
+        {
+          "text": "soli",
+          "meaning": "单独，独自",
+          "type": "prefix"
+        },
+        {
+          "text": "loqu",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "loquacious",
+      "meaning": "多嘴的，喋喋不休的",
+      "breakdown": [
+        {
+          "text": "loqu",
+          "meaning": "说",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，表示多...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

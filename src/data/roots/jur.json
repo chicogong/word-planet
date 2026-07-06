@@ -1,60 +1,34 @@
 {
-  "root": "jur, jus",
+  "id": "jur",
+  "root": "jur",
   "meaning": [
-    "law, right (法律，权利，公正)"
+    "swear (发誓)",
+    "law (法律)"
   ],
-  "origin": "Latin 'jus', 'juris'",
+  "origin": "Latin 'jurare' (to swear)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'jur' 表示'法律、誓言'。jury 是陪审团，jurisdiction 是司法管辖权。看到 jur，就想到法律规则和郑重承诺。",
   "derivatives": [
     {
       "word": "jury",
+      "meaning": "陪审团",
       "breakdown": [
         {
           "text": "jur",
           "type": "root",
-          "meaning": "law, swear"
+          "meaning": "swear"
         },
         {
           "text": "y",
           "type": "suffix",
-          "meaning": "group, condition"
+          "meaning": "group"
         }
-      ],
-      "meaning": "A body of people sworn to give a verdict in a legal case (陪审团)"
-    },
-    {
-      "word": "justice",
-      "breakdown": [
-        {
-          "text": "just",
-          "type": "root",
-          "meaning": "fair, law"
-        },
-        {
-          "text": "ice",
-          "type": "suffix",
-          "meaning": "state or quality"
-        }
-      ],
-      "meaning": "Just behavior or treatment; fairness (公正，正义)"
-    },
-    {
-      "word": "justify",
-      "breakdown": [
-        {
-          "text": "just",
-          "type": "root",
-          "meaning": "fair, right"
-        },
-        {
-          "text": "ify",
-          "type": "suffix",
-          "meaning": "to make"
-        }
-      ],
-      "meaning": "To show or prove to be right or reasonable (证明...有理)"
+      ]
     },
     {
       "word": "jurisdiction",
+      "meaning": "管辖权",
       "breakdown": [
         {
           "text": "juris",
@@ -64,19 +38,56 @@
         {
           "text": "dict",
           "type": "root",
-          "meaning": "say, speak"
+          "meaning": "speak"
         },
         {
           "text": "ion",
           "type": "suffix",
-          "meaning": "act or state"
+          "meaning": "action"
         }
-      ],
-      "meaning": "The official power to make legal decisions and judgments (司法权，管辖权)"
+      ]
+    },
+    {
+      "word": "injure",
+      "meaning": "伤害 (做不合法的事)",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "not"
+        },
+        {
+          "text": "jur",
+          "type": "root",
+          "meaning": "law/right"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    },
+    {
+      "word": "perjury",
+      "meaning": "伪证 (发假誓)",
+      "breakdown": [
+        {
+          "text": "per",
+          "type": "prefix",
+          "meaning": "wrong/away"
+        },
+        {
+          "text": "jur",
+          "type": "root",
+          "meaning": "swear"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "act of"
+        }
+      ]
     }
-  ],
-  "id": "jur",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'jus', 'juris'"
+  ]
 }

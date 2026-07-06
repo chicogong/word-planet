@@ -1,0 +1,82 @@
+{
+  "id": "zo",
+  "root": "zo",
+  "meaning": [
+    "动物"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'zo' 源自希腊语，意思是'动物'。大家都喜欢的动物园（zoo）就是由它而来！研究动物的科学叫做动物学（zoology）。这个词根就像是为你打开了一扇通往神奇动物世界的大门。",
+  "derivatives": [
+    {
+      "word": "zoo",
+      "meaning": "动物园",
+      "breakdown": [
+        {
+          "text": "zo",
+          "meaning": "动物",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀，地点",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zoology",
+      "meaning": "动物学",
+      "breakdown": [
+        {
+          "text": "zo",
+          "meaning": "动物",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "名词后缀，...学",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zodiac",
+      "meaning": "黄道带，十二星座",
+      "breakdown": [
+        {
+          "text": "zodi",
+          "meaning": "动物，zo的变体",
+          "type": "root"
+        },
+        {
+          "text": "ac",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "protozoan",
+      "meaning": "原生动物",
+      "breakdown": [
+        {
+          "text": "proto",
+          "meaning": "前缀，原始的",
+          "type": "prefix"
+        },
+        {
+          "text": "zo",
+          "meaning": "动物",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "名词后缀，生物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

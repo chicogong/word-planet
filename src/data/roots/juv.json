@@ -1,0 +1,87 @@
+{
+  "id": "juv",
+  "root": "juv",
+  "meaning": [
+    "年轻"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'juv' 来自拉丁语 'juvenis'，意思是 '年轻的'。保持一颗年轻的心，就能像青少年（juvenile）一样永远充满活力。",
+  "derivatives": [
+    {
+      "word": "juvenile",
+      "meaning": "青少年的，未成年的",
+      "breakdown": [
+        {
+          "text": "juv",
+          "meaning": "年轻",
+          "type": "root"
+        },
+        {
+          "text": "enile",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rejuvenate",
+      "meaning": "使恢复青春，使恢复活力",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '重新'",
+          "type": "prefix"
+        },
+        {
+          "text": "juv",
+          "meaning": "年轻",
+          "type": "root"
+        },
+        {
+          "text": "enate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rejuvenation",
+      "meaning": "恢复青春，恢复活力",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '重新'",
+          "type": "prefix"
+        },
+        {
+          "text": "juv",
+          "meaning": "年轻",
+          "type": "root"
+        },
+        {
+          "text": "enation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "juvenility",
+      "meaning": "年轻，幼稚",
+      "breakdown": [
+        {
+          "text": "juv",
+          "meaning": "年轻",
+          "type": "root"
+        },
+        {
+          "text": "enility",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

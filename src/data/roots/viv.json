@@ -1,0 +1,88 @@
+{
+  "id": "viv",
+  "root": "viv",
+  "meaning": [
+    "生命",
+    "活的"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'viv' 和 'vit' 是兄弟，都源自拉丁语，意思是'生命'或'活的'。想一想'survive'（生存），就是努力活下去。带着'viv'的词，通常都充满了生机和活力（vivid）！",
+  "derivatives": [
+    {
+      "word": "vivid",
+      "meaning": "生动的，鲜明的",
+      "breakdown": [
+        {
+          "text": "viv",
+          "meaning": "活的",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀，具有...性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "survive",
+      "meaning": "幸存，活下来",
+      "breakdown": [
+        {
+          "text": "sur",
+          "meaning": "前缀，超过，在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "viv",
+          "meaning": "活",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "revive",
+      "meaning": "复苏，恢复",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "viv",
+          "meaning": "活",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "vivacious",
+      "meaning": "活泼的，充满生气的",
+      "breakdown": [
+        {
+          "text": "viv",
+          "meaning": "活的",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

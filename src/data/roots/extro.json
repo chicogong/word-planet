@@ -1,0 +1,87 @@
+{
+  "id": "extro",
+  "root": "extro",
+  "meaning": [
+    "向外"
+  ],
+  "origin": "Latin",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀 'extro' 是 'extra' 的变体，特别表示 '向外' 的方向。如果你的性格倾向于向外（extro），转向（vert）他人和世界，那你就是一个 extrovert（外向的人）！",
+  "derivatives": [
+    {
+      "word": "extrovert",
+      "meaning": "外向的人",
+      "breakdown": [
+        {
+          "text": "extro",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extroversion",
+      "meaning": "外向",
+      "breakdown": [
+        {
+          "text": "extro",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "vers",
+          "meaning": "转",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extroverted",
+      "meaning": "性格外向的",
+      "breakdown": [
+        {
+          "text": "extro",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extrorse",
+      "meaning": "向外弯的（生物学术语）",
+      "breakdown": [
+        {
+          "text": "extr",
+          "meaning": "外",
+          "type": "prefix"
+        },
+        {
+          "text": "orse",
+          "meaning": "转向（vers的变体）",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

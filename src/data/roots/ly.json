@@ -1,0 +1,78 @@
+{
+  "id": "ly",
+  "root": "ly",
+  "meaning": [
+    "松开",
+    "溶解"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ly'（或者 'lys'）源自希腊语，意思是“松开”或“溶解”。科学家们在做实验时，经常需要把物质“拆解”开来研究，这个过程就是 analyze（分析），也就是把一团复杂的东西松开并梳理清楚。",
+  "derivatives": [
+    {
+      "word": "analyze",
+      "meaning": "分析，分解",
+      "breakdown": [
+        {
+          "text": "ana",
+          "meaning": "彻底，向上",
+          "type": "prefix"
+        },
+        {
+          "text": "lyze",
+          "meaning": "松开，分解",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paralyze",
+      "meaning": "使瘫痪，使麻痹",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "在旁边，异常",
+          "type": "prefix"
+        },
+        {
+          "text": "lyze",
+          "meaning": "松开，解开",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "catalyze",
+      "meaning": "催化，促进",
+      "breakdown": [
+        {
+          "text": "cata",
+          "meaning": "向下，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "lyze",
+          "meaning": "溶解，解开",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dialyze",
+      "meaning": "透析",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过，分离",
+          "type": "prefix"
+        },
+        {
+          "text": "lyze",
+          "meaning": "松开，溶解",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

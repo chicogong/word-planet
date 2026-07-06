@@ -1,0 +1,93 @@
+{
+  "id": "ver",
+  "root": "ver",
+  "meaning": [
+    "真实"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ver' 源自拉丁语 'verus'，意为 '真实'。'very' 最初的意思是 '真正地'，后来变成了 '非常'。",
+  "derivatives": [
+    {
+      "word": "very",
+      "meaning": "非常，真正的",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "verify",
+      "meaning": "证实，核实",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "verdict",
+      "meaning": "裁决，结论",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "root"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "verity",
+      "meaning": "真实，真理",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "veritable",
+      "meaning": "真正的",
+      "breakdown": [
+        {
+          "text": "ver",
+          "meaning": "真实",
+          "type": "root"
+        },
+        {
+          "text": "itable",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

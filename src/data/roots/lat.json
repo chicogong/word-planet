@@ -1,46 +1,99 @@
 {
   "id": "lat",
   "root": "lat",
-  "meaning": ["拿来", "带来", "运送"],
+  "meaning": [
+    "携带",
+    "拿",
+    "带来"
+  ],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'lat' 其实是 'fer' 的过去分词形式，同样表示'拿'或'带'。比如 translate 把语言从一种形式带到另一种形式（翻译）。",
+  "story": "词根 'lat' 源自拉丁语 'latus'，意思是 '携带' 或 '带来'。比如翻译（translate）就是把一种语言的意思'携带'或'转移'到了另一种语言之中。",
   "derivatives": [
     {
       "word": "translate",
       "meaning": "翻译，转化",
       "breakdown": [
-        {"text": "trans", "meaning": "跨越，转移", "type": "prefix"},
-        {"text": "lat", "meaning": "拿，运送", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "trans",
+          "meaning": "前缀，表示 '跨越'",
+          "type": "prefix"
+        },
+        {
+          "text": "lat",
+          "meaning": "携带，带来",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "relate",
-      "meaning": "联系，讲述",
+      "meaning": "叙述，使有联系",
       "breakdown": [
-        {"text": "re", "meaning": "回", "type": "prefix"},
-        {"text": "lat", "meaning": "拿", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '回'",
+          "type": "prefix"
+        },
+        {
+          "text": "lat",
+          "meaning": "携带",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "collate",
       "meaning": "核对，整理",
       "breakdown": [
-        {"text": "col", "meaning": "一起", "type": "prefix"},
-        {"text": "lat", "meaning": "拿，带来", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "col",
+          "meaning": "前缀，表示 '共同'",
+          "type": "prefix"
+        },
+        {
+          "text": "lat",
+          "meaning": "带来（放到一起）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "legislate",
       "meaning": "立法",
       "breakdown": [
-        {"text": "legis", "meaning": "法律", "type": "root"},
-        {"text": "lat", "meaning": "拿来，提出", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "legis",
+          "meaning": "法律",
+          "type": "root"
+        },
+        {
+          "text": "lat",
+          "meaning": "带来",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

@@ -1,0 +1,77 @@
+{
+  "id": "noster",
+  "root": "noster",
+  "meaning": [
+    "我们的"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'noster' 源自拉丁语，意为 '我们的'。它常常出现在一些与群体或共有事物相关的特殊词汇中，比如 'nostrum' 指的是 '我们自己的秘方'，引申为江湖秘方或万灵药。",
+  "derivatives": [
+    {
+      "word": "nostrum",
+      "meaning": "秘方，江湖药，妙策",
+      "breakdown": [
+        {
+          "text": "nostr",
+          "meaning": "我们的",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paternoster",
+      "meaning": "主祷文",
+      "breakdown": [
+        {
+          "text": "pater",
+          "meaning": "父亲",
+          "type": "root"
+        },
+        {
+          "text": "noster",
+          "meaning": "我们的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "nostrification",
+      "meaning": "学位认可，学历认证",
+      "breakdown": [
+        {
+          "text": "nostr",
+          "meaning": "我们的",
+          "type": "root"
+        },
+        {
+          "text": "ification",
+          "meaning": "名词后缀，使成为",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nostrificate",
+      "meaning": "承认（外国学位）为本国同等学历",
+      "breakdown": [
+        {
+          "text": "nostr",
+          "meaning": "我们的",
+          "type": "root"
+        },
+        {
+          "text": "ificate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

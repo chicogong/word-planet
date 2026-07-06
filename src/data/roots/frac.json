@@ -1,0 +1,77 @@
+{
+  "id": "frac",
+  "root": "frac",
+  "meaning": [
+    "break (打破)"
+  ],
+  "origin": "Latin 'frangere' (to break)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'frac' 表示'打破、破裂'。fraction 是被分开的部分，fracture 是骨折或断裂。看到 frac，就想象完整的东西被打碎成几块。",
+  "derivatives": [
+    {
+      "word": "fraction",
+      "meaning": "分数，小部分",
+      "breakdown": [
+        {
+          "text": "fract",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
+        }
+      ]
+    },
+    {
+      "word": "fracture",
+      "meaning": "骨折，断裂",
+      "breakdown": [
+        {
+          "text": "fract",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ure",
+          "type": "suffix",
+          "meaning": "result of action"
+        }
+      ]
+    },
+    {
+      "word": "fragile",
+      "meaning": "易碎的",
+      "breakdown": [
+        {
+          "text": "frag",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ile",
+          "type": "suffix",
+          "meaning": "capable of"
+        }
+      ]
+    },
+    {
+      "word": "fragment",
+      "meaning": "碎片",
+      "breakdown": [
+        {
+          "text": "frag",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ment",
+          "type": "suffix",
+          "meaning": "result of"
+        }
+      ]
+    }
+  ]
+}

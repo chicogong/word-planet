@@ -1,0 +1,92 @@
+{
+  "id": "derm",
+  "root": "derm",
+  "meaning": [
+    "皮肤"
+  ],
+  "origin": "Greek derma",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "皮肤（derm）是人体最大的器官，它是我们抵御外界伤害的第一道防线，也为我们的词汇库提供了一系列医学和生物学术语。",
+  "derivatives": [
+    {
+      "word": "dermatology",
+      "breakdown": [
+        {
+          "text": "dermat",
+          "type": "root",
+          "meaning": "皮肤"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "logy",
+          "type": "suffix",
+          "meaning": "学科"
+        }
+      ],
+      "meaning": "皮肤病学 (the branch of medicine concerned with the diagnosis and treatment of skin disorders)"
+    },
+    {
+      "word": "epidermis",
+      "breakdown": [
+        {
+          "text": "epi",
+          "type": "prefix",
+          "meaning": "在...之上"
+        },
+        {
+          "text": "derm",
+          "type": "root",
+          "meaning": "皮肤"
+        },
+        {
+          "text": "is",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "表皮 (the outer layer of cells covering an organism)"
+    },
+    {
+      "word": "hypodermic",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "type": "prefix",
+          "meaning": "在...之下"
+        },
+        {
+          "text": "derm",
+          "type": "root",
+          "meaning": "皮肤"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "皮下的，皮下注射的 (relating to the region immediately beneath the skin)"
+    },
+    {
+      "word": "pachyderm",
+      "breakdown": [
+        {
+          "text": "pachy",
+          "type": "prefix",
+          "meaning": "厚"
+        },
+        {
+          "text": "derm",
+          "type": "root",
+          "meaning": "皮肤"
+        }
+      ],
+      "meaning": "厚皮动物，如大象或犀牛 (a very large mammal with thick skin)"
+    }
+  ]
+}

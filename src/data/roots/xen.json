@@ -1,0 +1,173 @@
+{
+  "id": "xen",
+  "root": "xen",
+  "meaning": [
+    "陌生的",
+    "外来的",
+    "外国的",
+    "客人"
+  ],
+  "origin": "Greek xenos, meaning stranger, foreigner, guest, or host",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "xen 来自希腊语 xenos，意思是“陌生人、外国人、客人”。可以想象：一个来自外星的客人敲门说“Xen! 我是外来的朋友！”所以看到 xen，就想到“外来的、陌生的”。它常出现在表示害怕外国事物、喜欢外国文化或外来物质的单词中。",
+  "derivatives": [
+    {
+      "word": "xenophobia",
+      "meaning": "仇外心理；对外国人或外来事物的恐惧、排斥",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "陌生的；外来的；外国的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧；害怕",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xenophobic",
+      "meaning": "仇外的；排斥外国人或外来事物的",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "陌生的；外来的；外国的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "phob",
+          "meaning": "害怕；恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xenophile",
+      "meaning": "喜欢外国人或外国文化的人；亲外者",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "陌生的；外来的；外国的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "phile",
+          "meaning": "喜爱……的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xenon",
+      "meaning": "氙，一种稀有气体元素",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "陌生的；奇异的",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "元素名称后缀，常用于气体元素名",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xenograft",
+      "meaning": "异种移植物；从一种生物移植到另一种生物的组织",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "外来的；异种的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "graft",
+          "meaning": "移植物；移植",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "xenotransplant",
+      "meaning": "异种移植；把动物器官或组织移植到人或另一物种体内",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "外来的；异种的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "trans",
+          "meaning": "穿过；转移",
+          "type": "prefix"
+        },
+        {
+          "text": "plant",
+          "meaning": "种植；移植",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "xenobiotic",
+      "meaning": "外源性物质的；生物体内原本没有的化学物质",
+      "breakdown": [
+        {
+          "text": "xen",
+          "meaning": "外来的；陌生的",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "cent",
+  "root": "cent",
+  "meaning": [
+    "百",
+    "百分之一"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cent' 来自拉丁语 'centum'，意为 '一百'。一美元等于一百美分（cent），一个世纪（century）有一百年。记住 'cent'，就等于记住了一百这个神奇的数字！",
+  "derivatives": [
+    {
+      "word": "century",
+      "meaning": "世纪，百年",
+      "breakdown": [
+        {
+          "text": "cent",
+          "meaning": "百",
+          "type": "root"
+        },
+        {
+          "text": "ury",
+          "meaning": "名词后缀，表示时间",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "percent",
+      "meaning": "百分之...",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "每一",
+          "type": "prefix"
+        },
+        {
+          "text": "cent",
+          "meaning": "百",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "centimeter",
+      "meaning": "厘米",
+      "breakdown": [
+        {
+          "text": "centi",
+          "meaning": "百分之一",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "米",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "centipede",
+      "meaning": "蜈蚣",
+      "breakdown": [
+        {
+          "text": "centi",
+          "meaning": "百",
+          "type": "root"
+        },
+        {
+          "text": "pede",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "centenary",
+      "meaning": "一百周年纪念日",
+      "breakdown": [
+        {
+          "text": "cent",
+          "meaning": "百",
+          "type": "root"
+        },
+        {
+          "text": "enary",
+          "meaning": "名词后缀，表示与数字相关的年份",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

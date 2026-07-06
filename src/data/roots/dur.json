@@ -1,0 +1,99 @@
+{
+  "id": "dur",
+  "root": "dur",
+  "meaning": [
+    "硬",
+    "持久"
+  ],
+  "origin": "Latin",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'dur' 来源于拉丁语 'durus'，意思是 '坚硬的' 或 '持久的'。一个耐用（durable）的物品可以持续（endure）很长时间，因为它有足够的硬度（durability）去抵抗磨损！",
+  "derivatives": [
+    {
+      "word": "durable",
+      "meaning": "耐用的，持久的",
+      "breakdown": [
+        {
+          "text": "dur",
+          "meaning": "持久，硬",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，表示 '能...的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "duration",
+      "meaning": "持续时间",
+      "breakdown": [
+        {
+          "text": "dur",
+          "meaning": "持久",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态或过程",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "endure",
+      "meaning": "忍受，持续",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，表示 '使...'",
+          "type": "prefix"
+        },
+        {
+          "text": "dure",
+          "meaning": "持久，硬",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "obdurate",
+      "meaning": "顽固的，执拗的",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "前缀，表示 '反对，对抗'",
+          "type": "prefix"
+        },
+        {
+          "text": "dur",
+          "meaning": "硬",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "duress",
+      "meaning": "强迫，胁迫",
+      "breakdown": [
+        {
+          "text": "dur",
+          "meaning": "硬",
+          "type": "root"
+        },
+        {
+          "text": "ess",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

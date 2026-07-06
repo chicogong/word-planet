@@ -1,0 +1,82 @@
+{
+  "id": "ign",
+  "root": "ign",
+  "meaning": [
+    "火"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ign' 来自拉丁语 'ignis'，就是 '火' 的意思。当你发动汽车引擎时，就会发生 '点火'（ignition）。地质学家研究火山喷发形成的岩石，称之为 '火成岩'（igneous）。看到 'ign'，就仿佛看到了熊熊燃烧的火焰！",
+  "derivatives": [
+    {
+      "word": "ignite",
+      "meaning": "点燃，引发",
+      "breakdown": [
+        {
+          "text": "ign",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "ite",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ignition",
+      "meaning": "点火装置，点燃",
+      "breakdown": [
+        {
+          "text": "ign",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀，表示动作或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "igneous",
+      "meaning": "火成的（岩石）",
+      "breakdown": [
+        {
+          "text": "ign",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "eous",
+          "meaning": "形容词后缀，表示如...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "reignite",
+      "meaning": "重新点燃，重新激发",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "ign",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "ite",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,94 @@
+{
+  "id": "arbitr",
+  "root": "arbitr",
+  "meaning": [
+    "判断",
+    "裁决"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'arbitr' 源自拉丁语，意思是'判断'或'裁决'。古代的法官或仲裁人（arbitrator）就是根据自己的判断来裁决争端，有时这种判断可能是'武断的'（arbitrary）。",
+  "derivatives": [
+    {
+      "word": "arbitrate",
+      "meaning": "仲裁，公断",
+      "breakdown": [
+        {
+          "text": "arbitr",
+          "meaning": "裁决",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arbitrator",
+      "meaning": "仲裁人",
+      "breakdown": [
+        {
+          "text": "arbitr",
+          "meaning": "裁决",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arbitrary",
+      "meaning": "任意的，武断的",
+      "breakdown": [
+        {
+          "text": "arbitr",
+          "meaning": "判断",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arbitration",
+      "meaning": "仲裁",
+      "breakdown": [
+        {
+          "text": "arbitr",
+          "meaning": "裁决",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arbitral",
+      "meaning": "仲裁的，裁决的",
+      "breakdown": [
+        {
+          "text": "arbitr",
+          "meaning": "裁决，判断",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

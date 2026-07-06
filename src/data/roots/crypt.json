@@ -1,0 +1,78 @@
+{
+  "id": "crypt",
+  "root": "crypt",
+  "meaning": [
+    "隐藏",
+    "秘密"
+  ],
+  "origin": "Greek kryptos",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "在信息时代，加密技术（cryptography）保护着我们的秘密不被窃取。古希腊人早已明白，有些东西是必须被“隐藏”在视线之外的。",
+  "derivatives": [
+    {
+      "word": "cryptic",
+      "breakdown": [
+        {
+          "text": "crypt",
+          "type": "root",
+          "meaning": "隐藏"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "神秘的，隐晦的 (having a meaning that is mysterious or obscure)"
+    },
+    {
+      "word": "encrypt",
+      "breakdown": [
+        {
+          "text": "en",
+          "type": "prefix",
+          "meaning": "进入，使"
+        },
+        {
+          "text": "crypt",
+          "type": "root",
+          "meaning": "隐藏"
+        }
+      ],
+      "meaning": "加密 (convert information or data into a cipher or code)"
+    },
+    {
+      "word": "decrypt",
+      "breakdown": [
+        {
+          "text": "de",
+          "type": "prefix",
+          "meaning": "解除，反转"
+        },
+        {
+          "text": "crypt",
+          "type": "root",
+          "meaning": "隐藏，密码"
+        }
+      ],
+      "meaning": "解密 (make a coded or unclear message intelligible)"
+    },
+    {
+      "word": "cryptography",
+      "breakdown": [
+        {
+          "text": "crypto",
+          "type": "root",
+          "meaning": "隐藏，密码"
+        },
+        {
+          "text": "graphy",
+          "type": "root",
+          "meaning": "写，记录"
+        }
+      ],
+      "meaning": "密码学 (the art of writing or solving codes)"
+    }
+  ]
+}

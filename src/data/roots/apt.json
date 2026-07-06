@@ -1,0 +1,89 @@
+{
+  "id": "apt",
+  "root": "apt",
+  "meaning": [
+    "适应",
+    "能力"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'apt' 表达的意思是'适应'或'能力'。如果一个人有能力，他就能很好地适应(adapt)各种环境。这就是为什么apt也有'恰当的'意思。",
+  "derivatives": [
+    {
+      "word": "adapt",
+      "meaning": "适应，改编",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，表示去，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "apt",
+          "meaning": "适应",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aptitude",
+      "meaning": "天资，天赋",
+      "breakdown": [
+        {
+          "text": "apt",
+          "meaning": "能力",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "apt",
+      "meaning": "恰当的，有...倾向的",
+      "breakdown": [
+        {
+          "text": "apt",
+          "meaning": "恰当的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "inapt",
+      "meaning": "不适当的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示不",
+          "type": "prefix"
+        },
+        {
+          "text": "apt",
+          "meaning": "恰当的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aptly",
+      "meaning": "恰当地，贴切地",
+      "breakdown": [
+        {
+          "text": "apt",
+          "meaning": "恰当的，适合的",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin aptus, meaning fitted, suitable, or joined."
+}

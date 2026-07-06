@@ -1,0 +1,99 @@
+{
+  "id": "ferv",
+  "root": "ferv",
+  "meaning": [
+    "沸腾",
+    "热烈"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ferv' 源自拉丁语 'fervere'，意为 '沸腾' 或 '发热'。想象水烧开时翻滚的样子，引申为情感上的热烈和激动。",
+  "derivatives": [
+    {
+      "word": "fervent",
+      "meaning": "热烈的，强烈的",
+      "breakdown": [
+        {
+          "text": "ferv",
+          "meaning": "热烈",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fervor",
+      "meaning": "热情，狂热",
+      "breakdown": [
+        {
+          "text": "ferv",
+          "meaning": "热烈",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fervid",
+      "meaning": "充满激情的",
+      "breakdown": [
+        {
+          "text": "ferv",
+          "meaning": "热烈",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fervently",
+      "meaning": "热烈地",
+      "breakdown": [
+        {
+          "text": "ferv",
+          "meaning": "热烈",
+          "type": "root"
+        },
+        {
+          "text": "ently",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "effervescent",
+      "meaning": "冒泡的，欢快的",
+      "breakdown": [
+        {
+          "text": "ef",
+          "meaning": "前缀，表示向外",
+          "type": "prefix"
+        },
+        {
+          "text": "ferv",
+          "meaning": "沸腾",
+          "type": "root"
+        },
+        {
+          "text": "escent",
+          "meaning": "形容词后缀，表示开始或正在...",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

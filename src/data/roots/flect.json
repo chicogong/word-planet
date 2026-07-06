@@ -2,44 +2,98 @@
   "id": "flect",
   "root": "flect",
   "meaning": [
-    "bend (弯曲)"
+    "弯曲",
+    "折叠"
   ],
-  "origin": "Latin 'flectere' (to bend)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Imagine looking into a mirror and seeing your image bend back to your eyes. 'Flect' means to bend. A 'reflecting' pool bends light back to you. When you 'deflect' a ball, you bend its path away.",
+  "story": "词根 'flect' 源自拉丁语 'flectere'，意为 '弯曲'。光线遇到镜面会改变方向，人的思想也能转向不同的角度去思考，这些都是 '弯曲' 的不同体现。",
   "derivatives": [
     {
       "word": "reflect",
+      "meaning": "反射，反思",
       "breakdown": [
         {
           "text": "re",
-          "type": "prefix",
-          "meaning": "back"
+          "meaning": "前缀，向后，再",
+          "type": "prefix"
         },
         {
           "text": "flect",
-          "type": "root",
-          "meaning": "bend"
+          "meaning": "弯曲",
+          "type": "root"
         }
-      ],
-      "meaning": "反射，反省 (bend back)"
+      ]
     },
     {
       "word": "deflect",
+      "meaning": "偏转，使转向",
       "breakdown": [
         {
           "text": "de",
-          "type": "prefix",
-          "meaning": "away"
+          "meaning": "前缀，偏离",
+          "type": "prefix"
         },
         {
           "text": "flect",
-          "type": "root",
-          "meaning": "bend"
+          "meaning": "弯曲",
+          "type": "root"
         }
-      ],
-      "meaning": "使偏斜，转向 (bend away)"
+      ]
+    },
+    {
+      "word": "inflect",
+      "meaning": "使弯曲，词尾变化",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，向内",
+          "type": "prefix"
+        },
+        {
+          "text": "flect",
+          "meaning": "弯曲",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reflection",
+      "meaning": "反射，沉思",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回",
+          "type": "prefix"
+        },
+        {
+          "text": "flect",
+          "meaning": "弯曲",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "genuflect",
+      "meaning": "屈膝，跪拜",
+      "breakdown": [
+        {
+          "text": "genu",
+          "meaning": "膝盖",
+          "type": "prefix"
+        },
+        {
+          "text": "flect",
+          "meaning": "弯曲",
+          "type": "root"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

@@ -1,0 +1,143 @@
+{
+  "id": "re",
+  "root": "re",
+  "meaning": [
+    "再；又",
+    "重新",
+    "回；向后"
+  ],
+  "origin": "Latin prefix re- / red-, meaning back, again, anew; it entered English through Latin and Old French.",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "re 来自拉丁语，意思像一只“回力球”：扔出去又回来，所以表示“回、再、重新”。看到 re 开头的单词，可以先想：是不是做了一遍又一遍？比如 rewrite 是“重新写”，rebuild 是“重新建”。把 re 想成一个按下“重来”按钮的小精灵，就很好记了。",
+  "derivatives": [
+    {
+      "word": "rewrite",
+      "meaning": "重写；改写",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再",
+          "type": "root"
+        },
+        {
+          "text": "write",
+          "meaning": "写",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rebuild",
+      "meaning": "重建；重新建造",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再",
+          "type": "root"
+        },
+        {
+          "text": "build",
+          "meaning": "建造",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "return",
+      "meaning": "回来；返回；归还",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回；向后",
+          "type": "root"
+        },
+        {
+          "text": "turn",
+          "meaning": "转；转向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "review",
+      "meaning": "复习；回顾；评论",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再；重新",
+          "type": "root"
+        },
+        {
+          "text": "view",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "recycle",
+      "meaning": "回收利用；再循环",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再",
+          "type": "root"
+        },
+        {
+          "text": "cycle",
+          "meaning": "循环；周期",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "restart",
+      "meaning": "重新开始；重启",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再",
+          "type": "root"
+        },
+        {
+          "text": "start",
+          "meaning": "开始",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reuse",
+      "meaning": "再使用；重复利用",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再；重新",
+          "type": "root"
+        },
+        {
+          "text": "use",
+          "meaning": "使用",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reopen",
+      "meaning": "重新打开；重新开放",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "重新；再",
+          "type": "root"
+        },
+        {
+          "text": "open",
+          "meaning": "打开；开放",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

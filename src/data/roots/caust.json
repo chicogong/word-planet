@@ -1,0 +1,78 @@
+{
+  "id": "caust",
+  "root": "caust",
+  "meaning": [
+    "燃烧",
+    "烧焦"
+  ],
+  "level": "大学/托福",
+  "ageRange": "18-22岁",
+  "story": "词根 'caust' 源自希腊语 'kaustos'，意思是 '燃烧'。想象一团熊熊烈火，它不仅能烧焦物体，还可以引申为语言上的 '尖酸刻薄'（像火烧一样刺痛）。比如 'caustic' 不仅指腐蚀性物质，也指刻薄的言辞！",
+  "derivatives": [
+    {
+      "word": "caustic",
+      "meaning": "腐蚀性的，刻薄的",
+      "breakdown": [
+        {
+          "text": "caust",
+          "meaning": "燃烧，烧焦",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "holocaust",
+      "meaning": "大屠杀，浩劫",
+      "breakdown": [
+        {
+          "text": "holo",
+          "meaning": "全部",
+          "type": "prefix"
+        },
+        {
+          "text": "caust",
+          "meaning": "燃烧，烧尽",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "caustically",
+      "meaning": "刻薄地，腐蚀性地",
+      "breakdown": [
+        {
+          "text": "caust",
+          "meaning": "燃烧",
+          "type": "root"
+        },
+        {
+          "text": "ically",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypocaust",
+      "meaning": "（古罗马的）火炕供暖系统",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "caust",
+          "meaning": "燃烧",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

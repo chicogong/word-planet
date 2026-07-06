@@ -1,0 +1,87 @@
+{
+  "id": "chrom",
+  "root": "chrom",
+  "meaning": [
+    "颜色"
+  ],
+  "origin": "Greek khroma",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'chrom' 来自希腊语 khroma，意思是“颜色”。从 monochrome 的单色画面到 chromosome 的染色体，chrom 总能让我们联想到颜色和可观察的特征。",
+  "derivatives": [
+    {
+      "word": "monochrome",
+      "breakdown": [
+        {
+          "text": "mono",
+          "type": "prefix",
+          "meaning": "单一"
+        },
+        {
+          "text": "chrome",
+          "type": "root",
+          "meaning": "颜色"
+        }
+      ],
+      "meaning": "单色的，黑白的 (consisting of or displaying images in black and white or in varying tones of only one color)"
+    },
+    {
+      "word": "chromosome",
+      "breakdown": [
+        {
+          "text": "chrom",
+          "type": "root",
+          "meaning": "颜色"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "some",
+          "type": "root",
+          "meaning": "体"
+        }
+      ],
+      "meaning": "染色体 (a threadlike structure of nucleic acids and protein found in the nucleus of most living cells)"
+    },
+    {
+      "word": "chromatic",
+      "breakdown": [
+        {
+          "text": "chrom",
+          "type": "root",
+          "meaning": "颜色"
+        },
+        {
+          "text": "atic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "彩色的，色阶的 (relating to or produced by color)"
+    },
+    {
+      "word": "polychromatic",
+      "breakdown": [
+        {
+          "text": "poly",
+          "type": "prefix",
+          "meaning": "多"
+        },
+        {
+          "text": "chrom",
+          "type": "root",
+          "meaning": "颜色"
+        },
+        {
+          "text": "atic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "多色的 (of two or more colors; multicolored)"
+    }
+  ]
+}

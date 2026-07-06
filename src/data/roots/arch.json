@@ -1,0 +1,110 @@
+{
+  "id": "arch",
+  "root": "arch",
+  "meaning": [
+    "统治",
+    "首要",
+    "古老"
+  ],
+  "origin": "Greek arkhos",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "在古代社会，统治者（arch）拥有无上的权力。无论是帝王还是族长，他们都处于社会的顶端，掌握着生杀大权。",
+  "derivatives": [
+    {
+      "word": "monarch",
+      "breakdown": [
+        {
+          "text": "mon",
+          "type": "prefix",
+          "meaning": "单一"
+        },
+        {
+          "text": "arch",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "君主 (a sovereign head of state)"
+    },
+    {
+      "word": "anarchy",
+      "breakdown": [
+        {
+          "text": "an",
+          "type": "prefix",
+          "meaning": "无"
+        },
+        {
+          "text": "arch",
+          "type": "root",
+          "meaning": "统治"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "状态"
+        }
+      ],
+      "meaning": "无政府状态 (a state of disorder due to absence or nonrecognition of authority)"
+    },
+    {
+      "word": "archaeology",
+      "breakdown": [
+        {
+          "text": "archae",
+          "type": "root",
+          "meaning": "古老"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "logy",
+          "type": "suffix",
+          "meaning": "学科"
+        }
+      ],
+      "meaning": "考古学 (the study of human history and prehistory)"
+    },
+    {
+      "word": "patriarch",
+      "breakdown": [
+        {
+          "text": "patri",
+          "type": "prefix",
+          "meaning": "父亲"
+        },
+        {
+          "text": "arch",
+          "type": "root",
+          "meaning": "统治者"
+        }
+      ],
+      "meaning": "男家长，族长 (the male head of a family or tribe)"
+    },
+    {
+      "word": "hierarchy",
+      "breakdown": [
+        {
+          "text": "hier",
+          "type": "prefix",
+          "meaning": "神圣，等级"
+        },
+        {
+          "text": "arch",
+          "type": "root",
+          "meaning": "统治，首要"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "状态，体系"
+        }
+      ],
+      "meaning": "等级制度，层级 (a ranked system of authority)"
+    }
+  ]
+}

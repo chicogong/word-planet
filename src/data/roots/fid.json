@@ -1,0 +1,99 @@
+{
+  "id": "fid",
+  "root": "fid",
+  "meaning": [
+    "信任",
+    "信仰",
+    "忠诚"
+  ],
+  "origin": "Latin fides",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "忠诚（fidelity）和信任是维系人际关系的基石。古罗马人将信念（fides）视为一种美德，它也是构建法律和商业信任的核心。",
+  "derivatives": [
+    {
+      "word": "confident",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "加强语气"
+        },
+        {
+          "text": "fid",
+          "type": "root",
+          "meaning": "信任"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "自信的，确信的 (feeling or showing confidence in oneself; sure)"
+    },
+    {
+      "word": "fidelity",
+      "breakdown": [
+        {
+          "text": "fid",
+          "type": "root",
+          "meaning": "忠诚"
+        },
+        {
+          "text": "el",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "ity",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "忠诚，保真度 (faithfulness to a person, cause, or belief, demonstrated by continuing loyalty and support)"
+    },
+    {
+      "word": "confide",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "共同，加强"
+        },
+        {
+          "text": "fid",
+          "type": "root",
+          "meaning": "信任"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "倾诉，托付 (tell someone about a secret or private matter while trusting them not to repeat it to others)"
+    },
+    {
+      "word": "perfidy",
+      "breakdown": [
+        {
+          "text": "per",
+          "type": "prefix",
+          "meaning": "背离，穿过"
+        },
+        {
+          "text": "fid",
+          "type": "root",
+          "meaning": "信任"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "背信弃义，不忠 (deceitfulness; untrustworthiness)"
+    }
+  ]
+}

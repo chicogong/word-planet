@@ -1,0 +1,88 @@
+{
+  "id": "cogn",
+  "root": "cogn",
+  "meaning": [
+    "知道",
+    "认识"
+  ],
+  "origin": "Latin cognoscere",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "人类文明的进步离不开认知（cognition）。当我们面对未知的事物时，通过学习去“知道”和“认识”它们，就是开启智慧之门的钥匙。",
+  "derivatives": [
+    {
+      "word": "recognize",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "再次"
+        },
+        {
+          "text": "cogn",
+          "type": "root",
+          "meaning": "认识"
+        },
+        {
+          "text": "ize",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "认出，承认 (identify from having encountered them before)"
+    },
+    {
+      "word": "cognition",
+      "breakdown": [
+        {
+          "text": "cogn",
+          "type": "root",
+          "meaning": "知道"
+        },
+        {
+          "text": "ition",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "认知，认识 (the mental action or process of acquiring knowledge)"
+    },
+    {
+      "word": "incognito",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "不"
+        },
+        {
+          "text": "cogn",
+          "type": "root",
+          "meaning": "认识"
+        },
+        {
+          "text": "ito",
+          "type": "suffix",
+          "meaning": "状态后缀"
+        }
+      ],
+      "meaning": "隐姓埋名地，化名的 (having one's true identity concealed)"
+    },
+    {
+      "word": "cognitive",
+      "breakdown": [
+        {
+          "text": "cogn",
+          "type": "root",
+          "meaning": "知道"
+        },
+        {
+          "text": "itive",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "认知的 (relating to cognition)"
+    }
+  ]
+}

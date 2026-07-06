@@ -1,0 +1,172 @@
+{
+  "id": "glyc",
+  "root": "glyc",
+  "meaning": [
+    "甜",
+    "糖"
+  ],
+  "origin": "From Greek glykys, meaning sweet; also related to Greek glykeros, meaning sweet.",
+  "level": "高中（生物、化学拓展）",
+  "ageRange": "15-18岁",
+  "story": "glyc 来自希腊语 glykys，意思是“甜的”。你可以想象一个希腊小朋友尝了一口甜甜的糖水，开心地说：“glyc！好甜！”所以看到 glyc，就联想到“甜味”和“糖”。在生物和化学里，很多和糖、血糖、甜味物质有关的词都会出现 glyc，比如 hypoglycemia 表示“低血糖”，glycogen 表示身体里储存糖的“糖原”。",
+  "derivatives": [
+    {
+      "word": "glycogen",
+      "meaning": "糖原；动物体内储存糖分的一种物质",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "gen",
+          "meaning": "产生的东西；生成物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glycemic",
+      "meaning": "血糖的；与血糖有关的",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "emic",
+          "meaning": "血液中的；与血液成分有关的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypoglycemia",
+      "meaning": "低血糖症",
+      "breakdown": [
+        {
+          "text": "hypo",
+          "meaning": "低于；不足",
+          "type": "prefix"
+        },
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "emia",
+          "meaning": "血液状况；血液中的某种状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hyperglycemia",
+      "meaning": "高血糖症",
+      "breakdown": [
+        {
+          "text": "hyper",
+          "meaning": "过高；过多；超出正常",
+          "type": "prefix"
+        },
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "emia",
+          "meaning": "血液状况；血液中的某种状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glycol",
+      "meaning": "乙二醇；一种带甜味的化学物质",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "ol",
+          "meaning": "醇类物质的后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glycerol",
+      "meaning": "甘油；一种有甜味的黏稠液体",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接成分，使单词发音更自然",
+          "type": "connector"
+        },
+        {
+          "text": "ol",
+          "meaning": "醇类物质的后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glycerin",
+      "meaning": "甘油；常用于护肤品、药品中的甜味黏稠液体",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接成分，使单词发音更自然",
+          "type": "connector"
+        },
+        {
+          "text": "in",
+          "meaning": "表示某种物质的名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glycoprotein",
+      "meaning": "糖蛋白；由糖和蛋白质结合形成的物质",
+      "breakdown": [
+        {
+          "text": "glyc",
+          "meaning": "糖，甜",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接字母，使发音更顺",
+          "type": "connector"
+        },
+        {
+          "text": "protein",
+          "meaning": "蛋白质",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

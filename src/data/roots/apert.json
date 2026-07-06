@@ -1,0 +1,93 @@
+{
+  "id": "apert",
+  "root": "apert",
+  "meaning": [
+    "打开"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'apert' 就像一把钥匙，帮你打开紧闭的门！它来自拉丁语，意思是'打开'。比如相机的光圈（aperture），就是镜头'打开'孔径让光线进来的地方。'apert' 总是与开放和孔洞息息相关！",
+  "derivatives": [
+    {
+      "word": "aperture",
+      "meaning": "孔隙，光圈",
+      "breakdown": [
+        {
+          "text": "apert",
+          "meaning": "打开",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，表示结果或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aperient",
+      "meaning": "轻泻剂",
+      "breakdown": [
+        {
+          "text": "aperi",
+          "meaning": "打开，apert变体",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀，药剂",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aperitif",
+      "meaning": "开胃酒",
+      "breakdown": [
+        {
+          "text": "aperi",
+          "meaning": "打开，apert变体",
+          "type": "root"
+        },
+        {
+          "text": "tif",
+          "meaning": "名词后缀，物品",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "malapert",
+      "meaning": "无礼的，鲁莽的",
+      "breakdown": [
+        {
+          "text": "mal",
+          "meaning": "前缀，坏",
+          "type": "prefix"
+        },
+        {
+          "text": "apert",
+          "meaning": "打开，放肆",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "apertural",
+      "meaning": "孔隙的，开口的",
+      "breakdown": [
+        {
+          "text": "apert",
+          "meaning": "打开，开口",
+          "type": "root"
+        },
+        {
+          "text": "ural",
+          "meaning": "形容词后缀，与……有关的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

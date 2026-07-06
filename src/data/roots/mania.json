@@ -1,0 +1,78 @@
+{
+  "id": "mania",
+  "root": "mania",
+  "meaning": [
+    "狂热",
+    "痴迷"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mania' 来源于希腊语，意思是一种无法控制的、近乎疯狂的热爱。想象一个人为了某项爱好废寝忘食，简直陷入了“狂热”（mania）的状态。",
+  "derivatives": [
+    {
+      "word": "maniac",
+      "meaning": "狂热者，疯子",
+      "breakdown": [
+        {
+          "text": "mania",
+          "meaning": "狂热",
+          "type": "root"
+        },
+        {
+          "text": "c",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyromania",
+      "meaning": "纵火狂",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火",
+          "type": "prefix"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dipsomania",
+      "meaning": "嗜酒癖",
+      "breakdown": [
+        {
+          "text": "dipso",
+          "meaning": "渴，酒",
+          "type": "prefix"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "kleptomania",
+      "meaning": "盗窃癖",
+      "breakdown": [
+        {
+          "text": "klepto",
+          "meaning": "偷窃",
+          "type": "prefix"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

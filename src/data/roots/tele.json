@@ -1,0 +1,146 @@
+{
+  "id": "tele",
+  "root": "tele",
+  "meaning": [
+    "远",
+    "远距离"
+  ],
+  "origin": "Greek tēle, meaning far off or at a distance",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "tele 来自古希腊语 tēle，意思是“远、在远处”。你可以想象一个学生站在山这边，用神奇的“tele 远距离按钮”把声音、图像和信息送到山那边。所以看到 tele，就联想到“不在身边，但能远远连接”。",
+  "derivatives": [
+    {
+      "word": "telephone",
+      "meaning": "电话",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "television",
+      "meaning": "电视；电视节目",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "vis",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "telescope",
+      "meaning": "望远镜",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "看；观察的工具",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "telegraph",
+      "meaning": "电报；用电报发送",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写；记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "telegram",
+      "meaning": "电报信息",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "gram",
+          "meaning": "写下的东西；信息",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "telecommunication",
+      "meaning": "远程通信；电信",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "communicat",
+          "meaning": "交流；传达",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "teleconference",
+      "meaning": "电话会议；远程会议",
+      "breakdown": [
+        {
+          "text": "tele",
+          "meaning": "远距离",
+          "type": "root"
+        },
+        {
+          "text": "con",
+          "meaning": "共同；一起",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "带来；携带",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

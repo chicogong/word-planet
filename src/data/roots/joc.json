@@ -1,0 +1,78 @@
+{
+  "id": "joc",
+  "root": "joc",
+  "meaning": [
+    "玩笑",
+    "戏弄"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'joc' 来源于拉丁语 'jocus'，就是 '笑话' 或 '游戏' 的意思。英语里最常见的词汇 'joke' 就直接来源于此。无论是幽默风趣（jocular），还是欢快活泼（jocund），只要带有 'joc' 的词，总是充满了欢声笑语，让人感到轻松愉快！",
+  "derivatives": [
+    {
+      "word": "joke",
+      "meaning": "笑话，玩笑",
+      "breakdown": [
+        {
+          "text": "jok",
+          "meaning": "玩笑",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词或动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "jocular",
+      "meaning": "爱开玩笑的，幽默的",
+      "breakdown": [
+        {
+          "text": "joc",
+          "meaning": "玩笑",
+          "type": "root"
+        },
+        {
+          "text": "ular",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "jocose",
+      "meaning": "开玩笑的，诙谐的",
+      "breakdown": [
+        {
+          "text": "joc",
+          "meaning": "玩笑",
+          "type": "root"
+        },
+        {
+          "text": "ose",
+          "meaning": "形容词后缀，表示多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "jocund",
+      "meaning": "欢乐的，愉快的",
+      "breakdown": [
+        {
+          "text": "joc",
+          "meaning": "玩笑，愉快",
+          "type": "root"
+        },
+        {
+          "text": "und",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

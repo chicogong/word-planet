@@ -1,0 +1,78 @@
+{
+  "id": "cise",
+  "root": "cise",
+  "meaning": [
+    "切",
+    "割"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'cise' 与 'cide' 同源，都来自拉丁语 'caedere'（切）。既然是 '切'，所以 'precise'（精确的）就是提前切得正好；而 'concise'（简洁的）就是把多余的部分切掉。",
+  "derivatives": [
+    {
+      "word": "precise",
+      "meaning": "精确的，准确的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在前面，预先",
+          "type": "prefix"
+        },
+        {
+          "text": "cise",
+          "meaning": "切",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "concise",
+      "meaning": "简明的，简洁的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "完全，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "cise",
+          "meaning": "切掉（多余部分）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "incise",
+      "meaning": "切入，雕刻",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "cise",
+          "meaning": "切",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "excise",
+      "meaning": "切除，删去",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cise",
+          "meaning": "切",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

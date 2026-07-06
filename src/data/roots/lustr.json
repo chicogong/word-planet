@@ -1,0 +1,88 @@
+{
+  "id": "lustr",
+  "root": "lustr",
+  "meaning": [
+    "光亮",
+    "照亮"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lustr' 来源于拉丁语 'lustrare'，意思是“照亮”或者“使发光”。当我们用画图（illustrate）的方式给人解释问题时，就像是给他们的大脑“打了一束光”，让他们瞬间明朗起来！",
+  "derivatives": [
+    {
+      "word": "illustrate",
+      "meaning": "说明，阐明，插图",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "lustr",
+          "meaning": "照亮",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "illustrious",
+      "meaning": "著名的，杰出的",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "lustr",
+          "meaning": "光亮（引申为光辉）",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luster",
+      "meaning": "光泽，光辉",
+      "breakdown": [
+        {
+          "text": "lust",
+          "meaning": "光亮",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lackluster",
+      "meaning": "无光泽的，平庸的",
+      "breakdown": [
+        {
+          "text": "lack",
+          "meaning": "缺乏",
+          "type": "root"
+        },
+        {
+          "text": "luster",
+          "meaning": "光泽",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cop",
+  "root": "cop",
+  "meaning": [
+    "丰富",
+    "大量"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cop' 源自拉丁语 copia，意为 '丰富，大量'。有了 '大量' 就可以不断产生同样的物品，所以 'copy' 后来引申为 '复制'（制作大量的副本）。",
+  "derivatives": [
+    {
+      "word": "copious",
+      "meaning": "丰富的，大量的",
+      "breakdown": [
+        {
+          "text": "cop",
+          "meaning": "丰富",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "copy",
+      "meaning": "复制品，复印",
+      "breakdown": [
+        {
+          "text": "cop",
+          "meaning": "丰富，复制",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cornucopia",
+      "meaning": "丰饶角（象征丰收和财富的羊角）",
+      "breakdown": [
+        {
+          "text": "cornu",
+          "meaning": "角",
+          "type": "root"
+        },
+        {
+          "text": "cop",
+          "meaning": "丰富",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "copyright",
+      "meaning": "版权",
+      "breakdown": [
+        {
+          "text": "copy",
+          "meaning": "复制",
+          "type": "root"
+        },
+        {
+          "text": "right",
+          "meaning": "权利",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

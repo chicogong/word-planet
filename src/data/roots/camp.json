@@ -1,0 +1,73 @@
+{
+  "id": "camp",
+  "root": "camp",
+  "meaning": [
+    "田野",
+    "营地"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'camp' 意思是'田野'。军队在田野上驻扎的地方就是营地（camp），在田野上开展的军事行动就是战役（campaign）。现在，大学校园（campus）也是一片广阔的学习'田野'！",
+  "derivatives": [
+    {
+      "word": "camp",
+      "meaning": "营地，露营",
+      "breakdown": [
+        {
+          "text": "camp",
+          "meaning": "营地",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "campaign",
+      "meaning": "战役，运动",
+      "breakdown": [
+        {
+          "text": "camp",
+          "meaning": "田野/战场",
+          "type": "root"
+        },
+        {
+          "text": "aign",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "campus",
+      "meaning": "校园",
+      "breakdown": [
+        {
+          "text": "camp",
+          "meaning": "田野",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "champion",
+      "meaning": "冠军，拥护者",
+      "breakdown": [
+        {
+          "text": "champ",
+          "meaning": "战场",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin campus, meaning field or open ground."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "centr",
+  "root": "centr",
+  "meaning": [
+    "中心"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'centr' 来自希腊语 'kentron' 和拉丁语 'centrum'，意思就是 '中心'。想象画圆时圆规插下的那个点，那就是所有一切围绕的 '中心'（center）。",
+  "derivatives": [
+    {
+      "word": "central",
+      "meaning": "中心的，中央的",
+      "breakdown": [
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "concentrate",
+      "meaning": "集中，专心",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "eccentric",
+      "meaning": "古怪的，偏离中心的",
+      "breakdown": [
+        {
+          "text": "ec",
+          "meaning": "出，离",
+          "type": "prefix"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "centrifuge",
+      "meaning": "离心机",
+      "breakdown": [
+        {
+          "text": "centri",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "fuge",
+          "meaning": "逃避，离开",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

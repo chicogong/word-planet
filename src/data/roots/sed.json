@@ -1,0 +1,77 @@
+{
+  "id": "sed",
+  "root": "sed",
+  "meaning": [
+    "坐"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'sed' (或 sess) 源自拉丁语，意为 '坐'。久坐不动的（sedentary）人需要多运动。在一场会议中，开会的过程（session）就是大家坐在一起讨论！",
+  "derivatives": [
+    {
+      "word": "sedentary",
+      "meaning": "久坐的",
+      "breakdown": [
+        {
+          "text": "sed",
+          "meaning": "坐",
+          "type": "root"
+        },
+        {
+          "text": "entary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sediment",
+      "meaning": "沉淀物",
+      "breakdown": [
+        {
+          "text": "sed",
+          "meaning": "坐，沉下",
+          "type": "root"
+        },
+        {
+          "text": "iment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "session",
+      "meaning": "会议，一段时间",
+      "breakdown": [
+        {
+          "text": "sess",
+          "meaning": "坐",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obsess",
+      "meaning": "迷住，使困扰",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "在...对面，对着",
+          "type": "prefix"
+        },
+        {
+          "text": "sess",
+          "meaning": "坐",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

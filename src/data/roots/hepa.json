@@ -1,0 +1,77 @@
+{
+  "id": "hepa",
+  "root": "hepa",
+  "meaning": [
+    "肝脏"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'hepa' 来源于希腊语 'hepar'，意思是'肝脏'。它广泛用于医学领域，描述与肝脏相关的疾病和器官（常以 hepat 的形式出现）。",
+  "derivatives": [
+    {
+      "word": "hepatitis",
+      "meaning": "肝炎",
+      "breakdown": [
+        {
+          "text": "hepat",
+          "meaning": "肝脏",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "名词后缀，表示炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hepatic",
+      "meaning": "肝脏的",
+      "breakdown": [
+        {
+          "text": "hepat",
+          "meaning": "肝脏",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hepatoma",
+      "meaning": "肝癌",
+      "breakdown": [
+        {
+          "text": "hepat",
+          "meaning": "肝脏",
+          "type": "root"
+        },
+        {
+          "text": "oma",
+          "meaning": "名词后缀，表示肿瘤",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hepatology",
+      "meaning": "肝脏病学",
+      "breakdown": [
+        {
+          "text": "hepato",
+          "meaning": "肝脏",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

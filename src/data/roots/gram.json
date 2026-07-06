@@ -1,0 +1,78 @@
+{
+  "id": "gram",
+  "root": "gram",
+  "meaning": [
+    "letter (字母)",
+    "written (写下的东西)"
+  ],
+  "origin": "Greek 'gramma' (letter)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'gram' 表示'写、画、记录'。telegram 是远距离传来的文字信息，diagram 是图示。看到 gram，就想到被写下或画出来的信息。",
+  "derivatives": [
+    {
+      "word": "grammar",
+      "meaning": "语法",
+      "breakdown": [
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "written"
+        },
+        {
+          "text": "mar",
+          "type": "suffix",
+          "meaning": "pertaining to"
+        }
+      ]
+    },
+    {
+      "word": "telegram",
+      "meaning": "电报",
+      "breakdown": [
+        {
+          "text": "tele",
+          "type": "prefix",
+          "meaning": "far"
+        },
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "written"
+        }
+      ]
+    },
+    {
+      "word": "program",
+      "meaning": "程序，节目",
+      "breakdown": [
+        {
+          "text": "pro",
+          "type": "prefix",
+          "meaning": "before"
+        },
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "written"
+        }
+      ]
+    },
+    {
+      "word": "diagram",
+      "meaning": "图表",
+      "breakdown": [
+        {
+          "text": "dia",
+          "type": "prefix",
+          "meaning": "across/through"
+        },
+        {
+          "text": "gram",
+          "type": "root",
+          "meaning": "written"
+        }
+      ]
+    }
+  ]
+}

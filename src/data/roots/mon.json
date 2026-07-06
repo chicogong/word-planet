@@ -1,0 +1,46 @@
+{
+  "id": "mon",
+  "root": "mon",
+  "meaning": ["警告", "提醒"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mon' 来源于拉丁语 'monere'，意思是'警告'或'提醒'。班长（monitor）在班级里起到提醒大家遵守纪律的作用，而纪念碑（monument）则是用来提醒后人记住历史的重要建筑。",
+  "derivatives": [
+    {
+      "word": "monitor",
+      "meaning": "监视器，班长，监督",
+      "breakdown": [
+        {"text": "mon", "meaning": "警告，提醒", "type": "root"},
+        {"text": "itor", "meaning": "名词后缀，表示人或物", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "monument",
+      "meaning": "纪念碑，纪念物",
+      "breakdown": [
+        {"text": "mon", "meaning": "提醒", "type": "root"},
+        {"text": "u", "meaning": "连接字母", "type": "suffix"},
+        {"text": "ment", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "admonish",
+      "meaning": "劝告，训诫",
+      "breakdown": [
+        {"text": "ad", "meaning": "加强语气", "type": "prefix"},
+        {"text": "mon", "meaning": "警告", "type": "root"},
+        {"text": "ish", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "premonition",
+      "meaning": "预感，预兆",
+      "breakdown": [
+        {"text": "pre", "meaning": "在...之前", "type": "prefix"},
+        {"text": "mon", "meaning": "警告", "type": "root"},
+        {"text": "ition", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

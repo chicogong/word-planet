@@ -1,0 +1,108 @@
+{
+  "id": "the",
+  "root": "the",
+  "meaning": [
+    "神"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'the' 源自希腊语 'theos'，表示 '神'。有神论就是 theism，无神论就是 atheism。",
+  "derivatives": [
+    {
+      "word": "theism",
+      "meaning": "有神论",
+      "breakdown": [
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "atheism",
+      "meaning": "无神论",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "无",
+          "type": "prefix"
+        },
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "theology",
+      "meaning": "神学",
+      "breakdown": [
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "学问",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polytheism",
+      "meaning": "多神教",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "多",
+          "type": "prefix"
+        },
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monotheism",
+      "meaning": "一神教",
+      "breakdown": [
+        {
+          "text": "mono",
+          "meaning": "单一",
+          "type": "prefix"
+        },
+        {
+          "text": "the",
+          "meaning": "神",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

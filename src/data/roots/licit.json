@@ -1,0 +1,78 @@
+{
+  "id": "licit",
+  "root": "licit",
+  "meaning": [
+    "允许",
+    "合法"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'licit' 同样源于拉丁语 'licere'，是 'lic' 的变体，它更明确地强调 '合法的' 或 '被允许的' 状态。",
+  "derivatives": [
+    {
+      "word": "licit",
+      "meaning": "合法的，正当的",
+      "breakdown": [
+        {
+          "text": "licit",
+          "meaning": "允许，合法",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "illicit",
+      "meaning": "非法的，违禁的",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "前缀，表示 '否定，不'",
+          "type": "prefix"
+        },
+        {
+          "text": "licit",
+          "meaning": "合法",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "licitly",
+      "meaning": "合法地，正当地",
+      "breakdown": [
+        {
+          "text": "licit",
+          "meaning": "合法",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "illicitly",
+      "meaning": "非法地，违禁地",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "前缀，表示 '否定'",
+          "type": "prefix"
+        },
+        {
+          "text": "licit",
+          "meaning": "合法",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

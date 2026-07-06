@@ -1,0 +1,73 @@
+{
+  "id": "front",
+  "root": "front",
+  "meaning": [
+    "前额",
+    "前面"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'front' 意为 '前额' 或 '前面'。当我们一起（con）站到前面（front）时，就是在'面对'（confront）问题；国家的'最前面'就是边境（frontier）。",
+  "derivatives": [
+    {
+      "word": "front",
+      "meaning": "前面，前线",
+      "breakdown": [
+        {
+          "text": "front",
+          "meaning": "前面",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "confront",
+      "meaning": "面对，对抗",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "front",
+          "meaning": "前面",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "frontier",
+      "meaning": "边境，前沿",
+      "breakdown": [
+        {
+          "text": "front",
+          "meaning": "前，边缘",
+          "type": "root"
+        },
+        {
+          "text": "ier",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "frontal",
+      "meaning": "前面的，正面的",
+      "breakdown": [
+        {
+          "text": "front",
+          "meaning": "前面",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin frons/frontis, meaning forehead or front."
+}

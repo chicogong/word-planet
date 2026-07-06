@@ -1,0 +1,82 @@
+{
+  "id": "helio",
+  "root": "helio",
+  "meaning": [
+    "太阳"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'helio' 源自希腊神话中的太阳神赫利俄斯（Helios）。因此，所有带有 'helio' 的词都与太阳有着密切的关系。",
+  "derivatives": [
+    {
+      "word": "heliocentric",
+      "meaning": "以太阳为中心的，日心的",
+      "breakdown": [
+        {
+          "text": "helio",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "heliograph",
+      "meaning": "日光反射信号器",
+      "breakdown": [
+        {
+          "text": "helio",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "graph",
+          "meaning": "写，记录",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "heliotherapy",
+      "meaning": "日光疗法",
+      "breakdown": [
+        {
+          "text": "helio",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "therapy",
+          "meaning": "治疗",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "heliosphere",
+      "meaning": "日球层",
+      "breakdown": [
+        {
+          "text": "helio",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "sphere",
+          "meaning": "球体，圈",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "cern",
+  "root": "cern",
+  "meaning": [
+    "区分",
+    "观察"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'cern' 来自拉丁语 'cernere'，意思是 '筛选' 或 '区分'。就像用筛子把金子和沙子分开一样，它引申为用眼睛或头脑去 '明辨'（discern）或 '关注'（concern）事物。",
+  "derivatives": [
+    {
+      "word": "concern",
+      "meaning": "关心，涉及，忧虑",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "cern",
+          "meaning": "区分，观察",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "discern",
+      "meaning": "辨别，看出",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cern",
+          "meaning": "区分",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "discernible",
+      "meaning": "可辨别的",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cern",
+          "meaning": "区分",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，表示能...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unconcerned",
+      "meaning": "不关心的，漠不关心的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "con",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "cern",
+          "meaning": "关注",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

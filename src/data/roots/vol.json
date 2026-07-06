@@ -1,0 +1,93 @@
+{
+  "id": "vol",
+  "root": "vol",
+  "meaning": [
+    "意志",
+    "意愿"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vol' 来源于拉丁语 'volo'，意为'我愿意'或'意志'。当你自愿（volunteer）去做某事时，就是顺从了自己的心意。'vol' 提醒我们，很多事情都源于我们内心的选择和意愿！",
+  "derivatives": [
+    {
+      "word": "volunteer",
+      "meaning": "志愿者，自愿做",
+      "breakdown": [
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "unt",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "eer",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "voluntary",
+      "meaning": "自愿的",
+      "breakdown": [
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "untary",
+          "meaning": "形容词后缀，...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "benevolent",
+      "meaning": "仁慈的，善意的",
+      "breakdown": [
+        {
+          "text": "bene",
+          "meaning": "前缀，好",
+          "type": "prefix"
+        },
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "malevolent",
+      "meaning": "恶意的",
+      "breakdown": [
+        {
+          "text": "male",
+          "meaning": "前缀，坏",
+          "type": "prefix"
+        },
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

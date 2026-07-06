@@ -1,0 +1,82 @@
+{
+  "id": "hemi",
+  "root": "hemi",
+  "meaning": [
+    "半"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀 'hemi' 来自希腊语，也是 '一半' 的意思，通常用于科学和学术词汇。比如地球的一半就是 hemisphere（半球）。",
+  "derivatives": [
+    {
+      "word": "hemisphere",
+      "meaning": "半球",
+      "breakdown": [
+        {
+          "text": "hemi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "sphere",
+          "meaning": "球体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hemicycle",
+      "meaning": "半圆形",
+      "breakdown": [
+        {
+          "text": "hemi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "cycle",
+          "meaning": "圆",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hemiplegia",
+      "meaning": "半身不遂，偏瘫",
+      "breakdown": [
+        {
+          "text": "hemi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "plegia",
+          "meaning": "麻痹",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hemipteran",
+      "meaning": "半翅目昆虫",
+      "breakdown": [
+        {
+          "text": "hemi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "pter",
+          "meaning": "翅膀",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

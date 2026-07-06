@@ -1,0 +1,77 @@
+{
+  "id": "melan",
+  "root": "melan",
+  "meaning": [
+    "黑色"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'melan' 源自希腊语，意思是“黑色”或“暗色”。在医学和生物学词汇中，它经常用来描述与黑色素相关的事物。",
+  "derivatives": [
+    {
+      "word": "melanin",
+      "meaning": "黑色素",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑色",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "名词后缀，表示化学物质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melancholy",
+      "meaning": "忧郁",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑色",
+          "type": "root"
+        },
+        {
+          "text": "choly",
+          "meaning": "胆汁",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melanoma",
+      "meaning": "黑素瘤",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑色",
+          "type": "root"
+        },
+        {
+          "text": "oma",
+          "meaning": "名词后缀，表示肿瘤",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melanesia",
+      "meaning": "美拉尼西亚",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑色",
+          "type": "root"
+        },
+        {
+          "text": "esia",
+          "meaning": "岛屿",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

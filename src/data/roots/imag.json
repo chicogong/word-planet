@@ -1,0 +1,95 @@
+{
+  "id": "imag",
+  "root": "imag",
+  "meaning": [
+    "图像",
+    "相貌",
+    "想象"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'imag' 源自拉丁语 'imago'，意思是 '相貌' 或 '复制品'。在没有相机的年代，人们在脑海中绘制画面，这就是 '想象'（imagine）。从具体的 '图像'（image）到天马行空的 '想象力'（imagination），'imag' 带领我们在脑海中放电影！",
+  "derivatives": [
+    {
+      "word": "image",
+      "meaning": "形象，图像，意象",
+      "breakdown": [
+        {
+          "text": "imag",
+          "meaning": "图像",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "imagine",
+      "meaning": "想象，设想",
+      "breakdown": [
+        {
+          "text": "imag",
+          "meaning": "图像，想象",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "imagination",
+      "meaning": "想象力",
+      "breakdown": [
+        {
+          "text": "imag",
+          "meaning": "想象",
+          "type": "root"
+        },
+        {
+          "text": "ination",
+          "meaning": "名词后缀，表示行为或能力",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "imaginary",
+      "meaning": "虚构的，假想的",
+      "breakdown": [
+        {
+          "text": "imag",
+          "meaning": "想象",
+          "type": "root"
+        },
+        {
+          "text": "inary",
+          "meaning": "形容词后缀，表示与...有关的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "imaginative",
+      "meaning": "富于想象力的",
+      "breakdown": [
+        {
+          "text": "imag",
+          "meaning": "想象",
+          "type": "root"
+        },
+        {
+          "text": "inative",
+          "meaning": "形容词后缀，表示有...倾向的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,99 @@
+{
+  "id": "miso",
+  "root": "miso",
+  "meaning": [
+    "恨",
+    "厌恶"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'miso' 源自希腊语 'misos'，意为“恨”或“厌恶”。想象一个人对某种事物极度反感。记住：'miso' 就像是一堵充满拒绝的墙，把不喜欢的事物通通挡在外面！",
+  "derivatives": [
+    {
+      "word": "misanthrope",
+      "meaning": "厌世者",
+      "breakdown": [
+        {
+          "text": "mis",
+          "meaning": "恨",
+          "type": "root"
+        },
+        {
+          "text": "anthrope",
+          "meaning": "人类",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "misogyny",
+      "meaning": "厌女症",
+      "breakdown": [
+        {
+          "text": "miso",
+          "meaning": "恨",
+          "type": "root"
+        },
+        {
+          "text": "gyny",
+          "meaning": "女性",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "misology",
+      "meaning": "厌学，反智主义",
+      "breakdown": [
+        {
+          "text": "miso",
+          "meaning": "恨",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学说，知识",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "misoneism",
+      "meaning": "厌新症（对新事物的厌恶）",
+      "breakdown": [
+        {
+          "text": "miso",
+          "meaning": "恨",
+          "type": "root"
+        },
+        {
+          "text": "ne",
+          "meaning": "新",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "主义，状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "misandry",
+      "meaning": "厌男症",
+      "breakdown": [
+        {
+          "text": "mis",
+          "meaning": "恨",
+          "type": "root"
+        },
+        {
+          "text": "andry",
+          "meaning": "男性",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

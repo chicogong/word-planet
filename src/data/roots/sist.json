@@ -1,7 +1,10 @@
 {
   "id": "sist",
   "root": "sist",
-  "meaning": ["站立", "安置"],
+  "meaning": [
+    "站立",
+    "安置"
+  ],
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'sist' 来自拉丁语 'sistere'，意为'站立'。比如 assist（协助）就是'站在某人旁边帮助他'，insist（坚持）则是'在里面站稳不退缩'。",
@@ -10,33 +13,66 @@
       "word": "assist",
       "meaning": "帮助，协助",
       "breakdown": [
-        {"text": "as", "meaning": "朝向，去", "type": "prefix"},
-        {"text": "sist", "meaning": "站立", "type": "root"}
+        {
+          "text": "as",
+          "meaning": "朝向，去",
+          "type": "prefix"
+        },
+        {
+          "text": "sist",
+          "meaning": "站立",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "consist",
       "meaning": "由...组成",
       "breakdown": [
-        {"text": "con", "meaning": "一起", "type": "prefix"},
-        {"text": "sist", "meaning": "站立", "type": "root"}
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "sist",
+          "meaning": "站立",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "insist",
       "meaning": "坚持，坚决要求",
       "breakdown": [
-        {"text": "in", "meaning": "在...里面", "type": "prefix"},
-        {"text": "sist", "meaning": "站立", "type": "root"}
+        {
+          "text": "in",
+          "meaning": "在...里面",
+          "type": "prefix"
+        },
+        {
+          "text": "sist",
+          "meaning": "站立",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "resist",
       "meaning": "抵抗，反抗",
       "breakdown": [
-        {"text": "re", "meaning": "反，向后", "type": "prefix"},
-        {"text": "sist", "meaning": "站立", "type": "root"}
+        {
+          "text": "re",
+          "meaning": "反，向后",
+          "type": "prefix"
+        },
+        {
+          "text": "sist",
+          "meaning": "站立",
+          "type": "root"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

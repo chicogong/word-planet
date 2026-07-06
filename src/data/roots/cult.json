@@ -1,0 +1,93 @@
+{
+  "id": "cult",
+  "root": "cult",
+  "meaning": [
+    "耕作",
+    "培养"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cult' 意为 '耕作，培养'。土地需要 '耕作'（cultivate），人的心灵也需要 '培养'，人类几千年的精神耕作就形成了 '文化'（culture）。",
+  "derivatives": [
+    {
+      "word": "culture",
+      "meaning": "文化，培养",
+      "breakdown": [
+        {
+          "text": "cult",
+          "meaning": "培养",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cultivate",
+      "meaning": "培养，耕作",
+      "breakdown": [
+        {
+          "text": "cult",
+          "meaning": "耕作",
+          "type": "root"
+        },
+        {
+          "text": "iv",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "agriculture",
+      "meaning": "农业",
+      "breakdown": [
+        {
+          "text": "agri",
+          "meaning": "田地",
+          "type": "root"
+        },
+        {
+          "text": "cult",
+          "meaning": "耕作",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "horticulture",
+      "meaning": "园艺",
+      "breakdown": [
+        {
+          "text": "horti",
+          "meaning": "花园",
+          "type": "root"
+        },
+        {
+          "text": "cult",
+          "meaning": "耕作",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin colere/cultus, meaning to cultivate, care for, or worship."
+}

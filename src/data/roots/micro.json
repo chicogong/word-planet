@@ -1,0 +1,77 @@
+{
+  "id": "micro",
+  "root": "micro",
+  "meaning": [
+    "微小"
+  ],
+  "level": "小学",
+  "ageRange": "9-12岁",
+  "story": "词根 'micro' 表示非常非常小的事物。我们要用显微镜（microscope）才能看清这些微小的奇妙世界。",
+  "derivatives": [
+    {
+      "word": "microscope",
+      "meaning": "显微镜",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "观看的仪器",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microwave",
+      "meaning": "微波",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小",
+          "type": "root"
+        },
+        {
+          "text": "wave",
+          "meaning": "波",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "microbe",
+      "meaning": "微生物",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小",
+          "type": "root"
+        },
+        {
+          "text": "be",
+          "meaning": "生命",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microphone",
+      "meaning": "麦克风",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小",
+          "type": "root"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek mikros, meaning small."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "lev",
+  "root": "lev",
+  "meaning": [
+    "light (轻)",
+    "raise (举起)"
+  ],
+  "origin": "Latin 'levare' (to raise)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lev' 表示'轻、举起'。elevate 是举高，levitate 是飘起。看到 lev，就想象重物变轻并被抬起来。",
+  "derivatives": [
+    {
+      "word": "elevator",
+      "meaning": "电梯",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out/up"
+        },
+        {
+          "text": "lev",
+          "type": "root",
+          "meaning": "raise"
+        },
+        {
+          "text": "ator",
+          "type": "suffix",
+          "meaning": "thing that"
+        }
+      ]
+    },
+    {
+      "word": "elevate",
+      "meaning": "举起，提升",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out/up"
+        },
+        {
+          "text": "lev",
+          "type": "root",
+          "meaning": "raise"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    },
+    {
+      "word": "relieve",
+      "meaning": "减轻，解除 (使变轻)",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "again/back"
+        },
+        {
+          "text": "liev",
+          "type": "root",
+          "meaning": "light"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    },
+    {
+      "word": "levitate",
+      "meaning": "悬浮，升空",
+      "breakdown": [
+        {
+          "text": "lev",
+          "type": "root",
+          "meaning": "light"
+        },
+        {
+          "text": "itate",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "laps",
+  "root": "laps",
+  "meaning": [
+    "滑倒",
+    "失误",
+    "跌落"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'laps' 源自拉丁语 'labi'，意为 '滑倒' 或 '落下'。时间在不知不觉中流逝（lapse），就像水滴滑落一样，一不小心就溜走了。",
+  "derivatives": [
+    {
+      "word": "lapse",
+      "meaning": "失误，流逝，下降",
+      "breakdown": [
+        {
+          "text": "laps",
+          "meaning": "滑倒",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "collapse",
+      "meaning": "倒塌，崩溃",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "前缀，表示 '共同' 或 '完全'",
+          "type": "prefix"
+        },
+        {
+          "text": "laps",
+          "meaning": "跌落",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elapse",
+      "meaning": "流逝，消逝",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "laps",
+          "meaning": "滑倒，滑过",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "relapse",
+      "meaning": "故态复萌，旧病复发",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '回，后退'",
+          "type": "prefix"
+        },
+        {
+          "text": "laps",
+          "meaning": "滑倒，跌落",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

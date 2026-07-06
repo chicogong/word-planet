@@ -1,0 +1,78 @@
+{
+  "id": "tact",
+  "root": "tact",
+  "meaning": [
+    "接触",
+    "触碰"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'tact' 源自拉丁语 'tangere' 的过去分词，意为 '接触'。保持联系就是 keep in contact，大家碰碰面！",
+  "derivatives": [
+    {
+      "word": "contact",
+      "meaning": "接触，联系",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "tact",
+          "meaning": "接触",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "intact",
+      "meaning": "完整无缺的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "tact",
+          "meaning": "接触",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "tactic",
+      "meaning": "战术，策略",
+      "breakdown": [
+        {
+          "text": "tact",
+          "meaning": "接触，处理",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tactile",
+      "meaning": "触觉的",
+      "breakdown": [
+        {
+          "text": "tact",
+          "meaning": "接触",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

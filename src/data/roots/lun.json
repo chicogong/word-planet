@@ -1,0 +1,82 @@
+{
+  "id": "lun",
+  "root": "lun",
+  "meaning": [
+    "moon (月亮)"
+  ],
+  "origin": "Latin 'luna' (moon)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'lun' 和月亮有关。lunar 是月亮的，lunatic 原本和古人认为月亮影响情绪有关。看到 lun，就联想到夜空中的月亮。",
+  "derivatives": [
+    {
+      "word": "lunar",
+      "meaning": "月亮的",
+      "breakdown": [
+        {
+          "text": "lun",
+          "type": "root",
+          "meaning": "moon"
+        },
+        {
+          "text": "ar",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ]
+    },
+    {
+      "word": "lunatic",
+      "meaning": "疯子 (古人认为月亮影响人的精神)",
+      "breakdown": [
+        {
+          "text": "lun",
+          "type": "root",
+          "meaning": "moon"
+        },
+        {
+          "text": "atic",
+          "type": "suffix",
+          "meaning": "adjective/noun suffix"
+        }
+      ]
+    },
+    {
+      "word": "sublunary",
+      "meaning": "月下的，尘世的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "type": "prefix",
+          "meaning": "under"
+        },
+        {
+          "text": "lun",
+          "type": "root",
+          "meaning": "moon"
+        },
+        {
+          "text": "ary",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ]
+    },
+    {
+      "word": "demilune",
+      "meaning": "半月，半月形",
+      "breakdown": [
+        {
+          "text": "demi",
+          "type": "prefix",
+          "meaning": "half"
+        },
+        {
+          "text": "lune",
+          "type": "root",
+          "meaning": "moon"
+        }
+      ]
+    }
+  ]
+}

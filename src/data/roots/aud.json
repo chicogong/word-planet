@@ -1,77 +1,167 @@
 {
-  "root": "aud, audi",
+  "id": "aud",
+  "root": "aud",
   "meaning": [
-    "hear (听)"
+    "听",
+    "听见"
   ],
-  "origin": "Latin audire",
+  "origin": "Latin audire, auditus, meaning to hear or listen",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "aud 来自拉丁语 audire，意思是“听”。你可以想象自己戴着耳机听 audio（音频），耳朵像雷达一样接收声音。只要看到 aud，就联想到“耳朵在听”：audience 是在听的人群，audible 是能被听见的，audition 是试镜时让评委听你表演。",
   "derivatives": [
     {
       "word": "audio",
-      "breakdown": [
-        {
-          "text": "audi",
-          "type": "root",
-          "meaning": "hear"
-        },
-        {
-          "text": "o",
-          "type": "suffix",
-          "meaning": "related to"
-        }
-      ],
-      "meaning": "sound (声音)"
-    },
-    {
-      "word": "audible",
+      "meaning": "音频；声音的",
       "breakdown": [
         {
           "text": "aud",
-          "type": "root",
-          "meaning": "hear"
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "io",
+          "meaning": "与……有关的形式",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "audible",
+      "meaning": "听得见的",
+      "breakdown": [
+        {
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
         },
         {
           "text": "ible",
-          "type": "suffix",
-          "meaning": "able to be"
+          "meaning": "能够……的",
+          "type": "suffix"
         }
-      ],
-      "meaning": "able to be heard (听得见的)"
+      ]
+    },
+    {
+      "word": "inaudible",
+      "meaning": "听不见的；难以听清的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不；否定",
+          "type": "prefix"
+        },
+        {
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "能够……的",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "audience",
+      "meaning": "观众；听众",
       "breakdown": [
         {
-          "text": "audi",
-          "type": "root",
-          "meaning": "hear"
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接字母",
+          "type": "connector"
         },
         {
           "text": "ence",
-          "type": "suffix",
-          "meaning": "state or quality"
+          "meaning": "名词后缀，表示人群或状态",
+          "type": "suffix"
         }
-      ],
-      "meaning": "spectators or listeners (观众)"
+      ]
+    },
+    {
+      "word": "audit",
+      "meaning": "审计；旁听",
+      "breakdown": [
+        {
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "动词或名词构词成分",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "auditor",
+      "meaning": "审计员；旁听者",
+      "breakdown": [
+        {
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "构词成分",
+          "type": "suffix"
+        },
+        {
+          "text": "or",
+          "meaning": "表示人，……者",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "audition",
+      "meaning": "试镜；试唱；面试表演",
       "breakdown": [
         {
-          "text": "audit",
-          "type": "root",
-          "meaning": "hear"
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "构词成分",
+          "type": "suffix"
         },
         {
           "text": "ion",
-          "type": "suffix",
-          "meaning": "act of"
+          "meaning": "名词后缀，表示行为或过程",
+          "type": "suffix"
         }
-      ],
-      "meaning": "a trial hearing for a performer (试镜)"
+      ]
+    },
+    {
+      "word": "auditory",
+      "meaning": "听觉的；与听力有关的",
+      "breakdown": [
+        {
+          "text": "aud",
+          "meaning": "听",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "构词成分",
+          "type": "suffix"
+        },
+        {
+          "text": "ory",
+          "meaning": "形容词后缀，表示与……有关的",
+          "type": "suffix"
+        }
+      ]
     }
-  ],
-  "id": "aud",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin audire"
+  ]
 }

@@ -1,0 +1,83 @@
+{
+  "id": "ethno",
+  "root": "ethno",
+  "meaning": [
+    "民族",
+    "种族"
+  ],
+  "origin": "Greek",
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'ethno' 来源于希腊语 'ethnos'，意思是 '民族' 或 '国家'。当你研究不同文化和民族的习惯时，你就在接触 ethnic（民族的）相关的知识，比如 ethnology（民族学）可以带你领略世界各地的风土人情！",
+  "derivatives": [
+    {
+      "word": "ethnic",
+      "meaning": "种族的，民族的",
+      "breakdown": [
+        {
+          "text": "ethn",
+          "meaning": "民族",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ethnology",
+      "meaning": "民族学，人种学",
+      "breakdown": [
+        {
+          "text": "ethno",
+          "meaning": "民族",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ethnocentrism",
+      "meaning": "民族中心主义",
+      "breakdown": [
+        {
+          "text": "ethno",
+          "meaning": "民族",
+          "type": "root"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示主义",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ethnography",
+      "meaning": "人种志，民族志",
+      "breakdown": [
+        {
+          "text": "ethno",
+          "meaning": "民族",
+          "type": "root"
+        },
+        {
+          "text": "graphy",
+          "meaning": "写，记录",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

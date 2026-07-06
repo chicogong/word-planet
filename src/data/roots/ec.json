@@ -1,0 +1,88 @@
+{
+  "id": "ec",
+  "root": "ec",
+  "meaning": [
+    "出",
+    "外"
+  ],
+  "origin": "Greek",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ec' (或 ex) 来源于希腊语，意思是 '出' 或 '外面'。当一个人行为古怪、偏离中心（center）时，我们就说他是 eccentric（古怪的）。'ec' 总是带有一种向外拓展或逃离常规的意味！",
+  "derivatives": [
+    {
+      "word": "eccentric",
+      "meaning": "古怪的，偏离中心的",
+      "breakdown": [
+        {
+          "text": "ec",
+          "meaning": "出，外",
+          "type": "prefix"
+        },
+        {
+          "text": "centr",
+          "meaning": "中心",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ecstasy",
+      "meaning": "狂喜，入迷",
+      "breakdown": [
+        {
+          "text": "ec",
+          "meaning": "出，外",
+          "type": "prefix"
+        },
+        {
+          "text": "stasy",
+          "meaning": "站立，状态",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "eclipse",
+      "meaning": "日食，月食，黯然失色",
+      "breakdown": [
+        {
+          "text": "ec",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "lipse",
+          "meaning": "离开，放弃",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "appendectomy",
+      "meaning": "阑尾切除术",
+      "breakdown": [
+        {
+          "text": "append",
+          "meaning": "阑尾（附属物）",
+          "type": "root"
+        },
+        {
+          "text": "ec",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "tomy",
+          "meaning": "切",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

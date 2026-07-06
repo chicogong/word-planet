@@ -1,0 +1,46 @@
+{
+  "id": "mater",
+  "root": "mater",
+  "meaning": ["母亲"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mater' 和它的变体 'matr' 源自拉丁语，意思是'母亲'。就像母亲孕育生命、提供庇护一样，包含这个词根的单词常常传递出'母性、起源、基础'的概念，例如母校（alma mater）就像滋养我们成长的知识之母。",
+  "derivatives": [
+    {
+      "word": "maternal",
+      "meaning": "母亲的，母性的",
+      "breakdown": [
+        {"text": "mater", "meaning": "母亲", "type": "root"},
+        {"text": "n", "meaning": "连接字母", "type": "suffix"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "maternity",
+      "meaning": "母性，产妇的",
+      "breakdown": [
+        {"text": "mater", "meaning": "母亲", "type": "root"},
+        {"text": "n", "meaning": "连接字母", "type": "suffix"},
+        {"text": "ity", "meaning": "名词后缀，表示状态", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "matriarch",
+      "meaning": "女家长，女族长",
+      "breakdown": [
+        {"text": "matr", "meaning": "母亲", "type": "root"},
+        {"text": "i", "meaning": "连接字母", "type": "suffix"},
+        {"text": "arch", "meaning": "统治，首脑", "type": "root"}
+      ]
+    },
+    {
+      "word": "material",
+      "meaning": "物质，材料",
+      "breakdown": [
+        {"text": "mater", "meaning": "母亲（引申为本源、物质）", "type": "root"},
+        {"text": "ial", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

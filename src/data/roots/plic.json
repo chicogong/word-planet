@@ -7,7 +7,7 @@
   "origin": "Latin 'plicare' (to fold)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Picture folding a piece of paper over and over. 'Plic' means to fold. A 'complicated' problem has many folds and layers. If you 'duplicate' a paper, you fold it into two identical copies.",
+  "story": "词根 'plic' 表示'折叠、卷入'。complicate 是把事情折在一起变复杂，explicit 像把折叠的内容展开说清楚。看到 plic，就想到折叠和展开。",
   "derivatives": [
     {
       "word": "complicated",
@@ -50,6 +50,69 @@
         }
       ],
       "meaning": "复制 (fold in two)"
+    },
+    {
+      "word": "complicate",
+      "breakdown": [
+        {
+          "text": "com",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "plic",
+          "type": "root",
+          "meaning": "fold"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "使复杂 (fold together)"
+    },
+    {
+      "word": "explicit",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "plic",
+          "type": "root",
+          "meaning": "fold"
+        },
+        {
+          "text": "it",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "明确的，直白的 (folded out)"
+    },
+    {
+      "word": "implicit",
+      "breakdown": [
+        {
+          "text": "im",
+          "type": "prefix",
+          "meaning": "in"
+        },
+        {
+          "text": "plic",
+          "type": "root",
+          "meaning": "fold"
+        },
+        {
+          "text": "it",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "含蓄的，隐含的 (folded in)"
     }
   ]
 }

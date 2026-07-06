@@ -1,0 +1,88 @@
+{
+  "id": "cad",
+  "root": "cad",
+  "meaning": [
+    "落下",
+    "降临"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cad' 意思是'落下'或'降临'。音乐中声音起伏'落下'的节奏叫做 cadence；而如果一个人的品德不断'向下落下'，那就是颓废（decadent）了。",
+  "derivatives": [
+    {
+      "word": "cadence",
+      "meaning": "节奏，韵律",
+      "breakdown": [
+        {
+          "text": "cad",
+          "meaning": "落下",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decadent",
+      "meaning": "颓废的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，表示向下",
+          "type": "prefix"
+        },
+        {
+          "text": "cad",
+          "meaning": "落下",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decadence",
+      "meaning": "堕落，颓废",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，向下",
+          "type": "prefix"
+        },
+        {
+          "text": "cad",
+          "meaning": "落下",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cadet",
+      "meaning": "军校学员，幼子",
+      "breakdown": [
+        {
+          "text": "cad",
+          "meaning": "落下/年幼",
+          "type": "root"
+        },
+        {
+          "text": "et",
+          "meaning": "小词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cadere, meaning to fall."
+}

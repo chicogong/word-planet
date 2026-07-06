@@ -1,0 +1,92 @@
+{
+  "id": "dont",
+  "root": "dont",
+  "meaning": [
+    "牙齿"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dont' 源于希腊语 'odous/odontos'，与拉丁语的 'dent' 同源，也表示 '牙齿'。它常用于更专业的医学词汇中，比如 orthodontist（正畸医生）。",
+  "derivatives": [
+    {
+      "word": "orthodontist",
+      "meaning": "正畸医生，牙齿矫正医生",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "meaning": "直，正",
+          "type": "prefix"
+        },
+        {
+          "text": "dont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "periodontist",
+      "meaning": "牙周病医生",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围",
+          "type": "prefix"
+        },
+        {
+          "text": "odont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "endodontics",
+      "meaning": "牙髓学",
+      "breakdown": [
+        {
+          "text": "endo",
+          "meaning": "在内部",
+          "type": "prefix"
+        },
+        {
+          "text": "dont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ics",
+          "meaning": "学科后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mastodon",
+      "meaning": "乳齿象（因为牙齿形状像乳头）",
+      "breakdown": [
+        {
+          "text": "mast",
+          "meaning": "乳房",
+          "type": "root"
+        },
+        {
+          "text": "odon",
+          "meaning": "牙齿",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

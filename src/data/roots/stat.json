@@ -140,7 +140,7 @@
           "type": "prefix"
         },
         {
-          "text": "stant",
+          "text": "stan",
           "meaning": "站立（变体）",
           "type": "root"
         },
@@ -151,5 +151,6 @@
         }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

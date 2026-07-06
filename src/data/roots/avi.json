@@ -1,0 +1,93 @@
+{
+  "id": "avi",
+  "root": "avi",
+  "meaning": [
+    "鸟"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'avi' 意思是'鸟'。人类一直梦想着像鸟儿一样在天空中飞翔，所以关于飞行的词汇，如航空（aviation）和飞行员（aviator），都包含了这只'鸟'！",
+  "derivatives": [
+    {
+      "word": "aviation",
+      "meaning": "航空",
+      "breakdown": [
+        {
+          "text": "avi",
+          "meaning": "鸟",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示行为或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aviator",
+      "meaning": "飞行员",
+      "breakdown": [
+        {
+          "text": "avi",
+          "meaning": "鸟",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aviary",
+      "meaning": "鸟舍",
+      "breakdown": [
+        {
+          "text": "avi",
+          "meaning": "鸟",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "avian",
+      "meaning": "鸟类的",
+      "breakdown": [
+        {
+          "text": "avi",
+          "meaning": "鸟",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "avifauna",
+      "meaning": "鸟类动物群",
+      "breakdown": [
+        {
+          "text": "avi",
+          "meaning": "鸟",
+          "type": "root"
+        },
+        {
+          "text": "fauna",
+          "meaning": "动物群",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin avis, meaning bird."
+}

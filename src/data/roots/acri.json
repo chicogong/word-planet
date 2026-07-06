@@ -1,0 +1,95 @@
+{
+  "id": "acri",
+  "root": "acri",
+  "meaning": [
+    "尖锐",
+    "刺鼻",
+    "刻薄"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'acri' 是 'acer' 的好朋友，它们的意思都是'尖锐'或'刺鼻'。当你闻到一股非常刺鼻（acrid）的气味时，或者听到激烈的争吵（acrimony）时，都能看到 'acri' 的身影。它总是那么有穿透力！",
+  "derivatives": [
+    {
+      "word": "acrid",
+      "meaning": "刺鼻的，辛辣的",
+      "breakdown": [
+        {
+          "text": "acri",
+          "meaning": "刺鼻，尖锐",
+          "type": "root"
+        },
+        {
+          "text": "d",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrimony",
+      "meaning": "尖刻，讥讽",
+      "breakdown": [
+        {
+          "text": "acri",
+          "meaning": "尖刻",
+          "type": "root"
+        },
+        {
+          "text": "mony",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrimonious",
+      "meaning": "尖刻的，激烈的",
+      "breakdown": [
+        {
+          "text": "acri",
+          "meaning": "尖刻",
+          "type": "root"
+        },
+        {
+          "text": "monious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acritude",
+      "meaning": "辛辣，尖刻",
+      "breakdown": [
+        {
+          "text": "acri",
+          "meaning": "尖刻，辛辣",
+          "type": "root"
+        },
+        {
+          "text": "tude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acridity",
+      "meaning": "辛辣，刺鼻，尖刻",
+      "breakdown": [
+        {
+          "text": "acrid",
+          "meaning": "辛辣的，刺鼻的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "性质，状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin acer/acris, commonly taught as sharp, bitter, or pungent."
+}

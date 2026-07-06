@@ -1,0 +1,77 @@
+{
+  "id": "hex",
+  "root": "hex",
+  "meaning": [
+    "六"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hex' 来源于希腊语数字 'hex'，意思是'六'。在几何学和化学中，它被广泛用来表示含有六个元素的结构。",
+  "derivatives": [
+    {
+      "word": "hexagon",
+      "meaning": "六边形",
+      "breakdown": [
+        {
+          "text": "hexa",
+          "meaning": "六",
+          "type": "root"
+        },
+        {
+          "text": "gon",
+          "meaning": "角，边形",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hexagram",
+      "meaning": "六角星",
+      "breakdown": [
+        {
+          "text": "hexa",
+          "meaning": "六",
+          "type": "root"
+        },
+        {
+          "text": "gram",
+          "meaning": "写，画",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hexameter",
+      "meaning": "六步格（诗歌韵律）",
+      "breakdown": [
+        {
+          "text": "hexa",
+          "meaning": "六",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量，节拍",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hexahedron",
+      "meaning": "六面体",
+      "breakdown": [
+        {
+          "text": "hexa",
+          "meaning": "六",
+          "type": "root"
+        },
+        {
+          "text": "hedron",
+          "meaning": "面",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

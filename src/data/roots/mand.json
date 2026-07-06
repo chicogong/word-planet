@@ -1,0 +1,78 @@
+{
+  "id": "mand",
+  "root": "mand",
+  "meaning": [
+    "命令",
+    "委托"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mand' 来自拉丁语 'mandare'，意为“委托”或“命令”。古代的将军发布指令，就是在运用他的指挥权（command）。如果你对某件商品有强烈的需求，你也可以像下达指令一样要求（demand）得到它！",
+  "derivatives": [
+    {
+      "word": "command",
+      "meaning": "命令，指挥",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "mand",
+          "meaning": "命令",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "demand",
+      "meaning": "要求，需求",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "mand",
+          "meaning": "命令（引申为强烈的要求）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mandate",
+      "meaning": "授权，命令",
+      "breakdown": [
+        {
+          "text": "mand",
+          "meaning": "命令，委托",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "名词/动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mandatory",
+      "meaning": "强制的，义务的",
+      "breakdown": [
+        {
+          "text": "mand",
+          "meaning": "命令",
+          "type": "root"
+        },
+        {
+          "text": "atory",
+          "meaning": "形容词后缀，有...性质的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

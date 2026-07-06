@@ -1,0 +1,158 @@
+{
+  "id": "uni",
+  "root": "uni",
+  "meaning": [
+    "一",
+    "单一",
+    "统一"
+  ],
+  "origin": "From Latin unus, meaning one; the combining form uni- means one or single.",
+  "level": "初中-高中",
+  "ageRange": "12-16岁",
+  "story": "uni 来自拉丁语 unus，意思是“一”。你可以想象一个小国王举着一根手指说：“只有一个！”所以看到 uni，就想到“一个、单一、统一”。比如 unicorn 是“一只角”的动物，unicycle 是“一个轮子”的车。抓住“一”这个核心，就能轻松记住很多单词。",
+  "derivatives": [
+    {
+      "word": "uniform",
+      "meaning": "制服；统一的，一致的",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；统一",
+          "type": "root"
+        },
+        {
+          "text": "form",
+          "meaning": "形状；形式",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "unicycle",
+      "meaning": "独轮车",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；单一",
+          "type": "root"
+        },
+        {
+          "text": "cycle",
+          "meaning": "轮子；循环",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "unicorn",
+      "meaning": "独角兽",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；单一",
+          "type": "root"
+        },
+        {
+          "text": "corn",
+          "meaning": "角，来自拉丁语 cornu 的相关形式",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "unify",
+      "meaning": "使统一；使合并",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；统一",
+          "type": "root"
+        },
+        {
+          "text": "fy",
+          "meaning": "使……化，动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unison",
+      "meaning": "齐声；一致",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；统一",
+          "type": "root"
+        },
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "unilateral",
+      "meaning": "单方面的；单边的",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；单一",
+          "type": "root"
+        },
+        {
+          "text": "later",
+          "meaning": "边，侧面",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "……的，形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "universal",
+      "meaning": "普遍的；全体的；通用的",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；整体",
+          "type": "root"
+        },
+        {
+          "text": "vers",
+          "meaning": "转；转向",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "……的，形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "university",
+      "meaning": "大学",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一；整体",
+          "type": "root"
+        },
+        {
+          "text": "vers",
+          "meaning": "转；汇集",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质或场所",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

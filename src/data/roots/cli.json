@@ -1,0 +1,93 @@
+{
+  "id": "cli",
+  "root": "cli",
+  "meaning": [
+    "倾斜",
+    "弯曲"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cli' 来源于拉丁语，意为 '倾斜' 或 '弯曲'。你可以想象一个人斜靠在椅子上（recline），或者太阳光线倾斜照射在地球上形成不同的气候（climate）。记住，'cli' 总是和倾斜、倾向有关！",
+  "derivatives": [
+    {
+      "word": "decline",
+      "meaning": "下降，拒绝",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "cli",
+          "meaning": "倾斜",
+          "type": "root"
+        },
+        {
+          "text": "ne",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incline",
+      "meaning": "倾斜，倾向",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内，向上",
+          "type": "prefix"
+        },
+        {
+          "text": "cli",
+          "meaning": "倾斜",
+          "type": "root"
+        },
+        {
+          "text": "ne",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "recline",
+      "meaning": "斜倚，向后靠",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "向后",
+          "type": "prefix"
+        },
+        {
+          "text": "cli",
+          "meaning": "倾斜",
+          "type": "root"
+        },
+        {
+          "text": "ne",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "climate",
+      "meaning": "气候",
+      "breakdown": [
+        {
+          "text": "cli",
+          "meaning": "倾斜（太阳光线）",
+          "type": "root"
+        },
+        {
+          "text": "mate",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

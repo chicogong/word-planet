@@ -1,0 +1,93 @@
+{
+  "id": "ger",
+  "root": "ger",
+  "meaning": [
+    "老",
+    "带来"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'ger' 在不同词源中有两个常见含义：一是 '老'（如老年学 gerontology），二是 '带来，产生'（如好战的 belligerent，即带来战争的）。",
+  "derivatives": [
+    {
+      "word": "geriatric",
+      "meaning": "老年病的",
+      "breakdown": [
+        {
+          "text": "geri",
+          "meaning": "老(ger变体)",
+          "type": "root"
+        },
+        {
+          "text": "atric",
+          "meaning": "形容词后缀，医疗的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gerontology",
+      "meaning": "老年学",
+      "breakdown": [
+        {
+          "text": "geront",
+          "meaning": "老(ger变体)",
+          "type": "root"
+        },
+        {
+          "text": "ology",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "belligerent",
+      "meaning": "好战的，交战的",
+      "breakdown": [
+        {
+          "text": "belli",
+          "meaning": "前缀，战争",
+          "type": "prefix"
+        },
+        {
+          "text": "ger",
+          "meaning": "带来，进行",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exaggerate",
+      "meaning": "夸大，夸张",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，出，向上",
+          "type": "prefix"
+        },
+        {
+          "text": "ag",
+          "meaning": "前缀，加强意义",
+          "type": "prefix"
+        },
+        {
+          "text": "ger",
+          "meaning": "堆积，带来",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin gerere, meaning to carry, bear, or manage."
+}

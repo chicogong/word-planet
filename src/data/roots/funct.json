@@ -1,0 +1,78 @@
+{
+  "id": "funct",
+  "root": "funct",
+  "meaning": [
+    "工作",
+    "执行"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'funct' 意为 '工作' 或 '执行'。一件物品执行它的工作，这就是它的功能（function）。如果它工作得不好（mal），那就是发生故障（malfunction）啦。",
+  "derivatives": [
+    {
+      "word": "function",
+      "meaning": "功能，起作用",
+      "breakdown": [
+        {
+          "text": "funct",
+          "meaning": "工作",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "functional",
+      "meaning": "起作用的，功能的",
+      "breakdown": [
+        {
+          "text": "function",
+          "meaning": "功能",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "malfunction",
+      "meaning": "发生故障",
+      "breakdown": [
+        {
+          "text": "mal",
+          "meaning": "前缀，坏的，不良",
+          "type": "prefix"
+        },
+        {
+          "text": "function",
+          "meaning": "功能，工作",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "defunct",
+      "meaning": "已废除的，不再起作用的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，离开，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "funct",
+          "meaning": "工作",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fungi/functus, meaning to perform or carry out."
+}

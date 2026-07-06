@@ -1,0 +1,88 @@
+{
+  "id": "neutr",
+  "root": "neutr",
+  "meaning": [
+    "中立",
+    "两者都不"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'neutr' 源自拉丁语 'neuter'，意为“两者都不”或“中立”。想象一场拔河比赛中，站在中间当裁判，哪边都不偏袒的人。记住：'neutr' 象征着不偏不倚，保持中间立场的态度！",
+  "derivatives": [
+    {
+      "word": "neutral",
+      "meaning": "中立的",
+      "breakdown": [
+        {
+          "text": "neutr",
+          "meaning": "两者都不，中立",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neutralize",
+      "meaning": "使中和，抵消",
+      "breakdown": [
+        {
+          "text": "neutr",
+          "meaning": "中立",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neutron",
+      "meaning": "中子",
+      "breakdown": [
+        {
+          "text": "neutr",
+          "meaning": "中立（不带电）",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀，表示基本粒子",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "neutrality",
+      "meaning": "中立，中立状态",
+      "breakdown": [
+        {
+          "text": "neutr",
+          "meaning": "中立",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "counter",
+  "root": "counter",
+  "meaning": [
+    "反对",
+    "相反"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "'counter' 和 'contra' 同源，意为 '反对，相反'。别人打你，你 '反方向' 打回去，这就是 '反击'（counterattack）。",
+  "derivatives": [
+    {
+      "word": "counteract",
+      "meaning": "抵消，对抗",
+      "breakdown": [
+        {
+          "text": "counter",
+          "meaning": "相反",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "行动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "counterattack",
+      "meaning": "反击",
+      "breakdown": [
+        {
+          "text": "counter",
+          "meaning": "相反",
+          "type": "prefix"
+        },
+        {
+          "text": "attack",
+          "meaning": "攻击",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "counterbalance",
+      "meaning": "起平衡作用，抗衡",
+      "breakdown": [
+        {
+          "text": "counter",
+          "meaning": "相反",
+          "type": "prefix"
+        },
+        {
+          "text": "balance",
+          "meaning": "平衡",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "counterpart",
+      "meaning": "对应的人或物",
+      "breakdown": [
+        {
+          "text": "counter",
+          "meaning": "相对应",
+          "type": "prefix"
+        },
+        {
+          "text": "part",
+          "meaning": "部分",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Old French contre/counter-, from Latin contra, meaning against or opposite."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "cruc",
+  "root": "cruc",
+  "meaning": [
+    "十字",
+    "交叉",
+    "折磨"
+  ],
+  "origin": "Latin crux",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'cruc' 来自拉丁语 crux，意思是“十字、交叉”。十字架不仅是交叉的木条，也象征考验，所以 crucial 引申为“至关重要的”。",
+  "derivatives": [
+    {
+      "word": "crucial",
+      "breakdown": [
+        {
+          "text": "cruc",
+          "type": "root",
+          "meaning": "十字，决定性的"
+        },
+        {
+          "text": "ial",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "至关重要的 (decisive or critical, especially in the success or failure of something)"
+    },
+    {
+      "word": "crucify",
+      "breakdown": [
+        {
+          "text": "cruc",
+          "type": "root",
+          "meaning": "十字架"
+        },
+        {
+          "text": "ify",
+          "type": "suffix",
+          "meaning": "动词后缀，使..."
+        }
+      ],
+      "meaning": "把...钉死在十字架上，严厉批评 (put someone to death by nailing or binding them to a cross)"
+    },
+    {
+      "word": "crucifix",
+      "breakdown": [
+        {
+          "text": "cruci",
+          "type": "root",
+          "meaning": "十字"
+        },
+        {
+          "text": "fix",
+          "type": "root",
+          "meaning": "固定"
+        }
+      ],
+      "meaning": "十字架 (a representation of a cross with a figure of Jesus Christ on it)"
+    },
+    {
+      "word": "excruciating",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "出，极度"
+        },
+        {
+          "text": "cruciat",
+          "type": "root",
+          "meaning": "折磨"
+        },
+        {
+          "text": "ing",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "极度痛苦的 (intensely painful)"
+    }
+  ]
+}

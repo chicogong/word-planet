@@ -1,0 +1,88 @@
+{
+  "id": "nomen",
+  "root": "nomen",
+  "meaning": [
+    "名字",
+    "名称"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nomen' 源自拉丁语，意思是 '名字'。比如 'nomenclature'（命名法）就是关于如何给事物起名字（nomen）的系统规则。",
+  "derivatives": [
+    {
+      "word": "nomenclature",
+      "meaning": "命名法，术语",
+      "breakdown": [
+        {
+          "text": "nomen",
+          "meaning": "名字",
+          "type": "root"
+        },
+        {
+          "text": "clat",
+          "meaning": "呼唤",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cognomen",
+      "meaning": "姓氏，绰号",
+      "breakdown": [
+        {
+          "text": "co",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "g",
+          "meaning": "连接字母",
+          "type": "root"
+        },
+        {
+          "text": "nomen",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "agnomen",
+      "meaning": "附加名，别号",
+      "breakdown": [
+        {
+          "text": "ag",
+          "meaning": "加上",
+          "type": "prefix"
+        },
+        {
+          "text": "nomen",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "praenomen",
+      "meaning": "名字（古罗马人的名）",
+      "breakdown": [
+        {
+          "text": "prae",
+          "meaning": "在...之前",
+          "type": "prefix"
+        },
+        {
+          "text": "nomen",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

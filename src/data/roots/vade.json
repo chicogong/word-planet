@@ -1,0 +1,82 @@
+{
+  "id": "vade",
+  "root": "vade",
+  "meaning": [
+    "走"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vade' 源自拉丁语 'vadere'，意思是 '走'。外星人走进来就是 'invade' (入侵)。",
+  "derivatives": [
+    {
+      "word": "invade",
+      "meaning": "入侵，侵犯",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "入",
+          "type": "prefix"
+        },
+        {
+          "text": "vade",
+          "meaning": "走",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "evade",
+      "meaning": "逃避，躲避",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "vade",
+          "meaning": "走",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pervade",
+      "meaning": "弥漫，遍及",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "穿过，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "vade",
+          "meaning": "走",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "invader",
+      "meaning": "入侵者",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "入",
+          "type": "prefix"
+        },
+        {
+          "text": "vade",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "r",
+          "meaning": "名词后缀，人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

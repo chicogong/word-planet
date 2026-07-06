@@ -1,0 +1,126 @@
+{
+  "id": "post",
+  "root": "post",
+  "meaning": [
+    "在……之后",
+    "后面"
+  ],
+  "origin": "Latin post, meaning after or behind",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "post 来自拉丁语，意思是“在……之后、后面”。你可以想象一列火车：post 就像站在最后一节车厢后面的小旗子，提醒你“后面还有事情”。所以看到 post- 开头的词，常常可以先想“after 之后”，比如 postpone 就是“把事情放到后面”，也就是“推迟”。",
+  "derivatives": [
+    {
+      "word": "postpone",
+      "meaning": "推迟，延期",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "pone",
+          "meaning": "放置",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postscript",
+      "meaning": "附言，信末补充的话",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "script",
+          "meaning": "写",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postdate",
+      "meaning": "填迟于实际日期的日期；发生在……之后",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "date",
+          "meaning": "日期",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postwar",
+      "meaning": "战后的",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "war",
+          "meaning": "战争",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postgraduate",
+      "meaning": "研究生；大学毕业后的",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "graduate",
+          "meaning": "毕业生；毕业",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postmodern",
+      "meaning": "后现代的",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "modern",
+          "meaning": "现代的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "postmortem",
+      "meaning": "死后的；尸检",
+      "breakdown": [
+        {
+          "text": "post",
+          "meaning": "在……之后",
+          "type": "root"
+        },
+        {
+          "text": "mortem",
+          "meaning": "死亡",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

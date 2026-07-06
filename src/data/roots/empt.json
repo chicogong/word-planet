@@ -1,7 +1,11 @@
 {
   "id": "empt",
   "root": "empt",
-  "meaning": ["买", "拿", "获得"],
+  "meaning": [
+    "买",
+    "拿",
+    "获得"
+  ],
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'empt' 来自拉丁语 'emere' 的过去分词，意思是'买'或'拿'。例如 exempt (豁免) 就是从某种义务中被'拿'出来。",
@@ -10,34 +14,71 @@
       "word": "exempt",
       "meaning": "豁免，免除",
       "breakdown": [
-        {"text": "ex", "meaning": "出，向外", "type": "prefix"},
-        {"text": "empt", "meaning": "拿走", "type": "root"}
+        {
+          "text": "ex",
+          "meaning": "出，向外",
+          "type": "prefix"
+        },
+        {
+          "text": "empt",
+          "meaning": "拿走",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "exemption",
       "meaning": "免除，豁免权",
       "breakdown": [
-        {"text": "exempt", "meaning": "豁免", "type": "root"},
-        {"text": "ion", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "exempt",
+          "meaning": "豁免",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "preempt",
       "meaning": "先占，先发制人",
       "breakdown": [
-        {"text": "pre", "meaning": "在前面", "type": "prefix"},
-        {"text": "empt", "meaning": "买，拿", "type": "root"}
+        {
+          "text": "pre",
+          "meaning": "在前面",
+          "type": "prefix"
+        },
+        {
+          "text": "empt",
+          "meaning": "买，拿",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "redemption",
       "meaning": "赎回，救赎",
       "breakdown": [
-        {"text": "red", "meaning": "向回 (re的变体)", "type": "prefix"},
-        {"text": "empt", "meaning": "买", "type": "root"},
-        {"text": "ion", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "red",
+          "meaning": "向回 (re的变体)",
+          "type": "prefix"
+        },
+        {
+          "text": "empt",
+          "meaning": "买",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

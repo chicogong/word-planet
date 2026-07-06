@@ -1,0 +1,143 @@
+{
+  "id": "pre",
+  "root": "pre",
+  "meaning": [
+    "在前",
+    "预先",
+    "提前"
+  ],
+  "origin": "Latin prae, meaning before, in front of, earlier",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "pre 来自拉丁语 prae，意思是“在前、预先”。你可以想象一个小侦察兵总是走在队伍前面，提前看路、提前准备、提前提醒大家。看到 pre，就想：事情还没发生，它已经跑到前面去了！",
+  "derivatives": [
+    {
+      "word": "preview",
+      "meaning": "预览；提前观看",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先，提前",
+          "type": "root"
+        },
+        {
+          "text": "view",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "predict",
+      "meaning": "预测；预言",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先，提前",
+          "type": "root"
+        },
+        {
+          "text": "dict",
+          "meaning": "说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prepare",
+      "meaning": "准备；预备",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先，提前",
+          "type": "root"
+        },
+        {
+          "text": "pare",
+          "meaning": "准备，安排",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prevent",
+      "meaning": "阻止；预防",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在前，预先",
+          "type": "root"
+        },
+        {
+          "text": "vent",
+          "meaning": "来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prefer",
+      "meaning": "更喜欢；宁愿选择",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在前，优先",
+          "type": "root"
+        },
+        {
+          "text": "fer",
+          "meaning": "带来，拿",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "prefix",
+      "meaning": "前缀",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在前",
+          "type": "root"
+        },
+        {
+          "text": "fix",
+          "meaning": "固定，放置",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "preschool",
+      "meaning": "学前班；幼儿园阶段的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "在……之前",
+          "type": "root"
+        },
+        {
+          "text": "school",
+          "meaning": "学校",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "preheat",
+      "meaning": "预热",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先，提前",
+          "type": "root"
+        },
+        {
+          "text": "heat",
+          "meaning": "加热；热",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

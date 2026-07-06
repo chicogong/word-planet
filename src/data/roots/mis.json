@@ -1,77 +1,95 @@
 {
-  "root": "mis, mit",
+  "id": "mis",
+  "root": "mis",
   "meaning": [
-    "send (发送)"
+    "错误",
+    "坏",
+    "恨"
   ],
-  "origin": "Latin 'mittere', 'missus'",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mis' 可以表示“错误”或“坏”（如在mistake中），也可以源自希腊语表示“恨”。想象一个人总是把事情做错（mis-），或者对事物充满厌恶。记住：'mis' 就像一个红色的警告信号，代表着负面、错误或反对的情绪！",
   "derivatives": [
     {
-      "word": "submit",
+      "word": "mistake",
+      "meaning": "错误",
       "breakdown": [
         {
-          "text": "sub",
-          "type": "prefix",
-          "meaning": "under"
+          "text": "mis",
+          "meaning": "错误",
+          "type": "prefix"
         },
         {
-          "text": "mit",
-          "type": "root",
-          "meaning": "send"
+          "text": "take",
+          "meaning": "拿，取",
+          "type": "root"
         }
-      ],
-      "meaning": "to present or hand in (提交，屈服)"
+      ]
     },
     {
-      "word": "mission",
+      "word": "mislead",
+      "meaning": "误导",
       "breakdown": [
         {
-          "text": "miss",
-          "type": "root",
-          "meaning": "send"
+          "text": "mis",
+          "meaning": "错误",
+          "type": "prefix"
         },
         {
-          "text": "ion",
-          "type": "suffix",
-          "meaning": "act/state"
+          "text": "lead",
+          "meaning": "引导",
+          "type": "root"
         }
-      ],
-      "meaning": "an important assignment (任务，使命)"
+      ]
     },
     {
-      "word": "transmit",
+      "word": "misbehave",
+      "meaning": "行为不端",
       "breakdown": [
         {
-          "text": "trans",
-          "type": "prefix",
-          "meaning": "across"
+          "text": "mis",
+          "meaning": "坏，错误",
+          "type": "prefix"
         },
         {
-          "text": "mit",
-          "type": "root",
-          "meaning": "send"
+          "text": "behave",
+          "meaning": "表现，行为",
+          "type": "root"
         }
-      ],
-      "meaning": "to pass on from one place to another (传输，传达)"
+      ]
     },
     {
-      "word": "dismiss",
+      "word": "misunderstand",
+      "meaning": "误解",
       "breakdown": [
         {
-          "text": "dis",
-          "type": "prefix",
-          "meaning": "away"
+          "text": "mis",
+          "meaning": "错误",
+          "type": "prefix"
         },
         {
-          "text": "miss",
-          "type": "root",
-          "meaning": "send"
+          "text": "understand",
+          "meaning": "理解",
+          "type": "root"
         }
-      ],
-      "meaning": "to send away (解雇，解散)"
+      ]
+    },
+    {
+      "word": "misfortune",
+      "meaning": "不幸",
+      "breakdown": [
+        {
+          "text": "mis",
+          "meaning": "坏",
+          "type": "prefix"
+        },
+        {
+          "text": "fortune",
+          "meaning": "运气",
+          "type": "root"
+        }
+      ]
     }
   ],
-  "id": "mis",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'mittere', 'missus'"
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
 }

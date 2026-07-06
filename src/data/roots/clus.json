@@ -1,0 +1,93 @@
+{
+  "id": "clus",
+  "root": "clus",
+  "meaning": [
+    "关闭",
+    "封闭"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'clus' 是 'clud' 的名词或形容词变体，意思同样是 '关闭'。当我们作出了 'conclusion'（结论）时，就代表这件事已经 '关闭'，讨论结束了！",
+  "derivatives": [
+    {
+      "word": "conclusion",
+      "meaning": "结论，结束",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "clus",
+          "meaning": "关闭",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exclusive",
+      "meaning": "独有的，排外的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "clus",
+          "meaning": "关闭（把别人关在外面）",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inclusive",
+      "meaning": "包含的，包容的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "clus",
+          "meaning": "关闭（把大家包在里面）",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cluster",
+      "meaning": "串，群，簇（指紧密封闭的一群）",
+      "breakdown": [
+        {
+          "text": "clus",
+          "meaning": "关闭，聚集",
+          "type": "root"
+        },
+        {
+          "text": "ter",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

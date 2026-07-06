@@ -1,0 +1,88 @@
+{
+  "id": "cosm",
+  "root": "cosm",
+  "meaning": [
+    "宇宙",
+    "世界"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cosm' 来源于希腊语，表示 '宇宙' 或 '世界'。整个宇宙（cosmos）是巨大而有序的，而一滴水、一片树叶也可以被视为一个微观的宇宙（microcosm）。",
+  "derivatives": [
+    {
+      "word": "cosmos",
+      "meaning": "宇宙",
+      "breakdown": [
+        {
+          "text": "cosm",
+          "meaning": "宇宙",
+          "type": "root"
+        },
+        {
+          "text": "os",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cosmic",
+      "meaning": "宇宙的",
+      "breakdown": [
+        {
+          "text": "cosm",
+          "meaning": "宇宙",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microcosm",
+      "meaning": "微观世界，缩影",
+      "breakdown": [
+        {
+          "text": "micro",
+          "meaning": "微小的",
+          "type": "prefix"
+        },
+        {
+          "text": "cosm",
+          "meaning": "世界",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "cosmopolitan",
+      "meaning": "世界主义的，世界性的",
+      "breakdown": [
+        {
+          "text": "cosm",
+          "meaning": "世界",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接元音",
+          "type": "connector"
+        },
+        {
+          "text": "polit",
+          "meaning": "城市，公民",
+          "type": "root"
+        },
+        {
+          "text": "an",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

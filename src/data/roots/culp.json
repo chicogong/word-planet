@@ -1,0 +1,88 @@
+{
+  "id": "culp",
+  "root": "culp",
+  "meaning": [
+    "罪过",
+    "错"
+  ],
+  "origin": "Latin culpa",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "当法官敲下法槌，罪犯（culprit）必须为自己的过错买单。在古罗马法律中，culpa 就是用来界定责任和过失的重要概念。",
+  "derivatives": [
+    {
+      "word": "culprit",
+      "breakdown": [
+        {
+          "text": "culp",
+          "type": "root",
+          "meaning": "罪过"
+        },
+        {
+          "text": "rit",
+          "type": "suffix",
+          "meaning": "名词后缀，人"
+        }
+      ],
+      "meaning": "罪犯，肇事者 (a person who is responsible for a crime or other misdeed)"
+    },
+    {
+      "word": "culpable",
+      "breakdown": [
+        {
+          "text": "culp",
+          "type": "root",
+          "meaning": "罪过"
+        },
+        {
+          "text": "able",
+          "type": "suffix",
+          "meaning": "形容词后缀，能...的"
+        }
+      ],
+      "meaning": "该受谴责的，有罪的 (deserving blame)"
+    },
+    {
+      "word": "exculpate",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "出，免除"
+        },
+        {
+          "text": "culp",
+          "type": "root",
+          "meaning": "罪过"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "开脱，使无罪 (show or declare that someone is not guilty of wrongdoing)"
+    },
+    {
+      "word": "inculpate",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "进入，使"
+        },
+        {
+          "text": "culp",
+          "type": "root",
+          "meaning": "罪过"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "连累，控告 (accuse or blame)"
+    }
+  ]
+}

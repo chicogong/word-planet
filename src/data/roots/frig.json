@@ -1,0 +1,82 @@
+{
+  "id": "frig",
+  "root": "frig",
+  "meaning": [
+    "冷"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'frig' 表示 '冷'。大家非常熟悉的冰箱（refrigerator）就是利用不断（re）制冷（frig）来保鲜食物的机器！",
+  "derivatives": [
+    {
+      "word": "frigid",
+      "meaning": "严寒的，冷淡的",
+      "breakdown": [
+        {
+          "text": "frig",
+          "meaning": "冷",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "frigidity",
+      "meaning": "寒冷，冷淡",
+      "breakdown": [
+        {
+          "text": "frigid",
+          "meaning": "寒冷的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refrigerate",
+      "meaning": "冷藏，冷冻",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，一再，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "friger",
+          "meaning": "冷(frig变体)",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refrigerator",
+      "meaning": "冰箱",
+      "breakdown": [
+        {
+          "text": "refrigerat",
+          "meaning": "冷藏",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示机器或人",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin frigus/frigidus, meaning cold."
+}

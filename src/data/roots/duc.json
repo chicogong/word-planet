@@ -1,26 +1,14 @@
 {
-  "root": "duc, duct",
+  "id": "duc",
+  "root": "duc",
   "meaning": [
     "lead (引导)"
   ],
-  "origin": "Latin ducere",
+  "origin": "Latin 'ducere' (to lead)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'duc' 来自拉丁语 ducere，意思是'引导、带领'。educate 像把人引向知识，introduce 是把人带入一个新场景，conduct 是带领或指挥。看到 duc，就想到有人在前面带路。",
   "derivatives": [
-    {
-      "word": "conduct",
-      "breakdown": [
-        {
-          "text": "con",
-          "type": "prefix",
-          "meaning": "together or with"
-        },
-        {
-          "text": "duct",
-          "type": "root",
-          "meaning": "lead"
-        }
-      ],
-      "meaning": "organize and carry out (进行/引导)"
-    },
     {
       "word": "educate",
       "breakdown": [
@@ -37,18 +25,18 @@
         {
           "text": "ate",
           "type": "suffix",
-          "meaning": "make or cause to be"
+          "meaning": "make"
         }
       ],
-      "meaning": "give intellectual, moral, and social instruction (教育)"
+      "meaning": "教育 (lead out into knowledge)"
     },
     {
-      "word": "produce",
+      "word": "introduce",
       "breakdown": [
         {
-          "text": "pro",
+          "text": "intro",
           "type": "prefix",
-          "meaning": "forward"
+          "meaning": "into"
         },
         {
           "text": "duc",
@@ -58,10 +46,31 @@
         {
           "text": "e",
           "type": "suffix",
-          "meaning": "verb suffix"
+          "meaning": "拼写补足"
         }
       ],
-      "meaning": "make or manufacture from components or raw materials (生产)"
+      "meaning": "介绍 (lead into)"
+    },
+    {
+      "word": "conduct",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "duc",
+          "type": "root",
+          "meaning": "lead"
+        },
+        {
+          "text": "t",
+          "type": "suffix",
+          "meaning": "拼写补足"
+        }
+      ],
+      "meaning": "引导，指挥 (lead together)"
     },
     {
       "word": "deduct",
@@ -69,19 +78,20 @@
         {
           "text": "de",
           "type": "prefix",
-          "meaning": "down or away"
+          "meaning": "down/away"
         },
         {
-          "text": "duct",
+          "text": "duc",
           "type": "root",
           "meaning": "lead"
+        },
+        {
+          "text": "t",
+          "type": "suffix",
+          "meaning": "拼写补足"
         }
       ],
-      "meaning": "subtract or take away from a total (扣除)"
+      "meaning": "扣除 (lead away)"
     }
-  ],
-  "id": "duc",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin ducere"
+  ]
 }

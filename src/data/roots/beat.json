@@ -1,0 +1,93 @@
+{
+  "id": "beat",
+  "root": "beat",
+  "meaning": [
+    "幸福"
+  ],
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'beat' 在拉丁语中意为'幸福'或'受到祝福的'。虽然在英语中单词 beat 意思是'打'，但作为词根它带来的是极大的喜悦，比如 beatitude 就是至高无上的幸福。",
+  "derivatives": [
+    {
+      "word": "beatify",
+      "meaning": "使享福，行宣福礼",
+      "breakdown": [
+        {
+          "text": "beat",
+          "meaning": "幸福",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "beatific",
+      "meaning": "幸福的，快乐的",
+      "breakdown": [
+        {
+          "text": "beat",
+          "meaning": "幸福",
+          "type": "root"
+        },
+        {
+          "text": "ific",
+          "meaning": "形容词后缀，表示导致...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "beatitude",
+      "meaning": "极乐，至福",
+      "breakdown": [
+        {
+          "text": "beat",
+          "meaning": "幸福",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "beatification",
+      "meaning": "宣福，赐福",
+      "breakdown": [
+        {
+          "text": "beat",
+          "meaning": "幸福",
+          "type": "root"
+        },
+        {
+          "text": "ification",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "beatifically",
+      "meaning": "幸福地，喜悦地",
+      "breakdown": [
+        {
+          "text": "beat",
+          "meaning": "幸福，受祝福",
+          "type": "root"
+        },
+        {
+          "text": "ifically",
+          "meaning": "副词后缀，以……方式",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

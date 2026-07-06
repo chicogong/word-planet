@@ -1,0 +1,78 @@
+{
+  "id": "memor",
+  "root": "memor",
+  "meaning": [
+    "记忆",
+    "记住"
+  ],
+  "level": "小学",
+  "ageRange": "9-12岁",
+  "story": "词根 'memor' 来自拉丁语，表示“记忆”。我们的大脑就像一个巨大的宝库，里面装满了我们‘记住’（memorize）的点点滴滴。",
+  "derivatives": [
+    {
+      "word": "memory",
+      "meaning": "记忆",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "memorize",
+      "meaning": "记住",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，表示做...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "memorial",
+      "meaning": "纪念的，纪念碑",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "名词或形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "memorable",
+      "meaning": "难忘的",
+      "breakdown": [
+        {
+          "text": "memor",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，表示能够...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

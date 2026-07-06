@@ -8,7 +8,7 @@
   "origin": "Latin 'pellere' (to drive, push)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Imagine a strong wind pushing a boat forward. 'Pel' means to drive or push. To 'propel' something is to push it forward. If a bad smell makes you turn away, it 'repels' you.",
+  "story": "词根 'pel' 表示'推动、驱赶'。compel 是强迫推动，repel 是推开。看到 pel，就想象一股力量把东西往某个方向推。",
   "derivatives": [
     {
       "word": "propel",
@@ -41,6 +41,54 @@
         }
       ],
       "meaning": "击退，排斥 (drive back)"
+    },
+    {
+      "word": "compel",
+      "breakdown": [
+        {
+          "text": "com",
+          "type": "prefix",
+          "meaning": "together, strongly"
+        },
+        {
+          "text": "pel",
+          "type": "root",
+          "meaning": "drive"
+        }
+      ],
+      "meaning": "强迫，迫使 (drive strongly)"
+    },
+    {
+      "word": "expel",
+      "breakdown": [
+        {
+          "text": "ex",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "pel",
+          "type": "root",
+          "meaning": "drive"
+        }
+      ],
+      "meaning": "驱逐，开除 (drive out)"
+    },
+    {
+      "word": "impel",
+      "breakdown": [
+        {
+          "text": "im",
+          "type": "prefix",
+          "meaning": "into, toward"
+        },
+        {
+          "text": "pel",
+          "type": "root",
+          "meaning": "drive"
+        }
+      ],
+      "meaning": "驱使，推动 (drive toward action)"
     }
   ]
 }

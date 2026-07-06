@@ -1,0 +1,88 @@
+{
+  "id": "hilar",
+  "root": "hilar",
+  "meaning": [
+    "高兴的",
+    "欢乐的"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'hilar' 源自拉丁语 'hilaris'，意为'欢乐的'。当你觉得一件事情极其好笑时，你就会变得 'hilarious'（欢闹的）。",
+  "derivatives": [
+    {
+      "word": "hilarious",
+      "meaning": "极好笑的，欢闹的",
+      "breakdown": [
+        {
+          "text": "hilar",
+          "meaning": "高兴的",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hilarity",
+      "meaning": "欢闹，狂欢",
+      "breakdown": [
+        {
+          "text": "hilar",
+          "meaning": "高兴的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exhilarate",
+      "meaning": "使高兴，使兴奋",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "hilar",
+          "meaning": "高兴",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exhilarating",
+      "meaning": "令人振奋的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "hilar",
+          "meaning": "高兴",
+          "type": "root"
+        },
+        {
+          "text": "ating",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

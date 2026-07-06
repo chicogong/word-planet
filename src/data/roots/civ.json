@@ -1,0 +1,78 @@
+{
+  "id": "civ",
+  "root": "civ",
+  "meaning": [
+    "公民",
+    "城市"
+  ],
+  "level": "初中/高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'civ' 源于拉丁语 'civis'，意思是 '公民'。在古罗马，成为公民是非常有荣誉的事情，大家要遵守文明礼仪（civil）。所有与公民、文明相关的词几乎都有它的身影！",
+  "derivatives": [
+    {
+      "word": "civil",
+      "meaning": "公民的，民用的，文明的",
+      "breakdown": [
+        {
+          "text": "civ",
+          "meaning": "公民",
+          "type": "root"
+        },
+        {
+          "text": "il",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "civic",
+      "meaning": "城市的，公民的",
+      "breakdown": [
+        {
+          "text": "civ",
+          "meaning": "公民",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "civilian",
+      "meaning": "平民，老百姓",
+      "breakdown": [
+        {
+          "text": "civil",
+          "meaning": "民用的",
+          "type": "root"
+        },
+        {
+          "text": "ian",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "civilization",
+      "meaning": "文明，文化",
+      "breakdown": [
+        {
+          "text": "civil",
+          "meaning": "文明的",
+          "type": "root"
+        },
+        {
+          "text": "ization",
+          "meaning": "名词后缀，表示状态或过程",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

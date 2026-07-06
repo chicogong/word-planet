@@ -1,0 +1,93 @@
+{
+  "id": "chol",
+  "root": "chol",
+  "meaning": [
+    "胆汁",
+    "愤怒"
+  ],
+  "level": "大学/医学",
+  "ageRange": "18-22岁",
+  "story": "词根 'chol' 来自希腊语 'khole'，意为 '胆汁'。古希腊人认为人的情绪由体液决定，胆汁过多会导致脾气暴躁（choleric）甚至抑郁（melancholy - 黑胆汁）。",
+  "derivatives": [
+    {
+      "word": "cholera",
+      "meaning": "霍乱",
+      "breakdown": [
+        {
+          "text": "chol",
+          "meaning": "胆汁",
+          "type": "root"
+        },
+        {
+          "text": "era",
+          "meaning": "疾病后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "choleric",
+      "meaning": "易怒的，暴躁的",
+      "breakdown": [
+        {
+          "text": "chol",
+          "meaning": "胆汁（引申为愤怒）",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "连接词素",
+          "type": "suffix"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melancholy",
+      "meaning": "忧郁的，悲伤的",
+      "breakdown": [
+        {
+          "text": "melan",
+          "meaning": "黑",
+          "type": "prefix"
+        },
+        {
+          "text": "chol",
+          "meaning": "胆汁",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cholesterol",
+      "meaning": "胆固醇",
+      "breakdown": [
+        {
+          "text": "chol",
+          "meaning": "胆汁",
+          "type": "root"
+        },
+        {
+          "text": "ester",
+          "meaning": "固态",
+          "type": "root"
+        },
+        {
+          "text": "ol",
+          "meaning": "醇类",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

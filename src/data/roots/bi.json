@@ -1,0 +1,157 @@
+{
+  "id": "bi",
+  "root": "bi",
+  "meaning": [
+    "二",
+    "两",
+    "双"
+  ],
+  "origin": "Latin bi-, from Latin bis, meaning twice or two; related to the idea of 'two' or 'double'",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "词根 bi 来自拉丁语，意思是“二、两、双”。你可以把 bi 想象成一辆 bicycle：有两个轮子，所以叫“自行车”。以后看到单词里有 bi，就先想“是不是和两个、双重有关？”比如 bilingual 是会说两种语言，bisect 是切成两部分。记住“bi = 两个”，很多单词就能轻松猜出意思。",
+  "derivatives": [
+    {
+      "word": "bicycle",
+      "meaning": "自行车；脚踏车",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；两个",
+          "type": "root"
+        },
+        {
+          "text": "cycle",
+          "meaning": "轮子；圆圈",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bilingual",
+      "meaning": "会说两种语言的；双语的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；两种",
+          "type": "root"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言；舌头",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bilateral",
+      "meaning": "双边的；双方的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；两边",
+          "type": "root"
+        },
+        {
+          "text": "later",
+          "meaning": "边；侧面",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bisect",
+      "meaning": "把……二等分；切成两部分",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；两部分",
+          "type": "root"
+        },
+        {
+          "text": "sect",
+          "meaning": "切；割",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bimonthly",
+      "meaning": "两月一次的；每两个月一次地",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；每两",
+          "type": "root"
+        },
+        {
+          "text": "month",
+          "meaning": "月",
+          "type": "root"
+        },
+        {
+          "text": "ly",
+          "meaning": "形容词或副词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "biped",
+      "meaning": "两足动物；两条腿的动物",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；两个",
+          "type": "root"
+        },
+        {
+          "text": "ped",
+          "meaning": "脚；足",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "binoculars",
+      "meaning": "双筒望远镜",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "二；双",
+          "type": "root"
+        },
+        {
+          "text": "n",
+          "meaning": "连接字母，使发音更自然",
+          "type": "connector"
+        },
+        {
+          "text": "ocul",
+          "meaning": "眼睛",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀，表示“与……有关的”",
+          "type": "suffix"
+        },
+        {
+          "text": "s",
+          "meaning": "复数后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

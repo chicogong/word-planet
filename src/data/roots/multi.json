@@ -1,0 +1,99 @@
+{
+  "id": "multi",
+  "root": "multi",
+  "meaning": [
+    "多",
+    "许多"
+  ],
+  "level": "小学",
+  "ageRange": "9-12岁",
+  "story": "词根 'multi' 源自拉丁语 'multus'，意思是“多”或“许多”。想象一个万花筒，里面有许多不同的颜色和形状。记住：'multi' 就像一个装满礼物的袋子，代表着丰富和多元！",
+  "derivatives": [
+    {
+      "word": "multiple",
+      "meaning": "多个的，倍数",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多",
+          "type": "root"
+        },
+        {
+          "text": "ple",
+          "meaning": "折叠",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "multiply",
+      "meaning": "乘，增加",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多",
+          "type": "root"
+        },
+        {
+          "text": "ply",
+          "meaning": "折叠",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "multitude",
+      "meaning": "大量，群众",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多",
+          "type": "root"
+        },
+        {
+          "text": "tude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "multimedia",
+      "meaning": "多媒体",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多",
+          "type": "root"
+        },
+        {
+          "text": "media",
+          "meaning": "媒体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "multicolored",
+      "meaning": "多色的",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "多",
+          "type": "root"
+        },
+        {
+          "text": "color",
+          "meaning": "颜色",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

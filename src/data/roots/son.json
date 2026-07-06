@@ -1,0 +1,113 @@
+{
+  "id": "son",
+  "root": "son",
+  "meaning": [
+    "声音"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'son' 源自拉丁语 'sonus'，表示 '声音'。当你听到美妙的歌曲 (song) 或是音乐时，里面就藏着这个声音的根源。",
+  "derivatives": [
+    {
+      "word": "sonic",
+      "meaning": "声音的，音速的",
+      "breakdown": [
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "consonant",
+      "meaning": "辅音，和谐的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "resonant",
+      "meaning": "共鸣的，洪亮的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回",
+          "type": "prefix"
+        },
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dissonance",
+      "meaning": "不和谐音，分歧",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "supersonic",
+      "meaning": "超音速的",
+      "breakdown": [
+        {
+          "text": "super",
+          "meaning": "前缀，超",
+          "type": "prefix"
+        },
+        {
+          "text": "son",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

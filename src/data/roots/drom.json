@@ -1,0 +1,78 @@
+{
+  "id": "drom",
+  "root": "drom",
+  "meaning": [
+    "跑",
+    "步"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'drom' 源于希腊语 'dromos'，意思是 '跑' 或 '赛跑跑道'。比如机场的航站楼像跑道一样（aerodrome），而那些一起跑出来的复杂医学症状，被称为综合征（syndrome）。",
+  "derivatives": [
+    {
+      "word": "syndrome",
+      "meaning": "综合征",
+      "breakdown": [
+        {
+          "text": "syn",
+          "meaning": "共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "drome",
+          "meaning": "跑（并发）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "palindrome",
+      "meaning": "回文（正读反读都一样的词）",
+      "breakdown": [
+        {
+          "text": "palin",
+          "meaning": "返回，又一次",
+          "type": "prefix"
+        },
+        {
+          "text": "drome",
+          "meaning": "跑（跑回去）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hippodrome",
+      "meaning": "赛马场",
+      "breakdown": [
+        {
+          "text": "hippo",
+          "meaning": "马",
+          "type": "root"
+        },
+        {
+          "text": "drome",
+          "meaning": "跑，跑道",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aerodrome",
+      "meaning": "小型飞机场",
+      "breakdown": [
+        {
+          "text": "aero",
+          "meaning": "空气，航空",
+          "type": "root"
+        },
+        {
+          "text": "drome",
+          "meaning": "跑，跑道",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

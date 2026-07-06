@@ -1,0 +1,83 @@
+{
+  "id": "com",
+  "root": "com",
+  "meaning": [
+    "共同",
+    "一起"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "'com' 是一个非常常见的词根/前缀，意思是 '共同，一起'。把东西 '一起' 绑起来就是 '结合'（combine），大家生活在 '一起' 就是一个 '社区'（community）。",
+  "derivatives": [
+    {
+      "word": "combine",
+      "meaning": "结合，联合",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "bine",
+          "meaning": "捆绑",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "compare",
+      "meaning": "比较",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "pare",
+          "meaning": "准备，使相等",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "compute",
+      "meaning": "计算",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "pute",
+          "meaning": "思考，计算",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "community",
+      "meaning": "社区，共同体",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "mun",
+          "meaning": "职责，公共",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin com-/cum, meaning with or together."
+}

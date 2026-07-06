@@ -1,0 +1,93 @@
+{
+  "id": "later",
+  "root": "later",
+  "meaning": [
+    "边",
+    "侧面"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'later' 源自拉丁语 'latus'，意思是 '侧面' 或 '边'。很多几何学和解剖学的专业词汇都会用到它，表示不同维度的侧面属性。",
+  "derivatives": [
+    {
+      "word": "lateral",
+      "meaning": "侧面的，横向的",
+      "breakdown": [
+        {
+          "text": "later",
+          "meaning": "侧面",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bilateral",
+      "meaning": "双边的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "前缀，表示 '两个'",
+          "type": "prefix"
+        },
+        {
+          "text": "later",
+          "meaning": "边",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unilateral",
+      "meaning": "单边的，单方面的",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "前缀，表示 '单一'",
+          "type": "prefix"
+        },
+        {
+          "text": "later",
+          "meaning": "边",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "collateral",
+      "meaning": "并行的，附属的，担保物",
+      "breakdown": [
+        {
+          "text": "col",
+          "meaning": "前缀，表示 '共同'",
+          "type": "prefix"
+        },
+        {
+          "text": "later",
+          "meaning": "侧面",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

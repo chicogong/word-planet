@@ -1,0 +1,99 @@
+{
+  "id": "inter",
+  "root": "inter",
+  "meaning": [
+    "在...之间",
+    "相互"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀词根 'inter' 来自拉丁语，意思是 '在...之间' 或 '互相'。互联网是把电脑相互连起来的网络（internet），国际化是国家与国家之间的交流（international）。'inter' 就像一座桥梁，将独立的事物紧密联系在一起！",
+  "derivatives": [
+    {
+      "word": "interact",
+      "meaning": "互动，互相作用",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "相互",
+          "type": "prefix"
+        },
+        {
+          "text": "act",
+          "meaning": "行动，作用",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "international",
+      "meaning": "国际的",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "在...之间",
+          "type": "prefix"
+        },
+        {
+          "text": "nation",
+          "meaning": "国家",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "interrupt",
+      "meaning": "打断，中断",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "在...之间",
+          "type": "prefix"
+        },
+        {
+          "text": "rupt",
+          "meaning": "断裂，破",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "interview",
+      "meaning": "面试，采访",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "互相",
+          "type": "prefix"
+        },
+        {
+          "text": "view",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "internet",
+      "meaning": "互联网",
+      "breakdown": [
+        {
+          "text": "inter",
+          "meaning": "在...之间",
+          "type": "prefix"
+        },
+        {
+          "text": "net",
+          "meaning": "网络",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

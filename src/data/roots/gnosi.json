@@ -1,0 +1,93 @@
+{
+  "id": "gnosi",
+  "root": "gnosi",
+  "meaning": [
+    "知道",
+    "知识"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'gnosi' 来源于希腊语，意思是 '知道'。医生通过症状来 '彻底知道' 你的病情，这就是 '诊断'（diagnosis）。",
+  "derivatives": [
+    {
+      "word": "diagnosis",
+      "meaning": "诊断",
+      "breakdown": [
+        {
+          "text": "dia",
+          "meaning": "穿过，彻底",
+          "type": "prefix"
+        },
+        {
+          "text": "gnosi",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "s",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prognosis",
+      "meaning": "预后，预测",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "提前，在...之前",
+          "type": "prefix"
+        },
+        {
+          "text": "gnosi",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "s",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "agnostic",
+      "meaning": "不可知论的",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "否定，无",
+          "type": "prefix"
+        },
+        {
+          "text": "gnos",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gnostic",
+      "meaning": "知觉的，有灵知的",
+      "breakdown": [
+        {
+          "text": "gnos",
+          "meaning": "知道",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

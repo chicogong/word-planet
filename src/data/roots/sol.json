@@ -1,0 +1,99 @@
+{
+  "id": "sol",
+  "root": "sol",
+  "meaning": [
+    "太阳",
+    "单独"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'sol' 有两个主要来源：一是拉丁语表示'太阳'，二是表示'单独'。当你独自 (solo) 站在阳光 (solar) 下，感受到的就是 'sol' 的力量！",
+  "derivatives": [
+    {
+      "word": "solar",
+      "meaning": "太阳的",
+      "breakdown": [
+        {
+          "text": "sol",
+          "meaning": "太阳",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "solo",
+      "meaning": "独唱，独奏",
+      "breakdown": [
+        {
+          "text": "sol",
+          "meaning": "单独",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "solitary",
+      "meaning": "孤独的，独居的",
+      "breakdown": [
+        {
+          "text": "sol",
+          "meaning": "单独",
+          "type": "root"
+        },
+        {
+          "text": "itary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "desolate",
+      "meaning": "荒凉的，无人烟的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "sol",
+          "meaning": "单独",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "parasol",
+      "meaning": "阳伞",
+      "breakdown": [
+        {
+          "text": "para",
+          "meaning": "前缀，防备",
+          "type": "prefix"
+        },
+        {
+          "text": "sol",
+          "meaning": "太阳",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

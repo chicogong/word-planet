@@ -1,0 +1,87 @@
+{
+  "id": "her",
+  "root": "her",
+  "meaning": [
+    "stick (粘附)"
+  ],
+  "origin": "Latin 'haerere' (to stick)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'her' 常和'继承、粘着、连接'有关。inherit 是继承，adhere 是粘附。看到 her，可以联想到某种东西从一处延续到另一处。",
+  "derivatives": [
+    {
+      "word": "adhere",
+      "meaning": "坚持，粘附",
+      "breakdown": [
+        {
+          "text": "ad",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "here",
+          "type": "root",
+          "meaning": "stick"
+        }
+      ]
+    },
+    {
+      "word": "cohere",
+      "meaning": "连贯，一致",
+      "breakdown": [
+        {
+          "text": "co",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "here",
+          "type": "root",
+          "meaning": "stick"
+        }
+      ]
+    },
+    {
+      "word": "inherent",
+      "meaning": "固有的，内在的",
+      "breakdown": [
+        {
+          "text": "in",
+          "type": "prefix",
+          "meaning": "in"
+        },
+        {
+          "text": "her",
+          "type": "root",
+          "meaning": "stick"
+        },
+        {
+          "text": "ent",
+          "type": "suffix",
+          "meaning": "adjective suffix"
+        }
+      ]
+    },
+    {
+      "word": "adhesive",
+      "meaning": "粘合剂",
+      "breakdown": [
+        {
+          "text": "ad",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "hes",
+          "type": "root",
+          "meaning": "stick"
+        },
+        {
+          "text": "ive",
+          "type": "suffix",
+          "meaning": "noun/adj suffix"
+        }
+      ]
+    }
+  ]
+}

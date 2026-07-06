@@ -1,0 +1,78 @@
+{
+  "id": "grac",
+  "root": "grac",
+  "meaning": [
+    "令人愉快的",
+    "优美"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'grac' 意为 '令人愉快的' 或 '优美'。那些充满（ful）优美（grace）的人就是优雅的（graceful）。如果失去了这种优美和体面（dis），就会变成耻辱（disgrace）。",
+  "derivatives": [
+    {
+      "word": "grace",
+      "meaning": "优雅，恩典",
+      "breakdown": [
+        {
+          "text": "grac",
+          "meaning": "优美",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "graceful",
+      "meaning": "优雅的，优美的",
+      "breakdown": [
+        {
+          "text": "grace",
+          "meaning": "优美",
+          "type": "root"
+        },
+        {
+          "text": "ful",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gracious",
+      "meaning": "亲切的，和蔼的",
+      "breakdown": [
+        {
+          "text": "grac",
+          "meaning": "令人愉快的",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "disgrace",
+      "meaning": "耻辱，使丢脸",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，失去，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "grace",
+          "meaning": "优美，体面",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin gratia/gratus family by context, commonly taught as grace, favor, or pleasing."
+}

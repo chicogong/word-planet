@@ -1,0 +1,83 @@
+{
+  "id": "fund",
+  "root": "fund",
+  "meaning": [
+    "底部",
+    "基础"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fund' 意为 '底部' 或 '基础'。一座建筑需要坚实的底部基础（fundamental），同样，一个项目也需要资金基础，即基金（fund）。",
+  "derivatives": [
+    {
+      "word": "fund",
+      "meaning": "资金，基金",
+      "breakdown": [
+        {
+          "text": "fund",
+          "meaning": "基础，底部",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "fundamental",
+      "meaning": "基础的，根本的",
+      "breakdown": [
+        {
+          "text": "fund",
+          "meaning": "基础",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "profound",
+      "meaning": "深奥的，深刻的",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，向前，极度",
+          "type": "prefix"
+        },
+        {
+          "text": "found",
+          "meaning": "底部(fund的变体)",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "funding",
+      "meaning": "拨款，资金筹备",
+      "breakdown": [
+        {
+          "text": "fund",
+          "meaning": "资金",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "名词/动名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fundus/fundare by context, meaning bottom, base, or foundation."
+}

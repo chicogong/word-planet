@@ -1,0 +1,93 @@
+{
+  "id": "loco",
+  "root": "loco",
+  "meaning": [
+    "地方",
+    "位置"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'loco' (也可以是 loc) 源自拉丁语 'locus'，意思是“地方”或“位置”。当我们使用 GPS 定位或者搬家到另一个地方时，都会用到表示“地方”的词汇，比如 'relocate'（重新安置）。",
+  "derivatives": [
+    {
+      "word": "local",
+      "meaning": "当地的，地方的",
+      "breakdown": [
+        {
+          "text": "loc",
+          "meaning": "地方",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "relocate",
+      "meaning": "重新安置，迁移",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "locomotive",
+      "meaning": "火车头，机车",
+      "breakdown": [
+        {
+          "text": "loco",
+          "meaning": "地方",
+          "type": "root"
+        },
+        {
+          "text": "mot",
+          "meaning": "移动",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allocate",
+      "meaning": "分配，拔出",
+      "breakdown": [
+        {
+          "text": "al",
+          "meaning": "前缀，加强语气（来自 ad-）",
+          "type": "prefix"
+        },
+        {
+          "text": "loc",
+          "meaning": "地方",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "flict",
+  "root": "flict",
+  "meaning": [
+    "打击",
+    "冲突"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'flict' 是 'flig' 的过去分词形式，意为 '打击'。当不同的想法、利益或者力量相遇并发生激烈的碰撞时，就会产生冲突或者痛苦。",
+  "derivatives": [
+    {
+      "word": "conflict",
+      "meaning": "冲突，矛盾",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，一起，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "flict",
+          "meaning": "打击",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "inflict",
+      "meaning": "造成，施加打击",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "flict",
+          "meaning": "打击",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "afflict",
+      "meaning": "折磨，使痛苦",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "flict",
+          "meaning": "打击",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "affliction",
+      "meaning": "痛苦，苦难",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "flict",
+          "meaning": "打击",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infliction",
+      "meaning": "施加，处罚",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，向内",
+          "type": "prefix"
+        },
+        {
+          "text": "flict",
+          "meaning": "打击",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fligere/flictus, meaning to strike or dash."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mut",
+  "root": "mut",
+  "meaning": ["改变", "交换"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mut' 来自拉丁语，意思是'改变'。自然界的基因有时会发生突变（mutation）。如果你每天在城市之间乘车上下班，这种改变位置的行为就叫通勤（commute）。",
+  "derivatives": [
+    {
+      "word": "mutate",
+      "meaning": "突变，变化",
+      "breakdown": [
+        {"text": "mut", "meaning": "改变", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mutation",
+      "meaning": "突变，变异",
+      "breakdown": [
+        {"text": "mut", "meaning": "改变", "type": "root"},
+        {"text": "ation", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "commute",
+      "meaning": "通勤，代偿",
+      "breakdown": [
+        {"text": "com", "meaning": "共同，强调", "type": "prefix"},
+        {"text": "mut", "meaning": "交换，改变", "type": "root"},
+        {"text": "e", "meaning": "后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "immutable",
+      "meaning": "不可改变的",
+      "breakdown": [
+        {"text": "im", "meaning": "不", "type": "prefix"},
+        {"text": "mut", "meaning": "改变", "type": "root"},
+        {"text": "able", "meaning": "形容词后缀，能够...的", "type": "suffix"}
+      ]
+    }
+  ]
+}

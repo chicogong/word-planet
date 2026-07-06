@@ -1,0 +1,88 @@
+{
+  "id": "libr",
+  "root": "libr",
+  "meaning": [
+    "书",
+    "平衡"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'libr' 有两个来源：一个是拉丁语 'liber'（书），另一个是 'libra'（天平、平衡）。图书馆（library）里藏满了书，而天秤座（Libra）则代表着平衡。",
+  "derivatives": [
+    {
+      "word": "library",
+      "meaning": "图书馆，藏书室",
+      "breakdown": [
+        {
+          "text": "libr",
+          "meaning": "书",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "librarian",
+      "meaning": "图书管理员",
+      "breakdown": [
+        {
+          "text": "libr",
+          "meaning": "书",
+          "type": "root"
+        },
+        {
+          "text": "arian",
+          "meaning": "名词后缀，表示从事某种职业的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "deliberate",
+      "meaning": "深思熟虑的，故意的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，表示 '加强'",
+          "type": "prefix"
+        },
+        {
+          "text": "liber",
+          "meaning": "称量，平衡",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "equilibrium",
+      "meaning": "平衡，均衡",
+      "breakdown": [
+        {
+          "text": "equi",
+          "meaning": "前缀，表示 '相等'",
+          "type": "prefix"
+        },
+        {
+          "text": "libr",
+          "meaning": "天平，平衡",
+          "type": "root"
+        },
+        {
+          "text": "ium",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

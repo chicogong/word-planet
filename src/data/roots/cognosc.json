@@ -1,0 +1,88 @@
+{
+  "id": "cognosc",
+  "root": "cognosc",
+  "meaning": [
+    "知道",
+    "认识"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cognosc' (及其变体 cogn) 来源于拉丁语，意为 '知道' 或 '认识'。我们在生活中经常要重新去 '认识'（recognize）一个事物，或者研究人类的 '认知'（cognition）能力。",
+  "derivatives": [
+    {
+      "word": "recognize",
+      "meaning": "认出，承认",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "cogn",
+          "meaning": "认识",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incognito",
+      "meaning": "隐姓埋名的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定",
+          "type": "prefix"
+        },
+        {
+          "text": "cognit",
+          "meaning": "认识",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cognitive",
+      "meaning": "认知的",
+      "breakdown": [
+        {
+          "text": "cognit",
+          "meaning": "认识",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cognition",
+      "meaning": "认知，认识",
+      "breakdown": [
+        {
+          "text": "cognit",
+          "meaning": "认识",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

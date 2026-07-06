@@ -1,0 +1,119 @@
+{
+  "id": "anthrop",
+  "root": "anthrop",
+  "meaning": [
+    "人类",
+    "人"
+  ],
+  "origin": "Greek anthrōpos",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "在古希腊神话中，人类（anthrop）是神明的造物。今天，我们通过人类学（anthropology）探索我们自己的起源与发展。",
+  "derivatives": [
+    {
+      "word": "anthropology",
+      "breakdown": [
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "人类"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "logy",
+          "type": "suffix",
+          "meaning": "学科"
+        }
+      ],
+      "meaning": "人类学 (the study of human societies and cultures)"
+    },
+    {
+      "word": "misanthrope",
+      "breakdown": [
+        {
+          "text": "mis",
+          "type": "prefix",
+          "meaning": "恨"
+        },
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "人类"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "人"
+        }
+      ],
+      "meaning": "厌恶人类的人 (a person who dislikes humankind)"
+    },
+    {
+      "word": "philanthropy",
+      "breakdown": [
+        {
+          "text": "phil",
+          "type": "prefix",
+          "meaning": "爱"
+        },
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "人类"
+        },
+        {
+          "text": "y",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "慈善事业 (the desire to promote the welfare of others)"
+    },
+    {
+      "word": "anthropocentric",
+      "breakdown": [
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "人类"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "centric",
+          "type": "suffix",
+          "meaning": "以...为中心的"
+        }
+      ],
+      "meaning": "以人类为中心的 (regarding humankind as the central element of existence)"
+    },
+    {
+      "word": "anthropologist",
+      "breakdown": [
+        {
+          "text": "anthrop",
+          "type": "root",
+          "meaning": "人类"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "logist",
+          "type": "suffix",
+          "meaning": "研究者，学者"
+        }
+      ],
+      "meaning": "人类学家 (a scholar who studies humans and cultures)"
+    }
+  ]
+}

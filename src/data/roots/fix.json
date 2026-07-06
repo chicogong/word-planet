@@ -1,0 +1,89 @@
+{
+  "id": "fix",
+  "root": "fix",
+  "meaning": [
+    "固定",
+    "安装"
+  ],
+  "level": "小学",
+  "ageRange": "8-12岁",
+  "story": "词根 'fix' 源自拉丁语 'figere'，意为 '固定' 或 '系紧'。把松动的东西钉紧，或者把坏掉的玩具修好让它恢复固定状态，这就是 'fix' 的神奇力量。",
+  "derivatives": [
+    {
+      "word": "fix",
+      "meaning": "修理，固定",
+      "breakdown": [
+        {
+          "text": "fix",
+          "meaning": "固定",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "fixed",
+      "meaning": "固定的，确定的",
+      "breakdown": [
+        {
+          "text": "fix",
+          "meaning": "固定",
+          "type": "root"
+        },
+        {
+          "text": "ed",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fixture",
+      "meaning": "固定装置，设备",
+      "breakdown": [
+        {
+          "text": "fix",
+          "meaning": "固定",
+          "type": "root"
+        },
+        {
+          "text": "ture",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prefix",
+      "meaning": "前缀",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "前缀，表示在前",
+          "type": "prefix"
+        },
+        {
+          "text": "fix",
+          "meaning": "固定，附加",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "suffix",
+      "meaning": "后缀",
+      "breakdown": [
+        {
+          "text": "suf",
+          "meaning": "前缀，表示在下或在后",
+          "type": "prefix"
+        },
+        {
+          "text": "fix",
+          "meaning": "固定，附加",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

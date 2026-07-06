@@ -1,82 +1,44 @@
 {
+  "id": "mort",
   "root": "mort",
-  "meaning": [
-    "death (死亡)"
-  ],
-  "origin": "Latin 'mors', 'mortis'",
+  "meaning": ["死亡"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mort' 来自拉丁语，意为'死亡'。人类是必死的凡人（mortal），而神话中的神灵则被认为是不朽的（immortal）。有些事情让你感到极其丢脸，恨不得找个地缝钻进去，这叫做使...羞愧（mortify）。",
   "derivatives": [
     {
       "word": "mortal",
+      "meaning": "凡人的，终有一死的",
       "breakdown": [
-        {
-          "text": "mort",
-          "type": "root",
-          "meaning": "death"
-        },
-        {
-          "text": "al",
-          "type": "suffix",
-          "meaning": "relating to"
-        }
-      ],
-      "meaning": "subject to death (凡人的，致命的)"
+        {"text": "mort", "meaning": "死亡", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
     },
     {
       "word": "immortal",
+      "meaning": "不朽的，长生不老的",
       "breakdown": [
-        {
-          "text": "im",
-          "type": "prefix",
-          "meaning": "not"
-        },
-        {
-          "text": "mort",
-          "type": "root",
-          "meaning": "death"
-        },
-        {
-          "text": "al",
-          "type": "suffix",
-          "meaning": "relating to"
-        }
-      ],
-      "meaning": "living forever (不朽的，长生的)"
-    },
-    {
-      "word": "mortify",
-      "breakdown": [
-        {
-          "text": "mort",
-          "type": "root",
-          "meaning": "death"
-        },
-        {
-          "text": "ify",
-          "type": "suffix",
-          "meaning": "cause to be"
-        }
-      ],
-      "meaning": "to cause someone to feel embarrassed (使窘迫，使羞愧)"
+        {"text": "im", "meaning": "不", "type": "prefix"},
+        {"text": "mort", "meaning": "死亡", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
     },
     {
       "word": "mortuary",
+      "meaning": "停尸房，殡仪馆",
       "breakdown": [
-        {
-          "text": "mort",
-          "type": "root",
-          "meaning": "death"
-        },
-        {
-          "text": "uary",
-          "type": "suffix",
-          "meaning": "place for"
-        }
-      ],
-      "meaning": "a place where dead bodies are kept (停尸房，殡仪馆)"
+        {"text": "mort", "meaning": "死亡", "type": "root"},
+        {"text": "uary", "meaning": "名词后缀，表示场所", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "mortify",
+      "meaning": "使受辱，使羞愧",
+      "breakdown": [
+        {"text": "mort", "meaning": "死亡（引申为难堪得要死）", "type": "root"},
+        {"text": "ify", "meaning": "动词后缀，表示使...", "type": "suffix"}
+      ]
     }
-  ],
-  "id": "mort",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'mors', 'mortis'"
+  ]
 }

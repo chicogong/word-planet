@@ -1,0 +1,77 @@
+{
+  "id": "san",
+  "root": "san",
+  "meaning": [
+    "健康"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'san' 源自拉丁语，意为 '健康'。我们常说一个人神志清醒（sane），指的就是精神上的健康。医院等地方的卫生状况（sanitary）非常重要，因为只有干净的环境才能保证我们的身体健康！",
+  "derivatives": [
+    {
+      "word": "sane",
+      "meaning": "神志正常的，理智的",
+      "breakdown": [
+        {
+          "text": "san",
+          "meaning": "健康（精神）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "insane",
+      "meaning": "疯狂的，精神失常的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "不，无",
+          "type": "prefix"
+        },
+        {
+          "text": "sane",
+          "meaning": "理智的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "sanitary",
+      "meaning": "卫生的",
+      "breakdown": [
+        {
+          "text": "san",
+          "meaning": "健康",
+          "type": "root"
+        },
+        {
+          "text": "itary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sanitation",
+      "meaning": "环境卫生",
+      "breakdown": [
+        {
+          "text": "san",
+          "meaning": "健康",
+          "type": "root"
+        },
+        {
+          "text": "itation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

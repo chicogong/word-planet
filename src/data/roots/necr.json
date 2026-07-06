@@ -1,0 +1,93 @@
+{
+  "id": "necr",
+  "root": "necr",
+  "meaning": [
+    "死亡",
+    "死尸"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'necr' 源自希腊语 'nekros'，意为“死亡”或“尸体”。想象古老的墓地或幽灵般的死城。记住：'necr' 带有一点暗黑的色彩，常用于医学或神话中描述与死亡相关的事物！",
+  "derivatives": [
+    {
+      "word": "necrosis",
+      "meaning": "坏死",
+      "breakdown": [
+        {
+          "text": "necr",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "osis",
+          "meaning": "名词后缀，表示疾病或异常状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "necropolis",
+      "meaning": "大墓地，死人城",
+      "breakdown": [
+        {
+          "text": "necr",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "polis",
+          "meaning": "城市",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "necromancy",
+      "meaning": "通灵术，巫术",
+      "breakdown": [
+        {
+          "text": "necr",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "mancy",
+          "meaning": "占卜",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "necropsy",
+      "meaning": "验尸",
+      "breakdown": [
+        {
+          "text": "necr",
+          "meaning": "死尸",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "psy",
+          "meaning": "观察",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

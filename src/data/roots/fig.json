@@ -1,0 +1,104 @@
+{
+  "id": "fig",
+  "root": "fig",
+  "meaning": [
+    "塑造",
+    "形式"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fig' 源自拉丁语 'fingere'，意为 '塑造' 或 '形成'。就像用泥土捏出一个形状（figure），它与事物的轮廓、外形和构造息息相关。",
+  "derivatives": [
+    {
+      "word": "figure",
+      "meaning": "数字，图形，人物",
+      "breakdown": [
+        {
+          "text": "fig",
+          "meaning": "塑造，形式",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "figment",
+      "meaning": "虚构的事物",
+      "breakdown": [
+        {
+          "text": "fig",
+          "meaning": "塑造",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "configure",
+      "meaning": "配置，设定",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，表示共同，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "fig",
+          "meaning": "塑造",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "figurative",
+      "meaning": "比喻的，形象的",
+      "breakdown": [
+        {
+          "text": "fig",
+          "meaning": "塑造",
+          "type": "root"
+        },
+        {
+          "text": "urative",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "disfigure",
+      "meaning": "损毁外观，使难看",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "前缀，表示否定或破坏",
+          "type": "prefix"
+        },
+        {
+          "text": "fig",
+          "meaning": "形式",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

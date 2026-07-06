@@ -1,0 +1,104 @@
+{
+  "id": "flam",
+  "root": "flam",
+  "meaning": [
+    "火焰",
+    "燃烧"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'flam' 源自拉丁语 'flamma'，意为 '火焰'。想象一团燃烧的火，不仅可以带来光明和热量，也象征着强烈的情感或引发火灾。",
+  "derivatives": [
+    {
+      "word": "flame",
+      "meaning": "火焰",
+      "breakdown": [
+        {
+          "text": "flam",
+          "meaning": "火焰",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "flaming",
+      "meaning": "燃烧的，火红的",
+      "breakdown": [
+        {
+          "text": "flam",
+          "meaning": "火焰",
+          "type": "root"
+        },
+        {
+          "text": "ing",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "flammable",
+      "meaning": "易燃的",
+      "breakdown": [
+        {
+          "text": "flam",
+          "meaning": "火焰",
+          "type": "root"
+        },
+        {
+          "text": "mable",
+          "meaning": "形容词后缀，表示可以...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inflame",
+      "meaning": "激怒，使发炎",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "flam",
+          "meaning": "火焰",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inflammation",
+      "meaning": "炎症，发火",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "flam",
+          "meaning": "火焰",
+          "type": "root"
+        },
+        {
+          "text": "mation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

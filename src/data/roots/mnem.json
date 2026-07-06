@@ -1,0 +1,87 @@
+{
+  "id": "mnem",
+  "root": "mnem",
+  "meaning": [
+    "记忆"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mnem' 源自希腊语，掌管着我们的“记忆”。希腊神话中，记忆女神叫做谟涅摩叙涅（Mnemosyne）。记住：'mnem' 就像一个大脑里的藏宝箱，储存着我们所有的珍贵回忆！",
+  "derivatives": [
+    {
+      "word": "mnemonic",
+      "meaning": "记忆的，助记的",
+      "breakdown": [
+        {
+          "text": "mnem",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "onic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amnesia",
+      "meaning": "失忆症",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "无，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "mnes",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示疾病或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amnesty",
+      "meaning": "大赦（原意为遗忘罪过）",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "无，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "mnes",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "ty",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mnemonics",
+      "meaning": "记忆法",
+      "breakdown": [
+        {
+          "text": "mnem",
+          "meaning": "记忆",
+          "type": "root"
+        },
+        {
+          "text": "onics",
+          "meaning": "名词后缀，表示学问或技巧",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

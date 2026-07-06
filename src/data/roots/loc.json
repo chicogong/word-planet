@@ -1,0 +1,82 @@
+{
+  "id": "loc",
+  "root": "loc",
+  "meaning": [
+    "place (地方)"
+  ],
+  "origin": "Latin 'locus' (place)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'loc' 表示'地方、位置'。location 是地点，allocate 是分配到某个位置。看到 loc，就先问：它在哪里？",
+  "derivatives": [
+    {
+      "word": "local",
+      "meaning": "当地的，局部的",
+      "breakdown": [
+        {
+          "text": "loc",
+          "type": "root",
+          "meaning": "place"
+        },
+        {
+          "text": "al",
+          "type": "suffix",
+          "meaning": "relating to"
+        }
+      ]
+    },
+    {
+      "word": "locate",
+      "meaning": "位于，找出",
+      "breakdown": [
+        {
+          "text": "loc",
+          "type": "root",
+          "meaning": "place"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    },
+    {
+      "word": "location",
+      "meaning": "位置，地点",
+      "breakdown": [
+        {
+          "text": "loc",
+          "type": "root",
+          "meaning": "place"
+        },
+        {
+          "text": "ation",
+          "type": "suffix",
+          "meaning": "state/act"
+        }
+      ]
+    },
+    {
+      "word": "relocate",
+      "meaning": "重新安置，迁移",
+      "breakdown": [
+        {
+          "text": "re",
+          "type": "prefix",
+          "meaning": "again"
+        },
+        {
+          "text": "loc",
+          "type": "root",
+          "meaning": "place"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "verb suffix"
+        }
+      ]
+    }
+  ]
+}

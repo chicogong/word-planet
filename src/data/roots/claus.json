@@ -1,0 +1,83 @@
+{
+  "id": "claus",
+  "root": "claus",
+  "meaning": [
+    "关闭",
+    "封闭"
+  ],
+  "level": "高中/大学",
+  "ageRange": "15-20岁",
+  "story": "词根 'claus' 是 'claud' 的变体，意思也是 '关闭'。想想圣诞老人（Santa Claus），虽然这个词源不同，但可以联想到他在 '封闭的' 烟囱里爬上爬下！而且由于幽闭恐惧症（claustrophobia）就是害怕 '封闭' 的空间，这个词根让人印象深刻。",
+  "derivatives": [
+    {
+      "word": "clause",
+      "meaning": "条款，从句",
+      "breakdown": [
+        {
+          "text": "claus",
+          "meaning": "关闭（思想的一个完整闭环）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claustrophobia",
+      "meaning": "幽闭恐惧症",
+      "breakdown": [
+        {
+          "text": "claustro",
+          "meaning": "封闭的空间",
+          "type": "root"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧症",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "claustrophobic",
+      "meaning": "患幽闭恐惧症的",
+      "breakdown": [
+        {
+          "text": "claustro",
+          "meaning": "封闭的",
+          "type": "root"
+        },
+        {
+          "text": "phob",
+          "meaning": "恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cloister",
+      "meaning": "回廊，修道院（封闭的地方）",
+      "breakdown": [
+        {
+          "text": "clois",
+          "meaning": "关闭（claus 的变形）",
+          "type": "root"
+        },
+        {
+          "text": "ter",
+          "meaning": "名词后缀，表示地点",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

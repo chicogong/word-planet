@@ -1,0 +1,88 @@
+{
+  "id": "lingu",
+  "root": "lingu",
+  "meaning": [
+    "舌头",
+    "语言"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'lingu' 源自拉丁语 'lingua'，意思是 '舌头'，后来引申为 '语言'。因为我们说话都需要用到灵活的舌头！",
+  "derivatives": [
+    {
+      "word": "language",
+      "meaning": "语言",
+      "breakdown": [
+        {
+          "text": "langu",
+          "meaning": "舌头，语言（lingu变体）",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "linguistics",
+      "meaning": "语言学",
+      "breakdown": [
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "istics",
+          "meaning": "名词后缀，表示学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bilingual",
+      "meaning": "双语的",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "前缀，表示 '两个'",
+          "type": "prefix"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "multilingual",
+      "meaning": "多种语言的",
+      "breakdown": [
+        {
+          "text": "multi",
+          "meaning": "前缀，表示 '多'",
+          "type": "prefix"
+        },
+        {
+          "text": "lingu",
+          "meaning": "语言",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

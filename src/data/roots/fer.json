@@ -1,41 +1,147 @@
 {
   "id": "fer",
   "root": "fer",
-  "meaning": ["拿来", "带来", "承受"],
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "词根 'fer' 像一个搬运工，意思是'拿'或'带'。例如 transfer 是从一个地方带到另一个地方（转移），prefer 则是提前拿到自己面前（更喜欢）。",
+  "meaning": [
+    "携带",
+    "带来",
+    "承受"
+  ],
+  "origin": "Latin ferre, meaning to carry, bear, or bring",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "词根 fer 来自拉丁语 ferre，意思是“携带、带来、承受”。你可以想象一个快递员背着大包裹，把消息、礼物甚至麻烦都“带来”。所以看到 refer、transfer、prefer 这类词时，就想想：fer 像一双会搬运的手，把东西从一个地方带到另一个地方。",
   "derivatives": [
     {
       "word": "transfer",
-      "meaning": "转移，调动",
+      "meaning": "转移；调动；转让",
       "breakdown": [
-        {"text": "trans", "meaning": "跨越", "type": "prefix"},
-        {"text": "fer", "meaning": "带来，拿", "type": "root"}
+        {
+          "text": "trans",
+          "meaning": "越过；从一边到另一边",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "refer",
-      "meaning": "参考，提到",
+      "meaning": "提到；参考；指的是",
       "breakdown": [
-        {"text": "re", "meaning": "回", "type": "prefix"},
-        {"text": "fer", "meaning": "拿", "type": "root"}
+        {
+          "text": "re",
+          "meaning": "回；向后",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "prefer",
-      "meaning": "更喜欢",
+      "meaning": "更喜欢；偏爱",
       "breakdown": [
-        {"text": "pre", "meaning": "在前面", "type": "prefix"},
-        {"text": "fer", "meaning": "拿", "type": "root"}
+        {
+          "text": "pre",
+          "meaning": "在前；优先",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "confer",
-      "meaning": "商讨，授予",
+      "meaning": "商讨；授予",
       "breakdown": [
-        {"text": "con", "meaning": "一起", "type": "prefix"},
-        {"text": "fer", "meaning": "带来", "type": "root"}
+        {
+          "text": "con",
+          "meaning": "共同；一起",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "infer",
+      "meaning": "推断；推论",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入；向内",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "differ",
+      "meaning": "不同；有差异",
+      "breakdown": [
+        {
+          "text": "dif",
+          "meaning": "分开；不同方向",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "suffer",
+      "meaning": "遭受；忍受",
+      "breakdown": [
+        {
+          "text": "suf",
+          "meaning": "在下面；承受",
+          "type": "prefix"
+        },
+        {
+          "text": "fer",
+          "meaning": "携带；承受",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "fertile",
+      "meaning": "肥沃的；能繁殖的；富有成果的",
+      "breakdown": [
+        {
+          "text": "fer",
+          "meaning": "带来；产生",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
       ]
     }
   ]

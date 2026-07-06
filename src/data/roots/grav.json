@@ -1,0 +1,98 @@
+{
+  "id": "grav",
+  "root": "grav",
+  "meaning": [
+    "重"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'grav' 意为 '重'。牛顿发现的万有引力就是地球的重力（gravity）。而当一个事情变得越来越'重'，那就是局势加重或恶化了（aggravate）。",
+  "derivatives": [
+    {
+      "word": "grave",
+      "meaning": "沉重的，严重的(也作坟墓)",
+      "breakdown": [
+        {
+          "text": "grav",
+          "meaning": "重",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gravity",
+      "meaning": "重力，严重性",
+      "breakdown": [
+        {
+          "text": "grav",
+          "meaning": "重",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aggravate",
+      "meaning": "加重，恶化",
+      "breakdown": [
+        {
+          "text": "ag",
+          "meaning": "前缀，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "grav",
+          "meaning": "重",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gravitate",
+      "meaning": "受引力作用，倾向于",
+      "breakdown": [
+        {
+          "text": "grav",
+          "meaning": "重力",
+          "type": "root"
+        },
+        {
+          "text": "itate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gravitation",
+      "meaning": "引力，重力",
+      "breakdown": [
+        {
+          "text": "grav",
+          "meaning": "重",
+          "type": "root"
+        },
+        {
+          "text": "itation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin gravis, meaning heavy or serious."
+}

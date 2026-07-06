@@ -1,0 +1,82 @@
+{
+  "id": "lud",
+  "root": "lud",
+  "meaning": [
+    "play (玩)"
+  ],
+  "origin": "Latin 'ludere' (to play)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lud' 表示'玩、游戏'。ludic 是游戏性的，prelude 像正式开始前的'前奏游戏'。看到 lud，就想到轻松的玩耍和表演。",
+  "derivatives": [
+    {
+      "word": "ludicrous",
+      "meaning": "荒谬的，可笑的",
+      "breakdown": [
+        {
+          "text": "lud",
+          "type": "root",
+          "meaning": "play"
+        },
+        {
+          "text": "icrous",
+          "type": "suffix",
+          "meaning": "adjective suffix"
+        }
+      ]
+    },
+    {
+      "word": "illusion",
+      "meaning": "错觉，幻觉",
+      "breakdown": [
+        {
+          "text": "il",
+          "type": "prefix",
+          "meaning": "in/upon"
+        },
+        {
+          "text": "lus",
+          "type": "root",
+          "meaning": "play"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "act or state"
+        }
+      ]
+    },
+    {
+      "word": "allude",
+      "meaning": "暗指，影射",
+      "breakdown": [
+        {
+          "text": "al",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "lude",
+          "type": "root",
+          "meaning": "play"
+        }
+      ]
+    },
+    {
+      "word": "prelude",
+      "meaning": "前奏，序曲",
+      "breakdown": [
+        {
+          "text": "pre",
+          "type": "prefix",
+          "meaning": "before"
+        },
+        {
+          "text": "lude",
+          "type": "root",
+          "meaning": "play"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "nav",
+  "root": "nav",
+  "meaning": ["船", "航行"],
+  "origin": "拉丁语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nav' 来源于拉丁语 'navis'，意思是'船'。在古代，航海是人们探索世界的主要方式。驾驶船只在海上航行叫做导航（navigate），而强大的海上军队就是海军（navy）。",
+  "derivatives": [
+    {
+      "word": "navy",
+      "meaning": "海军",
+      "breakdown": [
+        {"text": "nav", "meaning": "船", "type": "root"},
+        {"text": "y", "meaning": "名词后缀，表示集合", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "naval",
+      "meaning": "海军的",
+      "breakdown": [
+        {"text": "nav", "meaning": "船", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "navigate",
+      "meaning": "航行，导航",
+      "breakdown": [
+        {"text": "nav", "meaning": "船", "type": "root"},
+        {"text": "ig", "meaning": "驱动", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "circumnavigate",
+      "meaning": "环航，绕行",
+      "breakdown": [
+        {"text": "circum", "meaning": "环绕，周围", "type": "prefix"},
+        {"text": "nav", "meaning": "船", "type": "root"},
+        {"text": "ig", "meaning": "驱动", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

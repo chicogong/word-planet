@@ -1,0 +1,93 @@
+{
+  "id": "vert",
+  "root": "vert",
+  "meaning": [
+    "转"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vert' 源自拉丁语 'vertere'，意为 '转'。内向的人 (introvert) 喜欢把心转向里面，外向的人 (extrovert) 喜欢转向外面。",
+  "derivatives": [
+    {
+      "word": "introvert",
+      "meaning": "内向者",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "extrovert",
+      "meaning": "外向者",
+      "breakdown": [
+        {
+          "text": "extro",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "convert",
+      "meaning": "转变，转换",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "divert",
+      "meaning": "转移，使分心",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "vertical",
+      "meaning": "垂直的",
+      "breakdown": [
+        {
+          "text": "vert",
+          "meaning": "转",
+          "type": "root"
+        },
+        {
+          "text": "ical",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

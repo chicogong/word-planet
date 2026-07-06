@@ -1,0 +1,144 @@
+{
+  "id": "pro",
+  "root": "pro",
+  "meaning": [
+    "向前",
+    "在前",
+    "赞成；支持",
+    "代替"
+  ],
+  "origin": "Latin pro, meaning forward, forth, before, in favor of, or on behalf of",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "pro 来自拉丁语，常表示“向前、在前面”，也可以表示“支持、代替”。你可以想象一个勇敢的小队长站在队伍最前面，喊着“Pro! 向前冲！”所以很多含 pro 的单词都和“往前推进、提前做、站出来支持”有关。记住 pro 就像一个向前的箭头，看到它就想到“向前一步”。",
+  "derivatives": [
+    {
+      "word": "progress",
+      "meaning": "进步；进展",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "root"
+        },
+        {
+          "text": "gress",
+          "meaning": "走；步行",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "project",
+      "meaning": "项目；计划；投射",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "root"
+        },
+        {
+          "text": "ject",
+          "meaning": "扔；投",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "produce",
+      "meaning": "生产；制造；产生",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前；出来",
+          "type": "root"
+        },
+        {
+          "text": "duce",
+          "meaning": "引导；带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "protect",
+      "meaning": "保护",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "在前面",
+          "type": "root"
+        },
+        {
+          "text": "tect",
+          "meaning": "覆盖；遮蔽",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "provide",
+      "meaning": "提供；供给；预先准备",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "提前；向前",
+          "type": "root"
+        },
+        {
+          "text": "vide",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "promote",
+      "meaning": "促进；提升；推广",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "root"
+        },
+        {
+          "text": "mote",
+          "meaning": "移动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "propose",
+      "meaning": "提议；建议；求婚",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "root"
+        },
+        {
+          "text": "pose",
+          "meaning": "放置；摆放",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "proceed",
+      "meaning": "继续进行；前进",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "root"
+        },
+        {
+          "text": "ceed",
+          "meaning": "走；行进",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

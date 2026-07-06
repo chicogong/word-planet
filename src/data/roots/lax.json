@@ -1,0 +1,78 @@
+{
+  "id": "lax",
+  "root": "lax",
+  "meaning": [
+    "松弛",
+    "放宽"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lax' 源自拉丁语 'laxus'，意思是 '松的'。当你感到紧张时，深呼吸让自己放松（relax）下来，就是让紧绷的神经变得松弛（lax）。",
+  "derivatives": [
+    {
+      "word": "lax",
+      "meaning": "松懈的，不严格的",
+      "breakdown": [
+        {
+          "text": "lax",
+          "meaning": "松的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "relax",
+      "meaning": "放松，休息",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '向后' 或 '解开'",
+          "type": "prefix"
+        },
+        {
+          "text": "lax",
+          "meaning": "松弛",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "relaxation",
+      "meaning": "放松，缓和",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '解开'",
+          "type": "prefix"
+        },
+        {
+          "text": "lax",
+          "meaning": "松弛",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示过程",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "laxative",
+      "meaning": "轻泻药，通便的",
+      "breakdown": [
+        {
+          "text": "lax",
+          "meaning": "松弛，放宽",
+          "type": "root"
+        },
+        {
+          "text": "ative",
+          "meaning": "形容词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

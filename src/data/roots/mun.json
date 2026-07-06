@@ -1,0 +1,130 @@
+{
+  "id": "mun",
+  "root": "mun",
+  "meaning": [
+    "公共",
+    "责任",
+    "礼物"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mun' 源自拉丁语 'munia'，意为“公共的职责”或“礼物”。想象大家在一个社区里共同分享资源，互相帮助。记住：'mun' 象征着人与人之间的联系和公共精神！",
+  "derivatives": [
+    {
+      "word": "municipal",
+      "meaning": "市政的，市的",
+      "breakdown": [
+        {
+          "text": "muni",
+          "meaning": "公共",
+          "type": "root"
+        },
+        {
+          "text": "cip",
+          "meaning": "拿，承担",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "communicate",
+      "meaning": "交流，传达",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "mun",
+          "meaning": "公共",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "community",
+      "meaning": "社区，共同体",
+      "breakdown": [
+        {
+          "text": "com",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "mun",
+          "meaning": "公共，职责",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "immune",
+      "meaning": "免疫的，免除的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "无，免除",
+          "type": "prefix"
+        },
+        {
+          "text": "mun",
+          "meaning": "责任，公共负担",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "munificent",
+      "meaning": "慷慨的",
+      "breakdown": [
+        {
+          "text": "mun",
+          "meaning": "礼物",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

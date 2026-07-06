@@ -1,0 +1,83 @@
+{
+  "id": "mel",
+  "root": "mel",
+  "meaning": [
+    "甜",
+    "蜂蜜"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'mel' 源自拉丁语，意思是“蜂蜜”。它常用来形容如同蜂蜜般甜美的事物。",
+  "derivatives": [
+    {
+      "word": "melody",
+      "meaning": "旋律，曲调",
+      "breakdown": [
+        {
+          "text": "mel",
+          "meaning": "甜美",
+          "type": "root"
+        },
+        {
+          "text": "ody",
+          "meaning": "歌曲",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melon",
+      "meaning": "甜瓜",
+      "breakdown": [
+        {
+          "text": "mel",
+          "meaning": "甜美",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mellifluous",
+      "meaning": "声音甜美的",
+      "breakdown": [
+        {
+          "text": "mel",
+          "meaning": "蜂蜜",
+          "type": "root"
+        },
+        {
+          "text": "li",
+          "meaning": "连接字母",
+          "type": "root"
+        },
+        {
+          "text": "fluous",
+          "meaning": "流动的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "caramel",
+      "meaning": "焦糖",
+      "breakdown": [
+        {
+          "text": "cara",
+          "meaning": "糖",
+          "type": "prefix"
+        },
+        {
+          "text": "mel",
+          "meaning": "甜美",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

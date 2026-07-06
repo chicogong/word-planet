@@ -1,0 +1,93 @@
+{
+  "id": "levis",
+  "root": "levis",
+  "meaning": [
+    "轻",
+    "升起"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'levis' (常缩写为 'lev') 源自拉丁语，意思是 '轻' 或 '升起'。电梯（elevator）就是把你轻轻升起的装置。",
+  "derivatives": [
+    {
+      "word": "elevate",
+      "meaning": "举起，提升，使升高",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出' 或 '向上'",
+          "type": "prefix"
+        },
+        {
+          "text": "lev",
+          "meaning": "轻，升起",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elevator",
+      "meaning": "电梯，升降机",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '向上'",
+          "type": "prefix"
+        },
+        {
+          "text": "lev",
+          "meaning": "升起",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示机器或人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "relieve",
+      "meaning": "减轻，缓解，宽慰",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '再次' 或 '加强'",
+          "type": "prefix"
+        },
+        {
+          "text": "liev",
+          "meaning": "变轻（lev变体）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "levity",
+      "meaning": "轻浮，轻率，欠缺严肃",
+      "breakdown": [
+        {
+          "text": "lev",
+          "meaning": "轻",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "flux",
+  "root": "flux",
+  "meaning": [
+    "流动"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'flux' 源自拉丁语 'fluere' 的名词形式，意为 '流动'。就像河水不断奔流不息，事物总是在不断变化、汇集和发展之中。",
+  "derivatives": [
+    {
+      "word": "flux",
+      "meaning": "不断的变化，流动",
+      "breakdown": [
+        {
+          "text": "flux",
+          "meaning": "流动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "influx",
+      "meaning": "涌入，汇集",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，向内",
+          "type": "prefix"
+        },
+        {
+          "text": "flux",
+          "meaning": "流动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reflux",
+      "meaning": "回流，退潮",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回",
+          "type": "prefix"
+        },
+        {
+          "text": "flux",
+          "meaning": "流动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "efflux",
+      "meaning": "流出，排出",
+      "breakdown": [
+        {
+          "text": "ef",
+          "meaning": "前缀，向外",
+          "type": "prefix"
+        },
+        {
+          "text": "flux",
+          "meaning": "流动",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "afflux",
+      "meaning": "流入",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "flux",
+          "meaning": "流动",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

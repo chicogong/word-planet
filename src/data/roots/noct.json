@@ -1,0 +1,93 @@
+{
+  "id": "noct",
+  "root": "noct",
+  "meaning": [
+    "夜晚",
+    "黑夜"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'noct' 源自拉丁语 'nox/noctis'，意为 '夜晚'。比如 'nocturnal' 表示夜行动物的，在黑夜中活动的。只要看到 'noct'，就仿佛进入了静谧的黑夜。",
+  "derivatives": [
+    {
+      "word": "nocturnal",
+      "meaning": "夜间的，夜行性的",
+      "breakdown": [
+        {
+          "text": "noct",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "urn",
+          "meaning": "名词后缀，时间段",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nocturne",
+      "meaning": "夜曲",
+      "breakdown": [
+        {
+          "text": "noct",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "urne",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "noctilucent",
+      "meaning": "夜光云的，夜间发光的",
+      "breakdown": [
+        {
+          "text": "nocti",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "luc",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "noctambulant",
+      "meaning": "梦游的",
+      "breakdown": [
+        {
+          "text": "noct",
+          "meaning": "夜晚",
+          "type": "root"
+        },
+        {
+          "text": "ambul",
+          "meaning": "走",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

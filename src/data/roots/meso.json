@@ -1,0 +1,82 @@
+{
+  "id": "meso",
+  "root": "meso",
+  "meaning": [
+    "中间"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'meso' 来自希腊语，表示“中间的”。比如地球大气的中间层（mesosphere），或者两河之间的美索不达米亚平原（Mesopotamia）。",
+  "derivatives": [
+    {
+      "word": "mesosphere",
+      "meaning": "中间层",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "sphere",
+          "meaning": "层，球体",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "Mesozoic",
+      "meaning": "中生代的",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "zoic",
+          "meaning": "动物的，生命的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mesoderm",
+      "meaning": "中胚层",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "derm",
+          "meaning": "皮肤，层",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "Mesopotamia",
+      "meaning": "美索不达米亚",
+      "breakdown": [
+        {
+          "text": "meso",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "potam",
+          "meaning": "河流",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "地方",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getRootData, getAllRootIds } from "@/lib/roots";
 import { LightUpButton } from "@/components/LightUpButton";
 import { WordAlchemistGame } from "@/components/WordAlchemistGame";
+import { MemoryVisualCard } from "@/components/MemoryVisualCard";
 import { ArrowRight, BookOpen, Compass, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { Metadata } from "next";
@@ -98,6 +99,8 @@ export default async function RootDetailPage({ params }: PageProps) {
               {rootData.story}
             </p>
           </div>
+
+          <MemoryVisualCard rootData={rootData} />
 
           <section className="space-y-6 relative z-10">
             <h2 className="text-xl font-bold text-slate-800 flex items-center gap-2 mb-6">

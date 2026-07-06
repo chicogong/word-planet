@@ -1,0 +1,93 @@
+{
+  "id": "cret",
+  "root": "cret",
+  "meaning": [
+    "分离",
+    "生长"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cret' 有两种主要来源：一是表示 '分离，区分'（如将信息分开藏起来就是 secret 秘密）；二是表示 '生长，凝聚'（如沙石凝聚生长在一起就是 concrete 混凝土）。",
+  "derivatives": [
+    {
+      "word": "secret",
+      "meaning": "秘密，机密",
+      "breakdown": [
+        {
+          "text": "se",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cret",
+          "meaning": "分离",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "excrete",
+      "meaning": "排泄，分泌",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "cret",
+          "meaning": "分离",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "discrete",
+      "meaning": "离散的，不连续的",
+      "breakdown": [
+        {
+          "text": "dis",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "cret",
+          "meaning": "分离",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "concrete",
+      "meaning": "具体的，混凝土",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "cret",
+          "meaning": "生长",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cernere/cretus by context, commonly taught as separate, sift, or grow together."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "greg",
+  "root": "greg",
+  "meaning": [
+    "flock (羊群)",
+    "group (群体)"
+  ],
+  "origin": "Latin 'grex' (flock)",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'greg' 表示'群体、集合'。aggregate 是聚集在一起，segregate 是从群体中分开。看到 greg，就想象一群人或事物聚在一起。",
+  "derivatives": [
+    {
+      "word": "congregate",
+      "meaning": "聚集",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "greg",
+          "type": "root",
+          "meaning": "flock"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make/do"
+        }
+      ]
+    },
+    {
+      "word": "segregate",
+      "meaning": "隔离",
+      "breakdown": [
+        {
+          "text": "se",
+          "type": "prefix",
+          "meaning": "apart"
+        },
+        {
+          "text": "greg",
+          "type": "root",
+          "meaning": "flock"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make/do"
+        }
+      ]
+    },
+    {
+      "word": "gregarious",
+      "meaning": "爱交际的，群居的",
+      "breakdown": [
+        {
+          "text": "greg",
+          "type": "root",
+          "meaning": "flock"
+        },
+        {
+          "text": "arious",
+          "type": "suffix",
+          "meaning": "adjective suffix"
+        }
+      ]
+    },
+    {
+      "word": "aggregate",
+      "meaning": "总计，集合",
+      "breakdown": [
+        {
+          "text": "ag",
+          "type": "prefix",
+          "meaning": "toward"
+        },
+        {
+          "text": "greg",
+          "type": "root",
+          "meaning": "flock"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "make/do"
+        }
+      ]
+    }
+  ]
+}

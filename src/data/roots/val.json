@@ -1,0 +1,104 @@
+{
+  "id": "val",
+  "root": "val",
+  "meaning": [
+    "强壮",
+    "价值"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'val' 源自拉丁语 'valere'，意为 '强壮，有价值'。一个人很有价值就是 'valuable'。",
+  "derivatives": [
+    {
+      "word": "value",
+      "meaning": "价值",
+      "breakdown": [
+        {
+          "text": "val",
+          "meaning": "价值",
+          "type": "root"
+        },
+        {
+          "text": "ue",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "valid",
+      "meaning": "有效的，正当的",
+      "breakdown": [
+        {
+          "text": "val",
+          "meaning": "有效",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "evaluate",
+      "meaning": "评价，估价",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "val",
+          "meaning": "价值",
+          "type": "root"
+        },
+        {
+          "text": "uate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "valiant",
+      "meaning": "勇敢的，英勇的",
+      "breakdown": [
+        {
+          "text": "val",
+          "meaning": "强壮",
+          "type": "root"
+        },
+        {
+          "text": "iant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "equivalent",
+      "meaning": "等价的，相等的",
+      "breakdown": [
+        {
+          "text": "equi",
+          "meaning": "相等",
+          "type": "prefix"
+        },
+        {
+          "text": "val",
+          "meaning": "价值",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

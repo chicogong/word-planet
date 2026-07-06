@@ -1,0 +1,88 @@
+{
+  "id": "pot",
+  "root": "pot",
+  "meaning": [
+    "力量",
+    "能力"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'pot' 源自拉丁语，意为 '力量' 或 '能力'。拥有力量的人或事物是有权势的、强效的（potent）。我们每个人都蕴含着巨大的潜能（potential），等待着被激发出来！",
+  "derivatives": [
+    {
+      "word": "potent",
+      "meaning": "有力的，强效的",
+      "breakdown": [
+        {
+          "text": "pot",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "potential",
+      "meaning": "潜能，潜在的",
+      "breakdown": [
+        {
+          "text": "pot",
+          "meaning": "能力",
+          "type": "root"
+        },
+        {
+          "text": "ential",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "impotent",
+      "meaning": "无力的，无效的",
+      "breakdown": [
+        {
+          "text": "im",
+          "meaning": "无，不",
+          "type": "prefix"
+        },
+        {
+          "text": "pot",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "omnipotent",
+      "meaning": "全能的，无所不能的",
+      "breakdown": [
+        {
+          "text": "omni",
+          "meaning": "全部",
+          "type": "root"
+        },
+        {
+          "text": "pot",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

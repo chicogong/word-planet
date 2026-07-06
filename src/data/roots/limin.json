@@ -1,0 +1,98 @@
+{
+  "id": "limin",
+  "root": "limin",
+  "meaning": [
+    "门槛",
+    "边界"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'limin' 源自拉丁语 'limen'，意思是 '门槛' 或 '边界'。把某种东西排除在门槛之外，就是消除（eliminate）。",
+  "derivatives": [
+    {
+      "word": "eliminate",
+      "meaning": "消除，淘汰，排除",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "limin",
+          "meaning": "门槛，边界",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "preliminary",
+      "meaning": "初步的，预备的",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "前缀，表示 '在...之前'",
+          "type": "prefix"
+        },
+        {
+          "text": "limin",
+          "meaning": "门槛",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subliminal",
+      "meaning": "潜意识的，下意识的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "前缀，表示 '在...之下'",
+          "type": "prefix"
+        },
+        {
+          "text": "limin",
+          "meaning": "意识的门槛",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "elimination",
+      "meaning": "消除，淘汰",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "limin",
+          "meaning": "门槛",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示过程",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

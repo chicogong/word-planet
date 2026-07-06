@@ -1,0 +1,84 @@
+{
+  "id": "griev",
+  "root": "griev",
+  "meaning": [
+    "沉重",
+    "严重",
+    "悲伤"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'griev' 源自拉丁语 'gravis'，意思是'沉重的'或'严重的'。当你感到'悲伤'（grief）时，你的心情就像压了一块石头一样'沉重'。",
+  "derivatives": [
+    {
+      "word": "grieve",
+      "meaning": "使悲伤，悲痛",
+      "breakdown": [
+        {
+          "text": "griev",
+          "meaning": "沉重，悲伤",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "grievance",
+      "meaning": "委屈，不平，怨言",
+      "breakdown": [
+        {
+          "text": "griev",
+          "meaning": "沉重，悲伤",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "grievous",
+      "meaning": "严重的，痛苦的",
+      "breakdown": [
+        {
+          "text": "griev",
+          "meaning": "沉重，严重",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aggrieve",
+      "meaning": "使悲痛，使受委屈",
+      "breakdown": [
+        {
+          "text": "ag",
+          "meaning": "前缀，加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "griev",
+          "meaning": "沉重，悲伤",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

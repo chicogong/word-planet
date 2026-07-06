@@ -1,0 +1,103 @@
+{
+  "id": "flig",
+  "root": "flig",
+  "meaning": [
+    "打击",
+    "击打"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'flig' 源自拉丁语 'fligere'，意为 '击打' 或 '摔打'。这个词根通常指强烈的击打行为或者在挥霍中将其财产砸碎的动作。",
+  "derivatives": [
+    {
+      "word": "profligate",
+      "meaning": "挥霍的，败家子",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，向前，彻底",
+          "type": "prefix"
+        },
+        {
+          "text": "flig",
+          "meaning": "打击，摔打",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "profligacy",
+      "meaning": "挥霍，放荡",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，彻底",
+          "type": "prefix"
+        },
+        {
+          "text": "flig",
+          "meaning": "摔打",
+          "type": "root"
+        },
+        {
+          "text": "acy",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "profligately",
+      "meaning": "挥霍地",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，彻底",
+          "type": "prefix"
+        },
+        {
+          "text": "flig",
+          "meaning": "摔打",
+          "type": "root"
+        },
+        {
+          "text": "ately",
+          "meaning": "副词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unprofligate",
+      "meaning": "不挥霍的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "前缀，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "pro",
+          "meaning": "前缀",
+          "type": "prefix"
+        },
+        {
+          "text": "flig",
+          "meaning": "摔打",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

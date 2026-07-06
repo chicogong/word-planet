@@ -1,0 +1,100 @@
+{
+  "id": "gest",
+  "root": "gest",
+  "meaning": [
+    "带来",
+    "产生",
+    "运送"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'gest' 意为 '带来' 或 '运送'。把食物分开（di）运送和吸收，就是消化（digest）；用身体姿势带来信息，这就是手势（gesture）。",
+  "derivatives": [
+    {
+      "word": "gesture",
+      "meaning": "手势，姿态",
+      "breakdown": [
+        {
+          "text": "gest",
+          "meaning": "带来，表现",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "digest",
+      "meaning": "消化",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "前缀，分开",
+          "type": "prefix"
+        },
+        {
+          "text": "gest",
+          "meaning": "运送，带",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "suggest",
+      "meaning": "建议",
+      "breakdown": [
+        {
+          "text": "sug",
+          "meaning": "前缀，在...之下",
+          "type": "prefix"
+        },
+        {
+          "text": "gest",
+          "meaning": "带来",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "congestion",
+      "meaning": "拥挤，堵塞",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "gest",
+          "meaning": "聚集，带来",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gestate",
+      "meaning": "孕育，构思",
+      "breakdown": [
+        {
+          "text": "gest",
+          "meaning": "产生，运送",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin gerere/gestus, meaning carry, do, or perform."
+}

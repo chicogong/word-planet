@@ -1,0 +1,161 @@
+{
+  "id": "hema",
+  "root": "hema",
+  "meaning": [
+    "血",
+    "血液"
+  ],
+  "origin": "From Greek haima, genitive haimatos, meaning blood; in English medical vocabulary it often appears as hemat- or hemato-, meaning blood.",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "hema 来自希腊语 haima，意思是“血”。古代医生观察身体时，发现血液能告诉人很多健康秘密，所以许多医学词都带有 hema/hemat。记忆时可以想象：医院化验单上有一滴红色的血，旁边写着 hema，提醒你“看到 hema，就想到血液”。",
+  "derivatives": [
+    {
+      "word": "hematology",
+      "meaning": "血液学；研究血液和血液疾病的医学学科",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "ology",
+          "meaning": "……学；学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematologist",
+      "meaning": "血液学家；血液科医生",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "ologist",
+          "meaning": "研究某学科的人；专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematological",
+      "meaning": "血液学的；与血液有关的",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "ological",
+          "meaning": "……学的；与某学科有关的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematoma",
+      "meaning": "血肿；皮下或体内积血形成的肿块",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "oma",
+          "meaning": "肿块；肿瘤样结构",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematocrit",
+      "meaning": "血细胞比容；血液中红细胞所占的比例",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "ocrit",
+          "meaning": "分离、判断；在医学中指测量血液成分比例",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematuria",
+      "meaning": "血尿；尿液中含有血",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "uria",
+          "meaning": "尿；尿液中的某种状况",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematite",
+      "meaning": "赤铁矿；一种常呈红褐色、与“血色”有关的矿物",
+      "breakdown": [
+        {
+          "text": "hema",
+          "meaning": "血液；血红色",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "连接成分，用来连接词根和后缀",
+          "type": "connector"
+        },
+        {
+          "text": "ite",
+          "meaning": "矿物名称后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

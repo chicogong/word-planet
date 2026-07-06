@@ -1,0 +1,94 @@
+{
+  "id": "pater",
+  "root": "pater",
+  "meaning": [
+    "父亲",
+    "祖先"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'pater' 源自拉丁语，意为 '父亲'。想象一个家庭的大家长，像一座大山一样保护着家人。无论是像父亲般的（paternal），还是赞助人（patron），都有一种像父亲一样的保护和支持在里面！",
+  "derivatives": [
+    {
+      "word": "paternal",
+      "meaning": "父亲的",
+      "breakdown": [
+        {
+          "text": "pater",
+          "meaning": "父亲",
+          "type": "root"
+        },
+        {
+          "text": "nal",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "patriot",
+      "meaning": "爱国者",
+      "breakdown": [
+        {
+          "text": "patri",
+          "meaning": "父亲，祖国",
+          "type": "root"
+        },
+        {
+          "text": "ot",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "patron",
+      "meaning": "赞助人，老顾客",
+      "breakdown": [
+        {
+          "text": "patr",
+          "meaning": "父亲",
+          "type": "root"
+        },
+        {
+          "text": "on",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "patriarch",
+      "meaning": "族长，家长",
+      "breakdown": [
+        {
+          "text": "patri",
+          "meaning": "父亲",
+          "type": "root"
+        },
+        {
+          "text": "arch",
+          "meaning": "统治者",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "paternity",
+      "meaning": "父权，父系",
+      "breakdown": [
+        {
+          "text": "patern",
+          "meaning": "父亲",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

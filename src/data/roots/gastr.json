@@ -1,0 +1,77 @@
+{
+  "id": "gastr",
+  "root": "gastr",
+  "meaning": [
+    "胃"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'gastr' 代表我们的消化器官：胃。胃部的炎症（itis）就是胃炎（gastritis），而那些用腹部贴地爬行的蜗牛就是腹足动物（gastropod）。",
+  "derivatives": [
+    {
+      "word": "gastric",
+      "meaning": "胃的",
+      "breakdown": [
+        {
+          "text": "gastr",
+          "meaning": "胃",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gastritis",
+      "meaning": "胃炎",
+      "breakdown": [
+        {
+          "text": "gastr",
+          "meaning": "胃",
+          "type": "root"
+        },
+        {
+          "text": "itis",
+          "meaning": "名词后缀，表示炎症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gastronomy",
+      "meaning": "美食学，烹饪法",
+      "breakdown": [
+        {
+          "text": "gastr",
+          "meaning": "胃",
+          "type": "root"
+        },
+        {
+          "text": "onomy",
+          "meaning": "名词后缀，学科，学问",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gastropod",
+      "meaning": "腹足动物(如蜗牛)",
+      "breakdown": [
+        {
+          "text": "gastro",
+          "meaning": "胃(gastr变体)",
+          "type": "root"
+        },
+        {
+          "text": "pod",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek gaster/gastros, meaning stomach."
+}

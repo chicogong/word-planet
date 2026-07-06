@@ -1,0 +1,83 @@
+{
+  "id": "liter",
+  "root": "liter",
+  "meaning": [
+    "文字",
+    "字母"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'liter' 来自拉丁语 'littera'，代表“字母”或“文字”。只要看到 'liter'，就说明这个词和读书、认字有关。例如，文学（literature）就是由无数个字母和文字写成的作品。",
+  "derivatives": [
+    {
+      "word": "literal",
+      "meaning": "字面的，逐字的",
+      "breakdown": [
+        {
+          "text": "liter",
+          "meaning": "文字，字母",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "literature",
+      "meaning": "文学",
+      "breakdown": [
+        {
+          "text": "liter",
+          "meaning": "文字",
+          "type": "root"
+        },
+        {
+          "text": "ature",
+          "meaning": "名词后缀，表示事物状态或集合",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "literate",
+      "meaning": "有读写能力的",
+      "breakdown": [
+        {
+          "text": "liter",
+          "meaning": "文字",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀，表示具有某种特性",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "illiterate",
+      "meaning": "文盲的",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "否定前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "liter",
+          "meaning": "文字",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

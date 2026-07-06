@@ -7,7 +7,7 @@
   "origin": "Latin 'movere' (to move)",
   "level": "初中",
   "ageRange": "12-15岁",
-  "story": "Picture a car engine humming. The root 'mot' is all about movement. A 'motor' makes things move. When you 'promote' someone, you move them forward to a higher position.",
+  "story": "词根 'mot' 来自 movere，意思是'移动'。motor 让东西动起来，promote 是把人向前推动到更高位置。看到 mot，就想到运动和推动。",
   "derivatives": [
     {
       "word": "promote",
@@ -25,7 +25,7 @@
         {
           "text": "e",
           "type": "suffix",
-          "meaning": ""
+          "meaning": "拼写补足"
         }
       ],
       "meaning": "促进，晋升 (move forward)"
@@ -46,10 +46,63 @@
         {
           "text": "e",
           "type": "suffix",
-          "meaning": ""
+          "meaning": "拼写补足"
         }
       ],
       "meaning": "遥远的 (moved back)"
+    },
+    {
+      "word": "motion",
+      "breakdown": [
+        {
+          "text": "mot",
+          "type": "root",
+          "meaning": "move"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "动作或状态"
+        }
+      ],
+      "meaning": "运动，动作 (act of moving)"
+    },
+    {
+      "word": "motivate",
+      "breakdown": [
+        {
+          "text": "mot",
+          "type": "root",
+          "meaning": "move"
+        },
+        {
+          "text": "ivate",
+          "type": "suffix",
+          "meaning": "使……起来"
+        }
+      ],
+      "meaning": "激励，推动 (move someone to act)"
+    },
+    {
+      "word": "emotion",
+      "breakdown": [
+        {
+          "text": "e",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "mot",
+          "type": "root",
+          "meaning": "move"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "状态"
+        }
+      ],
+      "meaning": "情感，情绪 (inner movement outward)"
     }
   ]
 }

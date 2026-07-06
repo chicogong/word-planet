@@ -1,0 +1,132 @@
+{
+  "id": "pseudo",
+  "root": "pseudo",
+  "meaning": [
+    "假的",
+    "伪的",
+    "冒充的"
+  ],
+  "origin": "From Greek pseudes meaning false, lying, and pseudos meaning falsehood; later used in English as pseudo-, meaning false or pretending to be something.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "pseudo 来自古希腊语，意思是“假的、骗人的”。你可以把它想象成一个戴着面具的人：看起来像科学家、作家或知识分子，但面具后面可能并不是真的。所以看到 pseudo，就要想到“伪装成真的”。比如 pseudoscience 就是“伪科学”，看起来像科学，其实不是真科学。",
+  "derivatives": [
+    {
+      "word": "pseudonym",
+      "meaning": "假名；笔名",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "nym",
+          "meaning": "名字",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pseudonymous",
+      "meaning": "使用假名的；匿名的",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "nym",
+          "meaning": "名字",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示“具有……性质的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pseudoscience",
+      "meaning": "伪科学",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "science",
+          "meaning": "科学",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pseudocode",
+      "meaning": "伪代码；用接近自然语言写出的程序思路",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "code",
+          "meaning": "代码",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pseudorandom",
+      "meaning": "伪随机的；看似随机但由规则生成的",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "random",
+          "meaning": "随机的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pseudointellectual",
+      "meaning": "伪知识分子；假装有学问的人",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "intellectual",
+          "meaning": "知识分子；有学问的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pseudopod",
+      "meaning": "伪足；某些单细胞生物伸出的临时“脚”",
+      "breakdown": [
+        {
+          "text": "pseudo",
+          "meaning": "假的，伪的",
+          "type": "root"
+        },
+        {
+          "text": "pod",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

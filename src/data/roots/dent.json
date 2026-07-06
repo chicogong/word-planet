@@ -1,0 +1,93 @@
+{
+  "id": "dent",
+  "root": "dent",
+  "meaning": [
+    "牙齿"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'dent' 来自拉丁语 'dens'，意思是 '牙齿'。去看牙医（dentist）就是去看处理牙齿的人。如果你在纸上咬了一个牙印（indent），那就是 '留下牙痕'（缩进）。",
+  "derivatives": [
+    {
+      "word": "dentist",
+      "meaning": "牙医",
+      "breakdown": [
+        {
+          "text": "dent",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dental",
+      "meaning": "牙齿的，牙科的",
+      "breakdown": [
+        {
+          "text": "dent",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "indent",
+      "meaning": "缩进，留下凹痕",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "dent",
+          "meaning": "牙齿（咬出的痕迹）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "denture",
+      "meaning": "假牙",
+      "breakdown": [
+        {
+          "text": "dent",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "trident",
+      "meaning": "三叉戟（有三个像牙齿一样的尖）",
+      "breakdown": [
+        {
+          "text": "tri",
+          "meaning": "三",
+          "type": "prefix"
+        },
+        {
+          "text": "dent",
+          "meaning": "牙齿（尖刺）",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

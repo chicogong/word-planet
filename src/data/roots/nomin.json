@@ -1,0 +1,83 @@
+{
+  "id": "nomin",
+  "root": "nomin",
+  "meaning": [
+    "名字",
+    "命名"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'nomin' 是 'nomen' 的变体，意为 '名字'。比如 'nominate' 就是点名（nomin）推荐某人去担任某个职位，也就是提名。",
+  "derivatives": [
+    {
+      "word": "nominate",
+      "meaning": "提名，任命",
+      "breakdown": [
+        {
+          "text": "nomin",
+          "meaning": "名字",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nomination",
+      "meaning": "提名，任命（名词）",
+      "breakdown": [
+        {
+          "text": "nomin",
+          "meaning": "名字",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nominal",
+      "meaning": "名义上的",
+      "breakdown": [
+        {
+          "text": "nomin",
+          "meaning": "名字",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "denominator",
+      "meaning": "分母",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下",
+          "type": "prefix"
+        },
+        {
+          "text": "nomin",
+          "meaning": "命名",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

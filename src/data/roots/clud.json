@@ -2,55 +2,97 @@
   "id": "clud",
   "root": "clud",
   "meaning": [
-    "shut (关闭)",
-    "close (关)"
+    "关闭",
+    "包含"
   ],
-  "origin": "Latin 'claudere' (to shut)",
-  "level": "初中",
-  "ageRange": "12-15岁",
-  "story": "Think of closing a heavy wooden door. 'Clud' means to shut. When you 'include' someone, you shut them inside the group. When you 'exclude' them, you shut them out.",
+  "level": "初中/高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'clud' 是非常常见的 '关闭' 词根。把某人 '关在里面' 就是 'include'（包含）；把某人 '关在外面' 就是 'exclude'（排除）。这扇无形的门可以开也可以关！",
   "derivatives": [
     {
       "word": "include",
+      "meaning": "包含，包括",
       "breakdown": [
         {
           "text": "in",
-          "type": "prefix",
-          "meaning": "in"
+          "meaning": "向内",
+          "type": "prefix"
         },
         {
           "text": "clud",
-          "type": "root",
-          "meaning": "shut"
+          "meaning": "关闭（关在里面）",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "动词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "包含 (shut in)"
+      ]
     },
     {
       "word": "exclude",
+      "meaning": "排除，排斥",
       "breakdown": [
         {
           "text": "ex",
-          "type": "prefix",
-          "meaning": "out"
+          "meaning": "向外",
+          "type": "prefix"
         },
         {
           "text": "clud",
-          "type": "root",
-          "meaning": "shut"
+          "meaning": "关闭（关在外面）",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "动词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "排除 (shut out)"
+      ]
+    },
+    {
+      "word": "conclude",
+      "meaning": "总结，得出结论",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "clud",
+          "meaning": "关闭（把事情画上句号）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "preclude",
+      "meaning": "阻止，排除",
+      "breakdown": [
+        {
+          "text": "pre",
+          "meaning": "预先，在前面",
+          "type": "prefix"
+        },
+        {
+          "text": "clud",
+          "meaning": "关闭（提前关上门）",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin claudere, meaning to close or shut."
 }

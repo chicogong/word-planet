@@ -1,0 +1,98 @@
+{
+  "id": "trud",
+  "root": "trud",
+  "meaning": [
+    "推",
+    "冲"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'trud' 源自拉丁语 'trudere'，意为 '推'。不请自来、硬推门进去的人就是 'intrude' (闯入)。",
+  "derivatives": [
+    {
+      "word": "intrude",
+      "meaning": "闯入，侵入",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "入",
+          "type": "prefix"
+        },
+        {
+          "text": "trud",
+          "meaning": "推",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "extrude",
+      "meaning": "挤出，压出",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "trud",
+          "meaning": "推",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "protrude",
+      "meaning": "突出，伸出",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "trud",
+          "meaning": "推",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "obtrude",
+      "meaning": "强加，打扰",
+      "breakdown": [
+        {
+          "text": "ob",
+          "meaning": "对，向",
+          "type": "prefix"
+        },
+        {
+          "text": "trud",
+          "meaning": "推",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

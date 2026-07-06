@@ -1,0 +1,82 @@
+{
+  "id": "lumen",
+  "root": "lumen",
+  "meaning": [
+    "光"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lumen'（有时变体为 'lumin'）来自拉丁语，意思就是“光”。我们在科学课上学到的光通量单位“流明（lumen）”就直接用了这个词。只要看到 lumin 相关的词汇，大脑里就可以浮现出一束亮光！",
+  "derivatives": [
+    {
+      "word": "luminous",
+      "meaning": "发光的，明亮的",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "illuminate",
+      "meaning": "照亮，阐明",
+      "breakdown": [
+        {
+          "text": "il",
+          "meaning": "进入，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminary",
+      "meaning": "发光体，杰出人物",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示物或人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "luminance",
+      "meaning": "亮度，发光度",
+      "breakdown": [
+        {
+          "text": "lumin",
+          "meaning": "光",
+          "type": "root"
+        },
+        {
+          "text": "ance",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

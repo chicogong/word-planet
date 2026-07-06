@@ -1,0 +1,77 @@
+{
+  "id": "lip",
+  "root": "lip",
+  "meaning": [
+    "脂肪"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lip' 源于希腊语 'lipos'，意思是“脂肪”或“油脂”。在生物学和医学中，含有 'lip' 的单词都与脂肪有关。比如 'lipid' 就是生物体内的脂类物质。",
+  "derivatives": [
+    {
+      "word": "lipid",
+      "meaning": "脂质，类脂化合物",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "名词后缀，表示化学物质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lipoma",
+      "meaning": "脂肪瘤",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪",
+          "type": "root"
+        },
+        {
+          "text": "oma",
+          "meaning": "名词后缀，表示肿瘤",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "liposuction",
+      "meaning": "吸脂术",
+      "breakdown": [
+        {
+          "text": "lipo",
+          "meaning": "脂肪",
+          "type": "root"
+        },
+        {
+          "text": "suction",
+          "meaning": "吸，抽吸",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "lipoid",
+      "meaning": "类脂的，脂状的",
+      "breakdown": [
+        {
+          "text": "lip",
+          "meaning": "脂肪",
+          "type": "root"
+        },
+        {
+          "text": "oid",
+          "meaning": "形容词后缀，表示“类似...的”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

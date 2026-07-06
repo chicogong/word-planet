@@ -1,0 +1,152 @@
+{
+  "id": "nephro",
+  "root": "nephro",
+  "meaning": [
+    "肾",
+    "肾脏"
+  ],
+  "origin": "Greek nephros, meaning kidney",
+  "level": "高中、托福雅思医学拓展",
+  "ageRange": "15-18岁",
+  "story": "nephro 来自古希腊语 nephros，意思是“肾脏”。可以这样记：肾像身体里的“小过滤器”，每天帮我们过滤血液、排出废物。看到 nephro，就想象一个穿白大褂的医生拿着放大镜检查肾脏过滤器。很多医学词里，nephro 都在提醒你：这个词和肾有关。",
+  "derivatives": [
+    {
+      "word": "nephrology",
+      "meaning": "肾脏学；研究肾脏疾病的医学分支",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "学科；研究",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephrologist",
+      "meaning": "肾脏科医生",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "log",
+          "meaning": "研究；学问",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "从事某职业的人；专家",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephropathy",
+      "meaning": "肾病；肾脏疾病",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "pathy",
+          "meaning": "疾病；病变",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephrotoxic",
+      "meaning": "对肾脏有毒的；伤肾的",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "toxic",
+          "meaning": "有毒的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephrosis",
+      "meaning": "肾变性；一种非炎症性肾病",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "状态；疾病状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephrostomy",
+      "meaning": "肾造口术；在肾脏建立引流通道的手术",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "stomy",
+          "meaning": "造口术；开口手术",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephroscope",
+      "meaning": "肾镜；用于观察肾脏内部的医疗器械",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "观察仪器；镜",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephrolithiasis",
+      "meaning": "肾结石病",
+      "breakdown": [
+        {
+          "text": "nephro",
+          "meaning": "肾；肾脏",
+          "type": "root"
+        },
+        {
+          "text": "lith",
+          "meaning": "石头；结石",
+          "type": "root"
+        },
+        {
+          "text": "iasis",
+          "meaning": "疾病；异常状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

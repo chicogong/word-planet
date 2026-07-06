@@ -1,0 +1,173 @@
+{
+  "id": "pyro",
+  "root": "pyro",
+  "meaning": [
+    "火",
+    "热",
+    "燃烧"
+  ],
+  "origin": "From Ancient Greek pyr (πῦρ), pyros, meaning fire; the combining form pyro- means fire, heat, or burning.",
+  "level": "高中、四六级、托福雅思",
+  "ageRange": "15-18岁",
+  "story": "pyro 来自古希腊语 pyr，意思是“火”。你可以把 pyro 想象成一条会喷火的小龙：它一出现，周围就会有火焰、热量和燃烧现象。所以看到 pyrotechnics，就想到“火的技术”，也就是烟火；看到 pyromania，就想到“对火的狂热”。记住 pyro，就是记住“火”！",
+  "derivatives": [
+    {
+      "word": "pyrotechnics",
+      "meaning": "烟火技术；烟花表演",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "techn",
+          "meaning": "技术，技艺",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "s",
+          "meaning": "名词复数或学科类名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyrotechnic",
+      "meaning": "烟火的；烟火技术的",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "techn",
+          "meaning": "技术，技艺",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyromania",
+      "meaning": "纵火癖；对火的病态迷恋",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热，癖好",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pyromaniac",
+      "meaning": "纵火狂；有纵火癖的人",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火",
+          "type": "root"
+        },
+        {
+          "text": "mania",
+          "meaning": "狂热，癖好",
+          "type": "root"
+        },
+        {
+          "text": "c",
+          "meaning": "表示人或与某事有关的后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyrometer",
+      "meaning": "高温计，测高温的仪器",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火，热",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量仪器",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pyrolysis",
+      "meaning": "热解；高温分解",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火，热",
+          "type": "root"
+        },
+        {
+          "text": "lysis",
+          "meaning": "分解，裂解",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pyroclastic",
+      "meaning": "火山碎屑的",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火，火山喷发产生的热",
+          "type": "root"
+        },
+        {
+          "text": "clast",
+          "meaning": "碎片",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyrogenic",
+      "meaning": "发热的；由火或高温产生的",
+      "breakdown": [
+        {
+          "text": "pyro",
+          "meaning": "火，热",
+          "type": "root"
+        },
+        {
+          "text": "gen",
+          "meaning": "产生，生成",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

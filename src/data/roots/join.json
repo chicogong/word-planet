@@ -1,0 +1,90 @@
+{
+  "id": "join",
+  "root": "join",
+  "meaning": [
+    "加入",
+    "结合",
+    "连接"
+  ],
+  "level": "小学",
+  "ageRange": "8-12岁",
+  "story": "词根 'join' 源自古法语和拉丁语 'jungere'，意为 '连接'。就像拼图的碎片，把不同的部分拼接（join）在一起就能成为一个完整的整体。",
+  "derivatives": [
+    {
+      "word": "join",
+      "meaning": "加入，连接",
+      "breakdown": [
+        {
+          "text": "join",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "joint",
+      "meaning": "关节，结合处，共同的",
+      "breakdown": [
+        {
+          "text": "join",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adjoin",
+      "meaning": "毗连，邻接",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "前缀，表示 '朝向' 或 '靠近'",
+          "type": "prefix"
+        },
+        {
+          "text": "join",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "rejoin",
+      "meaning": "重新加入，重聚",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，表示 '再次'",
+          "type": "prefix"
+        },
+        {
+          "text": "join",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "conjoin",
+      "meaning": "结合，连接",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，表示 '共同'",
+          "type": "prefix"
+        },
+        {
+          "text": "join",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

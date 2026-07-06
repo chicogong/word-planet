@@ -1,0 +1,94 @@
+{
+  "id": "di",
+  "root": "di",
+  "meaning": [
+    "二",
+    "双"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀 'di' 源自希腊语，表示 '二' 或 '双'。比如二氧化碳（dioxide）中有两个（di）氧原子（oxide）；面临两难（dilemma）就是摆在面前的有两个前提或选择。",
+  "derivatives": [
+    {
+      "word": "dioxide",
+      "meaning": "二氧化物",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "二",
+          "type": "prefix"
+        },
+        {
+          "text": "oxide",
+          "meaning": "氧化物",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dilemma",
+      "meaning": "进退两难，困境",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "二",
+          "type": "prefix"
+        },
+        {
+          "text": "lemma",
+          "meaning": "前提",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "divide",
+      "meaning": "划分，分开",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "二，分开",
+          "type": "prefix"
+        },
+        {
+          "text": "vide",
+          "meaning": "分开",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "dipole",
+      "meaning": "偶极子",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "双",
+          "type": "prefix"
+        },
+        {
+          "text": "pole",
+          "meaning": "极",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "digraph",
+      "meaning": "二合字母",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "二",
+          "type": "prefix"
+        },
+        {
+          "text": "graph",
+          "meaning": "写",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

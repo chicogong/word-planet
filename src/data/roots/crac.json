@@ -1,0 +1,78 @@
+{
+  "id": "crac",
+  "root": "crac",
+  "meaning": [
+    "统治",
+    "权力"
+  ],
+  "origin": "Greek kratos",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "古希腊城邦的公民们聚集在广场上，讨论着如何分配权力（crac）。无论是人民统治的民主，还是少数人的寡头，都与这个词根息息相关。",
+  "derivatives": [
+    {
+      "word": "democracy",
+      "breakdown": [
+        {
+          "text": "demo",
+          "type": "root",
+          "meaning": "人民"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "民主政治 (a system of government by the whole population)"
+    },
+    {
+      "word": "aristocracy",
+      "breakdown": [
+        {
+          "text": "aristo",
+          "type": "root",
+          "meaning": "最好的"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "贵族政治，贵族阶级 (the highest class in certain societies, holding hereditary titles)"
+    },
+    {
+      "word": "bureaucracy",
+      "breakdown": [
+        {
+          "text": "bureau",
+          "type": "root",
+          "meaning": "办公桌，局"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "官僚体制 (a system of government in which most of the important decisions are made by state officials)"
+    },
+    {
+      "word": "autocracy",
+      "breakdown": [
+        {
+          "text": "auto",
+          "type": "prefix",
+          "meaning": "自己"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "独裁政治 (a system of government by one person with absolute power)"
+    }
+  ]
+}

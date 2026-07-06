@@ -2,44 +2,93 @@
   "id": "flex",
   "root": "flex",
   "meaning": [
-    "bend (弯曲)"
+    "弯曲",
+    "折叠"
   ],
-  "origin": "Latin 'flectere' (to bend)",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Think of a gymnast bending their body effortlessly. 'Flex' is the root of bending. A 'flexible' person can bend easily. When you 'flex' your muscles, you are bending your arm to show them off.",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'flex' 是 'flect' 的变体，意为 '弯曲'。体操运动员展示出的身体柔韧度，或者我们遇到问题时灵活应变的思路，都是 'flex' 的表现。",
   "derivatives": [
     {
       "word": "flexible",
+      "meaning": "灵活的，柔韧的",
       "breakdown": [
         {
           "text": "flex",
-          "type": "root",
-          "meaning": "bend"
+          "meaning": "弯曲",
+          "type": "root"
         },
         {
           "text": "ible",
-          "type": "suffix",
-          "meaning": "able to"
+          "meaning": "形容词后缀，表示能够...",
+          "type": "suffix"
         }
-      ],
-      "meaning": "灵活的，可弯曲的 (able to bend)"
+      ]
+    },
+    {
+      "word": "flexibility",
+      "meaning": "灵活性，弹性",
+      "breakdown": [
+        {
+          "text": "flex",
+          "meaning": "弯曲",
+          "type": "root"
+        },
+        {
+          "text": "ibility",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "reflex",
+      "meaning": "反射动作，本能反应",
       "breakdown": [
         {
           "text": "re",
-          "type": "prefix",
-          "meaning": "back"
+          "meaning": "前缀，回，反",
+          "type": "prefix"
         },
         {
           "text": "flex",
-          "type": "root",
-          "meaning": "bend"
+          "meaning": "弯曲",
+          "type": "root"
         }
-      ],
-      "meaning": "反射，本能反应 (bend back)"
+      ]
+    },
+    {
+      "word": "flex",
+      "meaning": "弯曲肌肉，炫耀",
+      "breakdown": [
+        {
+          "text": "flex",
+          "meaning": "弯曲",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "inflexible",
+      "meaning": "不灵活的，固执的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，否定",
+          "type": "prefix"
+        },
+        {
+          "text": "flex",
+          "meaning": "弯曲",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
 }

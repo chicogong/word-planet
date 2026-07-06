@@ -1,0 +1,89 @@
+{
+  "id": "claim",
+  "root": "claim",
+  "meaning": [
+    "呼喊",
+    "宣称"
+  ],
+  "level": "初中/高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'claim' 是 'clam' 的变体，意思也是 '呼喊' 或 '要求'。当你在外面高声宣告某件事时，你就是在 'proclaim'（宣布）；当你突然大叫时，你就是在 'exclaim'（惊呼）！",
+  "derivatives": [
+    {
+      "word": "claim",
+      "meaning": "声称，要求，索赔",
+      "breakdown": [
+        {
+          "text": "claim",
+          "meaning": "呼喊，要求",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exclaim",
+      "meaning": "呼喊，惊叫",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "claim",
+          "meaning": "呼喊",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "proclaim",
+      "meaning": "宣告，公布",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前，公开",
+          "type": "prefix"
+        },
+        {
+          "text": "claim",
+          "meaning": "呼喊",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "acclaim",
+      "meaning": "欢呼，称赞",
+      "breakdown": [
+        {
+          "text": "ac",
+          "meaning": "朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "claim",
+          "meaning": "呼喊",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "reclaim",
+      "meaning": "收回，开垦",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "回，再",
+          "type": "prefix"
+        },
+        {
+          "text": "claim",
+          "meaning": "呼喊，要求",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

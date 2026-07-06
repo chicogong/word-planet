@@ -1,0 +1,109 @@
+{
+  "id": "fili",
+  "root": "fili",
+  "meaning": [
+    "子女",
+    "后代"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fili' 源自拉丁语 'filius'（儿子）和 'filia'（女儿）。它常用来表示子女与父母之间的关系，或是下级对上级的隶属关系。",
+  "derivatives": [
+    {
+      "word": "filial",
+      "meaning": "子女的，孝顺的",
+      "breakdown": [
+        {
+          "text": "fili",
+          "meaning": "子女",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "affiliate",
+      "meaning": "使隶属，接纳为成员",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，表示朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "fili",
+          "meaning": "子女",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "affiliation",
+      "meaning": "联系，隶属关系",
+      "breakdown": [
+        {
+          "text": "af",
+          "meaning": "前缀，朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "fili",
+          "meaning": "子女",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "filicide",
+      "meaning": "杀害子女",
+      "breakdown": [
+        {
+          "text": "fili",
+          "meaning": "子女",
+          "type": "root"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unfilial",
+      "meaning": "不孝的",
+      "breakdown": [
+        {
+          "text": "un",
+          "meaning": "前缀，表示否定",
+          "type": "prefix"
+        },
+        {
+          "text": "fili",
+          "meaning": "子女",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

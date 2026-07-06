@@ -1,0 +1,78 @@
+{
+  "id": "macr",
+  "root": "macr",
+  "meaning": [
+    "大",
+    "长"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'macr' 源自希腊语，意思是“大”或“长”。它通常作为前缀出现。与它相对的是 'micro'（小）。所以当我们谈论宏观经济（macroeconomics）时，就是在从一个巨大、整体的视角看问题。",
+  "derivatives": [
+    {
+      "word": "macro",
+      "meaning": "巨大的，宏观的",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "macroscopic",
+      "meaning": "宏观的，肉眼可见的",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "scop",
+          "meaning": "看",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "macroeconomics",
+      "meaning": "宏观经济学",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "economics",
+          "meaning": "经济学",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "macrocosm",
+      "meaning": "大宇宙，宏观世界",
+      "breakdown": [
+        {
+          "text": "macro",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "cosm",
+          "meaning": "宇宙，世界",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

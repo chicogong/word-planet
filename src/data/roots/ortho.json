@@ -1,0 +1,46 @@
+{
+  "id": "ortho",
+  "root": "ortho",
+  "meaning": ["正", "直", "正确"],
+  "origin": "希腊语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ortho' 源自希腊语，意思是'直的'或'正确的'。如果牙齿长歪了，我们需要去看正畸医生（orthodontist）把它们矫正。传统的、正统的观点被称为 orthodox。",
+  "derivatives": [
+    {
+      "word": "orthodox",
+      "meaning": "正统的，传统的",
+      "breakdown": [
+        {"text": "ortho", "meaning": "正，正确", "type": "prefix"},
+        {"text": "dox", "meaning": "观点，意见", "type": "root"}
+      ]
+    },
+    {
+      "word": "orthogonal",
+      "meaning": "正交的，垂直的",
+      "breakdown": [
+        {"text": "ortho", "meaning": "直，正", "type": "prefix"},
+        {"text": "gon", "meaning": "角", "type": "root"},
+        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "orthodontist",
+      "meaning": "正畸医生",
+      "breakdown": [
+        {"text": "ortho", "meaning": "正，直", "type": "prefix"},
+        {"text": "dont", "meaning": "牙齿", "type": "root"},
+        {"text": "ist", "meaning": "名词后缀，表示从事...的人", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "orthopedics",
+      "meaning": "骨科，矫形外科",
+      "breakdown": [
+        {"text": "ortho", "meaning": "直", "type": "prefix"},
+        {"text": "ped", "meaning": "儿童（引申为身体矫正）", "type": "root"},
+        {"text": "ics", "meaning": "学科后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

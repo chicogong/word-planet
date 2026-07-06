@@ -1,0 +1,89 @@
+{
+  "id": "sign",
+  "root": "sign",
+  "meaning": [
+    "记号",
+    "标记"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'sign' 源自拉丁语，意为 '记号' 或 '标记'。路边的标志（sign）给我们指引方向。你在文件上签字（signature），就是留下属于你自己的专属标记！",
+  "derivatives": [
+    {
+      "word": "sign",
+      "meaning": "标志，记号，签名",
+      "breakdown": [
+        {
+          "text": "sign",
+          "meaning": "记号",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "signature",
+      "meaning": "签名",
+      "breakdown": [
+        {
+          "text": "sign",
+          "meaning": "记号",
+          "type": "root"
+        },
+        {
+          "text": "ature",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "signal",
+      "meaning": "信号，暗号",
+      "breakdown": [
+        {
+          "text": "sign",
+          "meaning": "记号",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "significant",
+      "meaning": "重要的，意义重大的",
+      "breakdown": [
+        {
+          "text": "sign",
+          "meaning": "记号，标记",
+          "type": "root"
+        },
+        {
+          "text": "ificant",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "design",
+      "meaning": "设计，构思",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "向下，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "sign",
+          "meaning": "记号",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

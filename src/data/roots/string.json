@@ -8,7 +8,7 @@
   "origin": "Latin 'stringere' (to draw tight)",
   "level": "四六级",
   "ageRange": "18+岁",
-  "story": "Think of tying a rope as tightly as you can. 'String' means to bind or draw tight. A 'stringent' rule is very strict and binding. When something is 'astringent', it draws your skin tight.",
+  "story": "词根 'string' 来自拉丁语 stringere，意思是'拉紧、束紧'。strict、constrict 等词都带有收紧或限制的感觉。看到 string，就想到绳子被拉紧。",
   "derivatives": [
     {
       "word": "stringent",
@@ -46,6 +46,64 @@
         }
       ],
       "meaning": "收敛的，严酷的 (binding together)"
+    },
+    {
+      "word": "constringe",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "string",
+          "type": "root",
+          "meaning": "draw tight"
+        },
+        {
+          "text": "e",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "使收缩，使缩紧 (draw tightly together)"
+    },
+    {
+      "word": "stringency",
+      "breakdown": [
+        {
+          "text": "string",
+          "type": "root",
+          "meaning": "draw tight"
+        },
+        {
+          "text": "ency",
+          "type": "suffix",
+          "meaning": "性质或状态"
+        }
+      ],
+      "meaning": "严格，严厉 (quality of being tight or strict)"
+    },
+    {
+      "word": "astringency",
+      "breakdown": [
+        {
+          "text": "a",
+          "type": "prefix",
+          "meaning": "to"
+        },
+        {
+          "text": "string",
+          "type": "root",
+          "meaning": "bind"
+        },
+        {
+          "text": "ency",
+          "type": "suffix",
+          "meaning": "性质或状态"
+        }
+      ],
+      "meaning": "收敛性，涩味 (binding quality)"
     }
   ]
 }

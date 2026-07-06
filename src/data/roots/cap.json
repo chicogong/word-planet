@@ -1,7 +1,11 @@
 {
   "id": "cap",
   "root": "cap",
-  "meaning": ["拿", "抓", "头"],
+  "meaning": [
+    "拿",
+    "抓",
+    "头"
+  ],
   "level": "初中",
   "ageRange": "12-15岁",
   "story": "词根 'cap' 意思是'抓取'或'头'。戴在头上的帽子就是 cap。当你 capture 一只小鸟，就是把它'抓'住了！",
@@ -10,33 +14,66 @@
       "word": "capture",
       "meaning": "逮捕，捕捉",
       "breakdown": [
-        {"text": "capt", "meaning": "抓取", "type": "root"},
-        {"text": "ure", "meaning": "名词/动词后缀", "type": "suffix"}
+        {
+          "text": "capt",
+          "meaning": "抓取",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词/动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "capable",
       "meaning": "有能力的",
       "breakdown": [
-        {"text": "cap", "meaning": "抓取，掌握", "type": "root"},
-        {"text": "able", "meaning": "形容词后缀，能...的", "type": "suffix"}
+        {
+          "text": "cap",
+          "meaning": "抓取，掌握",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "capacity",
       "meaning": "容量，能力",
       "breakdown": [
-        {"text": "capac", "meaning": "抓取，容纳", "type": "root"},
-        {"text": "ity", "meaning": "名词后缀，表示性质", "type": "suffix"}
+        {
+          "text": "capac",
+          "meaning": "抓取，容纳",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "capital",
       "meaning": "首都，资本",
       "breakdown": [
-        {"text": "cap", "meaning": "头，首", "type": "root"},
-        {"text": "ital", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "cap",
+          "meaning": "头，首",
+          "type": "root"
+        },
+        {
+          "text": "ital",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin capere/caput by context, commonly taught as take, seize, head, or chief."
 }

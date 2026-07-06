@@ -1,0 +1,93 @@
+{
+  "id": "flor",
+  "root": "flor",
+  "meaning": [
+    "花"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'flor' 源自拉丁语 'flos'，意为 '花'。春天百花齐放的美景，不仅令人赏心悦目，也象征着繁荣、生机和装饰的美感。",
+  "derivatives": [
+    {
+      "word": "floral",
+      "meaning": "花的，植物的",
+      "breakdown": [
+        {
+          "text": "flor",
+          "meaning": "花",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "flora",
+      "meaning": "植物群",
+      "breakdown": [
+        {
+          "text": "flor",
+          "meaning": "花",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "名词后缀，表示集合",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "florist",
+      "meaning": "花商，花匠",
+      "breakdown": [
+        {
+          "text": "flor",
+          "meaning": "花",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示从事某种职业的人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "flourish",
+      "meaning": "繁荣，茂盛",
+      "breakdown": [
+        {
+          "text": "flour",
+          "meaning": "花，繁荣",
+          "type": "root"
+        },
+        {
+          "text": "ish",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "florid",
+      "meaning": "绚丽的，红润的",
+      "breakdown": [
+        {
+          "text": "flor",
+          "meaning": "花",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

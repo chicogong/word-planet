@@ -1,0 +1,99 @@
+{
+  "id": "grat",
+  "root": "grat",
+  "meaning": [
+    "令人愉快的",
+    "感激"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'grat' 是 'grac' 的变体，意为 '令人愉快的' 或 '感激'。当别人给了我们恩惠，我们就会充满感激（grateful）；大家共同（con）分享愉悦，就是祝贺（congratulate）。",
+  "derivatives": [
+    {
+      "word": "grateful",
+      "meaning": "感激的",
+      "breakdown": [
+        {
+          "text": "grat",
+          "meaning": "感激",
+          "type": "root"
+        },
+        {
+          "text": "eful",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gratitude",
+      "meaning": "感激，感恩",
+      "breakdown": [
+        {
+          "text": "grat",
+          "meaning": "感激",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gratify",
+      "meaning": "使高兴，满足",
+      "breakdown": [
+        {
+          "text": "grat",
+          "meaning": "令人愉快的",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "congratulate",
+      "meaning": "祝贺",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同",
+          "type": "prefix"
+        },
+        {
+          "text": "grat",
+          "meaning": "令人愉快的",
+          "type": "root"
+        },
+        {
+          "text": "ulate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gratis",
+      "meaning": "免费的",
+      "breakdown": [
+        {
+          "text": "grat",
+          "meaning": "恩惠",
+          "type": "root"
+        },
+        {
+          "text": "is",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

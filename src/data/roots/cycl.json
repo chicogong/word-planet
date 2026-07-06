@@ -1,0 +1,90 @@
+{
+  "id": "cycl",
+  "root": "cycl",
+  "meaning": [
+    "圆",
+    "环",
+    "轮子"
+  ],
+  "level": "小学",
+  "ageRange": "8-12岁",
+  "story": "词根 'cycl' 源自希腊语 'kyklos'，意思是 '圆' 或 '轮子'。当你骑自行车（bicycle）时，两个轮子在转动；当你回收（recycle）垃圾时，它们进入了一个新的循环。所以 'cycl' 就是转圈圈！",
+  "derivatives": [
+    {
+      "word": "cycle",
+      "meaning": "循环，周期",
+      "breakdown": [
+        {
+          "text": "cycle",
+          "meaning": "圆，循环",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bicycle",
+      "meaning": "自行车",
+      "breakdown": [
+        {
+          "text": "bi",
+          "meaning": "两个",
+          "type": "prefix"
+        },
+        {
+          "text": "cycle",
+          "meaning": "轮子",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "recycle",
+      "meaning": "回收利用",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再次",
+          "type": "prefix"
+        },
+        {
+          "text": "cycle",
+          "meaning": "循环",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "cyclone",
+      "meaning": "气旋，龙卷风",
+      "breakdown": [
+        {
+          "text": "cycl",
+          "meaning": "旋转",
+          "type": "root"
+        },
+        {
+          "text": "one",
+          "meaning": "名词后缀，表示大物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unicycle",
+      "meaning": "独轮车",
+      "breakdown": [
+        {
+          "text": "uni",
+          "meaning": "一",
+          "type": "prefix"
+        },
+        {
+          "text": "cycle",
+          "meaning": "轮子",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "dexter",
+  "root": "dexter",
+  "meaning": [
+    "右",
+    "灵巧"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dexter' 来自拉丁语，表示 '右边'。在古代，人们认为右手是更灵巧、更有利的一侧。所以 dexter 衍生出了 '灵巧'、'熟练' 的含义，比如 dexterity（灵巧）。",
+  "derivatives": [
+    {
+      "word": "dexterity",
+      "meaning": "灵巧，熟练",
+      "breakdown": [
+        {
+          "text": "dexter",
+          "meaning": "右的，灵巧的",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dexterous",
+      "meaning": "灵巧的，敏捷的",
+      "breakdown": [
+        {
+          "text": "dexter",
+          "meaning": "右的，灵巧的",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ambidextrous",
+      "meaning": "双手都灵巧的",
+      "breakdown": [
+        {
+          "text": "ambi",
+          "meaning": "两边，双",
+          "type": "prefix"
+        },
+        {
+          "text": "dextr",
+          "meaning": "右",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dextral",
+      "meaning": "右边的，用右手的",
+      "breakdown": [
+        {
+          "text": "dextr",
+          "meaning": "右",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

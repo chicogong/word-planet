@@ -1,0 +1,78 @@
+{
+  "id": "gloss",
+  "root": "gloss",
+  "meaning": [
+    "舌头",
+    "语言"
+  ],
+  "level": "大学",
+  "ageRange": "18-22岁",
+  "story": "词根 'gloss' 源自希腊语，表示 '舌头'，引申为 '语言'。一本书后面的词汇表（glossary）就是为了解释特殊语言的集合，懂多种语言的人被称为 polyglot。",
+  "derivatives": [
+    {
+      "word": "glossary",
+      "meaning": "词汇表，术语表",
+      "breakdown": [
+        {
+          "text": "gloss",
+          "meaning": "语言，词汇",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示集合或场所",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "glottis",
+      "meaning": "声门",
+      "breakdown": [
+        {
+          "text": "glott",
+          "meaning": "舌头(gloss变体)",
+          "type": "root"
+        },
+        {
+          "text": "is",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polyglot",
+      "meaning": "通晓多种语言的人",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "前缀，多",
+          "type": "prefix"
+        },
+        {
+          "text": "glot",
+          "meaning": "语言",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "epiglottis",
+      "meaning": "会厌(喉部的器官)",
+      "breakdown": [
+        {
+          "text": "epi",
+          "meaning": "前缀，在...之上",
+          "type": "prefix"
+        },
+        {
+          "text": "glottis",
+          "meaning": "声门",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

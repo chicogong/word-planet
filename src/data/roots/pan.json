@@ -1,0 +1,44 @@
+{
+  "id": "pan",
+  "root": "pan",
+  "meaning": ["全部", "广泛"],
+  "origin": "希腊语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'pan' 来自希腊语，意思是'所有、全部'。当你站在山顶看到全方位的景色时，那就是全景（panorama）。如果一种疾病在全球所有地方爆发，那就是大流行病（pandemic）。",
+  "derivatives": [
+    {
+      "word": "panorama",
+      "meaning": "全景，全貌",
+      "breakdown": [
+        {"text": "pan", "meaning": "全部", "type": "prefix"},
+        {"text": "orama", "meaning": "观看，景色", "type": "root"}
+      ]
+    },
+    {
+      "word": "pandemic",
+      "meaning": "大流行的（疾病），流行病",
+      "breakdown": [
+        {"text": "pan", "meaning": "全部", "type": "prefix"},
+        {"text": "dem", "meaning": "人民", "type": "root"},
+        {"text": "ic", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "pantheon",
+      "meaning": "万神殿，名流群",
+      "breakdown": [
+        {"text": "pan", "meaning": "全部", "type": "prefix"},
+        {"text": "theon", "meaning": "神", "type": "root"}
+      ]
+    },
+    {
+      "word": "panacea",
+      "meaning": "万能药",
+      "breakdown": [
+        {"text": "pan", "meaning": "全部", "type": "prefix"},
+        {"text": "acea", "meaning": "治疗", "type": "root"}
+      ]
+    }
+  ]
+}

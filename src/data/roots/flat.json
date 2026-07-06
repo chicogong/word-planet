@@ -1,0 +1,119 @@
+{
+  "id": "flat",
+  "root": "flat",
+  "meaning": [
+    "吹气",
+    "膨胀"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'flat' 源自拉丁语 'flare'，意为 '吹'。想象往气球里吹气，气球不断变大的过程就是膨胀。这也可以指经济或自尊心的膨胀与收缩。",
+  "derivatives": [
+    {
+      "word": "inflate",
+      "meaning": "使膨胀，充气",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，向内",
+          "type": "prefix"
+        },
+        {
+          "text": "flat",
+          "meaning": "吹气",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "deflate",
+      "meaning": "放气，紧缩",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，向外，减少",
+          "type": "prefix"
+        },
+        {
+          "text": "flat",
+          "meaning": "吹气",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "inflation",
+      "meaning": "通货膨胀，充气",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，向内",
+          "type": "prefix"
+        },
+        {
+          "text": "flat",
+          "meaning": "吹气",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "deflation",
+      "meaning": "通货紧缩，放气",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，减少",
+          "type": "prefix"
+        },
+        {
+          "text": "flat",
+          "meaning": "吹气",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "conflate",
+      "meaning": "合并，混合",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "flat",
+          "meaning": "吹",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

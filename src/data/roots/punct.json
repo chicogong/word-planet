@@ -1,0 +1,83 @@
+{
+  "id": "punct",
+  "root": "punct",
+  "meaning": [
+    "点",
+    "刺"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'punct' 源自拉丁语，意为 '点' 或 '刺'。标点符号（punctuation）就是一个个小点。如果你能准时到达，像踩在一个精确的时间点上，你就是守时的（punctual）！",
+  "derivatives": [
+    {
+      "word": "punctual",
+      "meaning": "守时的，准时的",
+      "breakdown": [
+        {
+          "text": "punct",
+          "meaning": "点",
+          "type": "root"
+        },
+        {
+          "text": "ual",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "punctuation",
+      "meaning": "标点符号",
+      "breakdown": [
+        {
+          "text": "punct",
+          "meaning": "点",
+          "type": "root"
+        },
+        {
+          "text": "uation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "puncture",
+      "meaning": "刺穿，扎破",
+      "breakdown": [
+        {
+          "text": "punct",
+          "meaning": "刺",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "动词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acupuncture",
+      "meaning": "针灸",
+      "breakdown": [
+        {
+          "text": "acu",
+          "meaning": "针",
+          "type": "root"
+        },
+        {
+          "text": "punct",
+          "meaning": "刺",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

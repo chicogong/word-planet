@@ -1,44 +1,83 @@
 {
   "id": "curr",
   "root": "curr",
-  "meaning": ["跑", "流动"],
+  "meaning": [
+    "跑",
+    "流动"
+  ],
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'curr' 表示'跑'或'流动'。水流在跑就是 current（水流，现在的），两个事物跑到一起就是 concur（同时发生，同意）。",
+  "story": "词根 'curr' 来源于拉丁语，意为 '跑' 或 '流动'。像水一样 '流动' 着的时间就是 '当前'（current），在市场上 '流动' 跑着的就是 '货币'（currency）。",
   "derivatives": [
     {
       "word": "current",
-      "meaning": "现在的，流通的，潮流",
+      "meaning": "当前的，水流，气流",
       "breakdown": [
-        {"text": "curr", "meaning": "跑，流动", "type": "root"},
-        {"text": "ent", "meaning": "形容词/名词后缀", "type": "suffix"}
-      ]
-    },
-    {
-      "word": "occurrence",
-      "meaning": "发生，事件",
-      "breakdown": [
-        {"text": "oc", "meaning": "迎面", "type": "prefix"},
-        {"text": "curr", "meaning": "跑", "type": "root"},
-        {"text": "ence", "meaning": "名词后缀", "type": "suffix"}
-      ]
-    },
-    {
-      "word": "concurrent",
-      "meaning": "同时发生的",
-      "breakdown": [
-        {"text": "con", "meaning": "一起", "type": "prefix"},
-        {"text": "curr", "meaning": "跑", "type": "root"},
-        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "curr",
+          "meaning": "跑，流动",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "currency",
       "meaning": "货币，流通",
       "breakdown": [
-        {"text": "curr", "meaning": "流通，跑", "type": "root"},
-        {"text": "ency", "meaning": "名词后缀，表示状态", "type": "suffix"}
+        {
+          "text": "curr",
+          "meaning": "跑，流通",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "concurrent",
+      "meaning": "并发的，同时发生的",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "curr",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "curriculum",
+      "meaning": "课程，全部课程",
+      "breakdown": [
+        {
+          "text": "curr",
+          "meaning": "跑",
+          "type": "root"
+        },
+        {
+          "text": "iculum",
+          "meaning": "名词后缀，表示场所（学习的跑道）",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

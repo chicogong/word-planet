@@ -1,0 +1,93 @@
+{
+  "id": "norm",
+  "root": "norm",
+  "meaning": [
+    "规则",
+    "标准"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'norm' 源自拉丁语 'norma'，意为 '木匠的直角尺'，引申为 '规则、标准'。所以 'normal' 就是符合标准的、正常的，而 'abnormal' 就是偏离标准的、异常的。",
+  "derivatives": [
+    {
+      "word": "normal",
+      "meaning": "正常的，正规的",
+      "breakdown": [
+        {
+          "text": "norm",
+          "meaning": "标准",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "abnormal",
+      "meaning": "反常的，异常的",
+      "breakdown": [
+        {
+          "text": "ab",
+          "meaning": "偏离，离开",
+          "type": "prefix"
+        },
+        {
+          "text": "norm",
+          "meaning": "标准",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "enormous",
+      "meaning": "巨大的，庞大的",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "norm",
+          "meaning": "标准",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subnormal",
+      "meaning": "低于正常的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "norm",
+          "meaning": "标准",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,109 @@
+{
+  "id": "monstr",
+  "root": "monstr",
+  "meaning": [
+    "展示",
+    "指出"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'monstr' 源自拉丁语 'monstrare'，意为“展示”或“指出”。想象老师在黑板上指着一个重点给你看。记住：'monstr' 就像一个聚光灯，把事物清晰地展示在大家面前！",
+  "derivatives": [
+    {
+      "word": "demonstrate",
+      "meaning": "证明，展示",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "完全，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "monstr",
+          "meaning": "展示",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "demonstration",
+      "meaning": "示范，游行",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "完全，加强",
+          "type": "prefix"
+        },
+        {
+          "text": "monstr",
+          "meaning": "展示",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monster",
+      "meaning": "怪物（原指上天展示的奇异现象）",
+      "breakdown": [
+        {
+          "text": "monst",
+          "meaning": "展示",
+          "type": "root"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monstrous",
+      "meaning": "巨大的，可怕的",
+      "breakdown": [
+        {
+          "text": "monstr",
+          "meaning": "展示（怪异）",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，表示多...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "remonstrate",
+      "meaning": "抗议，告诫",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "反对，回",
+          "type": "prefix"
+        },
+        {
+          "text": "monstr",
+          "meaning": "指出，展示",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

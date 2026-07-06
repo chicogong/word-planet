@@ -1,0 +1,153 @@
+{
+  "id": "anti",
+  "root": "anti",
+  "meaning": [
+    "反对",
+    "抵抗",
+    "相反"
+  ],
+  "origin": "From Greek anti, meaning against, opposite, or instead of; later used in Latin and English as a common prefix meaning against.",
+  "level": "初中-高中",
+  "ageRange": "12-18岁",
+  "story": "anti 来自古希腊语，意思是“反对、对抗、相反”。你可以把 anti 想象成一个举着盾牌的小卫士，看到病毒、寒冷、坏习惯或战争时，就大喊：“我反对！”所以很多 anti 开头的单词都表示“防止某物、反对某事、与某物相反”。记住 anti，就像记住一个永远站在对面的“反抗者”。",
+  "derivatives": [
+    {
+      "word": "antivirus",
+      "meaning": "抗病毒的；杀毒软件",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，抵抗",
+          "type": "root"
+        },
+        {
+          "text": "virus",
+          "meaning": "病毒",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antibiotic",
+      "meaning": "抗生素",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，抵抗",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命，生物",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词或名词后缀，表示与……有关的东西",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antibody",
+      "meaning": "抗体",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，抵抗",
+          "type": "root"
+        },
+        {
+          "text": "body",
+          "meaning": "身体",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antifreeze",
+      "meaning": "防冻剂；防冻的",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，防止",
+          "type": "root"
+        },
+        {
+          "text": "freeze",
+          "meaning": "结冰，冻结",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antisocial",
+      "meaning": "反社会的；不爱交际的",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，相反",
+          "type": "root"
+        },
+        {
+          "text": "social",
+          "meaning": "社会的，社交的",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antibacterial",
+      "meaning": "抗菌的",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对，抵抗",
+          "type": "root"
+        },
+        {
+          "text": "bacteri",
+          "meaning": "细菌",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示……的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antihero",
+      "meaning": "反英雄，非传统英雄",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "相反，反传统",
+          "type": "root"
+        },
+        {
+          "text": "hero",
+          "meaning": "英雄",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "antiwar",
+      "meaning": "反战的",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对",
+          "type": "root"
+        },
+        {
+          "text": "war",
+          "meaning": "战争",
+          "type": "root"
+        }
+      ]
+    }
+  ]
+}

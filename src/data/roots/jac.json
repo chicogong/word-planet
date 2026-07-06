@@ -1,0 +1,98 @@
+{
+  "id": "jac",
+  "root": "jac",
+  "meaning": [
+    "投掷",
+    "扔"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'jac' 源自拉丁语 'jacere'，意思是 '投掷'。它常常演变成 'ject'。不过保留 'jac' 拼写的词也很有趣，比如 'adjacent' 字面意思是 '被扔在旁边的'，引申为 '邻近的'。'jac' 就像是古代的投石机，把东西扔得到处都是！",
+  "derivatives": [
+    {
+      "word": "adjacent",
+      "meaning": "邻近的，毗连的",
+      "breakdown": [
+        {
+          "text": "ad",
+          "meaning": "向，靠近",
+          "type": "prefix"
+        },
+        {
+          "text": "jac",
+          "meaning": "投掷",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ejaculate",
+      "meaning": "突然喊出，射出",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "向外",
+          "type": "prefix"
+        },
+        {
+          "text": "jac",
+          "meaning": "投掷",
+          "type": "root"
+        },
+        {
+          "text": "ulate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "subjacent",
+      "meaning": "在下方的，底层的",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "jac",
+          "meaning": "投掷，放置",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "circumjacent",
+      "meaning": "周围的，环绕的",
+      "breakdown": [
+        {
+          "text": "circum",
+          "meaning": "周围",
+          "type": "prefix"
+        },
+        {
+          "text": "jac",
+          "meaning": "投掷",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "itiner",
+  "root": "itiner",
+  "meaning": [
+    "旅程",
+    "行走"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'itiner' 源自拉丁语 'iter' 的所有格形式 'itineris'，意思是 '旅程' 或 '道路'。去旅行前制定的 '行程表' 叫 itinerary，而那些四处奔波、居无定所的人被称为 itinerant。这是一个总在路上的词根！",
+  "derivatives": [
+    {
+      "word": "itinerary",
+      "meaning": "行程表，旅行路线",
+      "breakdown": [
+        {
+          "text": "itiner",
+          "meaning": "旅程",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀，表示有关事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "itinerant",
+      "meaning": "巡回的，流动的",
+      "breakdown": [
+        {
+          "text": "itiner",
+          "meaning": "旅程",
+          "type": "root"
+        },
+        {
+          "text": "ant",
+          "meaning": "形容词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "itinerate",
+      "meaning": "巡回，各地奔走",
+      "breakdown": [
+        {
+          "text": "itiner",
+          "meaning": "旅程",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "itineration",
+      "meaning": "巡回，游历",
+      "breakdown": [
+        {
+          "text": "itiner",
+          "meaning": "旅程",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示动作或状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

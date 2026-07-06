@@ -1,0 +1,152 @@
+{
+  "id": "sym",
+  "root": "sym",
+  "meaning": [
+    "共同",
+    "一起",
+    "同"
+  ],
+  "origin": "From Greek syn, meaning “with, together”; it often changes to sym before b, p, m sounds, as in symbol, sympathy, and symphony.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "sym 来自古希腊语 syn，意思是“和……一起、共同”。当它遇到 b、p、m 这类发音时，常常变成 sym，读起来更顺口。你可以想象一群同学一起唱歌：声音“共同”响起就是 symphony；大家“共同”感受别人的难过就是 sympathy。记住 sym，就抓住了“在一起”的核心感觉。",
+  "derivatives": [
+    {
+      "word": "sympathy",
+      "meaning": "同情；共鸣",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "path",
+          "meaning": "感受；痛苦",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symphony",
+      "meaning": "交响乐；和谐的声音",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "phon",
+          "meaning": "声音",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symbol",
+      "meaning": "象征；符号",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "bol",
+          "meaning": "投掷；放在一起",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "symmetry",
+      "meaning": "对称；匀称",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一致",
+          "type": "root"
+        },
+        {
+          "text": "metr",
+          "meaning": "测量",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symptom",
+      "meaning": "症状；征兆",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "ptom",
+          "meaning": "落下；发生",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "symbiosis",
+      "meaning": "共生；互利共存",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "root"
+        },
+        {
+          "text": "sis",
+          "meaning": "名词后缀，表示状态或过程",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "symbiotic",
+      "meaning": "共生的；互相依赖的",
+      "breakdown": [
+        {
+          "text": "sym",
+          "meaning": "共同；一起",
+          "type": "root"
+        },
+        {
+          "text": "bio",
+          "meaning": "生命；生物",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

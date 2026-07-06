@@ -1,0 +1,78 @@
+{
+  "id": "crat",
+  "root": "crat",
+  "meaning": [
+    "统治",
+    "权力"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'crat'（以及它的名词形式 'cracy'）意为 '统治' 或 '权力'。由人民（demo）来统治就是民主（democracy），而独自掌权的人就是独裁者（autocrat）。",
+  "derivatives": [
+    {
+      "word": "democrat",
+      "meaning": "民主主义者，民主党人",
+      "breakdown": [
+        {
+          "text": "demo",
+          "meaning": "人民",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "autocrat",
+      "meaning": "独裁者",
+      "breakdown": [
+        {
+          "text": "auto",
+          "meaning": "自己",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "bureaucrat",
+      "meaning": "官僚",
+      "breakdown": [
+        {
+          "text": "bureau",
+          "meaning": "办公桌，政府机构",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "aristocrat",
+      "meaning": "贵族",
+      "breakdown": [
+        {
+          "text": "aristo",
+          "meaning": "最好的，贵族",
+          "type": "root"
+        },
+        {
+          "text": "crat",
+          "meaning": "统治",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek kratos, meaning power or rule."
+}

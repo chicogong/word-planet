@@ -1,0 +1,73 @@
+{
+  "id": "mend",
+  "root": "mend",
+  "meaning": [
+    "修补",
+    "缺陷"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mend' 源于拉丁语，指“错误”或“缺点”。后来引申为“修正错误”、“修补”。",
+  "derivatives": [
+    {
+      "word": "amend",
+      "meaning": "修改，改进",
+      "breakdown": [
+        {
+          "text": "a",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "mend",
+          "meaning": "缺陷",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mend",
+      "meaning": "修补",
+      "breakdown": [
+        {
+          "text": "mend",
+          "meaning": "修补",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "emend",
+      "meaning": "校订",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "mend",
+          "meaning": "缺陷",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "mendacious",
+      "meaning": "虚假的",
+      "breakdown": [
+        {
+          "text": "mend",
+          "meaning": "错误",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

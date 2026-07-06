@@ -1,0 +1,79 @@
+{
+  "id": "non",
+  "root": "non",
+  "meaning": [
+    "不",
+    "非",
+    "无"
+  ],
+  "level": "小学",
+  "ageRange": "9-12岁",
+  "story": "前缀或词根 'non' 来自拉丁语，意为 '不'。它常用于创造反义词，比如 'sense' 是意义，'nonsense' 就是没有意义的话（废话）。",
+  "derivatives": [
+    {
+      "word": "nonsense",
+      "meaning": "废话，胡闹",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "不，无",
+          "type": "prefix"
+        },
+        {
+          "text": "sense",
+          "meaning": "意义，感觉",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "nonfiction",
+      "meaning": "非小说类文学作品",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "非",
+          "type": "prefix"
+        },
+        {
+          "text": "fiction",
+          "meaning": "虚构，小说",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "nonfat",
+      "meaning": "脱脂的，无脂肪的",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "无",
+          "type": "prefix"
+        },
+        {
+          "text": "fat",
+          "meaning": "脂肪",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "nonverbal",
+      "meaning": "非语言的",
+      "breakdown": [
+        {
+          "text": "non",
+          "meaning": "非",
+          "type": "prefix"
+        },
+        {
+          "text": "verbal",
+          "meaning": "语言的，词语的",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

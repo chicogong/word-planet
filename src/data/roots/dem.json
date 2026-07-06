@@ -1,0 +1,93 @@
+{
+  "id": "dem",
+  "root": "dem",
+  "meaning": [
+    "人民",
+    "民众"
+  ],
+  "origin": "Greek demos",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "民主（democracy）的力量来自于人民（demos）。社会的发展和变革，往往就是人民意志的体现。",
+  "derivatives": [
+    {
+      "word": "democracy",
+      "breakdown": [
+        {
+          "text": "demo",
+          "type": "root",
+          "meaning": "人民"
+        },
+        {
+          "text": "cracy",
+          "type": "root",
+          "meaning": "统治"
+        }
+      ],
+      "meaning": "民主政治 (a system of government by the whole population)"
+    },
+    {
+      "word": "demographic",
+      "breakdown": [
+        {
+          "text": "demo",
+          "type": "root",
+          "meaning": "人民"
+        },
+        {
+          "text": "graph",
+          "type": "root",
+          "meaning": "写，图表"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词后缀"
+        }
+      ],
+      "meaning": "人口统计的 (relating to the structure of populations)"
+    },
+    {
+      "word": "epidemic",
+      "breakdown": [
+        {
+          "text": "epi",
+          "type": "prefix",
+          "meaning": "在...之上，蔓延"
+        },
+        {
+          "text": "dem",
+          "type": "root",
+          "meaning": "人民"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词/名词后缀"
+        }
+      ],
+      "meaning": "流行病，在人群中流传的 (a widespread occurrence of an infectious disease in a community at a particular time)"
+    },
+    {
+      "word": "pandemic",
+      "breakdown": [
+        {
+          "text": "pan",
+          "type": "prefix",
+          "meaning": "全部"
+        },
+        {
+          "text": "dem",
+          "type": "root",
+          "meaning": "人民"
+        },
+        {
+          "text": "ic",
+          "type": "suffix",
+          "meaning": "形容词/名词后缀"
+        }
+      ],
+      "meaning": "大流行病 (prevalent over a whole country or the world)"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "fort",
+  "root": "fort",
+  "meaning": [
+    "strong (强壮的)"
+  ],
+  "origin": "Latin 'fortis' (strong)",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fort' 表示'强壮、坚固'。fortress 是坚固的堡垒，comfort 原本有给予力量的意味。看到 fort，就联想到结实的城墙和内心的力量。",
+  "derivatives": [
+    {
+      "word": "fort",
+      "meaning": "堡垒，要塞",
+      "breakdown": [
+        {
+          "text": "fort",
+          "type": "root",
+          "meaning": "strong"
+        }
+      ]
+    },
+    {
+      "word": "fortify",
+      "meaning": "加强 (to make strong)",
+      "breakdown": [
+        {
+          "text": "fort",
+          "type": "root",
+          "meaning": "strong"
+        },
+        {
+          "text": "ify",
+          "type": "suffix",
+          "meaning": "make"
+        }
+      ]
+    },
+    {
+      "word": "effort",
+      "meaning": "努力",
+      "breakdown": [
+        {
+          "text": "ef",
+          "type": "prefix",
+          "meaning": "out"
+        },
+        {
+          "text": "fort",
+          "type": "root",
+          "meaning": "strong"
+        }
+      ]
+    },
+    {
+      "word": "comfort",
+      "meaning": "安慰",
+      "breakdown": [
+        {
+          "text": "com",
+          "type": "prefix",
+          "meaning": "with/together"
+        },
+        {
+          "text": "fort",
+          "type": "root",
+          "meaning": "strong"
+        }
+      ]
+    },
+    {
+      "word": "fortitude",
+      "meaning": "刚毅 (strength of mind)",
+      "breakdown": [
+        {
+          "text": "fort",
+          "type": "root",
+          "meaning": "strong"
+        },
+        {
+          "text": "itude",
+          "type": "suffix",
+          "meaning": "state of"
+        }
+      ]
+    }
+  ]
+}

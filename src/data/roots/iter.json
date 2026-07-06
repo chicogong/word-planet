@@ -1,0 +1,83 @@
+{
+  "id": "iter",
+  "root": "iter",
+  "meaning": [
+    "再",
+    "重复"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'iter' 来自拉丁语 'iterum'，表示 '再一次'。当你需要不断重复修改一个方案时，你就在做 '迭代'（iteration）。计算机编程中也常用到这个词根。'iter' 告诉我们，好东西往往需要一遍又一遍地重复打磨！",
+  "derivatives": [
+    {
+      "word": "iterate",
+      "meaning": "重申，迭代",
+      "breakdown": [
+        {
+          "text": "iter",
+          "meaning": "重复，再",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "iteration",
+      "meaning": "迭代，重复",
+      "breakdown": [
+        {
+          "text": "iter",
+          "meaning": "重复",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示行为",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "iterative",
+      "meaning": "迭代的，重复的",
+      "breakdown": [
+        {
+          "text": "iter",
+          "meaning": "重复",
+          "type": "root"
+        },
+        {
+          "text": "ative",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "reiterate",
+      "meaning": "重申，反复说",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再一次",
+          "type": "prefix"
+        },
+        {
+          "text": "iter",
+          "meaning": "重复",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

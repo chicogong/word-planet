@@ -1,0 +1,88 @@
+{
+  "id": "noc",
+  "root": "noc",
+  "meaning": [
+    "伤害",
+    "毒害"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'noc' 源自拉丁语 'nocere'，意为 '伤害'。想想 'innocent'（无辜的），'in-' 表示否定，不伤害别人的人就是无辜的、天真的。",
+  "derivatives": [
+    {
+      "word": "innocent",
+      "meaning": "无辜的，天真的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "noc",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "innocence",
+      "meaning": "清白，天真",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "否定前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "noc",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ence",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nocent",
+      "meaning": "有害的，有罪的",
+      "breakdown": [
+        {
+          "text": "noc",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nocuous",
+      "meaning": "有害的，有毒的",
+      "breakdown": [
+        {
+          "text": "noc",
+          "meaning": "伤害",
+          "type": "root"
+        },
+        {
+          "text": "uous",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

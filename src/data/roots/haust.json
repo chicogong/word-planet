@@ -1,0 +1,89 @@
+{
+  "id": "haust",
+  "root": "haust",
+  "meaning": [
+    "抽",
+    "拉",
+    "耗尽"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'haust' 是 'haur' 的过去分词形式，意为'抽取'或'耗尽'。把所有的水或精力都'抽干'，就是 'exhaust'（耗尽）。",
+  "derivatives": [
+    {
+      "word": "exhaust",
+      "meaning": "耗尽，排出气体",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，表示出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "exhaustion",
+      "meaning": "耗尽，精疲力竭",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀，状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exhaustive",
+      "meaning": "详尽的，彻底的",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，出",
+          "type": "prefix"
+        },
+        {
+          "text": "haust",
+          "meaning": "抽取",
+          "type": "root"
+        },
+        {
+          "text": "ive",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "haustorium",
+      "meaning": "吸器（植物学）",
+      "breakdown": [
+        {
+          "text": "haust",
+          "meaning": "抽取，吸",
+          "type": "root"
+        },
+        {
+          "text": "orium",
+          "meaning": "名词后缀，场所或器官",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin haurire/haustus, meaning to draw up or drink."
+}

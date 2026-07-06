@@ -1,0 +1,77 @@
+{
+  "id": "luna",
+  "root": "luna",
+  "meaning": [
+    "月亮"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'luna' 来源于拉丁语，意思是“月亮”。古人认为月相的变化会影响人的精神状态，所以在月圆之夜发疯的人被称为 'lunatic'（疯子）。今天，这个词根主要用来描述和月球相关的事物。",
+  "derivatives": [
+    {
+      "word": "lunar",
+      "meaning": "月亮的，阴历的",
+      "breakdown": [
+        {
+          "text": "lun",
+          "meaning": "月亮",
+          "type": "root"
+        },
+        {
+          "text": "ar",
+          "meaning": "形容词后缀，表示...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lunatic",
+      "meaning": "疯子，疯狂的",
+      "breakdown": [
+        {
+          "text": "luna",
+          "meaning": "月亮（被认为引起疯狂）",
+          "type": "root"
+        },
+        {
+          "text": "tic",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lunacy",
+      "meaning": "疯狂，愚蠢的行为",
+      "breakdown": [
+        {
+          "text": "luna",
+          "meaning": "月亮",
+          "type": "root"
+        },
+        {
+          "text": "cy",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lunation",
+      "meaning": "朔望月，太阴月",
+      "breakdown": [
+        {
+          "text": "luna",
+          "meaning": "月亮",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

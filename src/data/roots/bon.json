@@ -1,0 +1,77 @@
+{
+  "id": "bon",
+  "root": "bon",
+  "meaning": [
+    "好"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'bon' 同样表示'好'，和 'bene' 是亲戚关系。法语里常用的 'bonjour'（你好）就包含了它。如果你工作做得'好'，老板就会发给你 bonus（奖金）！",
+  "derivatives": [
+    {
+      "word": "bonus",
+      "meaning": "奖金，红利",
+      "breakdown": [
+        {
+          "text": "bon",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bounty",
+      "meaning": "慷慨，赏金",
+      "breakdown": [
+        {
+          "text": "boun",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "ty",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bountiful",
+      "meaning": "丰富的，慷慨的",
+      "breakdown": [
+        {
+          "text": "bounti",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "ful",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bonanza",
+      "meaning": "财源，意想不到的幸运",
+      "breakdown": [
+        {
+          "text": "bon",
+          "meaning": "好",
+          "type": "root"
+        },
+        {
+          "text": "anza",
+          "meaning": "后缀，表示事物",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "French-derived root; verify exact source form before classroom citation."
+}

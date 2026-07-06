@@ -1,0 +1,77 @@
+{
+  "id": "ira",
+  "root": "ira",
+  "meaning": [
+    "愤怒"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ira' 源自拉丁语的 'ira'，直白地表示 '愤怒' 或 '怒火'。古罗马人认为愤怒是一种可以吞噬理智的强烈情感。如今我们用 ire 表示文雅的愤怒，用 irate 形容一个人气愤至极。'ira' 就像一团燃烧在心底的无名火！",
+  "derivatives": [
+    {
+      "word": "ire",
+      "meaning": "愤怒",
+      "breakdown": [
+        {
+          "text": "ir",
+          "meaning": "愤怒",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "irate",
+      "meaning": "极其愤怒的",
+      "breakdown": [
+        {
+          "text": "ir",
+          "meaning": "愤怒",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "irascible",
+      "meaning": "易怒的，性情暴躁的",
+      "breakdown": [
+        {
+          "text": "ira",
+          "meaning": "愤怒",
+          "type": "root"
+        },
+        {
+          "text": "scible",
+          "meaning": "形容词后缀，表示易于...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "irascibility",
+      "meaning": "易怒，脾气暴躁",
+      "breakdown": [
+        {
+          "text": "ira",
+          "meaning": "愤怒",
+          "type": "root"
+        },
+        {
+          "text": "scibility",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

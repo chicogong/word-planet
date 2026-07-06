@@ -2,54 +2,112 @@
   "id": "spir",
   "root": "spir",
   "meaning": [
-    "breathe (呼吸)"
+    "呼吸"
   ],
-  "origin": "Latin 'spirare' (to breathe)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Take a deep breath. The root 'spir' is all about breathing and spirit. When you 'inspire' someone, you breathe life or ideas into them. When you 'expire', you breathe out for the last time.",
+  "story": "词根 'spir' 源自拉丁语 'spirare'，意为 '呼吸'。精神 (spirit) 就像是赋予生命的呼吸。",
   "derivatives": [
     {
+      "word": "spirit",
+      "meaning": "精神，灵魂",
+      "breakdown": [
+        {
+          "text": "spir",
+          "meaning": "呼吸，灵魂",
+          "type": "root"
+        },
+        {
+          "text": "it",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
       "word": "inspire",
+      "meaning": "赋予灵感，吸入",
       "breakdown": [
         {
           "text": "in",
-          "type": "prefix",
-          "meaning": "into"
+          "meaning": "入",
+          "type": "prefix"
         },
         {
           "text": "spir",
-          "type": "root",
-          "meaning": "breathe"
+          "meaning": "呼吸",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "启发，鼓舞 (breathe into)"
+      ]
     },
     {
       "word": "expire",
+      "meaning": "呼气，期满",
       "breakdown": [
         {
           "text": "ex",
-          "type": "prefix",
-          "meaning": "out"
+          "meaning": "出",
+          "type": "prefix"
         },
         {
-          "text": "spir",
-          "type": "root",
-          "meaning": "breathe"
+          "text": "pir",
+          "meaning": "呼吸",
+          "type": "root"
         },
         {
           "text": "e",
-          "type": "suffix",
-          "meaning": ""
+          "meaning": "后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "到期，断气 (breathe out)"
+      ]
+    },
+    {
+      "word": "perspire",
+      "meaning": "出汗",
+      "breakdown": [
+        {
+          "text": "per",
+          "meaning": "完全",
+          "type": "prefix"
+        },
+        {
+          "text": "spir",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "respiration",
+      "meaning": "呼吸",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "再",
+          "type": "prefix"
+        },
+        {
+          "text": "spir",
+          "meaning": "呼吸",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

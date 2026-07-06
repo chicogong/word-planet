@@ -1,0 +1,83 @@
+{
+  "id": "min",
+  "root": "min",
+  "meaning": [
+    "小",
+    "少"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'min' 意为“微小，减少”。当我们需要把某样东西变小，或者描述微不足道的事物时，就会看到它的身影。",
+  "derivatives": [
+    {
+      "word": "minor",
+      "meaning": "较小的，次要的",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "比较级后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minute",
+      "meaning": "分钟，微小的",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小",
+          "type": "root"
+        },
+        {
+          "text": "ute",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "minimum",
+      "meaning": "最小值，极小",
+      "breakdown": [
+        {
+          "text": "min",
+          "meaning": "小",
+          "type": "root"
+        },
+        {
+          "text": "imum",
+          "meaning": "最高级后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "diminish",
+      "meaning": "减少",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "向下，离开",
+          "type": "prefix"
+        },
+        {
+          "text": "min",
+          "meaning": "小",
+          "type": "root"
+        },
+        {
+          "text": "ish",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin minus/minor/minuere by context, commonly taught as small, less, or reduce."
+}

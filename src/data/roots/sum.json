@@ -1,46 +1,105 @@
 {
   "id": "sum",
   "root": "sum",
-  "meaning": ["拿", "取"],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'sum' 来源于拉丁语 'sumere'，意为'拿去'或'取'。比如 consume 是全拿光（消费），assume 则是拿过来当成事实（假设）。",
+  "meaning": [
+    "最高",
+    "总和",
+    "拿取"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'sum' 既可以表示 '最高，总和'，也可以表示 '拿取'。summary 是抓住要点，consume 是把资源拿来消耗；看到 sum，要结合语境判断。",
   "derivatives": [
     {
-      "word": "assume",
-      "meaning": "假设，承担",
+      "word": "sum",
+      "meaning": "总数，金额",
       "breakdown": [
-        {"text": "as", "meaning": "朝向", "type": "prefix"},
-        {"text": "sum", "meaning": "拿取", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "sum",
+          "meaning": "总和",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "summary",
+      "meaning": "摘要，总结",
+      "breakdown": [
+        {
+          "text": "summ",
+          "meaning": "最高，要点",
+          "type": "root"
+        },
+        {
+          "text": "ary",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "consume",
-      "meaning": "消费，消耗",
+      "meaning": "消耗，消费",
       "breakdown": [
-        {"text": "con", "meaning": "完全，全部", "type": "prefix"},
-        {"text": "sum", "meaning": "拿走", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "con",
+          "meaning": "共同，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "sum",
+          "meaning": "拿取",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "assume",
+      "meaning": "假定，承担",
+      "breakdown": [
+        {
+          "text": "as",
+          "meaning": "向",
+          "type": "prefix"
+        },
+        {
+          "text": "sum",
+          "meaning": "拿取",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "presume",
-      "meaning": "推测，假定",
+      "meaning": "假定，推测",
       "breakdown": [
-        {"text": "pre", "meaning": "在前面，预先", "type": "prefix"},
-        {"text": "sum", "meaning": "拿取", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
-      ]
-    },
-    {
-      "word": "resume",
-      "meaning": "重新开始，恢复",
-      "breakdown": [
-        {"text": "re", "meaning": "重新，再", "type": "prefix"},
-        {"text": "sum", "meaning": "拿起", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "pre",
+          "meaning": "预先",
+          "type": "prefix"
+        },
+        {
+          "text": "sum",
+          "meaning": "拿取",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin summa/summus and Latin sumere by context, meaning highest, total, or take."
 }

@@ -1,0 +1,177 @@
+{
+  "id": "tox",
+  "root": "tox",
+  "meaning": [
+    "毒",
+    "毒素"
+  ],
+  "origin": "From Greek toxikon (pharmakon), meaning poison for arrows, from toxon, meaning bow; later entered Latin as toxicum, meaning poison.",
+  "level": "高中",
+  "ageRange": "14-18岁",
+  "story": "tox 来自古希腊语 toxikon，原本指涂在箭头上的毒药，而 toxon 是“弓”的意思。想象古代猎人把毒涂在箭上，一箭射出，毒素就发挥作用。记住 tox，就像记住“毒箭”里的“毒”，看到 toxic、toxin 等词就能联想到“有毒”。",
+  "derivatives": [
+    {
+      "word": "toxic",
+      "meaning": "有毒的；中毒的",
+      "breakdown": [
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "toxin",
+      "meaning": "毒素；毒质",
+      "breakdown": [
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "名词后缀，表示“物质”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "toxicity",
+      "meaning": "毒性；有毒程度",
+      "breakdown": [
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示“性质、状态”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "detox",
+      "meaning": "排毒；戒毒；解毒",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去掉；除去",
+          "type": "prefix"
+        },
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "detoxify",
+      "meaning": "解毒；使排毒",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "去掉；除去",
+          "type": "prefix"
+        },
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示“使……化”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intoxicate",
+      "meaning": "使中毒；使陶醉；使兴奋",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入；使处于……状态",
+          "type": "prefix"
+        },
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示“使……”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "intoxication",
+      "meaning": "中毒；醉酒；陶醉",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "进入；使处于……状态",
+          "type": "prefix"
+        },
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示“行为、状态、结果”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antitoxin",
+      "meaning": "抗毒素",
+      "breakdown": [
+        {
+          "text": "anti",
+          "meaning": "反对；抵抗；抗……",
+          "type": "prefix"
+        },
+        {
+          "text": "tox",
+          "meaning": "毒；毒素",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "名词后缀，表示“物质”",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

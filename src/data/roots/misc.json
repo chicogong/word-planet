@@ -1,0 +1,77 @@
+{
+  "id": "misc",
+  "root": "misc",
+  "meaning": [
+    "混合"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'misc' 源于拉丁语 'miscere'，意为“混合”。它就像一个大搅拌机，把各种不同的东西混杂在一起。",
+  "derivatives": [
+    {
+      "word": "miscellaneous",
+      "meaning": "混杂的，各种各样的",
+      "breakdown": [
+        {
+          "text": "misc",
+          "meaning": "混合",
+          "type": "root"
+        },
+        {
+          "text": "ellaneous",
+          "meaning": "形容词后缀，具有...性质的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mix",
+      "meaning": "混合",
+      "breakdown": [
+        {
+          "text": "mix",
+          "meaning": "混合（由 misc 演变而来）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "miscible",
+      "meaning": "可混合的",
+      "breakdown": [
+        {
+          "text": "misc",
+          "meaning": "混合",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，能够...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "promiscuous",
+      "meaning": "混杂的，滥交的",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "向前，多",
+          "type": "prefix"
+        },
+        {
+          "text": "misc",
+          "meaning": "混合",
+          "type": "root"
+        },
+        {
+          "text": "uous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

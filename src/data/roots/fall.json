@@ -1,0 +1,83 @@
+{
+  "id": "fall",
+  "root": "fall",
+  "meaning": [
+    "欺骗",
+    "出错"
+  ],
+  "origin": "Latin",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fall' 来源于拉丁语 'fallere'，意思是 '欺骗'。它和英语单词 fall（掉落）长得一样，你可以联想：别人欺骗了你，让你掉进（fall）了一个陷阱，这就产生了 fallacy（谬误）！",
+  "derivatives": [
+    {
+      "word": "fallacy",
+      "meaning": "谬误，错误观念",
+      "breakdown": [
+        {
+          "text": "fall",
+          "meaning": "欺骗，错误",
+          "type": "root"
+        },
+        {
+          "text": "acy",
+          "meaning": "名词后缀，表示性质或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fallible",
+      "meaning": "易犯错的",
+      "breakdown": [
+        {
+          "text": "fall",
+          "meaning": "出错",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，表示 '易于...的'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infallible",
+      "meaning": "绝无错误的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，表示 '不'",
+          "type": "prefix"
+        },
+        {
+          "text": "fall",
+          "meaning": "出错",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fallacious",
+      "meaning": "谬误的，骗人的",
+      "breakdown": [
+        {
+          "text": "fall",
+          "meaning": "欺骗",
+          "type": "root"
+        },
+        {
+          "text": "acious",
+          "meaning": "形容词后缀，表示 '多...的'",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "insul",
+  "root": "insul",
+  "meaning": [
+    "岛屿"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'insul' 来自拉丁语 'insula'，意思是 '岛屿'。岛屿四周环水，与陆地隔绝，因此这个词根引申出了 '隔离' 和 '绝缘'（insulate）的意思。而胰岛素（insulin）则是因为它是由胰腺中像小岛一样的细胞群（胰岛）分泌的！",
+  "derivatives": [
+    {
+      "word": "insulate",
+      "meaning": "使隔离，使绝缘",
+      "breakdown": [
+        {
+          "text": "insul",
+          "meaning": "岛屿，隔离",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀，表示做...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "insulation",
+      "meaning": "绝缘，隔热材料",
+      "breakdown": [
+        {
+          "text": "insul",
+          "meaning": "岛屿，隔离",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示状态或材料",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "insulin",
+      "meaning": "胰岛素",
+      "breakdown": [
+        {
+          "text": "insul",
+          "meaning": "岛屿（胰岛）",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "名词后缀，表示化学物质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "peninsula",
+      "meaning": "半岛",
+      "breakdown": [
+        {
+          "text": "pen",
+          "meaning": "几乎",
+          "type": "prefix"
+        },
+        {
+          "text": "insul",
+          "meaning": "岛屿",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

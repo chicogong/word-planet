@@ -1,0 +1,78 @@
+{
+  "id": "phob",
+  "root": "phob",
+  "meaning": [
+    "恐惧",
+    "害怕"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'phob' 源自希腊语，意为 '恐惧'。它像一个小幽灵，常常出现在各种恐惧症的结尾。比如害怕水就是 'hydrophobia'。了解它，就能战胜各种未知的恐惧！",
+  "derivatives": [
+    {
+      "word": "phobia",
+      "meaning": "恐惧症",
+      "breakdown": [
+        {
+          "text": "phob",
+          "meaning": "恐惧",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示疾病或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "claustrophobia",
+      "meaning": "幽闭恐惧症",
+      "breakdown": [
+        {
+          "text": "claustro",
+          "meaning": "封闭空间",
+          "type": "root"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrophobia",
+      "meaning": "恐高症",
+      "breakdown": [
+        {
+          "text": "acro",
+          "meaning": "高处",
+          "type": "root"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧症",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xenophobia",
+      "meaning": "仇外，排外",
+      "breakdown": [
+        {
+          "text": "xeno",
+          "meaning": "外国人，陌生人",
+          "type": "root"
+        },
+        {
+          "text": "phobia",
+          "meaning": "恐惧症",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

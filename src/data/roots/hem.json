@@ -1,0 +1,82 @@
+{
+  "id": "hem",
+  "root": "hem",
+  "meaning": [
+    "血"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'hem' 来自希腊语 'haima'，意思是'血'。在医学中，许多与血液相关的词汇都带有这个词根，通常以 hemo 或 hemato 的形式出现。",
+  "derivatives": [
+    {
+      "word": "hemoglobin",
+      "meaning": "血红蛋白",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "glob",
+          "meaning": "球体",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "名词后缀，表示化学物质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemorrhage",
+      "meaning": "大出血",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "rrhage",
+          "meaning": "破裂，流出",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "hematology",
+      "meaning": "血液学",
+      "breakdown": [
+        {
+          "text": "hemato",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "logy",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemophilia",
+      "meaning": "血友病",
+      "breakdown": [
+        {
+          "text": "hemo",
+          "meaning": "血",
+          "type": "root"
+        },
+        {
+          "text": "philia",
+          "meaning": "倾向，爱好（在此指疾病倾向）",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

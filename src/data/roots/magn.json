@@ -1,0 +1,44 @@
+{
+  "id": "magn",
+  "root": "magn",
+  "meaning": ["大", "伟大"],
+  "origin": "拉丁语",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'magn' 源自拉丁语 'magnus'，意思是'大'或'伟大'。就像魔法（magic）能把东西变大一样，带有 'magn' 的单词通常都和'大'有关。比如放大镜（magnifier）能把字放大，宏伟的（magnificent）建筑让人觉得很伟大。",
+  "derivatives": [
+    {
+      "word": "magnify",
+      "meaning": "放大，夸大",
+      "breakdown": [
+        {"text": "magn", "meaning": "大", "type": "root"},
+        {"text": "ify", "meaning": "动词后缀，表示使...", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "magnificent",
+      "meaning": "宏伟的，壮丽的",
+      "breakdown": [
+        {"text": "magn", "meaning": "大", "type": "root"},
+        {"text": "ific", "meaning": "产生...的", "type": "suffix"},
+        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "magnitude",
+      "meaning": "巨大，重要性",
+      "breakdown": [
+        {"text": "magn", "meaning": "大", "type": "root"},
+        {"text": "itude", "meaning": "名词后缀，表示状态", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "magnate",
+      "meaning": "巨头，大亨",
+      "breakdown": [
+        {"text": "magn", "meaning": "大", "type": "root"},
+        {"text": "ate", "meaning": "名词后缀，表示人", "type": "suffix"}
+      ]
+    }
+  ]
+}

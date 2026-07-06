@@ -1,0 +1,98 @@
+{
+  "id": "vinc",
+  "root": "vinc",
+  "meaning": [
+    "征服",
+    "克服"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'vinc' 来源于拉丁语 'vincere'，意思是'征服'或'战胜'。想象一个战无不胜（invincible）的将军，在战场上征服了一切。只要你有决心，就能克服（convince）任何困难！",
+  "derivatives": [
+    {
+      "word": "convince",
+      "meaning": "说服，使确信",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "vinc",
+          "meaning": "征服",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "invincible",
+      "meaning": "无敌的，不可战胜的",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，不",
+          "type": "prefix"
+        },
+        {
+          "text": "vinc",
+          "meaning": "征服",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "evince",
+      "meaning": "表明，显示",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，出",
+          "type": "prefix"
+        },
+        {
+          "text": "vinc",
+          "meaning": "征服",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "province",
+      "meaning": "省，领域",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，向前",
+          "type": "prefix"
+        },
+        {
+          "text": "vinc",
+          "meaning": "征服",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

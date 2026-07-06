@@ -1,0 +1,73 @@
+{
+  "id": "herb",
+  "root": "herb",
+  "meaning": [
+    "草",
+    "植物"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'herb' 源自拉丁语 'herba'，指代'草'或'植物'。不仅指我们日常看到的草，也包括许多具有药用或调味价值的草本植物（如香草）。",
+  "derivatives": [
+    {
+      "word": "herb",
+      "meaning": "草本植物，香草，药草",
+      "breakdown": [
+        {
+          "text": "herb",
+          "meaning": "草",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "herbal",
+      "meaning": "草本的，草药的",
+      "breakdown": [
+        {
+          "text": "herb",
+          "meaning": "草",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "herbivore",
+      "meaning": "食草动物",
+      "breakdown": [
+        {
+          "text": "herbi",
+          "meaning": "草",
+          "type": "root"
+        },
+        {
+          "text": "vore",
+          "meaning": "吃，食",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "herbicide",
+      "meaning": "除草剂",
+      "breakdown": [
+        {
+          "text": "herbi",
+          "meaning": "草",
+          "type": "root"
+        },
+        {
+          "text": "cide",
+          "meaning": "杀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

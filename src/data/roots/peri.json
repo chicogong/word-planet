@@ -1,0 +1,168 @@
+{
+  "id": "peri",
+  "root": "peri",
+  "meaning": [
+    "周围",
+    "环绕",
+    "在……附近"
+  ],
+  "origin": "From Greek peri, meaning around, about, or near.",
+  "level": "高中、四六级",
+  "ageRange": "15-18岁",
+  "story": "peri 来自希腊语，意思是“周围、环绕”。你可以想象一只小蜜蜂绕着花朵飞了一圈：它不是直接冲进花心，而是在花的“周围”转来转去。看到 peri，就想起“绕一圈”“在旁边”。比如 perimeter 是“周长”，就是围着图形边缘量一圈；periscope 是潜望镜，可以让人从周围观察情况。",
+  "derivatives": [
+    {
+      "word": "perimeter",
+      "meaning": "周长；边界",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "meter",
+          "meaning": "测量",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "periscope",
+      "meaning": "潜望镜；可从隐蔽处观察周围的装置",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "scope",
+          "meaning": "看，观察",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "period",
+      "meaning": "时期；一段时间；句号",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，循环",
+          "type": "root"
+        },
+        {
+          "text": "od",
+          "meaning": "道路，行程",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "periphery",
+      "meaning": "外围；边缘地区",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "pher",
+          "meaning": "带来，携带",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示事物或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "peripheral",
+      "meaning": "外围的；次要的；外设的",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "pher",
+          "meaning": "带来，携带",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "perinatal",
+      "meaning": "围产期的；出生前后的",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，在……前后",
+          "type": "root"
+        },
+        {
+          "text": "nat",
+          "meaning": "出生",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "periodontal",
+      "meaning": "牙周的",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "odont",
+          "meaning": "牙齿",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀，表示“……的”",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pericardium",
+      "meaning": "心包；包在心脏外面的膜",
+      "breakdown": [
+        {
+          "text": "peri",
+          "meaning": "周围，环绕",
+          "type": "root"
+        },
+        {
+          "text": "cardi",
+          "meaning": "心脏",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀，常用于身体结构名称",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

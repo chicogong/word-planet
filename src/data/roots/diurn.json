@@ -1,0 +1,83 @@
+{
+  "id": "diurn",
+  "root": "diurn",
+  "meaning": [
+    "白天",
+    "每日"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'diurn' 源自拉丁语 'diurnus'，表示 '每日的' 或 '白天的'。它演变成了法语的 jour（日子），进而引申出 journal（日记、期刊）和 journey（原本指一天的路程）。",
+  "derivatives": [
+    {
+      "word": "diurnal",
+      "meaning": "白天的，每日的",
+      "breakdown": [
+        {
+          "text": "diurn",
+          "meaning": "白天，每日",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "journal",
+      "meaning": "日记，期刊",
+      "breakdown": [
+        {
+          "text": "journ",
+          "meaning": "每日，日子（diurn 的变体）",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "journey",
+      "meaning": "旅行",
+      "breakdown": [
+        {
+          "text": "journ",
+          "meaning": "每日（一天的路程）",
+          "type": "root"
+        },
+        {
+          "text": "ey",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "journalism",
+      "meaning": "新闻业",
+      "breakdown": [
+        {
+          "text": "journ",
+          "meaning": "每日（新闻）",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "连接后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀，表示主义或行业",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

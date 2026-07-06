@@ -1,0 +1,78 @@
+{
+  "id": "calc",
+  "root": "calc",
+  "meaning": [
+    "石头",
+    "计算"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'calc' 源自拉丁语的'小石头'。在古代，人们用小石头来数数和计算。因此，从'石头'衍生出了'计算'（calculate）的意思。同时，石头中含有大量的钙（calcium）！",
+  "derivatives": [
+    {
+      "word": "calculate",
+      "meaning": "计算",
+      "breakdown": [
+        {
+          "text": "calc",
+          "meaning": "计算",
+          "type": "root"
+        },
+        {
+          "text": "ulate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "calculation",
+      "meaning": "计算，深思熟虑",
+      "breakdown": [
+        {
+          "text": "calc",
+          "meaning": "计算",
+          "type": "root"
+        },
+        {
+          "text": "ulation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "calculator",
+      "meaning": "计算器",
+      "breakdown": [
+        {
+          "text": "calc",
+          "meaning": "计算",
+          "type": "root"
+        },
+        {
+          "text": "ulator",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "calcium",
+      "meaning": "钙",
+      "breakdown": [
+        {
+          "text": "calc",
+          "meaning": "石头",
+          "type": "root"
+        },
+        {
+          "text": "ium",
+          "meaning": "名词后缀，表示化学元素",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

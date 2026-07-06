@@ -1,82 +1,82 @@
 {
+  "id": "vac",
   "root": "vac",
   "meaning": [
-    "empty (空)"
+    "空"
   ],
-  "origin": "Latin 'vacare'",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'vac' 源自拉丁语 'vacare'，意思是 '空'。假期 'vacation' 就是把时间清空，什么都不做！",
   "derivatives": [
     {
       "word": "vacant",
+      "meaning": "空缺的，空闲的",
       "breakdown": [
         {
           "text": "vac",
-          "type": "root",
-          "meaning": "empty"
+          "meaning": "空",
+          "type": "root"
         },
         {
           "text": "ant",
-          "type": "suffix",
-          "meaning": "characterized by"
+          "meaning": "形容词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "empty, unoccupied (空的)"
+      ]
     },
     {
       "word": "vacation",
+      "meaning": "假期",
       "breakdown": [
         {
           "text": "vac",
-          "type": "root",
-          "meaning": "empty"
+          "meaning": "空",
+          "type": "root"
         },
         {
           "text": "ation",
-          "type": "suffix",
-          "meaning": "state of"
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "time empty of work (假期)"
+      ]
     },
     {
       "word": "vacuum",
+      "meaning": "真空，吸尘器",
       "breakdown": [
         {
           "text": "vac",
-          "type": "root",
-          "meaning": "empty"
+          "meaning": "空",
+          "type": "root"
         },
         {
           "text": "uum",
-          "type": "suffix",
-          "meaning": "noun ending"
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "space empty of matter (真空)"
+      ]
     },
     {
       "word": "evacuate",
+      "meaning": "疏散，撤离",
       "breakdown": [
         {
           "text": "e",
-          "type": "prefix",
-          "meaning": "out"
+          "meaning": "出",
+          "type": "prefix"
         },
         {
           "text": "vac",
-          "type": "root",
-          "meaning": "empty"
+          "meaning": "空",
+          "type": "root"
         },
         {
           "text": "uate",
-          "type": "suffix",
-          "meaning": "make, cause"
+          "meaning": "动词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "make empty, clear out (疏散)"
+      ]
     }
   ],
-  "id": "vac",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'vacare'"
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

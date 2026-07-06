@@ -1,0 +1,94 @@
+{
+  "id": "clar",
+  "root": "clar",
+  "meaning": [
+    "清楚",
+    "明白"
+  ],
+  "level": "初中/高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'clar' 源自拉丁语 'clarus'，意为 '清楚的，明亮的'。当天气放晴时，天空很 'clear'（清澈）；当你向别人解释明白时，你就是在 'clarify'（澄清）。总之它让人眼前一亮，豁然开朗！",
+  "derivatives": [
+    {
+      "word": "clear",
+      "meaning": "清楚的，清澈的",
+      "breakdown": [
+        {
+          "text": "clear",
+          "meaning": "清楚",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "clarify",
+      "meaning": "澄清，阐明",
+      "breakdown": [
+        {
+          "text": "clar",
+          "meaning": "清楚",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "clarity",
+      "meaning": "清楚，明晰",
+      "breakdown": [
+        {
+          "text": "clar",
+          "meaning": "清楚",
+          "type": "root"
+        },
+        {
+          "text": "ity",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "declare",
+      "meaning": "宣布，声明",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "clare",
+          "meaning": "清楚（让事情变清楚）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "declaration",
+      "meaning": "宣言，声明",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "clar",
+          "meaning": "清楚",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

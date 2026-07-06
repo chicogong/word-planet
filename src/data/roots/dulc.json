@@ -1,0 +1,88 @@
+{
+  "id": "dulc",
+  "root": "dulc",
+  "meaning": [
+    "甜",
+    "愉悦"
+  ],
+  "origin": "Latin",
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'dulc' 来源于拉丁语 'dulcis'，意思是 '甜的'。想象悠扬悦耳的音乐，听起来非常 dulcet（甜美的）。生活中很多美好的事物都能给你带来 'dulc'（甜）的感受！",
+  "derivatives": [
+    {
+      "word": "dulcet",
+      "meaning": "悦耳的，甜美的",
+      "breakdown": [
+        {
+          "text": "dulc",
+          "meaning": "甜，愉悦",
+          "type": "root"
+        },
+        {
+          "text": "et",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dulcify",
+      "meaning": "使...甜，使柔和",
+      "breakdown": [
+        {
+          "text": "dulc",
+          "meaning": "甜，愉悦",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示 '使...'",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dulcimer",
+      "meaning": "扬琴（一种乐器）",
+      "breakdown": [
+        {
+          "text": "dulc",
+          "meaning": "甜，愉悦",
+          "type": "root"
+        },
+        {
+          "text": "imer",
+          "meaning": "名词后缀，表示乐器 (由旋律melos演变)",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "edulcorate",
+      "meaning": "除酸，使变甜",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "前缀，表示 '出'",
+          "type": "prefix"
+        },
+        {
+          "text": "dulc",
+          "meaning": "甜",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,10 @@
 {
   "id": "pon",
   "root": "pon",
-  "meaning": ["放", "放置"],
+  "meaning": [
+    "放",
+    "放置"
+  ],
   "level": "高中",
   "ageRange": "15-18岁",
   "story": "词根 'pon' 和 'pos' 是一对兄弟，都表示'放'。'pon' 多出现在以 -ent 结尾的词中，比如 opponent（被放在对面的人，即对手）。",
@@ -10,37 +13,86 @@
       "word": "postpone",
       "meaning": "推迟，延期",
       "breakdown": [
-        {"text": "post", "meaning": "在...之后", "type": "prefix"},
-        {"text": "pon", "meaning": "放", "type": "root"},
-        {"text": "e", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "post",
+          "meaning": "在...之后",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "component",
       "meaning": "成分，部件",
       "breakdown": [
-        {"text": "com", "meaning": "一起", "type": "prefix"},
-        {"text": "pon", "meaning": "放", "type": "root"},
-        {"text": "ent", "meaning": "名词后缀，表示物", "type": "suffix"}
+        {
+          "text": "com",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "opponent",
       "meaning": "对手，反对者",
       "breakdown": [
-        {"text": "op", "meaning": "反，相对", "type": "prefix"},
-        {"text": "pon", "meaning": "放", "type": "root"},
-        {"text": "ent", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "op",
+          "meaning": "反，相对",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "proponent",
       "meaning": "支持者，拥护者",
       "breakdown": [
-        {"text": "pro", "meaning": "向前", "type": "prefix"},
-        {"text": "pon", "meaning": "放", "type": "root"},
-        {"text": "ent", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "pro",
+          "meaning": "向前",
+          "type": "prefix"
+        },
+        {
+          "text": "pon",
+          "meaning": "放",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin ponere/positus, meaning to put or place."
 }

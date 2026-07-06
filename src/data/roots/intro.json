@@ -1,0 +1,88 @@
+{
+  "id": "intro",
+  "root": "intro",
+  "meaning": [
+    "向内",
+    "进入"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "前缀词根 'intro' 是 'intra' 的变形，侧重表示一个动作方向：'向内'。当你向别人介绍（introduce）自己时，就是把别人引'入'你的世界。性格内向的人（introvert），他们的注意力总是向自己内心收缩的！",
+  "derivatives": [
+    {
+      "word": "introduce",
+      "meaning": "介绍，引入",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内，进入",
+          "type": "prefix"
+        },
+        {
+          "text": "duc",
+          "meaning": "引导，带领",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "introvert",
+      "meaning": "内向的人",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "vert",
+          "meaning": "转，转向",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "introspect",
+      "meaning": "内省，反思",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内",
+          "type": "prefix"
+        },
+        {
+          "text": "spect",
+          "meaning": "看",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "introduction",
+      "meaning": "介绍，引言",
+      "breakdown": [
+        {
+          "text": "intro",
+          "meaning": "向内，进入",
+          "type": "prefix"
+        },
+        {
+          "text": "duct",
+          "meaning": "引导",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin intro, meaning inward or within."
+}

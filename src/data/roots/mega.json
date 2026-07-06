@@ -1,0 +1,83 @@
+{
+  "id": "mega",
+  "root": "mega",
+  "meaning": [
+    "巨大",
+    "百万"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mega' 来自希腊语，表示极大的、宏伟的。现代科学中也常用来表示“百万”的数量级。",
+  "derivatives": [
+    {
+      "word": "megaphone",
+      "meaning": "扩音器",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "巨大",
+          "type": "prefix"
+        },
+        {
+          "text": "phone",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "megalopolis",
+      "meaning": "特大城市",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "巨大",
+          "type": "prefix"
+        },
+        {
+          "text": "lo",
+          "meaning": "连接字母",
+          "type": "root"
+        },
+        {
+          "text": "polis",
+          "meaning": "城市",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "megabyte",
+      "meaning": "兆字节",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "百万",
+          "type": "prefix"
+        },
+        {
+          "text": "byte",
+          "meaning": "字节",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "megastar",
+      "meaning": "巨星",
+      "breakdown": [
+        {
+          "text": "mega",
+          "meaning": "巨大",
+          "type": "prefix"
+        },
+        {
+          "text": "star",
+          "meaning": "星星",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

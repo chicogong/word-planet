@@ -1,0 +1,88 @@
+{
+  "id": "cumb",
+  "root": "cumb",
+  "meaning": [
+    "躺下",
+    "屈服"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cumb' 意为 '躺下'。当一个人在重压之 '下' 被迫 '躺倒'，这在心理上就意味着 '屈服'（succumb）。",
+  "derivatives": [
+    {
+      "word": "succumb",
+      "meaning": "屈服，死于",
+      "breakdown": [
+        {
+          "text": "suc",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "cumb",
+          "meaning": "躺下",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "encumber",
+      "meaning": "阻碍，拖累",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "进入",
+          "type": "prefix"
+        },
+        {
+          "text": "cumber",
+          "meaning": "躺下，障碍",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "recumbent",
+      "meaning": "斜倚的，休息的",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "向后",
+          "type": "prefix"
+        },
+        {
+          "text": "cumb",
+          "meaning": "躺下",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "incumbent",
+      "meaning": "现任的，在职者",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "在...上",
+          "type": "prefix"
+        },
+        {
+          "text": "cumb",
+          "meaning": "躺下",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin cumbere/cubare family, commonly taught as lie down or recline."
+}

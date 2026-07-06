@@ -1,0 +1,93 @@
+{
+  "id": "merg",
+  "root": "merg",
+  "meaning": [
+    "沉入",
+    "融合"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'merg' 意为“投入水中”或“合并”。想象两条河流汇聚在一起，互相融合（merge）。",
+  "derivatives": [
+    {
+      "word": "merge",
+      "meaning": "合并",
+      "breakdown": [
+        {
+          "text": "merg",
+          "meaning": "融合",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "emerge",
+      "meaning": "出现，浮现",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "merg",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "submerge",
+      "meaning": "淹没",
+      "breakdown": [
+        {
+          "text": "sub",
+          "meaning": "在下面",
+          "type": "prefix"
+        },
+        {
+          "text": "merg",
+          "meaning": "沉入",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "emergency",
+      "meaning": "紧急情况",
+      "breakdown": [
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "merg",
+          "meaning": "浮现",
+          "type": "root"
+        },
+        {
+          "text": "ency",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin mergere, meaning to dip, sink, or immerse."
+}

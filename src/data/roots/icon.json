@@ -1,0 +1,84 @@
+{
+  "id": "icon",
+  "root": "icon",
+  "meaning": [
+    "图像",
+    "肖像",
+    "偶像"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'icon' 源自希腊语 'eikon'，最初指宗教中的圣像或画像。随着时代变迁，它如今不仅表示电脑屏幕上的 '图标'，还用来形容那些极具代表性的 '偶像' 人物。所以，'icon' 就是那些能够让人一眼认出的标志性画面！",
+  "derivatives": [
+    {
+      "word": "icon",
+      "meaning": "图标，偶像",
+      "breakdown": [
+        {
+          "text": "icon",
+          "meaning": "图像，偶像",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "iconic",
+      "meaning": "标志性的，偶像的",
+      "breakdown": [
+        {
+          "text": "icon",
+          "meaning": "偶像，标志",
+          "type": "root"
+        },
+        {
+          "text": "ic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "iconoclast",
+      "meaning": "反传统者，破坏偶像者",
+      "breakdown": [
+        {
+          "text": "icon",
+          "meaning": "偶像，传统观念",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "root"
+        },
+        {
+          "text": "clast",
+          "meaning": "打破",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "iconography",
+      "meaning": "图像学",
+      "breakdown": [
+        {
+          "text": "icon",
+          "meaning": "图像",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "连接词",
+          "type": "root"
+        },
+        {
+          "text": "graphy",
+          "meaning": "学问，记录方式",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "max",
+  "root": "max",
+  "meaning": [
+    "最大"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'max' (或 maxim) 来源于拉丁语 'maximus'，意思是“最大的”。这就像是到了顶峰，无法再超越。无论是在数学里求最大值（maximum），还是把某事做到极致（maximize），都离不开 'max'。",
+  "derivatives": [
+    {
+      "word": "maximum",
+      "meaning": "最大量，最大的",
+      "breakdown": [
+        {
+          "text": "max",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "imum",
+          "meaning": "名词或形容词后缀，表示极值",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maximize",
+      "meaning": "使最大化",
+      "breakdown": [
+        {
+          "text": "max",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "极值",
+          "type": "root"
+        },
+        {
+          "text": "ize",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maximal",
+      "meaning": "最大的，最高的",
+      "breakdown": [
+        {
+          "text": "max",
+          "meaning": "最大",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "极值",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "maxim",
+      "meaning": "格言，座右铭（引申为最重要的真理）",
+      "breakdown": [
+        {
+          "text": "max",
+          "meaning": "最大，最重要",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

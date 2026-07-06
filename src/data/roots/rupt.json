@@ -7,7 +7,7 @@
   "origin": "Latin 'rumpere' (to break)",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "Imagine a volcano exploding, breaking the earth open. 'Rupt' is the sound of something breaking. When someone talks while you are talking, they 'interrupt' (break between) your speech.",
+  "story": "词根 'rupt' 表示'破裂、断开'。interrupt 是打断，erupt 是爆发，rupture 是破裂。看到 rupt，就想到突然裂开或中断。",
   "derivatives": [
     {
       "word": "interrupt",
@@ -40,6 +40,54 @@
         }
       ],
       "meaning": "爆发，喷发 (break out)"
+    },
+    {
+      "word": "rupture",
+      "breakdown": [
+        {
+          "text": "rupt",
+          "type": "root",
+          "meaning": "break"
+        },
+        {
+          "text": "ure",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "破裂，裂口 (a break)"
+    },
+    {
+      "word": "corrupt",
+      "breakdown": [
+        {
+          "text": "cor",
+          "type": "prefix",
+          "meaning": "together, completely"
+        },
+        {
+          "text": "rupt",
+          "type": "root",
+          "meaning": "break"
+        }
+      ],
+      "meaning": "腐败的，败坏的 (broken completely)"
+    },
+    {
+      "word": "disrupt",
+      "breakdown": [
+        {
+          "text": "dis",
+          "type": "prefix",
+          "meaning": "apart"
+        },
+        {
+          "text": "rupt",
+          "type": "root",
+          "meaning": "break"
+        }
+      ],
+      "meaning": "扰乱，中断 (break apart)"
     }
   ]
 }

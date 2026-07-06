@@ -1,0 +1,78 @@
+{
+  "id": "brev",
+  "root": "brev",
+  "meaning": [
+    "短",
+    "缩短"
+  ],
+  "origin": "Latin brevis",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "人生苦短（brevity），所以古罗马人常说要珍惜时间。brev 这个词根提醒我们，简短不仅是一种时间概念，也是一种语言智慧。",
+  "derivatives": [
+    {
+      "word": "brevity",
+      "breakdown": [
+        {
+          "text": "brev",
+          "type": "root",
+          "meaning": "短"
+        },
+        {
+          "text": "ity",
+          "type": "suffix",
+          "meaning": "名词后缀，状态"
+        }
+      ],
+      "meaning": "简短，短暂 (concise and exact use of words in writing or speech)"
+    },
+    {
+      "word": "abbreviate",
+      "breakdown": [
+        {
+          "text": "ab",
+          "type": "prefix",
+          "meaning": "加强"
+        },
+        {
+          "text": "brevi",
+          "type": "root",
+          "meaning": "短"
+        },
+        {
+          "text": "ate",
+          "type": "suffix",
+          "meaning": "动词后缀"
+        }
+      ],
+      "meaning": "缩写，缩短 (shorten a word, phrase, or text)"
+    },
+    {
+      "word": "brief",
+      "breakdown": [
+        {
+          "text": "brief",
+          "type": "root",
+          "meaning": "短"
+        }
+      ],
+      "meaning": "简短的，短暂的 (of short duration)"
+    },
+    {
+      "word": "abbreviation",
+      "breakdown": [
+        {
+          "text": "abbreviat",
+          "type": "root",
+          "meaning": "缩写"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "缩写词 (a shortened form of a word or phrase)"
+    }
+  ]
+}

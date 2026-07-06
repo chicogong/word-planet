@@ -1,0 +1,79 @@
+{
+  "id": "idio",
+  "root": "idio",
+  "meaning": [
+    "个人的",
+    "独特的",
+    "特有的"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'idio' 源自希腊语 'idios'，意思是 '个人的' 或 '私人的'。在古希腊，只关心个人私事而不参与公共事务的人被称为 'idiot'（后来演变为 '傻瓜'）。如今，'idio' 主要用来表示某种独特的、属于个人的特征或表达方式，比如语言中的 '习语'（idiom）。",
+  "derivatives": [
+    {
+      "word": "idiom",
+      "meaning": "习语，成语",
+      "breakdown": [
+        {
+          "text": "idio",
+          "meaning": "独特的，特有的",
+          "type": "root"
+        },
+        {
+          "text": "m",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "idiot",
+      "meaning": "傻瓜，白痴",
+      "breakdown": [
+        {
+          "text": "idio",
+          "meaning": "个人的（不关心公共事务）",
+          "type": "root"
+        },
+        {
+          "text": "t",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "idiosyncrasy",
+      "meaning": "癖好，特质",
+      "breakdown": [
+        {
+          "text": "idio",
+          "meaning": "个人的，独特的",
+          "type": "root"
+        },
+        {
+          "text": "syncrasy",
+          "meaning": "混合，气质",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "idiomatic",
+      "meaning": "地道的，符合习惯用法的",
+      "breakdown": [
+        {
+          "text": "idiom",
+          "meaning": "习语",
+          "type": "root"
+        },
+        {
+          "text": "atic",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

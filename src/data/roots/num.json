@@ -1,0 +1,44 @@
+{
+  "id": "num",
+  "root": "num",
+  "meaning": ["数字"],
+  "origin": "拉丁语",
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'num' 或 'numer' 源自拉丁语，意思是'数字'。人类通过计数来管理世界，比如很多（numerous）星星，或者一个一个地列举（enumerate）清单上的物品。",
+  "derivatives": [
+    {
+      "word": "number",
+      "meaning": "数字，号码",
+      "breakdown": [
+        {"text": "num", "meaning": "数字", "type": "root"},
+        {"text": "ber", "meaning": "名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "numeral",
+      "meaning": "数字的，数词",
+      "breakdown": [
+        {"text": "numer", "meaning": "数字", "type": "root"},
+        {"text": "al", "meaning": "形容词/名词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "numerous",
+      "meaning": "许多的，无数的",
+      "breakdown": [
+        {"text": "numer", "meaning": "数字", "type": "root"},
+        {"text": "ous", "meaning": "形容词后缀，多...的", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "enumerate",
+      "meaning": "列举，枚举",
+      "breakdown": [
+        {"text": "e", "meaning": "出", "type": "prefix"},
+        {"text": "numer", "meaning": "数字", "type": "root"},
+        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+      ]
+    }
+  ]
+}

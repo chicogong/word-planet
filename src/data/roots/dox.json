@@ -1,0 +1,84 @@
+{
+  "id": "dox",
+  "root": "dox",
+  "meaning": [
+    "观点",
+    "教义",
+    "信仰"
+  ],
+  "origin": "Greek doxa",
+  "level": "高中",
+  "ageRange": "12-18岁",
+  "story": "每个人都有自己的观点（doxa）。当正统观念受到挑战时，往往会产生悖论和创新，这也正是人类思想不断进步的动力。",
+  "derivatives": [
+    {
+      "word": "orthodox",
+      "breakdown": [
+        {
+          "text": "ortho",
+          "type": "prefix",
+          "meaning": "正确，正规"
+        },
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "观点"
+        }
+      ],
+      "meaning": "正统的，传统的 (conforming to what is generally or traditionally accepted as right or true)"
+    },
+    {
+      "word": "paradox",
+      "breakdown": [
+        {
+          "text": "para",
+          "type": "prefix",
+          "meaning": "相反，旁边"
+        },
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "观点"
+        }
+      ],
+      "meaning": "悖论，自相矛盾的人或事 (a seemingly absurd or self-contradictory statement or proposition)"
+    },
+    {
+      "word": "heterodox",
+      "breakdown": [
+        {
+          "text": "hetero",
+          "type": "prefix",
+          "meaning": "不同，其他"
+        },
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "观点"
+        }
+      ],
+      "meaning": "非正统的，异端的 (not conforming with accepted or orthodox standards or beliefs)"
+    },
+    {
+      "word": "doxology",
+      "breakdown": [
+        {
+          "text": "dox",
+          "type": "root",
+          "meaning": "信仰，赞美"
+        },
+        {
+          "text": "o",
+          "type": "connector",
+          "meaning": ""
+        },
+        {
+          "text": "logy",
+          "type": "suffix",
+          "meaning": "言辞，学科"
+        }
+      ],
+      "meaning": "赞美诗 (a liturgical formula of praise to God)"
+    }
+  ]
+}

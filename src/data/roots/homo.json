@@ -1,0 +1,77 @@
+{
+  "id": "homo",
+  "root": "homo",
+  "meaning": [
+    "same (相同的)"
+  ],
+  "origin": "Greek 'homos' (same)",
+  "level": "大学",
+  "ageRange": "18+岁",
+  "story": "词根 'homo' 表示'相同'。homogeneous 是同质的，homonym 是同形或同音词。看到 homo，就想到相似、一致和同类。",
+  "derivatives": [
+    {
+      "word": "homogeneous",
+      "meaning": "同质的，由同类组成的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "type": "root",
+          "meaning": "same"
+        },
+        {
+          "text": "geneous",
+          "type": "suffix",
+          "meaning": "kind"
+        }
+      ]
+    },
+    {
+      "word": "homophone",
+      "meaning": "同音词",
+      "breakdown": [
+        {
+          "text": "homo",
+          "type": "root",
+          "meaning": "same"
+        },
+        {
+          "text": "phone",
+          "type": "root",
+          "meaning": "sound"
+        }
+      ]
+    },
+    {
+      "word": "homosexual",
+      "meaning": "同性恋的",
+      "breakdown": [
+        {
+          "text": "homo",
+          "type": "root",
+          "meaning": "same"
+        },
+        {
+          "text": "sexual",
+          "type": "suffix",
+          "meaning": "sex"
+        }
+      ]
+    },
+    {
+      "word": "homonym",
+      "meaning": "同音同形异义词",
+      "breakdown": [
+        {
+          "text": "homo",
+          "type": "root",
+          "meaning": "same"
+        },
+        {
+          "text": "nym",
+          "type": "root",
+          "meaning": "name"
+        }
+      ]
+    }
+  ]
+}

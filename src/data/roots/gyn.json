@@ -1,0 +1,98 @@
+{
+  "id": "gyn",
+  "root": "gyn",
+  "meaning": [
+    "妇女",
+    "女性"
+  ],
+  "level": "大学",
+  "ageRange": "18岁以上",
+  "story": "词根 'gyn' 来自希腊语 'gyne'，意思是'妇女'或'女性'。在医学和人类学中，经常用来指代与女性相关的词汇。",
+  "derivatives": [
+    {
+      "word": "gynecology",
+      "meaning": "妇科学",
+      "breakdown": [
+        {
+          "text": "gyn",
+          "meaning": "妇女",
+          "type": "root"
+        },
+        {
+          "text": "eco",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "logy",
+          "meaning": "名词后缀，学科",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "misogyny",
+      "meaning": "厌女症",
+      "breakdown": [
+        {
+          "text": "miso",
+          "meaning": "前缀，表示厌恶",
+          "type": "prefix"
+        },
+        {
+          "text": "gyn",
+          "meaning": "妇女",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "androgynous",
+      "meaning": "雌雄同体的",
+      "breakdown": [
+        {
+          "text": "andro",
+          "meaning": "前缀，男性",
+          "type": "prefix"
+        },
+        {
+          "text": "gyn",
+          "meaning": "妇女，女性",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polygyny",
+      "meaning": "一夫多妻制",
+      "breakdown": [
+        {
+          "text": "poly",
+          "meaning": "前缀，多",
+          "type": "prefix"
+        },
+        {
+          "text": "gyn",
+          "meaning": "妇女，妻子",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

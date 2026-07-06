@@ -1,0 +1,109 @@
+{
+  "id": "eu",
+  "root": "eu",
+  "meaning": [
+    "好",
+    "优"
+  ],
+  "origin": "Greek",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀 'eu' 来源于希腊语，意思是 '好' 或 '优'。它总是带来积极的含义。比如，euphony 意味着‘好听的声音’，而 euphoria 则是‘非常好的感觉’（欣快感）。遇到 'eu'，就像听到好消息一样开心！",
+  "derivatives": [
+    {
+      "word": "eulogy",
+      "meaning": "颂词，赞颂",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "logy",
+          "meaning": "说话",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "euphony",
+      "meaning": "悦耳之音",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "phony",
+          "meaning": "声音",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "euphoria",
+      "meaning": "狂喜，异常兴奋",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "phor",
+          "meaning": "带来",
+          "type": "root"
+        },
+        {
+          "text": "ia",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "euphemism",
+      "meaning": "委婉语",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好",
+          "type": "prefix"
+        },
+        {
+          "text": "phem",
+          "meaning": "说话",
+          "type": "root"
+        },
+        {
+          "text": "ism",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "eugenics",
+      "meaning": "优生学",
+      "breakdown": [
+        {
+          "text": "eu",
+          "meaning": "好，优",
+          "type": "prefix"
+        },
+        {
+          "text": "gen",
+          "meaning": "出生，基因",
+          "type": "root"
+        },
+        {
+          "text": "ics",
+          "meaning": "学科",
+          "type": "suffix"
+        }
+      ]
+    }
+  ]
+}

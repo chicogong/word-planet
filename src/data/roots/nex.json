@@ -1,0 +1,88 @@
+{
+  "id": "nex",
+  "root": "nex",
+  "meaning": [
+    "连接",
+    "结合"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'nex' 和 'nect' 是好兄弟，源自同一个拉丁语单词，也表示“绑”或“连接”。想象一个复杂的网络中心，所有的线缆都在这里交汇。记住：'nex' 代表着事物之间紧密的核心联系！",
+  "derivatives": [
+    {
+      "word": "nexus",
+      "meaning": "连接，核心，网络",
+      "breakdown": [
+        {
+          "text": "nex",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "us",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "annex",
+      "meaning": "附加，吞并",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "向，对",
+          "type": "prefix"
+        },
+        {
+          "text": "nex",
+          "meaning": "连接",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "annexation",
+      "meaning": "合并，吞并",
+      "breakdown": [
+        {
+          "text": "an",
+          "meaning": "向，对",
+          "type": "prefix"
+        },
+        {
+          "text": "nex",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "connexion",
+      "meaning": "连接，关系（同connection）",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "一起",
+          "type": "prefix"
+        },
+        {
+          "text": "nex",
+          "meaning": "连接",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

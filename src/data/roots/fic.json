@@ -1,0 +1,114 @@
+{
+  "id": "fic",
+  "root": "fic",
+  "meaning": [
+    "做",
+    "制作"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fic' 是 'fac' 的变体，意为 '做' 或 '制造'。它通常出现在单词中，表示做某事、产生某种效果或制造某个物品。",
+  "derivatives": [
+    {
+      "word": "fiction",
+      "meaning": "小说，虚构",
+      "breakdown": [
+        {
+          "text": "fic",
+          "meaning": "制作，虚构",
+          "type": "root"
+        },
+        {
+          "text": "tion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "deficient",
+      "meaning": "不足的",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，表示向下或缺乏",
+          "type": "prefix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ient",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "efficient",
+      "meaning": "高效的",
+      "breakdown": [
+        {
+          "text": "ef",
+          "meaning": "前缀，表示出",
+          "type": "prefix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ient",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "magnificent",
+      "meaning": "宏伟的，壮丽的",
+      "breakdown": [
+        {
+          "text": "magni",
+          "meaning": "大",
+          "type": "prefix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "artificial",
+      "meaning": "人造的，虚假的",
+      "breakdown": [
+        {
+          "text": "arti",
+          "meaning": "技艺",
+          "type": "prefix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "frag",
+  "root": "frag",
+  "meaning": [
+    "打破",
+    "碎裂"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'frag' 源自拉丁语 'frangere'，意为 '打破' 或 '碎裂'。当一个东西被打碎时，它就变成了碎片（fragment），而容易破碎的东西就是脆弱的（fragile）。",
+  "derivatives": [
+    {
+      "word": "fragment",
+      "meaning": "碎片，片段",
+      "breakdown": [
+        {
+          "text": "frag",
+          "meaning": "碎裂",
+          "type": "root"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀，表示结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fragile",
+      "meaning": "易碎的，脆弱的",
+      "breakdown": [
+        {
+          "text": "frag",
+          "meaning": "打破",
+          "type": "root"
+        },
+        {
+          "text": "ile",
+          "meaning": "形容词后缀，易于...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "suffrage",
+      "meaning": "选举权",
+      "breakdown": [
+        {
+          "text": "suf",
+          "meaning": "前缀，在...之下",
+          "type": "prefix"
+        },
+        {
+          "text": "frag",
+          "meaning": "碎片(古时用瓦片投票)",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "frangible",
+      "meaning": "易碎的",
+      "breakdown": [
+        {
+          "text": "frang",
+          "meaning": "打破(frag变体)",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,89 @@
+{
+  "id": "strict",
+  "root": "strict",
+  "meaning": [
+    "拉紧",
+    "严格"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'strict' 源自拉丁语 'stringere'，意为 '拉紧'。老师对你 'strict' (严格) 的时候，就像是把规矩拉得很紧。",
+  "derivatives": [
+    {
+      "word": "strict",
+      "meaning": "严格的",
+      "breakdown": [
+        {
+          "text": "strict",
+          "meaning": "拉紧，严格",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "restrict",
+      "meaning": "限制，约束",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "向后",
+          "type": "prefix"
+        },
+        {
+          "text": "strict",
+          "meaning": "拉紧",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "constrict",
+      "meaning": "压缩，收缩",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同",
+          "type": "prefix"
+        },
+        {
+          "text": "strict",
+          "meaning": "拉紧",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "district",
+      "meaning": "地区，行政区",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "strict",
+          "meaning": "拉紧，控制",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "stricture",
+      "meaning": "狭窄，苛评",
+      "breakdown": [
+        {
+          "text": "strict",
+          "meaning": "拉紧",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

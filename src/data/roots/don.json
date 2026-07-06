@@ -1,0 +1,93 @@
+{
+  "id": "don",
+  "root": "don",
+  "meaning": [
+    "给"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'don' 来自拉丁语 'donare'，意思是 '给'。把钱或物品给出去就是捐赠（donate），给出东西的人就是捐助者（donor），如果原谅了别人，可以说是 '完全给出' 宽恕（pardon）。",
+  "derivatives": [
+    {
+      "word": "donate",
+      "meaning": "捐赠",
+      "breakdown": [
+        {
+          "text": "don",
+          "meaning": "给",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "donor",
+      "meaning": "捐赠者",
+      "breakdown": [
+        {
+          "text": "don",
+          "meaning": "给",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "donation",
+      "meaning": "捐款，捐赠",
+      "breakdown": [
+        {
+          "text": "don",
+          "meaning": "给",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀，表示行为或结果",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pardon",
+      "meaning": "原谅，宽恕",
+      "breakdown": [
+        {
+          "text": "par",
+          "meaning": "完全（per 的变体）",
+          "type": "prefix"
+        },
+        {
+          "text": "don",
+          "meaning": "给（宽恕）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "condone",
+      "meaning": "宽恕，纵容",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "共同，完全",
+          "type": "prefix"
+        },
+        {
+          "text": "done",
+          "meaning": "给，放过",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

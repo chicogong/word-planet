@@ -1,0 +1,77 @@
+{
+  "id": "frater",
+  "root": "frater",
+  "meaning": [
+    "兄弟"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'frater' 意为 '兄弟'，来源于拉丁语。兄弟般的情谊（fraternity）和兄弟般的行为（fraternal）都源于这个词根。这让人联想到并肩作战的战友或者同门师兄弟。",
+  "derivatives": [
+    {
+      "word": "fraternal",
+      "meaning": "兄弟般的",
+      "breakdown": [
+        {
+          "text": "frater",
+          "meaning": "兄弟",
+          "type": "root"
+        },
+        {
+          "text": "nal",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fraternity",
+      "meaning": "兄弟会，友爱",
+      "breakdown": [
+        {
+          "text": "frater",
+          "meaning": "兄弟",
+          "type": "root"
+        },
+        {
+          "text": "nity",
+          "meaning": "名词后缀，表示团体或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fraternize",
+      "meaning": "结交，亲近",
+      "breakdown": [
+        {
+          "text": "frater",
+          "meaning": "兄弟",
+          "type": "root"
+        },
+        {
+          "text": "nize",
+          "meaning": "动词后缀，使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fratricide",
+      "meaning": "杀害兄弟",
+      "breakdown": [
+        {
+          "text": "fratri",
+          "meaning": "兄弟(frater变体)",
+          "type": "root"
+        },
+        {
+          "text": "cide",
+          "meaning": "名词后缀，杀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

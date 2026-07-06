@@ -1,0 +1,45 @@
+{
+  "id": "morph",
+  "root": "morph",
+  "meaning": ["形状", "形态"],
+  "origin": "希腊语",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'morph' 来自希腊语，意思是'形状'。就像游戏里的变形记一样，毛毛虫变成蝴蝶的过程叫做变态（metamorphosis）。如果没有固定的形状，就是无定形的（amorphous）。",
+  "derivatives": [
+    {
+      "word": "morphology",
+      "meaning": "形态学",
+      "breakdown": [
+        {"text": "morph", "meaning": "形状", "type": "root"},
+        {"text": "ology", "meaning": "学科后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "amorphous",
+      "meaning": "无定形的",
+      "breakdown": [
+        {"text": "a", "meaning": "无，没有", "type": "prefix"},
+        {"text": "morph", "meaning": "形状", "type": "root"},
+        {"text": "ous", "meaning": "形容词后缀", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "metamorphosis",
+      "meaning": "变形，变态",
+      "breakdown": [
+        {"text": "meta", "meaning": "改变，超越", "type": "prefix"},
+        {"text": "morph", "meaning": "形状", "type": "root"},
+        {"text": "osis", "meaning": "名词后缀，表示过程", "type": "suffix"}
+      ]
+    },
+    {
+      "word": "polymorph",
+      "meaning": "多晶形物，多态的",
+      "breakdown": [
+        {"text": "poly", "meaning": "多", "type": "prefix"},
+        {"text": "morph", "meaning": "形状", "type": "root"}
+      ]
+    }
+  ]
+}

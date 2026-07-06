@@ -1,0 +1,93 @@
+{
+  "id": "ami",
+  "root": "ami",
+  "meaning": [
+    "朋友"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'ami' 和 'am' 一脉相承，都充满善意。它的意思是'朋友'。如果你是一个和蔼可亲（amiable）的人，那么你一定很容易交到朋友。'ami' 就是友谊的象征，让你在人群中散发友善的光芒！",
+  "derivatives": [
+    {
+      "word": "amiable",
+      "meaning": "和蔼可亲的",
+      "breakdown": [
+        {
+          "text": "ami",
+          "meaning": "朋友",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amicable",
+      "meaning": "友好的",
+      "breakdown": [
+        {
+          "text": "amic",
+          "meaning": "朋友，ami变体",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amity",
+      "meaning": "友好，和睦",
+      "breakdown": [
+        {
+          "text": "ami",
+          "meaning": "朋友",
+          "type": "root"
+        },
+        {
+          "text": "ty",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amigo",
+      "meaning": "朋友（源自西班牙语）",
+      "breakdown": [
+        {
+          "text": "ami",
+          "meaning": "朋友",
+          "type": "root"
+        },
+        {
+          "text": "go",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amicably",
+      "meaning": "友好地，和睦地",
+      "breakdown": [
+        {
+          "text": "amic",
+          "meaning": "朋友，ami变体",
+          "type": "root"
+        },
+        {
+          "text": "ably",
+          "meaning": "以……方式地",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin amicus/amare, commonly taught as friend or love."
+}

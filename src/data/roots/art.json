@@ -1,0 +1,109 @@
+{
+  "id": "art",
+  "root": "art",
+  "meaning": [
+    "艺术",
+    "技巧"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'art' 在拉丁语中意为'技术'或'技巧'。后来它演变为我们熟知的'艺术'。通过人类的手工'技巧'制造出来的东西被称为'人工的'（artificial）或'手工艺品'（artifact）。",
+  "derivatives": [
+    {
+      "word": "artist",
+      "meaning": "艺术家",
+      "breakdown": [
+        {
+          "text": "art",
+          "meaning": "艺术",
+          "type": "root"
+        },
+        {
+          "text": "ist",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "article",
+      "meaning": "文章，物品",
+      "breakdown": [
+        {
+          "text": "art",
+          "meaning": "技巧/拼接",
+          "type": "root"
+        },
+        {
+          "text": "icle",
+          "meaning": "小词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "artificial",
+      "meaning": "人造的",
+      "breakdown": [
+        {
+          "text": "art",
+          "meaning": "技巧",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "fic",
+          "meaning": "做",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "artifact",
+      "meaning": "手工艺品",
+      "breakdown": [
+        {
+          "text": "art",
+          "meaning": "技巧",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "fact",
+          "meaning": "做",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "artisan",
+      "meaning": "工匠，手艺人",
+      "breakdown": [
+        {
+          "text": "art",
+          "meaning": "技巧，手艺",
+          "type": "root"
+        },
+        {
+          "text": "isan",
+          "meaning": "表示人的后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

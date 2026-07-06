@@ -1,82 +1,99 @@
 {
+  "id": "terr",
   "root": "terr",
   "meaning": [
-    "earth (土地)"
+    "土地",
+    "地球"
   ],
-  "origin": "Latin 'terra'",
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'terr' 源自拉丁语 'terra'，意思是 '土地' 或 '地球'。外星人就是 extra (外面) + terr (地球) = extraterrestrial。",
   "derivatives": [
     {
-      "word": "terrain",
-      "breakdown": [
-        {
-          "text": "terr",
-          "type": "root",
-          "meaning": "earth"
-        },
-        {
-          "text": "ain",
-          "type": "suffix",
-          "meaning": "related to"
-        }
-      ],
-      "meaning": "stretch of land (地形)"
-    },
-    {
       "word": "territory",
+      "meaning": "领土，版图",
       "breakdown": [
         {
           "text": "terr",
-          "type": "root",
-          "meaning": "earth"
+          "meaning": "土地",
+          "type": "root"
         },
         {
           "text": "itory",
-          "type": "suffix",
-          "meaning": "place of"
+          "meaning": "名词后缀，场所",
+          "type": "suffix"
         }
-      ],
-      "meaning": "area of land under jurisdiction (领土)"
+      ]
+    },
+    {
+      "word": "terrain",
+      "meaning": "地形，地势",
+      "breakdown": [
+        {
+          "text": "terr",
+          "meaning": "土地",
+          "type": "root"
+        },
+        {
+          "text": "ain",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "Mediterranean",
+      "meaning": "地中海的",
+      "breakdown": [
+        {
+          "text": "medi",
+          "meaning": "中间",
+          "type": "prefix"
+        },
+        {
+          "text": "terr",
+          "meaning": "土地",
+          "type": "root"
+        },
+        {
+          "text": "anean",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
     },
     {
       "word": "terrestrial",
+      "meaning": "地球的，陆地的",
       "breakdown": [
         {
           "text": "terr",
-          "type": "root",
-          "meaning": "earth"
+          "meaning": "地球",
+          "type": "root"
         },
         {
           "text": "estrial",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "meaning": "形容词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "of, on, or relating to the earth (地球的)"
+      ]
     },
     {
-      "word": "extraterrestrial",
+      "word": "terrace",
+      "meaning": "梯田，露台",
       "breakdown": [
         {
-          "text": "extra",
-          "type": "prefix",
-          "meaning": "outside"
-        },
-        {
           "text": "terr",
-          "type": "root",
-          "meaning": "earth"
+          "meaning": "土地",
+          "type": "root"
         },
         {
-          "text": "estrial",
-          "type": "suffix",
-          "meaning": "pertaining to"
+          "text": "ace",
+          "meaning": "名词后缀",
+          "type": "suffix"
         }
-      ],
-      "meaning": "from outside the earth (外星的)"
+      ]
     }
   ],
-  "id": "terr",
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "Origin: Latin 'terra'"
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

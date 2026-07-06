@@ -1,0 +1,94 @@
+{
+  "id": "fus",
+  "root": "fus",
+  "meaning": [
+    "倒",
+    "流"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fus' 意为 '倒' 或 '流'。当几种液体流到一起（fuse），它们就发生了融合（fusion）；当信息向四处倒出去（dif），那就是扩散（diffuse）。",
+  "derivatives": [
+    {
+      "word": "fuse",
+      "meaning": "熔化，融合",
+      "breakdown": [
+        {
+          "text": "fus",
+          "meaning": "倒，流",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fusion",
+      "meaning": "融合",
+      "breakdown": [
+        {
+          "text": "fus",
+          "meaning": "流，融合",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "confuse",
+      "meaning": "使困惑",
+      "breakdown": [
+        {
+          "text": "con",
+          "meaning": "前缀，共同，一起",
+          "type": "prefix"
+        },
+        {
+          "text": "fuse",
+          "meaning": "倒",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "diffuse",
+      "meaning": "扩散，传播",
+      "breakdown": [
+        {
+          "text": "dif",
+          "meaning": "前缀，分开，四散",
+          "type": "prefix"
+        },
+        {
+          "text": "fuse",
+          "meaning": "倒，流",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "refuse",
+      "meaning": "拒绝",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回",
+          "type": "prefix"
+        },
+        {
+          "text": "fuse",
+          "meaning": "倒",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin fundere/fusus, meaning to pour or melt."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "cand",
+  "root": "cand",
+  "meaning": [
+    "白",
+    "发光"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'cand' 意思是'白色'或'发光'。蜡烛（candle）就是用来发光的。在古罗马，竞选公职的人必须穿上纯白色的长袍以示清白，这就是为什么候选人被称为 candidate！",
+  "derivatives": [
+    {
+      "word": "candid",
+      "meaning": "坦白的，直率的",
+      "breakdown": [
+        {
+          "text": "cand",
+          "meaning": "白/坦白",
+          "type": "root"
+        },
+        {
+          "text": "id",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "candidate",
+      "meaning": "候选人",
+      "breakdown": [
+        {
+          "text": "cand",
+          "meaning": "白",
+          "type": "root"
+        },
+        {
+          "text": "idate",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "candle",
+      "meaning": "蜡烛",
+      "breakdown": [
+        {
+          "text": "cand",
+          "meaning": "发光",
+          "type": "root"
+        },
+        {
+          "text": "le",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "candor",
+      "meaning": "坦率，真诚",
+      "breakdown": [
+        {
+          "text": "cand",
+          "meaning": "白/坦白",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin candidus/candere, meaning white, bright, or glowing."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "lute",
+  "root": "lute",
+  "meaning": [
+    "洗",
+    "冲洗"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'lute'（以及变体 lut/luv）来自拉丁语，意思是“洗”或“冲走”。在化学实验中，我们经常会用水去“冲洗”或者“稀释”（dilute）溶液，这里的 lute 就发挥了“水洗”的含义。",
+  "derivatives": [
+    {
+      "word": "dilute",
+      "meaning": "稀释，冲淡",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "分开，离开",
+          "type": "prefix"
+        },
+        {
+          "text": "lute",
+          "meaning": "洗，冲洗",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "pollute",
+      "meaning": "污染，弄脏",
+      "breakdown": [
+        {
+          "text": "pol",
+          "meaning": "完全，向前",
+          "type": "prefix"
+        },
+        {
+          "text": "lute",
+          "meaning": "冲洗（引申为被泥水弄脏）",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "ablution",
+      "meaning": "沐浴，洗礼",
+      "breakdown": [
+        {
+          "text": "ab",
+          "meaning": "离开",
+          "type": "prefix"
+        },
+        {
+          "text": "lut",
+          "meaning": "洗",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dilution",
+      "meaning": "稀释，冲淡（名词）",
+      "breakdown": [
+        {
+          "text": "di",
+          "meaning": "分开",
+          "type": "prefix"
+        },
+        {
+          "text": "lut",
+          "meaning": "洗，冲淡",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "mill",
+  "root": "mill",
+  "meaning": [
+    "千"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mill' 来源于拉丁语，意思是“一千”。它也是英语中“百万”（million，即一千个一千）的词源。",
+  "derivatives": [
+    {
+      "word": "millimeter",
+      "meaning": "毫米",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千分之一",
+          "type": "prefix"
+        },
+        {
+          "text": "meter",
+          "meaning": "米",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "million",
+      "meaning": "百万",
+      "breakdown": [
+        {
+          "text": "mill",
+          "meaning": "千",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "大词尾，表示数量极大",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "millennium",
+      "meaning": "千年，千禧年",
+      "breakdown": [
+        {
+          "text": "mill",
+          "meaning": "千",
+          "type": "root"
+        },
+        {
+          "text": "enn",
+          "meaning": "年",
+          "type": "root"
+        },
+        {
+          "text": "ium",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "millipede",
+      "meaning": "千足虫",
+      "breakdown": [
+        {
+          "text": "milli",
+          "meaning": "千",
+          "type": "prefix"
+        },
+        {
+          "text": "pede",
+          "meaning": "脚",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

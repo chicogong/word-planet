@@ -1,0 +1,88 @@
+{
+  "id": "fract",
+  "root": "fract",
+  "meaning": [
+    "打破",
+    "折断"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'fract' 是 'frag' 的变体，同样意为 '打破'。数学中的分数（fraction）就是一个整体被打破后的一部分，而骨头被折断就是骨折（fracture）。",
+  "derivatives": [
+    {
+      "word": "fraction",
+      "meaning": "分数，小部分",
+      "breakdown": [
+        {
+          "text": "fract",
+          "meaning": "打破",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fracture",
+      "meaning": "骨折，破裂",
+      "breakdown": [
+        {
+          "text": "fract",
+          "meaning": "打破",
+          "type": "root"
+        },
+        {
+          "text": "ure",
+          "meaning": "名词后缀，表示结果或状态",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "refraction",
+      "meaning": "折射",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，回，向后",
+          "type": "prefix"
+        },
+        {
+          "text": "fract",
+          "meaning": "打破，折断",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "infraction",
+      "meaning": "违背，违规",
+      "breakdown": [
+        {
+          "text": "in",
+          "meaning": "前缀，进入",
+          "type": "prefix"
+        },
+        {
+          "text": "fract",
+          "meaning": "打破(规则)",
+          "type": "root"
+        },
+        {
+          "text": "ion",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Variant form of a related root; verify exact source form before classroom citation."
+}

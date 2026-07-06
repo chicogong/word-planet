@@ -1,0 +1,78 @@
+{
+  "id": "init",
+  "root": "init",
+  "meaning": [
+    "开始",
+    "进入"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'init' 源自拉丁语 'initium'，意为 '开始'。其中 'in' 表示 '进入'，'it' 表示 '走'。当你迈出第一步进入一个新阶段，这就是一个 '开始'。姓名的大写首字母叫 initial，主动发起的行动叫 initiative。'init' 是一切事情的起点！",
+  "derivatives": [
+    {
+      "word": "initial",
+      "meaning": "最初的，首字母",
+      "breakdown": [
+        {
+          "text": "init",
+          "meaning": "开始",
+          "type": "root"
+        },
+        {
+          "text": "ial",
+          "meaning": "形容词或名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "initiate",
+      "meaning": "开始，发起，接纳",
+      "breakdown": [
+        {
+          "text": "init",
+          "meaning": "开始",
+          "type": "root"
+        },
+        {
+          "text": "iate",
+          "meaning": "动词后缀，表示使...开始",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "initiative",
+      "meaning": "主动性，倡议",
+      "breakdown": [
+        {
+          "text": "init",
+          "meaning": "开始，发起",
+          "type": "root"
+        },
+        {
+          "text": "iative",
+          "meaning": "名词后缀，表示性质或行为",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "initiation",
+      "meaning": "开始，入会仪式",
+      "breakdown": [
+        {
+          "text": "init",
+          "meaning": "开始，接纳",
+          "type": "root"
+        },
+        {
+          "text": "iation",
+          "meaning": "名词后缀，表示过程或仪式",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

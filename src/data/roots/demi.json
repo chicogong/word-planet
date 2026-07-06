@@ -1,0 +1,77 @@
+{
+  "id": "demi",
+  "root": "demi",
+  "meaning": [
+    "半"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "前缀 'demi' 来自法语（源于拉丁语 dimidius），意思是 '半'。比如在神话中，拥有神明和人类血统的半神就是 demigod。",
+  "derivatives": [
+    {
+      "word": "demigod",
+      "meaning": "半神半人",
+      "breakdown": [
+        {
+          "text": "demi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "god",
+          "meaning": "神",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "demitasse",
+      "meaning": "小咖啡杯（半杯）",
+      "breakdown": [
+        {
+          "text": "demi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "tasse",
+          "meaning": "杯子",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "demimonde",
+      "meaning": "边缘社会，半明半暗的社交界",
+      "breakdown": [
+        {
+          "text": "demi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "monde",
+          "meaning": "世界",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "demilune",
+      "meaning": "半月形，半月堡",
+      "breakdown": [
+        {
+          "text": "demi",
+          "meaning": "半",
+          "type": "prefix"
+        },
+        {
+          "text": "lune",
+          "meaning": "月亮",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

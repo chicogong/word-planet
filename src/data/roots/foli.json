@@ -1,0 +1,108 @@
+{
+  "id": "foli",
+  "root": "foli",
+  "meaning": [
+    "树叶"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'foli' 源自拉丁语 'folium'，意为 '树叶'。就像一本厚厚的书由一页页纸组成，树叶也是大自然这本巨著的书页，它也延伸指代纸张和作品集。",
+  "derivatives": [
+    {
+      "word": "foliage",
+      "meaning": "植物的叶子",
+      "breakdown": [
+        {
+          "text": "foli",
+          "meaning": "树叶",
+          "type": "root"
+        },
+        {
+          "text": "age",
+          "meaning": "名词后缀，表示集合",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "folio",
+      "meaning": "对开本，页码",
+      "breakdown": [
+        {
+          "text": "foli",
+          "meaning": "树叶，纸页",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "portfolio",
+      "meaning": "公文包，作品集",
+      "breakdown": [
+        {
+          "text": "port",
+          "meaning": "拿，带",
+          "type": "prefix"
+        },
+        {
+          "text": "foli",
+          "meaning": "纸张，文件",
+          "type": "root"
+        },
+        {
+          "text": "o",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exfoliate",
+      "meaning": "剥落，去角质",
+      "breakdown": [
+        {
+          "text": "ex",
+          "meaning": "前缀，向外，去除",
+          "type": "prefix"
+        },
+        {
+          "text": "foli",
+          "meaning": "树叶，表皮层",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "defoliate",
+      "meaning": "使落叶",
+      "breakdown": [
+        {
+          "text": "de",
+          "meaning": "前缀，去除",
+          "type": "prefix"
+        },
+        {
+          "text": "foli",
+          "meaning": "树叶",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

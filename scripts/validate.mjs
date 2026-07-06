@@ -1,54 +1,72 @@
-import fs from 'fs';
 import path from 'path';
+import { validateAllRoots, validateRootFile } from './lib/root-validation.mjs';
 
-const rootsDir = path.join(process.cwd(), 'src/data/roots');
-const files = fs.readdirSync(rootsDir).filter(f => f.endsWith('.json'));
+const args = process.argv.slice(2);
+const strict = args.includes('--strict');
+const json = args.includes('--json');
+const failOnWarnings = args.includes('--fail-on-warnings');
+const fileArg = args.find(arg => arg.startsWith('--file='));
+const rootsDir = process.env.ROOT_OUTPUT_DIR || path.join(process.cwd(), 'src/data/roots');
 
-let total = 0;
-let valid = 0;
-const errors = [];
-
-for (const file of files) {
-  total++;
-  const filePath = path.join(rootsDir, file);
-  try {
-    const data = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
-    
-    // Check required fields
-    if (!data.id) throw new Error("Missing 'id'");
-    if (!data.root) throw new Error("Missing 'root'");
-    if (!Array.isArray(data.meaning)) throw new Error("'meaning' should be an array of strings");
-    if (typeof data.story !== 'string') throw new Error("Missing or invalid 'story'");
-    
-    // Check derivatives
-    if (!Array.isArray(data.derivatives)) {
-        // Fallback for old ones like dict.json, spect.json which might not have been overwritten yet
-        if (data.family) {
-            console.warn(`[WARNING] ${file} uses old 'family' format instead of 'derivatives'`);
-            continue;
-        } else {
-            throw new Error("Missing 'derivatives' array");
-        }
+const validation = fileArg
+  ? {
+      results: [{ file: path.basename(fileArg.slice('--file='.length)), ...validateRootFile(path.resolve(fileArg.slice('--file='.length)), { strictChinese: strict }) }],
+      summary: { duplicateDerivativeGroups: [] }
     }
+  : validateAllRoots(rootsDir, { strictChinese: strict });
 
-    for (const deriv of data.derivatives) {
-      if (!deriv.word) throw new Error(`Derivative missing 'word' in ${file}`);
-      if (!Array.isArray(deriv.breakdown)) throw new Error(`Derivative '${deriv.word}' missing 'breakdown' array in ${file}`);
-      
-      for (const b of deriv.breakdown) {
-        if (!b.text) throw new Error(`Breakdown missing 'text' in ${deriv.word} (${file})`);
-        if (!b.type) throw new Error(`Breakdown missing 'type' in ${deriv.word} (${file})`);
-      }
-    }
-    
-    valid++;
-  } catch (err) {
-    errors.push({ file, error: err.message });
+const { results, summary } = validation;
+
+const total = results.length;
+const filesWithErrors = results.filter(result => result.errors.length > 0);
+const filesWithWarnings = results.filter(result => result.warnings.length > 0);
+const valid = results.filter(result => result.errors.length === 0).length;
+const errorCount = results.reduce((sum, result) => sum + result.errors.length, 0);
+const warningCount = results.reduce((sum, result) => sum + result.warnings.length, 0);
+
+function countByCode(items) {
+  const counts = new Map();
+  for (const item of items) {
+    counts.set(item.code, (counts.get(item.code) || 0) + 1);
+  }
+  return Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+}
+
+if (json) {
+  console.log(JSON.stringify({ total, valid, errorCount, warningCount, summary, results }, null, 2));
+} else {
+  console.log(`\nValidation complete. Valid: ${valid}/${total}`);
+  console.log(`Errors: ${errorCount}`);
+  console.log(`Warnings: ${warningCount}`);
+
+  const allErrors = results.flatMap(result => result.errors.map(error => ({ file: result.file, ...error })));
+  const allWarnings = results.flatMap(result => result.warnings.map(warning => ({ file: result.file, ...warning })));
+
+  if (allErrors.length > 0) {
+    console.log('\nError categories:');
+    countByCode(allErrors).forEach(([code, count]) => console.log(`- ${code}: ${count}`));
+
+    console.log('\nErrors found:');
+    allErrors.slice(0, 80).forEach(error => console.log(`- ${error.file}: [${error.code}] ${error.message}`));
+    if (allErrors.length > 80) console.log(`- ...and ${allErrors.length - 80} more`);
+  }
+
+  if (allWarnings.length > 0) {
+    console.log('\nWarning categories:');
+    countByCode(allWarnings).forEach(([code, count]) => console.log(`- ${code}: ${count}`));
+
+    console.log('\nWarnings:');
+    allWarnings.slice(0, 80).forEach(warning => console.log(`- ${warning.file}: [${warning.code}] ${warning.message}`));
+    if (allWarnings.length > 80) console.log(`- ...and ${allWarnings.length - 80} more`);
+  }
+
+  if (summary.duplicateDerivativeGroups.length > 0) {
+    console.log(`\nDuplicate derivative groups: ${summary.duplicateDerivativeGroups.length}`);
+    summary.duplicateDerivativeGroups.slice(0, 20).forEach(group => console.log(`- ${group.word}: ${group.files.join(', ')}`));
+    if (summary.duplicateDerivativeGroups.length > 20) console.log(`- ...and ${summary.duplicateDerivativeGroups.length - 20} more`);
   }
 }
 
-console.log(`\nValidation complete. Valid: ${valid}/${total}`);
-if (errors.length > 0) {
-  console.log("\nErrors found:");
-  errors.forEach(e => console.log(`- ${e.file}: ${e.error}`));
+if (filesWithErrors.length > 0 || (failOnWarnings && filesWithWarnings.length > 0)) {
+  process.exit(1);
 }

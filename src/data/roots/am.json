@@ -1,0 +1,98 @@
+{
+  "id": "am",
+  "root": "am",
+  "meaning": [
+    "爱"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'am' 充满了爱意！它来源于拉丁语 'amare'，意思是'爱'。业余爱好者（amateur）之所以做某件事，纯粹是因为出于对它的'爱'。'am' 提醒我们，做自己热爱的事情是最快乐的！",
+  "derivatives": [
+    {
+      "word": "amateur",
+      "meaning": "业余爱好者",
+      "breakdown": [
+        {
+          "text": "am",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "ateur",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amorous",
+      "meaning": "多情的，充满爱的",
+      "breakdown": [
+        {
+          "text": "am",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "orous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "enamor",
+      "meaning": "使迷恋",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "am",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "or",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amenity",
+      "meaning": "舒适，便利设施",
+      "breakdown": [
+        {
+          "text": "am",
+          "meaning": "爱，喜爱",
+          "type": "root"
+        },
+        {
+          "text": "enity",
+          "meaning": "名词后缀，状态或事物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amative",
+      "meaning": "恋爱的，表达爱意的",
+      "breakdown": [
+        {
+          "text": "am",
+          "meaning": "爱",
+          "type": "root"
+        },
+        {
+          "text": "ative",
+          "meaning": "有……倾向的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

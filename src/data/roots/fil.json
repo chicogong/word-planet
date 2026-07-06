@@ -1,0 +1,104 @@
+{
+  "id": "fil",
+  "root": "fil",
+  "meaning": [
+    "线",
+    "线条"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'fil' 源自拉丁语 'filum'，意为 '线'。无论是缝衣服的细线、穿成串的文件，还是勾勒出人脸的轮廓线，都能看到它的身影。",
+  "derivatives": [
+    {
+      "word": "file",
+      "meaning": "文件，档案，排成纵队",
+      "breakdown": [
+        {
+          "text": "fil",
+          "meaning": "线，串联",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "filter",
+      "meaning": "过滤器，过滤",
+      "breakdown": [
+        {
+          "text": "fil",
+          "meaning": "线（原指用来过滤的毡线）",
+          "type": "root"
+        },
+        {
+          "text": "ter",
+          "meaning": "名词后缀，表示器具",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "filament",
+      "meaning": "细丝，灯丝",
+      "breakdown": [
+        {
+          "text": "fil",
+          "meaning": "线",
+          "type": "root"
+        },
+        {
+          "text": "ament",
+          "meaning": "名词后缀，表示物",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "profile",
+      "meaning": "侧面轮廓，简介",
+      "breakdown": [
+        {
+          "text": "pro",
+          "meaning": "前缀，向前",
+          "type": "prefix"
+        },
+        {
+          "text": "fil",
+          "meaning": "线条",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "filiform",
+      "meaning": "丝状的",
+      "breakdown": [
+        {
+          "text": "fil",
+          "meaning": "线",
+          "type": "root"
+        },
+        {
+          "text": "i",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "form",
+          "meaning": "形状",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

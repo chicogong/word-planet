@@ -1,0 +1,78 @@
+{
+  "id": "mech",
+  "root": "mech",
+  "meaning": [
+    "机器",
+    "机械"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'mech' 来自希腊语 'mēkhanē'，意思是“机器”。无论是精密的齿轮还是现代的汽车，都离不开'mech'所代表的机械原理。",
+  "derivatives": [
+    {
+      "word": "mechanic",
+      "meaning": "技工，机修工",
+      "breakdown": [
+        {
+          "text": "mech",
+          "meaning": "机器",
+          "type": "root"
+        },
+        {
+          "text": "anic",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mechanism",
+      "meaning": "机制，机械装置",
+      "breakdown": [
+        {
+          "text": "mech",
+          "meaning": "机器",
+          "type": "root"
+        },
+        {
+          "text": "anism",
+          "meaning": "名词后缀，表示系统或机制",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mechanical",
+      "meaning": "机械的",
+      "breakdown": [
+        {
+          "text": "mech",
+          "meaning": "机器",
+          "type": "root"
+        },
+        {
+          "text": "anical",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mechanics",
+      "meaning": "力学，机械学",
+      "breakdown": [
+        {
+          "text": "mech",
+          "meaning": "机器",
+          "type": "root"
+        },
+        {
+          "text": "anics",
+          "meaning": "名词后缀，表示学科",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Greek-derived root; verify exact source form before classroom citation."
+}

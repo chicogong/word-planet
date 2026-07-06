@@ -1,44 +1,88 @@
 {
   "id": "cur",
   "root": "cur",
-  "meaning": ["关心", "跑"],
-  "level": "高中",
-  "ageRange": "15-18岁",
-  "story": "词根 'cur' 有'关心、照料'的意思，比如 cure 就是去'照料'病人（治疗）。同时它也有'跑'的意思，演变成 'curr' 的形式。",
+  "meaning": [
+    "关心",
+    "注意"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'cur' 来源于拉丁语 cura，意为 '关心，注意'。医生对病人充满 '关心' 才能实现 '治疗'（cure），因为有 '关心' 才能免除危险，从而变得 '安全'（secure）。",
   "derivatives": [
     {
       "word": "cure",
       "meaning": "治愈，疗法",
       "breakdown": [
-        {"text": "cur", "meaning": "关心，照料", "type": "root"},
-        {"text": "e", "meaning": "动词/名词后缀", "type": "suffix"}
+        {
+          "text": "cur",
+          "meaning": "关心",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "secure",
-      "meaning": "安全的，保卫",
+      "meaning": "安全的，确保",
       "breakdown": [
-        {"text": "se", "meaning": "分开，免除", "type": "prefix"},
-        {"text": "cur", "meaning": "关心，担忧", "type": "root"},
-        {"text": "e", "meaning": "形容词/动词后缀", "type": "suffix"}
+        {
+          "text": "se",
+          "meaning": "分开，免除",
+          "type": "prefix"
+        },
+        {
+          "text": "cur",
+          "meaning": "关心",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "accurate",
-      "meaning": "精确的，准确的",
+      "meaning": "准确的",
       "breakdown": [
-        {"text": "ac", "meaning": "加强语气", "type": "prefix"},
-        {"text": "cur", "meaning": "关心，照料", "type": "root"},
-        {"text": "ate", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "ac",
+          "meaning": "加强意义",
+          "type": "prefix"
+        },
+        {
+          "text": "cur",
+          "meaning": "关心，用心",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "curious",
       "meaning": "好奇的",
       "breakdown": [
-        {"text": "cur", "meaning": "关心", "type": "root"},
-        {"text": "ious", "meaning": "形容词后缀，多...的", "type": "suffix"}
+        {
+          "text": "cur",
+          "meaning": "关心",
+          "type": "root"
+        },
+        {
+          "text": "ious",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
 }

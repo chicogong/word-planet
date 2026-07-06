@@ -1,0 +1,103 @@
+{
+  "id": "dec",
+  "root": "dec",
+  "meaning": [
+    "十"
+  ],
+  "level": "高中",
+  "ageRange": "15-18岁",
+  "story": "词根 'dec' 来自希腊语和拉丁语，意思是 '十'。十个年头就是一个 decade（十年）；December 曾是古罗马历法中的第十个月！",
+  "derivatives": [
+    {
+      "word": "decade",
+      "meaning": "十年",
+      "breakdown": [
+        {
+          "text": "dec",
+          "meaning": "十",
+          "type": "root"
+        },
+        {
+          "text": "ade",
+          "meaning": "名词后缀，表示集合",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decimal",
+      "meaning": "十进制的，小数",
+      "breakdown": [
+        {
+          "text": "dec",
+          "meaning": "十",
+          "type": "root"
+        },
+        {
+          "text": "im",
+          "meaning": "连接词",
+          "type": "suffix"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "December",
+      "meaning": "十二月（古罗马历的十月）",
+      "breakdown": [
+        {
+          "text": "dec",
+          "meaning": "十",
+          "type": "root"
+        },
+        {
+          "text": "ember",
+          "meaning": "月份后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decagon",
+      "meaning": "十边形",
+      "breakdown": [
+        {
+          "text": "dec",
+          "meaning": "十",
+          "type": "root"
+        },
+        {
+          "text": "a",
+          "meaning": "连接字母",
+          "type": "suffix"
+        },
+        {
+          "text": "gon",
+          "meaning": "角",
+          "type": "root"
+        }
+      ]
+    },
+    {
+      "word": "decibel",
+      "meaning": "分贝（十分之一贝尔）",
+      "breakdown": [
+        {
+          "text": "deci",
+          "meaning": "十分之一",
+          "type": "prefix"
+        },
+        {
+          "text": "bel",
+          "meaning": "贝尔（单位）",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}

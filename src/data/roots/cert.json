@@ -1,0 +1,99 @@
+{
+  "id": "cert",
+  "root": "cert",
+  "meaning": [
+    "确定",
+    "确信"
+  ],
+  "level": "初中/高中",
+  "ageRange": "12-18岁",
+  "story": "词根 'cert' 同样源自 'cernere'（区分）的过去分词形式，意思是 '已区分好的'，因此引申为 '确定的'。既然已经分清楚了，心里自然就 'certain'（确定）了！",
+  "derivatives": [
+    {
+      "word": "certain",
+      "meaning": "确定的，某一个",
+      "breakdown": [
+        {
+          "text": "cert",
+          "meaning": "确定",
+          "type": "root"
+        },
+        {
+          "text": "ain",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "certainty",
+      "meaning": "确定性，必然的事",
+      "breakdown": [
+        {
+          "text": "certain",
+          "meaning": "确定的",
+          "type": "root"
+        },
+        {
+          "text": "ty",
+          "meaning": "名词后缀，表示性质",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "certify",
+      "meaning": "证明，保证",
+      "breakdown": [
+        {
+          "text": "cert",
+          "meaning": "确定",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "certificate",
+      "meaning": "证书",
+      "breakdown": [
+        {
+          "text": "cert",
+          "meaning": "确定",
+          "type": "root"
+        },
+        {
+          "text": "ific",
+          "meaning": "连接词素",
+          "type": "suffix"
+        },
+        {
+          "text": "ate",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ascertain",
+      "meaning": "查明，弄清",
+      "breakdown": [
+        {
+          "text": "as",
+          "meaning": "朝向",
+          "type": "prefix"
+        },
+        {
+          "text": "certain",
+          "meaning": "确定的",
+          "type": "root"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin certus, meaning sure, fixed, or certain."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "forc",
+  "root": "forc",
+  "meaning": [
+    "力量",
+    "强迫"
+  ],
+  "level": "初中",
+  "ageRange": "12-15岁",
+  "story": "词根 'forc' 源自拉丁语 'fortis'（强壮的），通过法语演变而来，意为 '力量'。它不仅代表身体或物理上的强大力量，还包括对他人的强迫和规则的执行。",
+  "derivatives": [
+    {
+      "word": "force",
+      "meaning": "力量，强迫",
+      "breakdown": [
+        {
+          "text": "forc",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "forceful",
+      "meaning": "强有力的，有说服力的",
+      "breakdown": [
+        {
+          "text": "forc",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        },
+        {
+          "text": "ful",
+          "meaning": "形容词后缀，充满...的",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "enforce",
+      "meaning": "执行，强迫",
+      "breakdown": [
+        {
+          "text": "en",
+          "meaning": "前缀，使...",
+          "type": "prefix"
+        },
+        {
+          "text": "forc",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "reinforce",
+      "meaning": "加强，加固",
+      "breakdown": [
+        {
+          "text": "re",
+          "meaning": "前缀，再，重新",
+          "type": "prefix"
+        },
+        {
+          "text": "in",
+          "meaning": "前缀，在内，使",
+          "type": "prefix"
+        },
+        {
+          "text": "forc",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "forcible",
+      "meaning": "强制的，暴力的",
+      "breakdown": [
+        {
+          "text": "forc",
+          "meaning": "力量",
+          "type": "root"
+        },
+        {
+          "text": "ible",
+          "meaning": "形容词后缀，能...的",
+          "type": "suffix"
+        }
+      ]
+    }
+  ],
+  "origin": "Latin-derived root; verify exact source form before classroom citation."
+}
