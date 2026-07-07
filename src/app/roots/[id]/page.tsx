@@ -1,6 +1,6 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import { getRootData, getAllRootIds, getDerivativeCrossReferences } from "@/lib/roots";
+import { getRootData, getAllRootIds, getDerivativeCrossReferences, getDerivativeSlug } from "@/lib/roots";
 import { LightUpButton } from "@/components/LightUpButton";
 import { WordAlchemistGame } from "@/components/WordAlchemistGame";
 import { MemoryVisualCard } from "@/components/MemoryVisualCard";
@@ -135,13 +135,13 @@ export default async function RootDetailPage({ params }: PageProps) {
                   <div className="w-full md:w-6/12 flex flex-col">
                     <span className="text-slate-900 font-bold text-xl">{item.word}</span>
                     <span className="text-slate-500 mt-1">{item.meaning}</span>
-                    {derivativeCrossReferences[item.word.toLowerCase()]?.length ? (
+                    {derivativeCrossReferences[getDerivativeSlug(item.word)]?.length ? (
                       <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-400">
-                        <Link href={`/derivatives/${item.word.toLowerCase()}`} className="font-semibold text-amber-700 hover:text-amber-800 hover:underline">
+                        <Link href={`/derivatives/${getDerivativeSlug(item.word)}`} className="font-semibold text-amber-700 hover:text-amber-800 hover:underline">
                           多词根拆解
                         </Link>
                         <span>也连接到</span>
-                        {derivativeCrossReferences[item.word.toLowerCase()].map((reference) => (
+                        {derivativeCrossReferences[getDerivativeSlug(item.word)].map((reference) => (
                           <Link
                             key={reference.id}
                             href={`/roots/${reference.id}`}

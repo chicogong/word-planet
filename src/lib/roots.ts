@@ -64,16 +64,20 @@ export function getAllRootsData(): RootData[] {
   return roots.sort((a, b) => a.id.localeCompare(b.id));
 }
 
+export function getDerivativeSlug(value: string) {
+  return value.toLowerCase().replace(/[^a-z]/g, '');
+}
+
 export function getDerivativeCrossReferences(rootData: RootData): Record<string, DerivativeCrossReference[]> {
   const currentId = rootData.id.toLowerCase();
-  const words = new Set(rootData.derivatives.map((derivative) => derivative.word.toLowerCase()));
+  const words = new Set(rootData.derivatives.map((derivative) => getDerivativeSlug(derivative.word)));
   const references: Record<string, DerivativeCrossReference[]> = {};
 
   for (const root of getAllRootsData()) {
     if (root.id.toLowerCase() === currentId) continue;
 
     for (const derivative of root.derivatives) {
-      const wordKey = derivative.word.toLowerCase();
+      const wordKey = getDerivativeSlug(derivative.word);
       if (!words.has(wordKey)) continue;
 
       references[wordKey] ??= [];
@@ -97,17 +101,13 @@ export interface DerivativeRootEntry extends DerivativeCrossReference {
   derivative: RootDerivative;
 }
 
-function normalizeDerivativeWord(value: string) {
-  return value.toLowerCase().replace(/[^a-z]/g, '');
-}
-
 export function getDuplicateDerivativeGroups(): DuplicateDerivativeGroup[] {
   const groups = new Map<string, DerivativeCrossReference[]>();
 
   for (const root of getAllRootsData()) {
     const seenInRoot = new Set<string>();
     for (const derivative of root.derivatives) {
-      const word = normalizeDerivativeWord(derivative.word);
+      const word = getDerivativeSlug(derivative.word);
       if (!word || seenInRoot.has(word)) continue;
       seenInRoot.add(word);
       groups.set(word, [
@@ -124,13 +124,13 @@ export function getDuplicateDerivativeGroups(): DuplicateDerivativeGroup[] {
 }
 
 export function getDerivativeRootEntries(word: string): DerivativeRootEntry[] {
-  const target = normalizeDerivativeWord(word);
+  const target = getDerivativeSlug(word);
   if (!target) return [];
 
   const entries: DerivativeRootEntry[] = [];
   for (const root of getAllRootsData()) {
     for (const derivative of root.derivatives) {
-      if (normalizeDerivativeWord(derivative.word) !== target) continue;
+      if (getDerivativeSlug(derivative.word) !== target) continue;
       entries.push({
         id: root.id,
         root: root.root,
