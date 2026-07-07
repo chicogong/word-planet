@@ -1,5 +1,5 @@
 import React from "react";
-import { Search, Compass, Stars, ArrowRight, BookOpen } from "lucide-react";
+import { Stars, ArrowRight, BookOpen, Network } from "lucide-react";
 import { getRootData, getAllRootIds, getAllRootsData } from "@/lib/roots";
 import { redirect } from "next/navigation";
 import { LightUpButton } from "@/components/LightUpButton";
@@ -45,6 +45,9 @@ export default async function Home({
             </a>
           </div>
           <nav className="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+            <a href="/derivatives" className="hover:text-amber-600 transition-colors flex items-center gap-1">
+              多词根词库 <Network size={14} className="text-amber-500" />
+            </a>
             <a href="https://aimake.cc" className="hover:text-teal-600 transition-colors flex items-center gap-1">
               爱创星球 · Aimake Universe <Stars size={14} className="text-yellow-400" />
             </a>
@@ -68,6 +71,17 @@ export default async function Home({
           
           {/* Live Search Bar */}
           <LiveSearchBar allRoots={allRoots} initialQuery={query} />
+
+          {!query ? (
+            <a
+              href="/derivatives"
+              className="mt-6 inline-flex items-center gap-2 rounded-full border border-amber-100 bg-white px-4 py-2 text-sm font-semibold text-amber-700 shadow-sm transition-all hover:border-amber-200 hover:bg-amber-50"
+            >
+              <Network size={16} />
+              浏览多词根词库：同一个单词的多种拆解
+              <ArrowRight size={15} />
+            </a>
+          ) : null}
 
           {notFound && (
             <div className="mt-6 text-orange-600 bg-orange-50 px-4 py-2 rounded-lg inline-block text-sm">
