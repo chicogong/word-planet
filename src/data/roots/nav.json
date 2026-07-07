@@ -4,7 +4,10 @@
   "aliases": [
     "navig"
   ],
-  "meaning": ["船", "航行"],
+  "meaning": [
+    "船",
+    "航行"
+  ],
   "origin": "From Latin navis, meaning ship, and navigare, meaning to sail or navigate.",
   "level": "高中",
   "ageRange": "15-18岁",
@@ -14,45 +17,102 @@
       "word": "navy",
       "meaning": "海军",
       "breakdown": [
-        {"text": "nav", "meaning": "船", "type": "root"},
-        {"text": "y", "meaning": "名词后缀，表示集合", "type": "suffix"}
+        {
+          "text": "nav",
+          "meaning": "船",
+          "type": "root"
+        },
+        {
+          "text": "y",
+          "meaning": "名词后缀，表示集合",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "naval",
       "meaning": "海军的",
       "breakdown": [
-        {"text": "nav", "meaning": "船", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "nav",
+          "meaning": "船",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "navigate",
       "meaning": "航行，导航",
       "breakdown": [
-        {"text": "nav", "meaning": "船", "type": "root"},
-        {"text": "ig", "meaning": "驱动", "type": "root"},
-        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "nav",
+          "meaning": "船",
+          "type": "root"
+        },
+        {
+          "text": "ig",
+          "meaning": "驱动",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "circumnavigate",
       "meaning": "环航，绕行",
       "breakdown": [
-        {"text": "circum", "meaning": "环绕，周围", "type": "prefix"},
-        {"text": "nav", "meaning": "船", "type": "root"},
-        {"text": "ig", "meaning": "驱动", "type": "root"},
-        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "circum",
+          "meaning": "环绕，周围",
+          "type": "prefix"
+        },
+        {
+          "text": "nav",
+          "meaning": "船",
+          "type": "root"
+        },
+        {
+          "text": "ig",
+          "meaning": "驱动",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "navigator",
       "meaning": "航海者，导航员",
       "breakdown": [
-        {"text": "nav", "meaning": "船，航行", "type": "root"},
-        {"text": "ig", "meaning": "驱动", "type": "root"},
-        {"text": "ator", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "nav",
+          "meaning": "船，航行",
+          "type": "root"
+        },
+        {
+          "text": "ig",
+          "meaning": "驱动",
+          "type": "root"
+        },
+        {
+          "text": "ator",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/nav.svg"
 }

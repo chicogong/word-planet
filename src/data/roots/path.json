@@ -178,5 +178,6 @@
         }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/path.svg"
 }

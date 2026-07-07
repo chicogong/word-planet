@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="vol visual memory card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="52%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="white" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.38"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="985" cy="95" r="210" fill="white" opacity="0.18"/>
+  <circle cx="190" cy="575" r="250" fill="#0f172a" opacity="0.2"/>
+  <circle cx="885" cy="278" r="3" fill="white" opacity="0.32"/>
+    <circle cx="922" cy="331" r="4" fill="white" opacity="0.32"/>
+    <circle cx="959" cy="384" r="5" fill="white" opacity="0.32"/>
+    <circle cx="996" cy="437" r="2" fill="white" opacity="0.32"/>
+    <circle cx="1033" cy="490" r="3" fill="white" opacity="0.32"/>
+    <circle cx="1070" cy="543" r="4" fill="white" opacity="0.32"/>
+    <circle cx="1107" cy="596" r="5" fill="white" opacity="0.32"/>
+    <circle cx="84" cy="89" r="2" fill="white" opacity="0.32"/>
+    <circle cx="121" cy="142" r="3" fill="white" opacity="0.32"/>
+    <circle cx="158" cy="195" r="4" fill="white" opacity="0.32"/>
+    <circle cx="578" cy="75" r="4" fill="white" opacity="0.32"/>
+    <circle cx="615" cy="128" r="5" fill="white" opacity="0.32"/>
+    <circle cx="652" cy="181" r="2" fill="white" opacity="0.32"/>
+    <circle cx="689" cy="234" r="3" fill="white" opacity="0.32"/>
+    <circle cx="726" cy="287" r="4" fill="white" opacity="0.32"/>
+    <circle cx="763" cy="340" r="5" fill="white" opacity="0.32"/>
+    <circle cx="800" cy="393" r="2" fill="white" opacity="0.32"/>
+    <circle cx="837" cy="446" r="3" fill="white" opacity="0.32"/>
+  <ellipse cx="600" cy="348" rx="390" ry="92" fill="none" stroke="white" stroke-width="5" opacity="0.34" transform="rotate(-9 600 348)"/>
+  <circle cx="600" cy="312" r="184" fill="url(#planet)" stroke="white" stroke-width="8" opacity="0.98"/>
+  <text x="600" y="284" text-anchor="middle" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="108" font-weight="900" letter-spacing="-4">vol</text>
+  <text x="600" y="355" text-anchor="middle" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800">= 意志</text>
+  <text x="600" y="420" text-anchor="middle" fill="white" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">volunteer</text>
+  <text x="600" y="466" text-anchor="middle" fill="white" opacity="0.82" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">voluntary · benevolent · malevolent</text>
+  <text x="72" y="82" fill="white" opacity="0.78" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="5">WORD PLANET MEMORY CARD</text>
+</svg>

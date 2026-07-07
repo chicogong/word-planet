@@ -1,7 +1,11 @@
 {
   "id": "mal",
   "root": "mal",
-  "meaning": ["坏", "恶", "不良"],
+  "meaning": [
+    "坏",
+    "恶",
+    "不良"
+  ],
   "origin": "From Latin malus, meaning bad, evil, or harmful.",
   "level": "高中",
   "ageRange": "15-18岁",
@@ -11,43 +15,92 @@
       "word": "malice",
       "meaning": "恶意，怨恨",
       "breakdown": [
-        {"text": "mal", "meaning": "坏，恶", "type": "root"},
-        {"text": "ice", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "mal",
+          "meaning": "坏，恶",
+          "type": "root"
+        },
+        {
+          "text": "ice",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "malfunction",
       "meaning": "故障，失灵",
       "breakdown": [
-        {"text": "mal", "meaning": "坏，不良", "type": "prefix"},
-        {"text": "function", "meaning": "功能，运转", "type": "root"}
+        {
+          "text": "mal",
+          "meaning": "坏，不良",
+          "type": "prefix"
+        },
+        {
+          "text": "function",
+          "meaning": "功能，运转",
+          "type": "root"
+        }
       ]
     },
     {
       "word": "malign",
       "meaning": "恶意的，诽谤",
       "breakdown": [
-        {"text": "mal", "meaning": "坏，恶", "type": "root"},
-        {"text": "ign", "meaning": "形容词/动词后缀", "type": "suffix"}
+        {
+          "text": "mal",
+          "meaning": "坏，恶",
+          "type": "root"
+        },
+        {
+          "text": "ign",
+          "meaning": "形容词/动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "malevolent",
       "meaning": "恶意的，恶毒的",
       "breakdown": [
-        {"text": "mal", "meaning": "坏，恶", "type": "root"},
-        {"text": "e", "meaning": "连接字母", "type": "connector"},
-        {"text": "vol", "meaning": "意愿", "type": "root"},
-        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "mal",
+          "meaning": "坏，恶",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "vol",
+          "meaning": "意愿",
+          "type": "root"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "malnutrition",
       "meaning": "营养不良",
       "breakdown": [
-        {"text": "mal", "meaning": "不良，坏", "type": "prefix"},
-        {"text": "nutrition", "meaning": "营养", "type": "root"}
+        {
+          "text": "mal",
+          "meaning": "不良，坏",
+          "type": "prefix"
+        },
+        {
+          "text": "nutrition",
+          "meaning": "营养",
+          "type": "root"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/mal.svg"
 }

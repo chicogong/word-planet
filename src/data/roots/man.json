@@ -104,5 +104,6 @@
   "id": "man",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'man' 表示'手'，来自 manus。manual 是用手做的，manufacture 原本是用手制造。看到 man，就想象一双手正在操作。"
+  "story": "词根 'man' 表示'手'，来自 manus。manual 是用手做的，manufacture 原本是用手制造。看到 man，就想象一双手正在操作。",
+  "imageUrl": "/generated/root-images/man.svg"
 }

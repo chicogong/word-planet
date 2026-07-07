@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="pneumo / pneumon visual memory card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="52%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="white" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.38"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="985" cy="95" r="210" fill="white" opacity="0.18"/>
+  <circle cx="190" cy="575" r="250" fill="#0f172a" opacity="0.2"/>
+  <circle cx="116" cy="597" r="2" fill="white" opacity="0.32"/>
+    <circle cx="153" cy="90" r="3" fill="white" opacity="0.32"/>
+    <circle cx="190" cy="143" r="4" fill="white" opacity="0.32"/>
+    <circle cx="227" cy="196" r="5" fill="white" opacity="0.32"/>
+    <circle cx="264" cy="249" r="2" fill="white" opacity="0.32"/>
+    <circle cx="301" cy="302" r="3" fill="white" opacity="0.32"/>
+    <circle cx="338" cy="355" r="4" fill="white" opacity="0.32"/>
+    <circle cx="375" cy="408" r="5" fill="white" opacity="0.32"/>
+    <circle cx="412" cy="461" r="2" fill="white" opacity="0.32"/>
+    <circle cx="449" cy="514" r="3" fill="white" opacity="0.32"/>
+    <circle cx="869" cy="394" r="3" fill="white" opacity="0.32"/>
+    <circle cx="906" cy="447" r="4" fill="white" opacity="0.32"/>
+    <circle cx="943" cy="500" r="5" fill="white" opacity="0.32"/>
+    <circle cx="980" cy="553" r="2" fill="white" opacity="0.32"/>
+    <circle cx="1017" cy="606" r="3" fill="white" opacity="0.32"/>
+    <circle cx="1054" cy="99" r="4" fill="white" opacity="0.32"/>
+    <circle cx="1091" cy="152" r="5" fill="white" opacity="0.32"/>
+    <circle cx="1128" cy="205" r="2" fill="white" opacity="0.32"/>
+  <ellipse cx="600" cy="348" rx="390" ry="92" fill="none" stroke="white" stroke-width="5" opacity="0.34" transform="rotate(-9 600 348)"/>
+  <circle cx="600" cy="312" r="184" fill="url(#planet)" stroke="white" stroke-width="8" opacity="0.98"/>
+  <text x="600" y="284" text-anchor="middle" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="108" font-weight="900" letter-spacing="-4">pneumo / pneumon</text>
+  <text x="600" y="355" text-anchor="middle" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800">= 空气</text>
+  <text x="600" y="420" text-anchor="middle" fill="white" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">pneumonia</text>
+  <text x="600" y="466" text-anchor="middle" fill="white" opacity="0.82" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">pneumonic · pneumonitis · pneumothorax</text>
+  <text x="72" y="82" fill="white" opacity="0.78" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="5">WORD PLANET MEMORY CARD</text>
+</svg>

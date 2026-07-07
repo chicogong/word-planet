@@ -1,7 +1,9 @@
 {
   "id": "mort",
   "root": "mort",
-  "meaning": ["死亡"],
+  "meaning": [
+    "死亡"
+  ],
   "origin": "From Latin mors, mortis, meaning death.",
   "level": "高中",
   "ageRange": "15-18岁",
@@ -11,42 +13,87 @@
       "word": "mortal",
       "meaning": "凡人的，终有一死的",
       "breakdown": [
-        {"text": "mort", "meaning": "死亡", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "mort",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "immortal",
       "meaning": "不朽的，长生不老的",
       "breakdown": [
-        {"text": "im", "meaning": "不", "type": "prefix"},
-        {"text": "mort", "meaning": "死亡", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "im",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "mort",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mortuary",
       "meaning": "停尸房，殡仪馆",
       "breakdown": [
-        {"text": "mort", "meaning": "死亡", "type": "root"},
-        {"text": "uary", "meaning": "名词后缀，表示场所", "type": "suffix"}
+        {
+          "text": "mort",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "uary",
+          "meaning": "名词后缀，表示场所",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mortify",
       "meaning": "使受辱，使羞愧",
       "breakdown": [
-        {"text": "mort", "meaning": "死亡（引申为强烈压抑或羞辱）", "type": "root"},
-        {"text": "ify", "meaning": "动词后缀，表示使...", "type": "suffix"}
+        {
+          "text": "mort",
+          "meaning": "死亡（引申为强烈压抑或羞辱）",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mortality",
       "meaning": "死亡率，必死性",
       "breakdown": [
-        {"text": "mort", "meaning": "死亡", "type": "root"},
-        {"text": "ality", "meaning": "名词后缀，表示状态或性质", "type": "suffix"}
+        {
+          "text": "mort",
+          "meaning": "死亡",
+          "type": "root"
+        },
+        {
+          "text": "ality",
+          "meaning": "名词后缀，表示状态或性质",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/mort.svg"
 }

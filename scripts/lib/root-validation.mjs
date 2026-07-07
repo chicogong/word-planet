@@ -123,6 +123,21 @@ export function validateRootData(data, options = {}) {
     add(warnings, 'missing_age_range', "Missing optional 'ageRange'.");
   }
 
+  if (data.imagePrompt !== undefined && (typeof data.imagePrompt !== 'string' || !data.imagePrompt.trim())) {
+    add(warnings, 'invalid_image_prompt', "Optional 'imagePrompt' should be a non-empty string.");
+  }
+
+  if (data.imageUrl !== undefined) {
+    if (typeof data.imageUrl !== 'string' || !data.imageUrl.startsWith('/')) {
+      add(warnings, 'invalid_image_url', "Optional 'imageUrl' should be a root-relative public path.");
+    } else if (options.checkImageFiles) {
+      const imagePath = path.join(process.cwd(), 'public', data.imageUrl.replace(/^\//, ''));
+      if (!fs.existsSync(imagePath)) {
+        add(errors, 'missing_image_file', `imageUrl points to a missing file: ${data.imageUrl}`);
+      }
+    }
+  }
+
   if (!Array.isArray(data.derivatives)) {
     add(errors, 'missing_derivatives', "Missing 'derivatives' array.");
     return { errors, warnings };

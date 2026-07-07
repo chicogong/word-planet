@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, ChevronLeft, Network, Search } from "lucide-react";
+import { ArrowRight, ChevronLeft, Network } from "lucide-react";
 import { getDuplicateDerivativeGroups } from "@/lib/roots";
+import { DerivativeIndexExplorer } from "@/components/DerivativeIndexExplorer";
 
 export const metadata: Metadata = {
   title: "多词根词库 - Word Planet",
@@ -74,33 +75,7 @@ export default function DerivativesIndexPage() {
           </section>
         ) : null}
 
-        <section className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm md:p-6">
-          <div className="mb-5 flex items-center gap-2 text-sm font-bold uppercase tracking-[0.18em] text-slate-400">
-            <Search size={16} />
-            全部多词根派生词
-          </div>
-          <div className="grid gap-3 md:grid-cols-2">
-            {groups.map((group) => (
-              <Link
-                key={group.word}
-                href={`/derivatives/${group.word}`}
-                className="group flex flex-col gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-4 transition-all hover:border-amber-200 hover:bg-amber-50/70 md:flex-row md:items-center md:justify-between"
-              >
-                <div>
-                  <div className="font-mono text-xl font-black text-slate-900 group-hover:text-amber-800">{group.word}</div>
-                  <div className="mt-1 text-sm text-slate-500">连接 {group.roots.length} 个词根视角</div>
-                </div>
-                <div className="flex flex-wrap gap-2 md:justify-end">
-                  {group.roots.map((root) => (
-                    <span key={root.id} className="rounded-full border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 group-hover:border-amber-200 group-hover:text-amber-700">
-                      {root.root}
-                    </span>
-                  ))}
-                </div>
-              </Link>
-            ))}
-          </div>
-        </section>
+        <DerivativeIndexExplorer groups={groups} />
       </main>
     </div>
   );

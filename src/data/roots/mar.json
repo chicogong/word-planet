@@ -5,7 +5,9 @@
     "mari",
     "mare"
   ],
-  "meaning": ["海"],
+  "meaning": [
+    "海"
+  ],
   "origin": "From Latin mare, meaning sea; mari- appears in marine and maritime words.",
   "level": "初中",
   "ageRange": "12-15岁",
@@ -15,44 +17,97 @@
       "word": "marine",
       "meaning": "海洋的，海产的",
       "breakdown": [
-        {"text": "mar", "meaning": "海", "type": "root"},
-        {"text": "ine", "meaning": "形容词后缀，属于...的", "type": "suffix"}
+        {
+          "text": "mar",
+          "meaning": "海",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "形容词后缀，属于...的",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "submarine",
       "meaning": "潜水艇，海下的",
       "breakdown": [
-        {"text": "sub", "meaning": "在...下面", "type": "prefix"},
-        {"text": "mar", "meaning": "海", "type": "root"},
-        {"text": "ine", "meaning": "名词/形容词后缀", "type": "suffix"}
+        {
+          "text": "sub",
+          "meaning": "在...下面",
+          "type": "prefix"
+        },
+        {
+          "text": "mar",
+          "meaning": "海",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "名词/形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mariner",
       "meaning": "水手，海员",
       "breakdown": [
-        {"text": "mar", "meaning": "海", "type": "root"},
-        {"text": "in", "meaning": "连接成分", "type": "connector"},
-        {"text": "er", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "mar",
+          "meaning": "海",
+          "type": "root"
+        },
+        {
+          "text": "in",
+          "meaning": "连接成分",
+          "type": "connector"
+        },
+        {
+          "text": "er",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "maritime",
       "meaning": "海事的，海运的",
       "breakdown": [
-        {"text": "mari", "meaning": "海", "type": "root"},
-        {"text": "time", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "mari",
+          "meaning": "海",
+          "type": "root"
+        },
+        {
+          "text": "time",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "aquamarine",
       "meaning": "海蓝宝石；海蓝色",
       "breakdown": [
-        {"text": "aqua", "meaning": "水", "type": "root"},
-        {"text": "mar", "meaning": "海", "type": "root"},
-        {"text": "ine", "meaning": "形容词/名词后缀", "type": "suffix"}
+        {
+          "text": "aqua",
+          "meaning": "水",
+          "type": "root"
+        },
+        {
+          "text": "mar",
+          "meaning": "海",
+          "type": "root"
+        },
+        {
+          "text": "ine",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/mar.svg"
 }

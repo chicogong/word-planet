@@ -4,7 +4,10 @@
   "aliases": [
     "mutat"
   ],
-  "meaning": ["改变", "交换"],
+  "meaning": [
+    "改变",
+    "交换"
+  ],
   "origin": "From Latin mutare, meaning to change or exchange.",
   "level": "高中",
   "ageRange": "15-18岁",
@@ -14,43 +17,92 @@
       "word": "mutate",
       "meaning": "突变，变化",
       "breakdown": [
-        {"text": "mut", "meaning": "改变", "type": "root"},
-        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "mut",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mutation",
       "meaning": "突变，变异",
       "breakdown": [
-        {"text": "mut", "meaning": "改变", "type": "root"},
-        {"text": "ation", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "mut",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "ation",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "commute",
       "meaning": "通勤，交换，减刑",
       "breakdown": [
-        {"text": "com", "meaning": "共同，强调", "type": "prefix"},
-        {"text": "mut", "meaning": "交换，改变", "type": "root"},
-        {"text": "e", "meaning": "后缀", "type": "suffix"}
+        {
+          "text": "com",
+          "meaning": "共同，强调",
+          "type": "prefix"
+        },
+        {
+          "text": "mut",
+          "meaning": "交换，改变",
+          "type": "root"
+        },
+        {
+          "text": "e",
+          "meaning": "后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "immutable",
       "meaning": "不可改变的",
       "breakdown": [
-        {"text": "im", "meaning": "不", "type": "prefix"},
-        {"text": "mut", "meaning": "改变", "type": "root"},
-        {"text": "able", "meaning": "形容词后缀，能够...的", "type": "suffix"}
+        {
+          "text": "im",
+          "meaning": "不",
+          "type": "prefix"
+        },
+        {
+          "text": "mut",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能够...的",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mutable",
       "meaning": "可改变的",
       "breakdown": [
-        {"text": "mut", "meaning": "改变", "type": "root"},
-        {"text": "able", "meaning": "形容词后缀，能够...的", "type": "suffix"}
+        {
+          "text": "mut",
+          "meaning": "改变",
+          "type": "root"
+        },
+        {
+          "text": "able",
+          "meaning": "形容词后缀，能够...的",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/mut.svg"
 }

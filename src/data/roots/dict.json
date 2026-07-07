@@ -94,5 +94,6 @@
   "id": "dict",
   "level": "高中",
   "ageRange": "15-18岁",
-  "story": "词根 'dict' 是 dic 的变体，也表示'说、宣布'。dictionary 收集词语，dictation 是听写，prediction 是预测。它提醒我们，很多英语词都和'说出来的话'有关。"
+  "story": "词根 'dict' 是 dic 的变体，也表示'说、宣布'。dictionary 收集词语，dictation 是听写，prediction 是预测。它提醒我们，很多英语词都和'说出来的话'有关。",
+  "imageUrl": "/generated/root-images/dict.svg"
 }

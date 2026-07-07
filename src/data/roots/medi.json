@@ -4,7 +4,9 @@
   "aliases": [
     "med"
   ],
-  "meaning": ["中间"],
+  "meaning": [
+    "中间"
+  ],
   "origin": "From Latin medius, meaning middle or in the middle.",
   "level": "初中",
   "ageRange": "12-15岁",
@@ -14,44 +16,97 @@
       "word": "medium",
       "meaning": "媒介，中等的",
       "breakdown": [
-        {"text": "medi", "meaning": "中间", "type": "root"},
-        {"text": "um", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "medi",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "um",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "immediate",
       "meaning": "立即的，直接的",
       "breakdown": [
-        {"text": "im", "meaning": "无，没有", "type": "prefix"},
-        {"text": "medi", "meaning": "中间，媒介", "type": "root"},
-        {"text": "ate", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "im",
+          "meaning": "无，没有",
+          "type": "prefix"
+        },
+        {
+          "text": "medi",
+          "meaning": "中间，媒介",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "intermediate",
       "meaning": "中间的，中级的",
       "breakdown": [
-        {"text": "inter", "meaning": "在...之间", "type": "prefix"},
-        {"text": "medi", "meaning": "中间", "type": "root"},
-        {"text": "ate", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "inter",
+          "meaning": "在...之间",
+          "type": "prefix"
+        },
+        {
+          "text": "medi",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "medieval",
       "meaning": "中世纪的",
       "breakdown": [
-        {"text": "medi", "meaning": "中间", "type": "root"},
-        {"text": "ev", "meaning": "时代，年龄", "type": "root"},
-        {"text": "al", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "medi",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "ev",
+          "meaning": "时代，年龄",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "mediate",
       "meaning": "调解，居中斡旋",
       "breakdown": [
-        {"text": "medi", "meaning": "中间", "type": "root"},
-        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "medi",
+          "meaning": "中间",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/medi.svg"
 }

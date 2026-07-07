@@ -1,7 +1,10 @@
 {
   "id": "mon",
   "root": "mon",
-  "meaning": ["警告", "提醒"],
+  "meaning": [
+    "警告",
+    "提醒"
+  ],
   "origin": "From Latin monere, meaning to warn, advise, or remind.",
   "level": "高中",
   "ageRange": "15-18岁",
@@ -11,44 +14,97 @@
       "word": "monitor",
       "meaning": "监视器，班长，监督",
       "breakdown": [
-        {"text": "mon", "meaning": "警告，提醒", "type": "root"},
-        {"text": "itor", "meaning": "名词后缀，表示人或物", "type": "suffix"}
+        {
+          "text": "mon",
+          "meaning": "警告，提醒",
+          "type": "root"
+        },
+        {
+          "text": "itor",
+          "meaning": "名词后缀，表示人或物",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "monument",
       "meaning": "纪念碑，纪念物",
       "breakdown": [
-        {"text": "mon", "meaning": "提醒", "type": "root"},
-        {"text": "u", "meaning": "连接字母", "type": "connector"},
-        {"text": "ment", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "mon",
+          "meaning": "提醒",
+          "type": "root"
+        },
+        {
+          "text": "u",
+          "meaning": "连接字母",
+          "type": "connector"
+        },
+        {
+          "text": "ment",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "admonish",
       "meaning": "劝告，训诫",
       "breakdown": [
-        {"text": "ad", "meaning": "加强语气", "type": "prefix"},
-        {"text": "mon", "meaning": "警告", "type": "root"},
-        {"text": "ish", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "ad",
+          "meaning": "加强语气",
+          "type": "prefix"
+        },
+        {
+          "text": "mon",
+          "meaning": "警告",
+          "type": "root"
+        },
+        {
+          "text": "ish",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "premonition",
       "meaning": "预感，预兆",
       "breakdown": [
-        {"text": "pre", "meaning": "在...之前", "type": "prefix"},
-        {"text": "mon", "meaning": "警告", "type": "root"},
-        {"text": "ition", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "pre",
+          "meaning": "在...之前",
+          "type": "prefix"
+        },
+        {
+          "text": "mon",
+          "meaning": "警告",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "monition",
       "meaning": "警告，告诫",
       "breakdown": [
-        {"text": "mon", "meaning": "警告，提醒", "type": "root"},
-        {"text": "ition", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "mon",
+          "meaning": "警告，提醒",
+          "type": "root"
+        },
+        {
+          "text": "ition",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/mon.svg"
 }

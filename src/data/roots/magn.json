@@ -1,7 +1,10 @@
 {
   "id": "magn",
   "root": "magn",
-  "meaning": ["大", "伟大"],
+  "meaning": [
+    "大",
+    "伟大"
+  ],
   "origin": "From Latin magnus, meaning great or large.",
   "level": "初中",
   "ageRange": "12-15岁",
@@ -11,43 +14,92 @@
       "word": "magnify",
       "meaning": "放大，夸大",
       "breakdown": [
-        {"text": "magn", "meaning": "大", "type": "root"},
-        {"text": "ify", "meaning": "动词后缀，表示使...", "type": "suffix"}
+        {
+          "text": "magn",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "ify",
+          "meaning": "动词后缀，表示使...",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "magnificent",
       "meaning": "宏伟的，壮丽的",
       "breakdown": [
-        {"text": "magn", "meaning": "大", "type": "root"},
-        {"text": "ific", "meaning": "产生...的", "type": "suffix"},
-        {"text": "ent", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "magn",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "ific",
+          "meaning": "产生...的",
+          "type": "suffix"
+        },
+        {
+          "text": "ent",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "magnitude",
       "meaning": "巨大，重要性",
       "breakdown": [
-        {"text": "magn", "meaning": "大", "type": "root"},
-        {"text": "itude", "meaning": "名词后缀，表示状态", "type": "suffix"}
+        {
+          "text": "magn",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "itude",
+          "meaning": "名词后缀，表示状态",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "magnate",
       "meaning": "巨头，大亨",
       "breakdown": [
-        {"text": "magn", "meaning": "大", "type": "root"},
-        {"text": "ate", "meaning": "名词后缀，表示人", "type": "suffix"}
+        {
+          "text": "magn",
+          "meaning": "大",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "名词后缀，表示人",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "magnanimous",
       "meaning": "宽宏大量的",
       "breakdown": [
-        {"text": "magn", "meaning": "大，伟大", "type": "root"},
-        {"text": "anim", "meaning": "心，精神", "type": "root"},
-        {"text": "ous", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "magn",
+          "meaning": "大，伟大",
+          "type": "root"
+        },
+        {
+          "text": "anim",
+          "meaning": "心，精神",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/magn.svg"
 }

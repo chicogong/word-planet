@@ -4,7 +4,9 @@
   "aliases": [
     "numer"
   ],
-  "meaning": ["数字"],
+  "meaning": [
+    "数字"
+  ],
   "origin": "From Latin numerus, meaning number.",
   "level": "初中",
   "ageRange": "12-15岁",
@@ -14,42 +16,87 @@
       "word": "number",
       "meaning": "数字，号码",
       "breakdown": [
-        {"text": "num", "meaning": "数字", "type": "root"},
-        {"text": "ber", "meaning": "名词后缀", "type": "suffix"}
+        {
+          "text": "num",
+          "meaning": "数字",
+          "type": "root"
+        },
+        {
+          "text": "ber",
+          "meaning": "名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "numeral",
       "meaning": "数字的，数词",
       "breakdown": [
-        {"text": "numer", "meaning": "数字", "type": "root"},
-        {"text": "al", "meaning": "形容词/名词后缀", "type": "suffix"}
+        {
+          "text": "numer",
+          "meaning": "数字",
+          "type": "root"
+        },
+        {
+          "text": "al",
+          "meaning": "形容词/名词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "numerous",
       "meaning": "许多的，无数的",
       "breakdown": [
-        {"text": "numer", "meaning": "数字", "type": "root"},
-        {"text": "ous", "meaning": "形容词后缀，多...的", "type": "suffix"}
+        {
+          "text": "numer",
+          "meaning": "数字",
+          "type": "root"
+        },
+        {
+          "text": "ous",
+          "meaning": "形容词后缀，多...的",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "enumerate",
       "meaning": "列举，枚举",
       "breakdown": [
-        {"text": "e", "meaning": "出", "type": "prefix"},
-        {"text": "numer", "meaning": "数字", "type": "root"},
-        {"text": "ate", "meaning": "动词后缀", "type": "suffix"}
+        {
+          "text": "e",
+          "meaning": "出",
+          "type": "prefix"
+        },
+        {
+          "text": "numer",
+          "meaning": "数字",
+          "type": "root"
+        },
+        {
+          "text": "ate",
+          "meaning": "动词后缀",
+          "type": "suffix"
+        }
       ]
     },
     {
       "word": "numerical",
       "meaning": "数字的，数值的",
       "breakdown": [
-        {"text": "numer", "meaning": "数字", "type": "root"},
-        {"text": "ical", "meaning": "形容词后缀", "type": "suffix"}
+        {
+          "text": "numer",
+          "meaning": "数字",
+          "type": "root"
+        },
+        {
+          "text": "ical",
+          "meaning": "形容词后缀",
+          "type": "suffix"
+        }
       ]
     }
-  ]
+  ],
+  "imageUrl": "/generated/root-images/num.svg"
 }

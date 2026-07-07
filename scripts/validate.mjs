@@ -5,6 +5,7 @@ const args = process.argv.slice(2);
 const strict = args.includes('--strict');
 const json = args.includes('--json');
 const failOnWarnings = args.includes('--fail-on-warnings');
+const checkImageFiles = args.includes('--check-images');
 const showDuplicates = args.includes('--show-duplicates') || args.includes('--duplicates=details');
 const hideDuplicates = args.includes('--hide-duplicates') || args.includes('--duplicates=none');
 const fileArg = args.find(arg => arg.startsWith('--file='));
@@ -12,10 +13,10 @@ const rootsDir = process.env.ROOT_OUTPUT_DIR || path.join(process.cwd(), 'src/da
 
 const validation = fileArg
   ? {
-      results: [{ file: path.basename(fileArg.slice('--file='.length)), ...validateRootFile(path.resolve(fileArg.slice('--file='.length)), { strictChinese: strict }) }],
+      results: [{ file: path.basename(fileArg.slice('--file='.length)), ...validateRootFile(path.resolve(fileArg.slice('--file='.length)), { strictChinese: strict, checkImageFiles }) }],
       summary: { duplicateDerivativeGroups: [] }
     }
-  : validateAllRoots(rootsDir, { strictChinese: strict });
+  : validateAllRoots(rootsDir, { strictChinese: strict, checkImageFiles });
 
 const { results, summary } = validation;
 
