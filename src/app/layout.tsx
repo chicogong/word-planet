@@ -37,6 +37,8 @@ export const metadata: Metadata = {
   },
 };
 
+import { AimakeOrbit } from "@/components/AimakeOrbit";
+
 export default function RootLayout({
   children,
 }: {
@@ -48,6 +50,7 @@ export default function RootLayout({
         className={`${inter.className} bg-slate-50 text-slate-800 antialiased selection:bg-teal-200`}
       >
         {children}
+        <AimakeOrbit />
       </body>
     </html>
   );

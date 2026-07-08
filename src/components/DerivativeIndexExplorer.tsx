@@ -12,13 +12,18 @@ interface DerivativeIndexExplorerProps {
 export function DerivativeIndexExplorer({ groups }: DerivativeIndexExplorerProps) {
   const [query, setQuery] = React.useState("");
   const [minimumRoots, setMinimumRoots] = React.useState(2);
+  const [sortBy, setSortBy] = React.useState<"alphabetical" | "connections">("alphabetical");
   const deferredQuery = React.useDeferredValue(query.trim().toLowerCase());
 
-  const filteredGroups = groups.filter((group) => {
-    if (group.roots.length < minimumRoots) return false;
-    if (!deferredQuery) return true;
-    return group.word.includes(deferredQuery) || group.roots.some((root) => root.root.toLowerCase().includes(deferredQuery));
-  });
+  const filteredGroups = groups
+    .filter((group) => {
+      if (group.roots.length < minimumRoots) return false;
+      if (!deferredQuery) return true;
+      return group.word.includes(deferredQuery) || group.roots.some((root) => root.root.toLowerCase().includes(deferredQuery));
+    })
+    .sort((a, b) => sortBy === "connections"
+      ? b.roots.length - a.roots.length || a.word.localeCompare(b.word)
+      : a.word.localeCompare(b.word));
 
   return (
     <section className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-sm md:p-6">
@@ -52,6 +57,18 @@ export function DerivativeIndexExplorer({ groups }: DerivativeIndexExplorerProps
               <option value={4}>4</option>
             </select>
             个词根
+          </label>
+
+          <label className="flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-medium text-slate-600">
+            排序
+            <select
+              value={sortBy}
+              onChange={(event) => setSortBy(event.target.value as "alphabetical" | "connections")}
+              className="bg-transparent font-bold text-slate-900 outline-none"
+            >
+              <option value="alphabetical">按字母</option>
+              <option value="connections">按连接数</option>
+            </select>
           </label>
         </div>
       </div>

@@ -1,5 +1,7 @@
+"use client";
+
 import type { RootData } from "@/lib/roots";
-import { Image, Sparkles } from "lucide-react";
+import { Image, Sparkles, Volume2 } from "lucide-react";
 
 interface MemoryVisualCardProps {
   rootData: RootData;
@@ -28,6 +30,21 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
   const palette = palettes[hashText(rootData.id) % palettes.length];
   const prompt = rootData.imagePrompt || `A vivid educational memory card for the English root "${rootData.root}" meaning "${meaning}", featuring the word "${heroWord}", child-friendly, magical planet, clean typography, bright colors, no clutter`;
 
+  const speak = (text: string, e?: React.MouseEvent) => {
+    if (e) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+    if (typeof window !== "undefined" && window.speechSynthesis) {
+      // Cancel any ongoing speech so it doesn't queue up forever
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "en-US";
+      utterance.rate = 0.85; // slightly slower for kids
+      window.speechSynthesis.speak(utterance);
+    }
+  };
+
   return (
     <section className="relative z-10 mb-10 overflow-hidden rounded-3xl border border-white/70 bg-slate-950 text-white shadow-[0_24px_80px_-32px_rgba(15,23,42,0.7)]">
       <div className={`absolute inset-0 bg-gradient-to-br ${palette} opacity-80`} />
@@ -35,13 +52,22 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
       <div className="absolute -bottom-24 left-8 h-64 w-64 rounded-full bg-slate-950/30 blur-3xl" />
 
       <div className="relative grid gap-6 p-6 md:grid-cols-[1.1fr_0.9fr] md:p-8">
-        <div className="flex min-h-64 flex-col justify-between rounded-3xl border border-white/20 bg-white/15 p-6 backdrop-blur-md">
+        <div className="flex min-h-64 flex-col justify-between rounded-3xl border border-white/20 bg-white/15 p-6 ">
           <div>
             <div className="mb-4 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.24em] text-white/75">
               <Sparkles size={16} />
               视觉记忆卡
             </div>
-            <div className="text-6xl font-black tracking-tight md:text-7xl">{rootData.root}</div>
+            <div className="flex items-center gap-4">
+              <div className="text-6xl font-black tracking-tight md:text-7xl">{rootData.root}</div>
+              <button 
+                onClick={(e) => speak(rootData.root, e)}
+                className="w-12 h-12 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center transition-colors border border-white/30"
+                title="读音"
+              >
+                <Volume2 size={24} className="text-white" />
+              </button>
+            </div>
             <div className="mt-3 text-2xl font-semibold text-white/90">= {meaning}</div>
           </div>
 
@@ -54,7 +80,7 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
           </div>
         </div>
 
-        <div className="flex flex-col justify-between gap-4 rounded-3xl border border-white/20 bg-slate-950/35 p-6 backdrop-blur-md">
+        <div className="flex flex-col justify-between gap-4 rounded-3xl border border-white/20 bg-slate-950/35 p-6 ">
           {rootData.imageUrl ? (
             <div className="overflow-hidden rounded-3xl border border-white/20 bg-black/20">
               <img src={rootData.imageUrl} alt={`${rootData.root} visual memory card`} className="h-52 w-full object-cover" />
@@ -77,8 +103,15 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
 
           <div className="grid grid-cols-2 gap-3 text-sm">
             {rootData.derivatives.slice(0, 4).map(item => (
-              <div key={item.word} className="rounded-2xl bg-white/15 px-4 py-3">
-                <div className="font-bold">{item.word}</div>
+              <div 
+                key={item.word} 
+                onClick={(e) => speak(item.word, e)}
+                className="rounded-2xl bg-white/15 px-4 py-3 cursor-pointer hover:bg-white/25 transition-colors group relative"
+              >
+                <div className="flex items-center justify-between">
+                  <div className="font-bold">{item.word}</div>
+                  <Volume2 size={14} className="opacity-0 group-hover:opacity-100 transition-opacity text-white/80" />
+                </div>
                 <div className="mt-1 line-clamp-2 text-white/70">{item.meaning}</div>
               </div>
             ))}

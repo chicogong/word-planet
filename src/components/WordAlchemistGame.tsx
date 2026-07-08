@@ -55,6 +55,15 @@ export function WordAlchemistGame({ rootData }: Props) {
         colors: ['#14b8a6', '#0ea5e9', '#3b82f6']
       });
 
+      // Play pronunciation
+      if (typeof window !== "undefined" && window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(currentString);
+        utterance.lang = "en-US";
+        utterance.rate = 0.85;
+        window.speechSynthesis.speak(utterance);
+      }
+
       // Move to next word after delay
       setTimeout(() => {
         if (currentWordIndex < words.length - 1) {

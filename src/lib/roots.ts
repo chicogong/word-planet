@@ -30,6 +30,9 @@ export interface RootData {
 }
 
 const ROOTS_DIR = path.join(process.cwd(), 'src/data/roots');
+let cachedRootIds: string[] | null = null;
+let cachedRootsData: RootData[] | null = null;
+let cachedDuplicateDerivativeGroups: DuplicateDerivativeGroup[] | null = null;
 
 export function getRootData(id: string): RootData | null {
   try {
@@ -46,12 +49,15 @@ export function getRootData(id: string): RootData | null {
 }
 
 export function getAllRootIds(): string[] {
+  if (cachedRootIds) return cachedRootIds;
+
   try {
     if (!fs.existsSync(ROOTS_DIR)) return [];
     const fileNames = fs.readdirSync(ROOTS_DIR);
-    return fileNames
+    cachedRootIds = fileNames
       .filter((fileName) => fileName.endsWith('.json'))
       .map((fileName) => fileName.replace(/\.json$/, ''));
+    return cachedRootIds;
   } catch (error) {
     console.error('Error reading roots directory:', error);
     return [];
@@ -59,9 +65,12 @@ export function getAllRootIds(): string[] {
 }
 
 export function getAllRootsData(): RootData[] {
+  if (cachedRootsData) return cachedRootsData;
+
   const ids = getAllRootIds();
   const roots = ids.map(id => getRootData(id)).filter(Boolean) as RootData[];
-  return roots.sort((a, b) => a.id.localeCompare(b.id));
+  cachedRootsData = roots.sort((a, b) => a.id.localeCompare(b.id));
+  return cachedRootsData;
 }
 
 export function getDerivativeSlug(value: string) {
@@ -102,6 +111,8 @@ export interface DerivativeRootEntry extends DerivativeCrossReference {
 }
 
 export function getDuplicateDerivativeGroups(): DuplicateDerivativeGroup[] {
+  if (cachedDuplicateDerivativeGroups) return cachedDuplicateDerivativeGroups;
+
   const groups = new Map<string, DerivativeCrossReference[]>();
 
   for (const root of getAllRootsData()) {
@@ -117,10 +128,11 @@ export function getDuplicateDerivativeGroups(): DuplicateDerivativeGroup[] {
     }
   }
 
-  return Array.from(groups.entries())
+  cachedDuplicateDerivativeGroups = Array.from(groups.entries())
     .filter(([, roots]) => roots.length > 1)
     .map(([word, roots]) => ({ word, roots }))
     .sort((a, b) => a.word.localeCompare(b.word));
+  return cachedDuplicateDerivativeGroups;
 }
 
 export function getDerivativeRootEntries(word: string): DerivativeRootEntry[] {

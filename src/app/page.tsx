@@ -6,6 +6,7 @@ import { LightUpButton } from "@/components/LightUpButton";
 import { MyUniverse } from "@/components/MyUniverse";
 import { RootGalaxy } from "@/components/RootGalaxy";
 import { LiveSearchBar } from "@/components/LiveSearchBar";
+import { BackpackWidget } from "@/components/BackpackWidget";
 
 // Server Component for handling search params
 export default async function Home({
@@ -34,7 +35,7 @@ export default async function Home({
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-teal-200">
       {/* Header / Nav */}
-      <header className="sticky top-0 z-10 bg-white/80 backdrop-blur-md border-b border-slate-200">
+      <header className="sticky top-0 z-10 bg-white/80  border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-full bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center text-white font-bold text-lg shadow-sm">
@@ -48,6 +49,7 @@ export default async function Home({
             <a href="/derivatives" className="hover:text-amber-600 transition-colors flex items-center gap-1">
               多词根词库 <Network size={14} className="text-amber-500" />
             </a>
+            <BackpackWidget />
             <a href="https://aimake.cc" className="hover:text-teal-600 transition-colors flex items-center gap-1">
               爱创星球 · Aimake Universe <Stars size={14} className="text-yellow-400" />
             </a>

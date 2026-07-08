@@ -36,7 +36,7 @@ export default async function DerivativeDetailPage({ params }: PageProps) {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-amber-200">
-      <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/80 backdrop-blur-md">
+      <header className="sticky top-0 z-10 border-b border-slate-200 bg-white/80 ">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
           <Link href="/" className="flex items-center gap-1 font-medium text-slate-500 transition-colors hover:text-amber-600">
             <ChevronLeft size={18} />

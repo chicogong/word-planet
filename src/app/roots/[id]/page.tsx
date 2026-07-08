@@ -4,6 +4,7 @@ import { getRootData, getAllRootIds, getDerivativeCrossReferences, getDerivative
 import { LightUpButton } from "@/components/LightUpButton";
 import { WordAlchemistGame } from "@/components/WordAlchemistGame";
 import { MemoryVisualCard } from "@/components/MemoryVisualCard";
+import { DerivativeTargetHighlighter } from "@/components/DerivativeTargetHighlighter";
 import { ArrowRight, BookOpen, Compass, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { Metadata } from "next";
@@ -49,7 +50,8 @@ export default async function RootDetailPage({ params }: PageProps) {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans selection:bg-teal-200">
-      <header className="sticky top-0 z-10 bg-white/80 backdrop-blur-md border-b border-slate-200">
+      <DerivativeTargetHighlighter />
+      <header className="sticky top-0 z-10 bg-white/80  border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Link href="/" className="flex items-center gap-1 text-slate-500 hover:text-teal-600 transition-colors font-medium">
@@ -112,7 +114,7 @@ export default async function RootDetailPage({ params }: PageProps) {
             
             <div className="grid gap-4">
               {rootData.derivatives.map((item, i) => (
-                <div key={i} className="flex flex-col md:flex-row md:items-center p-5 md:p-6 rounded-2xl bg-white shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(20,184,166,0.15)] transition-all duration-300 border border-slate-100 hover:border-teal-100 group">
+                <div id={getDerivativeSlug(item.word)} key={i} className="scroll-mt-24 flex flex-col md:flex-row md:items-center p-5 md:p-6 rounded-2xl bg-white shadow-[0_2px_10px_-4px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_-4px_rgba(20,184,166,0.15)] transition-all duration-300 border border-slate-100 hover:border-teal-100 group">
                   <div className="w-full md:w-5/12 font-mono text-xl flex flex-wrap items-center gap-y-2 mb-3 md:mb-0">
                     {item.breakdown.map((part, pidx) => (
                       <span 
