@@ -1,42 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --word-paper: #eef5f3;
+  --word-ink: #102f3a;
+  --word-green: #007c6c;
+  --word-coral: #3157c8;
+  --word-yellow: #f0c84b;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html { scroll-behavior: smooth; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--word-paper);
+  color: var(--word-ink);
+  font-family: var(--font-inter), "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
-.custom-scrollbar::-webkit-scrollbar {
-  width: 6px;
-}
-.custom-scrollbar::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 10px;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(168, 85, 247, 0.4);
-  border-radius: 10px;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(168, 85, 247, 0.6);
+.font-editorial {
+  font-family: "Iowan Old Style", "Songti SC", "STSong", Georgia, serif;
 }
 
+.word-dissection {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #cfc7b8;
+  border-radius: 1.5rem;
+  background-color: #f8fbfa;
+  background-image: linear-gradient(#d6e4e2 1px, transparent 1px);
+  background-size: 100% 2rem;
+  padding: 1.5rem;
+  box-shadow: 10px 10px 0 #dcefe7;
+}
+
+.word-dissection::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 1.35rem;
+  width: 1px;
+  background: #91aaa7;
+}
+
+.morpheme { position: relative; z-index: 1; display: flex; min-width: 0; flex-direction: column; gap: 0.35rem; border-bottom: 4px solid; padding: 0.4rem 0.3rem 0.65rem; }
+.morpheme strong { overflow: hidden; text-overflow: ellipsis; font-family: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace; font-size: clamp(1rem, 4vw, 1.55rem); }
+.morpheme span { font-size: 0.7rem; font-weight: 700; color: #756f63; }
+.morpheme-prefix { border-color: #e6a84d; }
+.morpheme-root { border-color: var(--word-green); color: var(--word-green); }
+.morpheme-suffix { border-color: var(--word-coral); }
+
+.root-card { content-visibility: auto; contain-intrinsic-size: 60px; }
+
+.custom-scrollbar::-webkit-scrollbar { width: 6px; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #b7cfc6; border-radius: 999px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

@@ -124,33 +124,35 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
   };
 
   return (
-    <div ref={wrapperRef} className="relative max-w-xl mx-auto group mt-10 w-full z-50">
-      <div className="absolute inset-0 bg-teal-400/20 rounded-2xl blur-xl group-hover:bg-teal-400/30 transition-all duration-300"></div>
-      
+    <div ref={wrapperRef} className="relative mt-8 w-full max-w-xl z-30">
       <form 
         onSubmit={handleSubmit}
-        className={`relative flex items-center bg-white shadow-sm border transition-all
-          ${isFocused && query ? 'rounded-t-2xl border-teal-500 border-b-0' : 'rounded-2xl border-slate-200'}
-          focus-within:ring-2 focus-within:ring-teal-500/50
+        className={`relative flex items-center bg-white border-2 transition-[border-color,border-radius,box-shadow]
+          ${isFocused && query ? 'rounded-t-xl border-[var(--word-green)] border-b-0' : 'rounded-xl border-[#cfc7b8]'}
+          focus-within:border-[var(--word-green)] focus-within:shadow-[0_4px_0_#b7cfc6]
         `}
       >
-        <Search className="ml-4 text-slate-400 shrink-0" size={20} />
+        <Search className="ml-4 shrink-0 text-[#756f63]" size={20} aria-hidden="true" />
+        <label htmlFor="word-search" className="sr-only">搜索词根、单词或中文含义</label>
         <input 
+          id="word-search"
+          name="q"
           type="text" 
+          autoComplete="off"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           onFocus={() => setIsFocused(true)}
-          placeholder="搜索词根、派生词或中文，例如: struct, compose, 水..."
-          className="w-full px-4 py-4 outline-none text-slate-700 placeholder:text-slate-400 bg-transparent font-medium"
+          placeholder="例如：struct、compose、水…"
+          className="min-w-0 w-full bg-transparent px-3 py-4 font-medium text-[var(--word-ink)] outline-none placeholder:text-[#a59c8e]"
         />
-        <button type="submit" className="mr-2 px-6 py-2 bg-teal-600 hover:bg-teal-700 text-white font-medium rounded-xl transition-colors shrink-0">
-          探索
+        <button type="submit" className="mr-2 shrink-0 rounded-lg bg-[var(--word-green)] px-4 py-2.5 text-sm font-black text-white hover:bg-[#096552] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f6cf67] sm:px-6">
+          拆解
         </button>
       </form>
 
       {/* Autocomplete Dropdown */}
       {isFocused && query && (
-        <div className="absolute top-full left-0 right-0 bg-white border border-teal-500 border-t-0 rounded-b-2xl shadow-xl overflow-hidden divide-y divide-slate-100">
+        <div className="absolute left-0 right-0 top-full overflow-hidden rounded-b-xl border-2 border-t-0 border-[var(--word-green)] bg-white shadow-xl divide-y divide-[#e4ded2]">
           {matches.length > 0 ? (
             matches.map(match => (
               <Link

@@ -3,7 +3,7 @@ import { Inter } from "next/font/google";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -37,8 +37,6 @@ export const metadata: Metadata = {
   },
 };
 
-import { AimakeOrbit } from "@/components/AimakeOrbit";
-
 export default function RootLayout({
   children,
 }: {
@@ -47,10 +45,9 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <body
-        className={`${inter.className} bg-slate-50 text-slate-800 antialiased selection:bg-teal-200`}
+        className={`${inter.variable} antialiased`}
       >
         {children}
-        <AimakeOrbit />
       </body>
     </html>
   );

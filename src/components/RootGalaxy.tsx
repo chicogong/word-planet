@@ -1,110 +1,68 @@
-'use client';
+"use client";
 
-import React, { useMemo, useState } from 'react';
-import { useProgress } from '@/hooks/useProgress';
-import { Sparkles, Lock, CheckCircle2 } from 'lucide-react';
-import { RootData } from '@/lib/roots';
-import Link from 'next/link';
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { ArrowUpRight, Check, LibraryBig } from "lucide-react";
+import { useProgress } from "@/hooks/useProgress";
+import type { RootData } from "@/lib/roots";
 
 export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
   const { unlockedRoots, isLoaded } = useProgress();
-  const [filter, setFilter] = useState<'all' | 'unlocked'>('all');
+  const [filter, setFilter] = useState<"all" | "learned">("all");
   const [visibleCount, setVisibleCount] = useState(40);
-  const unlockedRootIds = useMemo(() => new Set(unlockedRoots), [unlockedRoots]);
+  const learnedIds = useMemo(() => new Set(unlockedRoots), [unlockedRoots]);
 
   if (!isLoaded) return null;
 
-  const filteredRoots = filter === 'unlocked'
-    ? allRoots.filter((root) => unlockedRootIds.has(root.id))
-    : allRoots;
-  const visibleRoots = filteredRoots.slice(0, visibleCount);
+  const roots = filter === "learned" ? allRoots.filter((root) => learnedIds.has(root.id)) : allRoots;
+  const visibleRoots = roots.slice(0, visibleCount);
 
-  function selectFilter(nextFilter: 'all' | 'unlocked') {
+  function selectFilter(nextFilter: "all" | "learned") {
     setFilter(nextFilter);
     setVisibleCount(40);
   }
 
   return (
-    <div className="w-full max-w-5xl mt-16 animate-in fade-in slide-in-from-bottom-8 duration-700">
-      <div className="flex items-center justify-between mb-8">
-        <h2 className="text-2xl font-black text-slate-800 flex items-center gap-2 tracking-tight">
-          <Sparkles className="text-teal-500" />
-          全宇宙词根星图
-        </h2>
-        <div className="flex gap-2 bg-slate-100 p-1 rounded-xl">
-          <button 
-            onClick={() => selectFilter('all')}
-            className={`px-4 py-1.5 rounded-lg text-sm font-bold transition-all ${filter === 'all' ? 'bg-white text-teal-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
-          >
-            全部 ({allRoots.length})
-          </button>
-          <button 
-            onClick={() => selectFilter('unlocked')}
-            className={`px-4 py-1.5 rounded-lg text-sm font-bold transition-all flex items-center gap-1 ${filter === 'unlocked' ? 'bg-white text-teal-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
-          >
-            <CheckCircle2 size={14} />
-            已点亮 ({unlockedRoots.length})
-          </button>
+    <section className="border-t border-[#d9d2c3] pt-14 sm:pt-20" aria-labelledby="root-directory">
+      <div className="mb-7 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+        <div>
+          <p className="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--word-green)]">
+            <LibraryBig size={15} aria-hidden="true" /> 词根目录
+          </p>
+          <h2 id="root-directory" className="font-editorial mt-2 text-3xl font-black sm:text-4xl">按字母浏览全部词根</h2>
+          <p className="mt-2 text-sm text-[#756f63]" aria-live="polite">显示 {Math.min(visibleCount, roots.length)} / {roots.length}</p>
+        </div>
+        <div className="flex w-fit rounded-xl border border-[#d9d2c3] bg-[#f3efe5] p-1" role="group" aria-label="筛选词根">
+          <button type="button" aria-pressed={filter === "all"} onClick={() => selectFilter("all")} className={`rounded-lg px-4 py-2 text-sm font-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)] ${filter === "all" ? "bg-white text-[var(--word-ink)] shadow-sm" : "text-[#756f63] hover:text-[var(--word-ink)]"}`}>全部 {allRoots.length}</button>
+          <button type="button" aria-pressed={filter === "learned"} onClick={() => selectFilter("learned")} className={`rounded-lg px-4 py-2 text-sm font-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)] ${filter === "learned" ? "bg-white text-[var(--word-ink)] shadow-sm" : "text-[#756f63] hover:text-[var(--word-ink)]"}`}>已标记 {unlockedRoots.length}</button>
         </div>
       </div>
 
-      <p className="mb-4 text-sm font-medium text-slate-500" aria-live="polite">
-        当前展示 {Math.min(visibleCount, filteredRoots.length)} / {filteredRoots.length} 个词根
-      </p>
-
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        {visibleRoots.map(root => {
-          const isUnlocked = unlockedRootIds.has(root.id);
-          return (
-            <Link 
-              key={root.id} 
-              href={`/roots/${root.id}`}
-              className={`
-                group relative flex flex-col items-center justify-center p-6 rounded-[1.5rem] border transition-all duration-300
-                ${isUnlocked 
-                  ? 'bg-white border-teal-100 shadow-sm hover:shadow-md hover:border-teal-300 hover:-translate-y-1' 
-                  : 'bg-slate-50 border-slate-100 opacity-70 hover:opacity-100 hover:border-slate-300'
-                }
-              `}
-            >
-              <div className={`w-12 h-12 rounded-full mb-3 flex items-center justify-center shadow-inner transition-colors ${isUnlocked ? 'bg-teal-50 text-teal-500 group-hover:bg-teal-100 group-hover:text-teal-600' : 'bg-slate-200 text-slate-400'}`}>
-                {isUnlocked ? <Sparkles size={20} /> : <Lock size={18} />}
-              </div>
-              <span className={`text-lg font-extrabold tracking-tight ${isUnlocked ? 'text-teal-700' : 'text-slate-500'}`}>
-                {root.root}
-              </span>
-              <span className="text-xs text-slate-400 font-medium text-center mt-1 line-clamp-1">
-                {root.meaning.join(", ")}
-              </span>
-              
-              {/* Optional level badge */}
-              {root.level && (
-                <span className="absolute top-3 right-3 text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-100 text-slate-400">
-                  {root.level}
+      {visibleRoots.length > 0 ? (
+        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {visibleRoots.map((root) => {
+            const isLearned = learnedIds.has(root.id);
+            return (
+              <Link key={root.id} href={`/roots/${root.id}`} className="root-card group flex min-w-0 items-center gap-3 rounded-xl border border-transparent px-4 py-3 hover:border-[#cfc7b8] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">
+                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg font-mono text-sm font-black ${isLearned ? "bg-[#dcefe7] text-[var(--word-green)]" : "bg-[#ede8dd] text-[#5f594f]"}`}>{isLearned ? <Check size={16} aria-hidden="true" /> : root.root.slice(0, 1)}</span>
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate font-mono text-base font-black">{root.root}</span>
+                  <span className="block truncate text-xs text-[#756f63]">{root.meaning.join("、")}</span>
                 </span>
-              )}
-            </Link>
-          );
-        })}
-      </div>
+                <ArrowUpRight size={15} className="shrink-0 text-[#a59c8e] group-hover:text-[var(--word-green)]" aria-hidden="true" />
+              </Link>
+            );
+          })}
+        </div>
+      ) : (
+        <div className="rounded-2xl border border-dashed border-[#cfc7b8] bg-[#f7f3e9] p-10 text-center text-sm text-[#756f63]">还没有标记过词根。先从上方推荐起点选择一个。</div>
+      )}
 
-      {visibleCount < filteredRoots.length ? (
+      {visibleCount < roots.length ? (
         <div className="mt-8 flex justify-center">
-          <button
-            type="button"
-            onClick={() => setVisibleCount((count) => count + 40)}
-            className="rounded-full border border-teal-200 bg-white px-6 py-3 text-sm font-bold text-teal-700 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
-          >
-            再看 40 个词根
-          </button>
+          <button type="button" onClick={() => setVisibleCount((count) => count + 40)} className="rounded-xl border border-[var(--word-ink)] bg-white px-5 py-3 text-sm font-black shadow-[0_3px_0_#bcb4a5] transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-[0_5px_0_#bcb4a5] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">再看 40 个词根</button>
         </div>
       ) : null}
-      
-      {filteredRoots.length === 0 && (
-        <div className="w-full py-16 text-center text-slate-400 bg-slate-50 border border-slate-100 rounded-3xl border-dashed">
-          这片星空暂时没有符合条件的星球。
-        </div>
-      )}
-    </div>
+    </section>
   );
 }
