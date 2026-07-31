@@ -5,7 +5,7 @@ import { useProgress } from '@/hooks/useProgress';
 import { Stars, CheckCircle2 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
-export function LightUpButton({ rootId, rootName }: { rootId: string; rootName: string }) {
+export function LightUpButton({ rootId }: { rootId: string }) {
   const { isUnlocked, unlockRoot, isLoaded } = useProgress();
   const [justUnlocked, setJustUnlocked] = useState(false);
 

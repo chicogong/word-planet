@@ -63,7 +63,7 @@ async function main() {
         await fs.access(filePath);
         console.log(`⏭️  Skipping ${fileBaseName}, already exists.`);
         continue;
-      } catch (e) {
+      } catch {
         // File doesn't exist, proceed
       }
 

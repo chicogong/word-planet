@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useProgress } from '@/hooks/useProgress';
 import { Sparkles, Lock, CheckCircle2 } from 'lucide-react';
 import { RootData } from '@/lib/roots';
@@ -8,15 +8,21 @@ import Link from 'next/link';
 
 export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
   const { unlockedRoots, isLoaded } = useProgress();
-  const [filter, setFilter] = useState<'all' | 'unlocked' | 'locked'>('all');
+  const [filter, setFilter] = useState<'all' | 'unlocked'>('all');
+  const [visibleCount, setVisibleCount] = useState(40);
+  const unlockedRootIds = useMemo(() => new Set(unlockedRoots), [unlockedRoots]);
 
   if (!isLoaded) return null;
 
-  const filteredRoots = allRoots.filter(root => {
-    if (filter === 'unlocked') return unlockedRoots.includes(root.id);
-    if (filter === 'locked') return !unlockedRoots.includes(root.id);
-    return true;
-  });
+  const filteredRoots = filter === 'unlocked'
+    ? allRoots.filter((root) => unlockedRootIds.has(root.id))
+    : allRoots;
+  const visibleRoots = filteredRoots.slice(0, visibleCount);
+
+  function selectFilter(nextFilter: 'all' | 'unlocked') {
+    setFilter(nextFilter);
+    setVisibleCount(40);
+  }
 
   return (
     <div className="w-full max-w-5xl mt-16 animate-in fade-in slide-in-from-bottom-8 duration-700">
@@ -27,13 +33,13 @@ export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
         </h2>
         <div className="flex gap-2 bg-slate-100 p-1 rounded-xl">
           <button 
-            onClick={() => setFilter('all')}
+            onClick={() => selectFilter('all')}
             className={`px-4 py-1.5 rounded-lg text-sm font-bold transition-all ${filter === 'all' ? 'bg-white text-teal-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
           >
             全部 ({allRoots.length})
           </button>
           <button 
-            onClick={() => setFilter('unlocked')}
+            onClick={() => selectFilter('unlocked')}
             className={`px-4 py-1.5 rounded-lg text-sm font-bold transition-all flex items-center gap-1 ${filter === 'unlocked' ? 'bg-white text-teal-600 shadow-sm' : 'text-slate-500 hover:text-slate-700'}`}
           >
             <CheckCircle2 size={14} />
@@ -42,9 +48,13 @@ export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
         </div>
       </div>
 
+      <p className="mb-4 text-sm font-medium text-slate-500" aria-live="polite">
+        当前展示 {Math.min(visibleCount, filteredRoots.length)} / {filteredRoots.length} 个词根
+      </p>
+
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        {filteredRoots.map(root => {
-          const isUnlocked = unlockedRoots.includes(root.id);
+        {visibleRoots.map(root => {
+          const isUnlocked = unlockedRootIds.has(root.id);
           return (
             <Link 
               key={root.id} 
@@ -77,6 +87,18 @@ export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
           );
         })}
       </div>
+
+      {visibleCount < filteredRoots.length ? (
+        <div className="mt-8 flex justify-center">
+          <button
+            type="button"
+            onClick={() => setVisibleCount((count) => count + 40)}
+            className="rounded-full border border-teal-200 bg-white px-6 py-3 text-sm font-bold text-teal-700 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-300 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-teal-200"
+          >
+            再看 40 个词根
+          </button>
+        </div>
+      ) : null}
       
       {filteredRoots.length === 0 && (
         <div className="w-full py-16 text-center text-slate-400 bg-slate-50 border border-slate-100 rounded-3xl border-dashed">

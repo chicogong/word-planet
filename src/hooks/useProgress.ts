@@ -1,32 +1,44 @@
-'use client';
-import { useState, useEffect } from 'react';
+"use client";
+
+import { useMemo, useSyncExternalStore } from "react";
+
+const STORAGE_KEY = "word-planet-progress";
+const PROGRESS_EVENT = "word-planet-progress-change";
+const EMPTY_PROGRESS = "[]";
+
+function subscribe(listener: () => void) {
+  window.addEventListener("storage", listener);
+  window.addEventListener(PROGRESS_EVENT, listener);
+  return () => {
+    window.removeEventListener("storage", listener);
+    window.removeEventListener(PROGRESS_EVENT, listener);
+  };
+}
+
+function getSnapshot() {
+  return localStorage.getItem(STORAGE_KEY) || EMPTY_PROGRESS;
+}
+
+function parseProgress(snapshot: string): string[] {
+  try {
+    const value = JSON.parse(snapshot) as unknown;
+    return Array.isArray(value) ? value.filter((item): item is string => typeof item === "string") : [];
+  } catch {
+    return [];
+  }
+}
 
 export function useProgress() {
-  const [unlockedRoots, setUnlockedRoots] = useState<string[]>([]);
-  const [isLoaded, setIsLoaded] = useState(false);
-
-  useEffect(() => {
-    const saved = localStorage.getItem('word-planet-progress');
-    if (saved) {
-      try {
-        setUnlockedRoots(JSON.parse(saved));
-      } catch (e) {
-        console.error('Failed to load progress', e);
-      }
-    }
-    setIsLoaded(true);
-  }, []);
+  const snapshot = useSyncExternalStore(subscribe, getSnapshot, () => EMPTY_PROGRESS);
+  const unlockedRoots = useMemo(() => parseProgress(snapshot), [snapshot]);
 
   const unlockRoot = (id: string) => {
-    setUnlockedRoots((prev) => {
-      if (prev.includes(id)) return prev;
-      const next = [...prev, id];
-      localStorage.setItem('word-planet-progress', JSON.stringify(next));
-      return next;
-    });
+    if (unlockedRoots.includes(id)) return;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify([...unlockedRoots, id]));
+    window.dispatchEvent(new Event(PROGRESS_EVENT));
   };
 
   const isUnlocked = (id: string) => unlockedRoots.includes(id);
 
-  return { unlockedRoots, unlockRoot, isUnlocked, isLoaded };
+  return { unlockedRoots, unlockRoot, isUnlocked, isLoaded: true };
 }

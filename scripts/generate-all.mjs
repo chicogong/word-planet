@@ -23,7 +23,7 @@ for (const root of allRoots) {
   console.log(`\nGenerating root: ${root}...`);
   try {
     execSync(`node scripts/build-planet.mjs ${root}`, { stdio: 'inherit' });
-  } catch (error) {
+  } catch {
     console.error(`Failed to generate root: ${root}`);
   }
 }

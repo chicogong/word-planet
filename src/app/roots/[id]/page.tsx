@@ -89,12 +89,12 @@ export default async function RootDetailPage({ params }: PageProps) {
               </div>
             </div>
             <div className="hidden md:block">
-              <LightUpButton rootId={rootData.id} rootName={rootData.root} />
+              <LightUpButton rootId={rootData.id} />
             </div>
           </header>
 
           <div className="md:hidden mb-8">
-            <LightUpButton rootId={rootData.id} rootName={rootData.root} />
+            <LightUpButton rootId={rootData.id} />
           </div>
 
           <div className="bg-slate-50/50 rounded-2xl p-6 mb-10 border border-slate-100 relative z-10">

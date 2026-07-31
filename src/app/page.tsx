@@ -1,7 +1,7 @@
 import React from "react";
 import { Stars, ArrowRight, BookOpen, Network } from "lucide-react";
-import { getRootData, getAllRootIds, getAllRootsData } from "@/lib/roots";
-import { redirect } from "next/navigation";
+import { getRootData, getAllRootsData } from "@/lib/roots";
+import Link from "next/link";
 import { LightUpButton } from "@/components/LightUpButton";
 import { MyUniverse } from "@/components/MyUniverse";
 import { RootGalaxy } from "@/components/RootGalaxy";
@@ -16,7 +16,6 @@ export default async function Home({
 }) {
   const query = (await searchParams).q?.toLowerCase() || "";
   const allRoots = getAllRootsData();
-  const totalRootsCount = allRoots.length;
   
   // Default to 'struct' if no query or if query not found
   let rootData = getRootData(query);
@@ -41,14 +40,14 @@ export default async function Home({
             <div className="w-8 h-8 rounded-full bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center text-white font-bold text-lg shadow-sm">
               W
             </div>
-            <a href="/" className="font-bold text-xl tracking-tight text-slate-800">
+            <Link href="/" className="font-bold text-xl tracking-tight text-slate-800">
               Word Planet
-            </a>
+            </Link>
           </div>
           <nav className="hidden md:flex gap-6 text-sm font-medium text-slate-600">
-            <a href="/derivatives" className="hover:text-amber-600 transition-colors flex items-center gap-1">
+            <Link href="/derivatives" className="hover:text-amber-600 transition-colors flex items-center gap-1">
               多词根词库 <Network size={14} className="text-amber-500" />
-            </a>
+            </Link>
             <BackpackWidget />
             <a href="https://aimake.cc" className="hover:text-teal-600 transition-colors flex items-center gap-1">
               爱创星球 · Aimake Universe <Stars size={14} className="text-yellow-400" />
@@ -75,14 +74,14 @@ export default async function Home({
           <LiveSearchBar allRoots={allRoots} initialQuery={query} />
 
           {!query ? (
-            <a
+            <Link
               href="/derivatives"
               className="mt-6 inline-flex items-center gap-2 rounded-full border border-amber-100 bg-white px-4 py-2 text-sm font-semibold text-amber-700 shadow-sm transition-all hover:border-amber-200 hover:bg-amber-50"
             >
               <Network size={16} />
               浏览多词根词库：同一个单词的多种拆解
               <ArrowRight size={15} />
-            </a>
+            </Link>
           ) : null}
 
           {notFound && (
@@ -93,7 +92,7 @@ export default async function Home({
         </div>
 
         {/* Dashboard */}
-        {!query && <MyUniverse totalRootsCount={totalRootsCount} />}
+        {!query && <MyUniverse />}
 
         {/* Dynamic Root Card */}
         {rootData && (
@@ -113,7 +112,7 @@ export default async function Home({
                   </span>
                 </div>
               </div>
-              <LightUpButton rootId={rootData.id} rootName={rootData.root} />
+              <LightUpButton rootId={rootData.id} />
             </div>
 
             <p className="text-slate-600 leading-relaxed mb-8 relative z-10 text-lg">

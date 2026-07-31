@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Reorder, motion, AnimatePresence } from "framer-motion";
 import confetti from "canvas-confetti";
 import { Play, CheckCircle2, RotateCcw } from "lucide-react";
@@ -10,75 +10,85 @@ interface Props {
   rootData: RootData;
 }
 
+type AlchemyPart = RootDerivative["breakdown"][number] & { id: string };
+
+function shuffledPartsFor(word: RootDerivative): AlchemyPart[] {
+  const parts = word.breakdown.map((part, index) => ({
+    ...part,
+    id: `${index}-${part.text}`,
+  }));
+  const shuffled = [...parts].sort(() => Math.random() - 0.5);
+  if (shuffled.length > 1 && shuffled.map((part) => part.text).join("") === word.word) {
+    shuffled.push(shuffled.shift() as AlchemyPart);
+  }
+  return shuffled;
+}
+
 export function WordAlchemistGame({ rootData }: Props) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
-  const [shuffledParts, setShuffledParts] = useState<{ id: string; text: string; type: string; meaning?: string }[]>([]);
+  const [shuffledParts, setShuffledParts] = useState<AlchemyPart[]>([]);
   const [isSuccess, setIsSuccess] = useState(false);
   const [score, setScore] = useState(0);
+  const nextWordTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const words = rootData.derivatives.filter(d => d.breakdown.length > 1);
+  const words = useMemo(
+    () => rootData.derivatives.filter((derivative) => derivative.breakdown.length > 1),
+    [rootData.derivatives],
+  );
   const currentWord = words[currentWordIndex];
 
-  // Initialize a new word
   useEffect(() => {
-    if (isPlaying && currentWord) {
-      // Create unique IDs for reorder
-      const parts = currentWord.breakdown.map((b, i) => ({
-        ...b,
-        id: `${i}-${b.text}`,
-      }));
-      
-      // Shuffle array securely
-      const shuffled = [...parts].sort(() => Math.random() - 0.5);
-      // Ensure it's actually shuffled so it's not solved immediately
-      if (shuffled.map(p => p.text).join("") === currentWord.word) {
-        shuffled.push(shuffled.shift()!);
-      }
-      setShuffledParts(shuffled);
-      setIsSuccess(false);
+    return () => {
+      if (nextWordTimer.current) clearTimeout(nextWordTimer.current);
+    };
+  }, []);
+
+  function startGame() {
+    setIsPlaying(true);
+    setCurrentWordIndex(0);
+    setScore(0);
+    setIsSuccess(false);
+    setShuffledParts(shuffledPartsFor(words[0]));
+  }
+
+  function handleReorder(parts: AlchemyPart[]) {
+    setShuffledParts(parts);
+    if (isSuccess || !currentWord) return;
+
+    const assembledWord = parts.map((part) => part.text).join("");
+    if (assembledWord !== currentWord.word) return;
+
+    setIsSuccess(true);
+    setScore((currentScore) => currentScore + 100);
+    confetti({
+      particleCount: 100,
+      spread: 70,
+      origin: { y: 0.6 },
+      colors: ["#14b8a6", "#0ea5e9", "#3b82f6"],
+    });
+
+    if (window.speechSynthesis) {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(assembledWord);
+      utterance.lang = "en-US";
+      utterance.rate = 0.85;
+      window.speechSynthesis.speak(utterance);
     }
-  }, [currentWordIndex, isPlaying, currentWord]);
 
-  // Check if solved
-  useEffect(() => {
-    if (!isPlaying || isSuccess || !currentWord) return;
-    
-    const currentString = shuffledParts.map(p => p.text).join("");
-    if (currentString === currentWord.word) {
-      setIsSuccess(true);
-      setScore(s => s + 100);
-      confetti({
-        particleCount: 100,
-        spread: 70,
-        origin: { y: 0.6 },
-        colors: ['#14b8a6', '#0ea5e9', '#3b82f6']
-      });
-
-      // Play pronunciation
-      if (typeof window !== "undefined" && window.speechSynthesis) {
-        window.speechSynthesis.cancel();
-        const utterance = new SpeechSynthesisUtterance(currentString);
-        utterance.lang = "en-US";
-        utterance.rate = 0.85;
-        window.speechSynthesis.speak(utterance);
+    nextWordTimer.current = setTimeout(() => {
+      const nextIndex = currentWordIndex + 1;
+      if (nextIndex < words.length) {
+        setCurrentWordIndex(nextIndex);
+        setShuffledParts(shuffledPartsFor(words[nextIndex]));
+        setIsSuccess(false);
+        return;
       }
 
-      // Move to next word after delay
-      setTimeout(() => {
-        if (currentWordIndex < words.length - 1) {
-          setCurrentWordIndex(i => i + 1);
-        } else {
-          // Game finished!
-          confetti({
-            particleCount: 300,
-            spread: 120,
-            origin: { y: 0.5 },
-          });
-        }
-      }, 2000);
-    }
-  }, [shuffledParts, isPlaying, isSuccess, currentWord, currentWordIndex, words.length]);
+      setCurrentWordIndex(words.length);
+      confetti({ particleCount: 300, spread: 120, origin: { y: 0.5 } });
+    }, 2000);
+  }
 
   if (words.length === 0) {
     return (
@@ -101,7 +111,7 @@ export function WordAlchemistGame({ rootData }: Props) {
             拖拽合并前缀、词根和后缀，根据释义炼制出正确的单词。激活你的肌肉记忆！
           </p>
           <button 
-            onClick={() => setIsPlaying(true)}
+            onClick={startGame}
             className="group relative px-8 py-4 bg-teal-500 hover:bg-teal-400 text-white font-black rounded-2xl text-lg shadow-[0_0_20px_rgba(20,184,166,0.3)] transition-all hover:scale-105 flex items-center gap-2 mx-auto"
           >
             <Play fill="currentColor" size={20} />
@@ -113,7 +123,7 @@ export function WordAlchemistGame({ rootData }: Props) {
     );
   }
 
-  const isFinished = currentWordIndex >= words.length && isSuccess;
+  const isFinished = currentWordIndex >= words.length;
 
   return (
     <div className="relative overflow-hidden rounded-3xl bg-slate-900 p-6 md:p-10 shadow-2xl border border-slate-800 flex flex-col items-center min-h-[450px]">
@@ -150,7 +160,7 @@ export function WordAlchemistGame({ rootData }: Props) {
             <Reorder.Group 
               axis="x" 
               values={shuffledParts} 
-              onReorder={setShuffledParts}
+              onReorder={handleReorder}
               className="flex flex-wrap items-center justify-center gap-3 md:gap-4 p-4"
             >
               {shuffledParts.map((part) => (
@@ -207,11 +217,7 @@ export function WordAlchemistGame({ rootData }: Props) {
             <p className="text-teal-400 font-mono text-2xl font-bold mb-10">最终得分: {score}</p>
             
             <button 
-              onClick={() => {
-                setCurrentWordIndex(0);
-                setScore(0);
-                setIsSuccess(false);
-              }}
+              onClick={startGame}
               className="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white rounded-xl font-medium transition-colors flex items-center gap-2 border border-slate-700"
             >
               <RotateCcw size={18} /> 再玩一次

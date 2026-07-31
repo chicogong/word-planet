@@ -1,7 +1,7 @@
 "use client";
 
 import type { RootData } from "@/lib/roots";
-import { Image, Sparkles, Volume2 } from "lucide-react";
+import { Image as ImageIcon, Sparkles, Volume2 } from "lucide-react";
 
 interface MemoryVisualCardProps {
   rootData: RootData;
@@ -28,7 +28,6 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
   const heroWord = rootData.derivatives[0]?.word || rootData.root;
   const supportWords = rootData.derivatives.slice(1, 4).map(item => item.word);
   const palette = palettes[hashText(rootData.id) % palettes.length];
-  const prompt = rootData.imagePrompt || `A vivid educational memory card for the English root "${rootData.root}" meaning "${meaning}", featuring the word "${heroWord}", child-friendly, magical planet, clean typography, bright colors, no clutter`;
 
   const speak = (text: string, e?: React.MouseEvent) => {
     if (e) {
@@ -83,22 +82,24 @@ export function MemoryVisualCard({ rootData }: MemoryVisualCardProps) {
         <div className="flex flex-col justify-between gap-4 rounded-3xl border border-white/20 bg-slate-950/35 p-6 ">
           {rootData.imageUrl ? (
             <div className="overflow-hidden rounded-3xl border border-white/20 bg-black/20">
-              <img src={rootData.imageUrl} alt={`${rootData.root} visual memory card`} className="h-52 w-full object-cover" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={rootData.imageUrl} alt={`${rootData.root} 词根视觉记忆卡`} className="h-52 w-full object-cover" />
             </div>
           ) : null}
 
           <div className="flex items-center gap-3">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-slate-950">
-              <Image size={22} />
+              <ImageIcon size={22} />
             </div>
             <div>
-              <div className="text-sm font-bold text-white">Image2 Prompt</div>
-              <div className="text-xs text-white/60">可缓存为 imageUrl 后直接展示</div>
+              <div className="text-sm font-bold text-white">联想练习</div>
+              <div className="text-xs text-white/60">用一个画面连接词根与同根词</div>
             </div>
           </div>
 
-          <p className="rounded-2xl border border-white/10 bg-black/20 p-4 font-mono text-sm leading-relaxed text-white/85">
-            {prompt}
+          <p className="rounded-2xl border border-white/10 bg-black/20 p-4 text-sm font-semibold leading-relaxed text-white/85">
+            想象一颗写着“{meaning}”的 {rootData.root} 星球：{heroWord}
+            {supportWords.length > 0 ? `、${supportWords.join("、")}` : ""} 都沿着同一条轨道运行。
           </p>
 
           <div className="grid grid-cols-2 gap-3 text-sm">

@@ -2,9 +2,9 @@
 
 import React from 'react';
 import { useProgress } from '@/hooks/useProgress';
-import { Compass, Sparkles, Zap } from 'lucide-react';
+import { Sparkles, Zap } from 'lucide-react';
 
-export function MyUniverse({ totalRootsCount }: { totalRootsCount: number }) {
+export function MyUniverse() {
   const { unlockedRoots, isLoaded } = useProgress();
 
   if (!isLoaded) return null;
