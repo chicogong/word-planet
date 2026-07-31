@@ -58,7 +58,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
           key: `root-${root.id}`,
           label: root.root,
           description: root.meaning.join(', '),
-          href: `/roots/${root.id}`,
+          href: `/?q=${encodeURIComponent(root.id)}`,
           kind: 'root',
           score: rootScore,
         }] : [];
@@ -79,7 +79,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
             key: `${duplicateCount > 1 ? 'multi' : 'derivative'}-${root.id}-${slug}`,
             label: derivative.word,
             description: derivative.meaning,
-            href: duplicateCount > 1 ? `/derivatives/${slug}` : `/roots/${root.id}#${slug}`,
+            href: duplicateCount > 1 ? `/derivatives/${slug}` : `/?q=${encodeURIComponent(root.id)}#${slug}`,
             kind: duplicateCount > 1 ? 'multi-root' : 'derivative',
             score: derivativeScore,
             rootLabel: root.root,

@@ -43,7 +43,7 @@ export function RootGalaxy({ allRoots }: { allRoots: RootData[] }) {
           {visibleRoots.map((root) => {
             const isLearned = learnedIds.has(root.id);
             return (
-              <Link key={root.id} href={`/roots/${root.id}`} className="root-card group flex min-w-0 items-center gap-3 rounded-xl border border-transparent px-4 py-3 hover:border-[#cfc7b8] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">
+              <Link key={root.id} href={`/?q=${encodeURIComponent(root.id)}`} className="root-card group flex min-w-0 items-center gap-3 rounded-xl border border-transparent px-4 py-3 hover:border-[#cfc7b8] hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">
                 <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg font-mono text-sm font-black ${isLearned ? "bg-[#dcefe7] text-[var(--word-green)]" : "bg-[#ede8dd] text-[#5f594f]"}`}>{isLearned ? <Check size={16} aria-hidden="true" /> : root.root.slice(0, 1)}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-mono text-base font-black">{root.root}</span>

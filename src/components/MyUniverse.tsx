@@ -24,13 +24,13 @@ export function MyUniverse() {
           <span className="flex items-center gap-1.5"><BookMarked size={15} aria-hidden="true" /> 已标记 {unlockedRoots.length} 个词根</span>
           {recentRoots.length > 0 ? <span aria-hidden="true">·</span> : null}
           {recentRoots.map((root) => (
-            <Link key={root} href={`/roots/${root}`} className="rounded-md bg-white px-2 py-1 font-mono font-bold text-[var(--word-green)] hover:bg-[#dcefe7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">
+            <Link key={root} href={`/?q=${encodeURIComponent(root)}`} className="rounded-md bg-white px-2 py-1 font-mono font-bold text-[var(--word-green)] hover:bg-[#dcefe7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]">
               {root}
             </Link>
           ))}
         </div>
       </div>
-      <Link href={`/roots/${nextRoot}`} className="inline-flex w-fit items-center gap-2 rounded-xl bg-[var(--word-ink)] px-5 py-3 text-sm font-black text-white shadow-[0_4px_0_#7d766a] transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-[0_6px_0_#7d766a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)] focus-visible:ring-offset-4">
+      <Link href={`/?q=${encodeURIComponent(nextRoot)}`} className="inline-flex w-fit items-center gap-2 rounded-xl bg-[var(--word-ink)] px-5 py-3 text-sm font-black text-white shadow-[0_4px_0_#7d766a] transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-[0_6px_0_#7d766a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)] focus-visible:ring-offset-4">
         {recentRoots.length > 0 ? "继续学习" : "开始学习"}<ArrowRight size={17} aria-hidden="true" />
       </Link>
     </section>

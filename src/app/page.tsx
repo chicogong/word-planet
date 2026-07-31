@@ -94,7 +94,7 @@ export default async function Home({
                 <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#756f63]">
                   <span>试试：</span>
                   {FEATURED_ROOT_IDS.slice(0, 3).map((id) => (
-                    <Link key={id} href={`/roots/${id}`} className="font-mono font-bold underline decoration-[#c8bfae] underline-offset-4 hover:text-[var(--word-green)]">
+                    <Link key={id} href={`/?q=${encodeURIComponent(id)}`} className="font-mono font-bold underline decoration-[#c8bfae] underline-offset-4 hover:text-[var(--word-green)]">
                       {id}
                     </Link>
                   ))}
@@ -141,7 +141,7 @@ export default async function Home({
                 {featuredRoots.map((root, index) => (
                   <Link
                     key={root.id}
-                    href={`/roots/${root.id}`}
+                    href={`/?q=${encodeURIComponent(root.id)}`}
                     className="group rounded-2xl border border-[#d9d2c3] bg-white p-5 shadow-[0_5px_0_#d9d2c3] transition-[transform,box-shadow,border-color] hover:-translate-y-1 hover:border-[var(--word-green)] hover:shadow-[0_8px_0_#b7cfc6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)]"
                   >
                     <div className="flex items-start justify-between">
@@ -186,9 +186,14 @@ export default async function Home({
               <p className="font-editorial border-b border-[#e4ded2] py-8 text-xl leading-9 text-[#403b34]">{rootData.story}</p>
 
               <div className="pt-8">
-                <h2 className="flex items-center gap-2 text-sm font-black tracking-wide text-[#5f594f]">
-                  <BookOpen size={17} aria-hidden="true" /> 词族拆解
-                </h2>
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h2 className="flex items-center gap-2 text-sm font-black tracking-wide text-[#5f594f]">
+                    <BookOpen size={17} aria-hidden="true" /> 词族拆解
+                  </h2>
+                  <Link href={`/roots/${rootData.id}`} className="text-sm font-black text-[var(--word-green)] underline decoration-[#9fc0b7] underline-offset-4 hover:text-[#096552]">
+                    打开完整学习页 →
+                  </Link>
+                </div>
                 <div className="mt-5 grid gap-3">
                   {rootData.derivatives.map((item) => (
                     <div key={`${item.word}-${item.breakdown.map((part) => part.text).join("")}`} className="grid gap-3 rounded-xl border border-[#e4ded2] bg-[#fcfaf5] p-4 sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:px-5">
