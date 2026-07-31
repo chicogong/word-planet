@@ -26,6 +26,27 @@
       "meaning": "建造，构建 (build together)"
     },
     {
+      "word": "construction",
+      "breakdown": [
+        {
+          "text": "con",
+          "type": "prefix",
+          "meaning": "together"
+        },
+        {
+          "text": "struct",
+          "type": "root",
+          "meaning": "build"
+        },
+        {
+          "text": "ion",
+          "type": "suffix",
+          "meaning": "名词后缀"
+        }
+      ],
+      "meaning": "建造，建筑 (the act or result of building together)"
+    },
+    {
       "word": "destruct",
       "breakdown": [
         {

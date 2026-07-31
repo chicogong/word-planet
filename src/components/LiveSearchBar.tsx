@@ -116,8 +116,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
       setIsFocused(false);
       router.push(firstMatch.href);
     } else if (normalizedQuery) {
-      setIsFocused(false);
-      router.push(`/roots/${encodeURIComponent(normalizedQuery)}`);
+      setIsFocused(true);
     } else {
       router.push(`/`);
     }
@@ -183,7 +182,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
             ))
           ) : (
             <div className="px-5 py-6 text-center text-slate-400 text-sm">
-              未找到匹配的星球，敲击回车直接前往未知的深空探索...
+              暂未收录这个词，试试输入词根、派生词或中文含义。
             </div>
           )}
         </div>
