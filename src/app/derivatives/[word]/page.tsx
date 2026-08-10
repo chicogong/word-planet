@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight, BookOpen, ChevronLeft, Network } from "lucide-react";
 import { getDerivativeRootEntries, getDuplicateDerivativeGroups } from "@/lib/roots";
 import type { Metadata } from "next";
+import { WordBrand } from "@/components/WordBrand";
 
 interface PageProps {
   params: Promise<{ word: string }>;
@@ -42,7 +43,7 @@ export default async function DerivativeDetailPage({ params }: PageProps) {
             <ChevronLeft size={18} />
             返回星图
           </Link>
-          <div className="text-xl font-bold tracking-tight text-slate-800">Word Planet</div>
+          <WordBrand />
         </div>
       </header>
 

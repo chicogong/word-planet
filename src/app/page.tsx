@@ -13,6 +13,7 @@ import { MyUniverse } from "@/components/MyUniverse";
 import { RootGalaxy } from "@/components/RootGalaxy";
 import { LiveSearchBar } from "@/components/LiveSearchBar";
 import { BackpackWidget } from "@/components/BackpackWidget";
+import { WordBrand } from "@/components/WordBrand";
 
 const FEATURED_ROOT_IDS = ["struct", "spect", "port", "ject"];
 
@@ -42,18 +43,7 @@ export default async function Home({
     <div className="min-h-screen bg-[var(--word-paper)] text-[var(--word-ink)] selection:bg-[#f6cf67]">
       <header className="sticky top-0 z-40 border-b border-[#b8c9c7] bg-[color:rgba(238,245,243,0.94)] backdrop-blur">
         <div className="mx-auto flex min-h-16 max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <Link
-            href="/"
-            className="flex min-w-0 items-center gap-3 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--word-green)] focus-visible:ring-offset-4"
-          >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--word-ink)] font-mono text-sm font-black text-white">
-              W/
-            </span>
-            <span className="min-w-0">
-              <span className="block truncate font-extrabold tracking-tight">Word Planet</span>
-              <span className="block text-[10px] font-bold tracking-[0.2em] text-[#53686b]">词根拆解台</span>
-            </span>
-          </Link>
+          <WordBrand />
 
           <nav aria-label="主导航" className="flex items-center gap-1 sm:gap-3">
             <Link
@@ -121,7 +111,7 @@ export default async function Home({
                   </div>
                 </div>
                 <div className="mt-7 flex items-center gap-3 border-t border-dashed border-[#beb4a2] pt-5 text-sm text-[#5f594f]">
-                  <CornerDownRight size={18} className="text-[var(--word-coral)]" aria-hidden="true" />
+                  <CornerDownRight size={18} className="text-[var(--word-blue)]" aria-hidden="true" />
                   <span><b className="text-[var(--word-ink)]">construction</b>：共同建造出来的事物 → 建造、结构</span>
                 </div>
               </div>
@@ -132,7 +122,7 @@ export default async function Home({
             <section className="py-14 sm:py-20" aria-labelledby="starter-roots">
               <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
                 <div>
-                  <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--word-coral)]">推荐起点</p>
+                  <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--word-blue)]">推荐起点</p>
                   <h2 id="starter-roots" className="font-editorial mt-2 text-3xl font-black tracking-tight sm:text-4xl">先学会这 4 个高产词根</h2>
                 </div>
                 <p className="max-w-md text-sm leading-6 text-[#756f63]">每个词根都连接一组常见派生词。选择一个，读故事、看拆解，再完成一次联想练习。</p>
@@ -174,7 +164,7 @@ export default async function Home({
             <div className="rounded-3xl border border-[#d9d2c3] bg-white p-6 shadow-[0_8px_0_#e6e0d4] sm:p-10">
               <div className="flex flex-col justify-between gap-6 border-b border-[#e4ded2] pb-8 sm:flex-row sm:items-start">
                 <div>
-                  <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--word-coral)]">词根档案</p>
+                  <p className="font-mono text-xs font-bold uppercase tracking-[0.18em] text-[var(--word-blue)]">词根档案</p>
                   <h1 id="root-result" className="mt-3 flex flex-wrap items-baseline gap-3">
                     <span className="font-mono text-5xl font-black text-[var(--word-green)]">{rootData.root}</span>
                     <span className="font-editorial text-2xl font-bold text-[#5f594f]">{rootData.meaning.join("、")}</span>

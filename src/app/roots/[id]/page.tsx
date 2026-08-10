@@ -8,6 +8,7 @@ import { DerivativeTargetHighlighter } from "@/components/DerivativeTargetHighli
 import { ArrowRight, BookOpen, Compass, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { Metadata } from "next";
+import { WordBrand } from "@/components/WordBrand";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -59,7 +60,7 @@ export default async function RootDetailPage({ params }: PageProps) {
               返回星图
             </Link>
           </div>
-          <div className="font-bold text-xl tracking-tight text-slate-800">Word Planet</div>
+          <WordBrand />
         </div>
       </header>
 

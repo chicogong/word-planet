@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ArrowRight, ChevronLeft, Network } from "lucide-react";
 import { getDuplicateDerivativeGroups } from "@/lib/roots";
 import { DerivativeIndexExplorer } from "@/components/DerivativeIndexExplorer";
+import { WordBrand } from "@/components/WordBrand";
 
 export const metadata: Metadata = {
   title: "多词根词库 - Word Planet",
@@ -21,7 +22,7 @@ export default function DerivativesIndexPage() {
             <ChevronLeft size={18} />
             返回星图
           </Link>
-          <div className="text-xl font-bold tracking-tight text-slate-800">Word Planet</div>
+          <WordBrand />
         </div>
       </header>
 

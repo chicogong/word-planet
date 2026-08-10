@@ -4,7 +4,7 @@
   --word-paper: #eef5f3;
   --word-ink: #102f3a;
   --word-green: #007c6c;
-  --word-coral: #3157c8;
+  --word-blue: #3157c8;
   --word-yellow: #f0c84b;
 }
 
@@ -49,7 +49,7 @@ body {
 .morpheme span { font-size: 0.7rem; font-weight: 700; color: #756f63; }
 .morpheme-prefix { border-color: #e6a84d; }
 .morpheme-root { border-color: var(--word-green); color: var(--word-green); }
-.morpheme-suffix { border-color: var(--word-coral); }
+.morpheme-suffix { border-color: var(--word-blue); }
 
 .root-card { content-visibility: auto; contain-intrinsic-size: 60px; }
 
