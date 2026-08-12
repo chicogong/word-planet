@@ -5,14 +5,34 @@ type HubMessage = {
   type: "AIMAKE_HUB";
   action: HubAction;
   key: string;
+  schemaVersion: HubSchemaVersion;
   payload?: unknown;
   id: string;
 };
+
+type HubSchemaVersion = "aimake.learning-sessions.v1" | "aimake.backpack.v1";
+const HUB_SCHEMAS: Readonly<Record<string, HubSchemaVersion>> = {
+  learning_sessions_v1: "aimake.learning-sessions.v1",
+  aimake_backpack: "aimake.backpack.v1",
+};
+
+export function getHubSchemaVersion(key: string): HubSchemaVersion {
+  const schemaVersion = HUB_SCHEMAS[key];
+  if (!schemaVersion) throw new Error("Unsupported Aimake Hub key");
+  return schemaVersion;
+}
+
+export function isExpectedHubResponse(data: Record<string, unknown>, key: string, schemaVersion: HubSchemaVersion): boolean {
+  return (data.key === undefined || data.key === key) &&
+    (data.schemaVersion === undefined || data.schemaVersion === schemaVersion);
+}
 
 type PendingRequest = {
   resolve: (value: unknown) => void;
   reject: (reason: Error) => void;
   timer: ReturnType<typeof setTimeout>;
+  key: string;
+  schemaVersion: HubSchemaVersion;
 };
 
 export const getAimakeHubOrigin = (nodeEnv = process.env.NODE_ENV) =>
@@ -51,6 +71,10 @@ export class AimakeHubClient {
 
     clearTimeout(pending.timer);
     this.callbacks.delete(data.id);
+    if (!isExpectedHubResponse(data, pending.key, pending.schemaVersion)) {
+      pending.reject(new Error("Aimake Hub response contract mismatch"));
+      return;
+    }
     if (data.status === "error") {
       pending.reject(new Error(typeof data.error === "string" ? data.error : "Hub request failed"));
       return;
@@ -78,6 +102,7 @@ export class AimakeHubClient {
 
   private send(action: HubAction, key: string, payload?: unknown): Promise<unknown> {
     this.init();
+    const schemaVersion = getHubSchemaVersion(key);
     return new Promise((resolve, reject) => {
       const id = crypto.randomUUID();
       const timer = setTimeout(() => {
@@ -85,9 +110,9 @@ export class AimakeHubClient {
         this.messageQueue = this.messageQueue.filter((message) => message.id !== id);
         reject(new Error("Aimake Hub connection timed out"));
       }, 3_000);
-      this.callbacks.set(id, { resolve, reject, timer });
+      this.callbacks.set(id, { resolve, reject, timer, key, schemaVersion });
 
-      const message: HubMessage = { type: "AIMAKE_HUB", action, key, id };
+      const message: HubMessage = { type: "AIMAKE_HUB", action, key, schemaVersion, id };
       if (payload !== undefined) message.payload = payload;
 
       if (this.isReady && this.iframe?.contentWindow) {
