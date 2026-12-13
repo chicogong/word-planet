@@ -5,6 +5,8 @@ import { getDuplicateDerivativeGroups } from "@/lib/roots";
 import { DerivativeIndexExplorer } from "@/components/DerivativeIndexExplorer";
 import { WordBrand } from "@/components/WordBrand";
 
+export const dynamic = "force-static";
+
 export const metadata: Metadata = {
   title: "多词根词库 - Word Planet",
   description: "浏览同时连接多个英语词根的派生词，从不同词根视角理解复合词、前后缀和词源路径。",

@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { BookOpen, Network, Search } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import type { RootData } from '@/lib/roots';
+import type { RootSearchItem } from '@/lib/roots';
 import Link from 'next/link';
 
 type SearchResult = {
@@ -28,7 +28,7 @@ function scoreText(value: string, query: string, baseScore: number) {
   return 0;
 }
 
-export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootData[], initialQuery?: string }) {
+export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootSearchItem[], initialQuery?: string }) {
   const [query, setQuery] = useState(initialQuery);
   const [isFocused, setIsFocused] = useState(false);
   const router = useRouter();
@@ -58,7 +58,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
           key: `root-${root.id}`,
           label: root.root,
           description: root.meaning.join(', '),
-          href: `/?q=${encodeURIComponent(root.id)}`,
+          href: `/roots/${encodeURIComponent(root.id)}`,
           kind: 'root',
           score: rootScore,
         }] : [];
@@ -79,7 +79,7 @@ export function LiveSearchBar({ allRoots, initialQuery = '' }: { allRoots: RootD
             key: `${duplicateCount > 1 ? 'multi' : 'derivative'}-${root.id}-${slug}`,
             label: derivative.word,
             description: derivative.meaning,
-            href: duplicateCount > 1 ? `/derivatives/${slug}` : `/?q=${encodeURIComponent(root.id)}#${slug}`,
+            href: duplicateCount > 1 ? `/derivatives/${slug}` : `/roots/${encodeURIComponent(root.id)}#${slug}`,
             kind: duplicateCount > 1 ? 'multi-root' : 'derivative',
             score: derivativeScore,
             rootLabel: root.root,

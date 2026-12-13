@@ -9,6 +9,8 @@ interface PageProps {
   params: Promise<{ word: string }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return getDuplicateDerivativeGroups().map((group) => ({ word: group.word }));
 }

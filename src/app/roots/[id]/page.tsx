@@ -14,6 +14,8 @@ interface PageProps {
   params: Promise<{ id: string }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const ids = getAllRootIds();
   return ids.map((id) => ({

@@ -29,6 +29,13 @@ export interface RootData {
   derivatives: RootDerivative[];
 }
 
+export interface RootSearchItem {
+  id: string;
+  root: string;
+  meaning: string[];
+  derivatives: { word: string; meaning: string }[];
+}
+
 const ROOTS_DIR = path.join(process.cwd(), 'src/data/roots');
 let cachedRootIds: string[] | null = null;
 let cachedRootsData: RootData[] | null = null;
@@ -71,6 +78,18 @@ export function getAllRootsData(): RootData[] {
   const roots = ids.map(id => getRootData(id)).filter(Boolean) as RootData[];
   cachedRootsData = roots.sort((a, b) => a.id.localeCompare(b.id));
   return cachedRootsData;
+}
+
+export function getAllRootSearchItems(): RootSearchItem[] {
+  return getAllRootsData().map((root) => ({
+    id: root.id,
+    root: root.root,
+    meaning: root.meaning,
+    derivatives: root.derivatives.map((derivative) => ({
+      word: derivative.word,
+      meaning: derivative.meaning,
+    })),
+  }));
 }
 
 export function getDerivativeSlug(value: string) {
